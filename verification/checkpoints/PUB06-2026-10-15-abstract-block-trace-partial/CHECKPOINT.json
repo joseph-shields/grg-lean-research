@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-10-15T11:31:51.811192+11:00",
+  "scope": "PUB06 Theorem 3.1 partial: generic symmetric matrix dimension s(s+1)/2, finite-family abstract block-trace kernel c+s(s+1)/2-1, positive component widths and complement invariance checked. Actual plane-readout kernel equivalence remains pending. Plain non-Git tree; full dependency identities in verifier receipt.",
+  "files_sha256": {
+    "claim-registry.json": "c76788d36b83dd4e6ec7fa258a299088e3a91da6b1de6ca7d23b6a14aa320d02",
+    "Continuance.lean": "3d835932067cff370daf5e28ea8ea0501f76328f44cbe48e65ba64dcde9a3e15",
+    "AxiomAudit.lean": "f14010ec4dc74e7ac4b98366ec0a7171726c947f28b5941333335175040ed4a6",
+    "Continuance/OrbitalQuadrupole/PlaneKernel.lean": "ba0713f48563057bc7afb6215283fd63ae8263475066a76aa236707d0d43dcc7",
+    "Continuance/OrbitalQuadrupole/Readout.lean": "1c164141b031153f32864ee09cee1595f0fc54c41c8fdfe62347169848edda58",
+    "docs/PUB06 - Plane-turn null space proof.md": "fad0332652a6fcac993f84a19f2f1f640e89d646192f3c4d1600f0dbfd46796b",
+    "docs/PUB06 - Proof Package.md": "d04f2447c749be8d6fc1d5e084a3b4d446f8aadcfcc64ab118b99fa613810b86",
+    "docs/00 - Proof Packages.md": "60b832f0f8a3d123627cfc4c1e8cdf7c5afeec6532f5470b3b3c607b157979cb",
+    "tools/render_indexes.py": "b0f45484e96bd49c5d3aec32e10a3cb44255a8f138d0fa402fdc80c3f3c238cc",
+    "verification/current-proof-receipt.json": "0965c2231ff91ea807b6fe943a8b38f1a5e1d028704e20ab1f417e9f9d31a4db",
+    "verification/current-build.log": "3e7f2f77bf3faced3025915e524f7005fbff77451c74daad9357faba01568d08",
+    "verification/current-axioms.log": "20b11167c5c5d4ab033485a831ad9e9253b7ff272f86d30aabef7d1033e8b036",
+    "verification/proof-preview/render-receipt.json": "f80f941ea55bef972dae93dcda0be9a6d56441fba7dbc34a58047a551d7c0d98",
+    "verification/PUB06-block-parameter-direct-final.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verification/PUB06-block-parameter-verify.log": "bd2d09288e5f2aa205f58d404b3c753da1daa81af8fd3e9cc068909e61a7dfa7"
+  }
+}

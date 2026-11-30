@@ -1,0 +1,18 @@
+{
+  "date_local": "2026-10-20",
+  "app": "Obsidian 1.14.4 on Hyprland",
+  "vault": "/home/joe/Obsidian/QVL and Lola Plans",
+  "selected_files": [
+    "Joe/Continuance Papers/Proof Packages/PUB05 - Unnumbered assertions inventory.md",
+    "Joe/Continuance Papers/Proof Packages/PUB05 - Proof Package.md"
+  ],
+  "screenshots_sha256": {
+    "figure-map.png": "5ec78649f1ebcbb311bbd54a2dcf9577af2fc223bc0f93cebf2ba3486647904c",
+    "first-screen.png": "dbd13dc69da95eaa2a6a9c2fdc5a6b08ce23051c0536c2e88b3877dbcef1bdbc"
+  },
+  "observations": [
+    "Updated inventory first screen renders the 21-entry source map introduction, open exact-example list and current scope legibly.",
+    "Current PUB05 package displays ten live supporting claims after the dated eight-claim companion, and its four-row figure table renders with distinct analytic status."
+  ],
+  "scope": "Selected visible screens only; no complete page-by-page native QA or specialist mathematical review."
+}

@@ -1,0 +1,57 @@
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 ^ 2 * n 2 * n 1) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 ^ 2 * n 2 * n 1) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 ^ 2 * n 2 * n 1) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 * n 2 * n 1 ^ 2) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 * n 2 ^ 2 * n 1) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 * n 2 ^ 2 * n 1) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 1 * n 0 ^ 3) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+case e'_2
+⊢ (solidAngleIntegral fun n => n 1 ^ 2 * n 0 ^ 2) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+
+case e'_3
+⊢ False
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 1 * n 0 ^ 2 * n 2) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+case e'_2
+⊢ (solidAngleIntegral fun n => n 1 ^ 2 * n 0 ^ 2) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+
+case e'_3
+⊢ False
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 1 ^ 3 * n 0) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 1 ^ 2 * n 0 * n 2) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 1 * n 0 ^ 2 * n 2) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 1 ^ 2 * n 0 * n 2) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 1 * n 0 * n 2 ^ 2) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+case e'_2
+⊢ (solidAngleIntegral fun n => n 1 ^ 2 * n 0 ^ 2) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+
+case e'_3
+⊢ False
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 1 ^ 3 * n 0) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 1 ^ 2 * n 0 * n 2) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 1 ^ 3 * n 0) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 1 ^ 2 * n 2 * n 0) = solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:277:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.

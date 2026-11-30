@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-10-15T11:11:34.250152+11:00",
+  "scope": "PUB06 Theorem 3.1 partial: Lean checked full recovery iff sampled span is all 3D and nonorthogonality graph connected for nonempty unit-normal family. Exact dimension formula remains pending. Plain non-Git tree; full dependency identities in verifier receipt.",
+  "files_sha256": {
+    "claim-registry.json": "b158ee99b080f876208d4a191d83415f72cc251f07b75f1e04a27c899affe5fc",
+    "Continuance.lean": "3d835932067cff370daf5e28ea8ea0501f76328f44cbe48e65ba64dcde9a3e15",
+    "AxiomAudit.lean": "47c5b42c2c0c5d943a1482d795f69007bb946da6920847ccab23b0aa89e8887c",
+    "Continuance/OrbitalQuadrupole/PlaneKernel.lean": "7c167f6dd393b018943fdab389c83738ecd44035811d8202dcfd2a0d6ca37d98",
+    "Continuance/OrbitalQuadrupole/Readout.lean": "1c164141b031153f32864ee09cee1595f0fc54c41c8fdfe62347169848edda58",
+    "docs/PUB06 - Plane-turn null space proof.md": "b770eadc85f135e9b393cf0a3a1b12ca732ebed1646452f955a85cdcba173e13",
+    "docs/PUB06 - Proof Package.md": "d04f2447c749be8d6fc1d5e084a3b4d446f8aadcfcc64ab118b99fa613810b86",
+    "docs/00 - Proof Packages.md": "60b832f0f8a3d123627cfc4c1e8cdf7c5afeec6532f5470b3b3c607b157979cb",
+    "tools/render_indexes.py": "b0f45484e96bd49c5d3aec32e10a3cb44255a8f138d0fa402fdc80c3f3c238cc",
+    "verification/current-proof-receipt.json": "7e9b7fef4edc116e7d8e825ec7fd94242f45ec3c6b22f16332592be629893e72",
+    "verification/current-build.log": "0de68699708ae2e7cfe8583343304b7838c3f168ac049e932f03e28635cefb1a",
+    "verification/current-axioms.log": "a5ca5c26daae4b3f9f2d407a38afbf092e6dd0211622edbdc95dc28dfbd4e90e",
+    "verification/proof-preview/render-receipt.json": "c613d467c3074eaf6f9c8c4c017b9cdf59a6a49005a5db0ca9feb5db49c4f33a",
+    "verification/PUB06-plane-kernel-direct-final.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verification/PUB06-plane-kernel-partial-verify.log": "4da50c609377478b946cabd3568d069030418f24674d5e2eddf40786be4c39e0"
+  }
+}

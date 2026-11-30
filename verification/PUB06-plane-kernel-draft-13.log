@@ -1,0 +1,30 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:92:32: warning: This simp argument is unused:
+  Matrix.mulVecLin_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.mem_ker, L, heig]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:112:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:129:26: warning: This simp argument is unused:
+  Fin.sum_univ_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.trace, hdiag]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:206:21: error(lean.unknownIdentifier): Unknown constant `Set.image_range`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:206:6: error: Type mismatch: After simplification, term
+  hx
+ has type
+  e x ∈ Submodule.span ℝ (Set.range fun j => e (ell j))
+but is expected to have type
+  e x ∈ Submodule.span ℝ (⇑e '' Set.range ell)
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:223:2: error: Type mismatch: After simplification, term
+  hinner
+ has type
+  @Eq ℝ (v.ofLp ⬝ᵥ ell j) 0
+but is expected to have type
+  @Eq ℝ ((EuclideanSpace.equiv (Fin 3) ℝ) v ⬝ᵥ ell j) 0

@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB03 - Motion ambiguity proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB03 — exact remaining motion ambiguity</h1>
+<p><strong>Result:</strong> Corollary 3.3.
+<strong>Formal status:</strong> Lean checked under the stated mathematical model.</p>
+<h2>Statement and model</h2>
+<p>Fix an entrywise $C^2$ positive-definite Gram history $G$ on a real interval $I$ containing at least two times. A compatible motion has a $C^2$ position matrix $X$, its actual velocity $V=X&#x27;$, and a continuous symmetric tide $T$ satisfying</p>
+<p>$$X^TX=G, \qquad V&#x27;=-TX.$$</p>
+<p>Included endpoints use within-interval derivatives. Two motions belong to the same class when one constant orthogonal matrix $O$ relates their positions throughout $I$: $Y(t)=OX(t)$ and $O^TO=1$.</p>
+<p>These classes are in bijection with the real vector space of constant skew matrices. The class coordinate is the conserved record</p>
+<p>$$W=X^TV-V^TX.$$</p>
+<p>The dimension of this parameter space is $d(d-1)/2$; it is three when $d=3$.</p>
+<h2>Checked proof</h2>
+<h3>1. Define the conserved coordinate.</h3>
+<p>Transposition gives $W^T=-W$. Lemma 3.1 proves that the record is constant on $I$, so its value at any chosen time identifies the same matrix.</p>
+<h3>2. Show the coordinate respects fixed axes.</h3>
+<p>If $Y=OX$ throughout $I$, uniqueness of the entrywise within-interval derivative gives $Y&#x27;=OX&#x27;$, including at admitted endpoints. Then</p>
+<p>$$Y^TY&#x27;-Y&#x27;^TY=X^TO^TOX&#x27;-X&#x27;^TO^TOX=X^TX&#x27;-X&#x27;^TX.$$</p>
+<p>Thus every motion class has a well-defined skew record.</p>
+<h3>3. Identify the complete fibres.</h3>
+<p>For any skew matrix $W$, positive definiteness supplies an initial factor $X_0$ with $X_0^TX_0=G(t_0)$. Theorem 3.2 constructs a compatible motion with exactly that record. Conversely, two compatible motions with equal records solve the same forced right-linear equation. The theorem's fixed-axis clause supplies one constant orthogonal left factor throughout $I$.</p>
+<p>Every record is therefore attained, and two motions have equal records exactly when they belong to the same class. The checked quotient equivalence maps each class to its actual conserved record.</p>
+<h3>4. Give independent linear coordinates.</h3>
+<p>Over the reals, $W_{ii}=-W_{ii}$ forces $W_{ii}=0$, and $W_{ji}=-W_{ij}$. Each entry strictly above the diagonal is free. Conversely, any assignment of real values to those entries reconstructs a unique skew matrix by negating the reflected entries and setting the diagonal to zero.</p>
+<p>This construction is a checked linear equivalence, so it preserves vector-space dimension.</p>
+<h3>5. Count the coordinates.</h3>
+<p>A strictly upper-triangular index is a pair $i&lt;j$. There is one such pair for each unordered pair of distinct indices, giving</p>
+<p>$$\dim_{\mathbb R}\{W:W^T=-W\}=\binom d2=\frac{d(d-1)}2.$$</p>
+<p>The count applies to the compatible-motion classes in this exact Gram-history model. It does not identify classes with tidal spectra or establish an instrument-count bound.</p>
+<h2>Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Manuscript clause</th>
+<th>Checked declarations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compatible motion and skew vector space</td>
+<td><code>CompatibleJacobiMotion</code>, <code>skewRecordSpace</code>, <code>compatibleMotionSkewRecord</code></td>
+</tr>
+<tr>
+<td>Record independent of evaluation time</td>
+<td><code>compatible_motion_skew_record_independent_time</code></td>
+</tr>
+<tr>
+<td>Fixed-axis invariance, including actual velocities</td>
+<td><code>relative_motion_pairing_orthogonal_left</code>, <code>fixed_axes_preserve_initial_skew_record</code></td>
+</tr>
+<tr>
+<td>Equal-record fibres are exactly fixed-axis classes</td>
+<td><code>same_fixed_axes_iff_skew_record</code></td>
+</tr>
+<tr>
+<td>Every skew record is realized</td>
+<td><code>positive_gram_initial_factor_exists</code>, <code>compatible_motion_skew_record_surjective</code></td>
+</tr>
+<tr>
+<td>Quotient bijection and its actual record map</td>
+<td><code>compatibleMotionAxesSetoid</code>, <code>compatible_motion_classes_equiv_skew</code>, <code>compatible_motion_classes_equiv_skew_mk</code></td>
+</tr>
+<tr>
+<td>Linear coordinates and dimension</td>
+<td><code>skewRecordUpperEquiv</code>, <code>upper_skew_pair_card</code>, <code>skew_record_space_finrank</code></td>
+</tr>
+</tbody>
+</table>
+<p>The formal source is in <code>Continuance/TidalReconstruction/MotionFibre.lean</code> and <code>SkewDimension.lean</code>. The registry binds the statement and all subclaims; <code>verification/current-proof-receipt.json</code> records the current build and transitive axiom audit. Independent mathematical review and physical measurement validation remain open.</p>
+<p>PUB03 package · Complete inverse · Evidence labels</p></body></html>

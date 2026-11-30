@@ -1,0 +1,71 @@
+{
+  "scope": "Calculated ensemble means; no measured data",
+  "input_density_eigenvalues": [
+    0.19999999999999996,
+    0.2,
+    0.2,
+    0.4
+  ],
+  "quarter_phase_readouts": {
+    "I": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "X": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Y": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Z": [
+      0.0,
+      0.0,
+      0.2
+    ]
+  },
+  "fifteen_means": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.2
+  ],
+  "recovered_coefficients": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.2,
+    0.0,
+    0.0,
+    0.0,
+    0.2,
+    0.0,
+    0.0,
+    0.0,
+    -0.2
+  ],
+  "max_coefficient_residual": 0.0,
+  "three_redundant_residuals": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

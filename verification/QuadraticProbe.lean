@@ -1,0 +1,15 @@
+import Mathlib.Algebra.QuadraticAlgebra.Basic
+import Mathlib.RingTheory.AdjoinRoot
+#check AlgEquiv.ofAlgHom
+#check AdjoinRoot.eval₂_root
+#check AdjoinRoot.liftAlgHom_root
+#check QuadraticAlgebra.lift
+#check QuadraticAlgebra.lift_apply
+#check QuadraticAlgebra.lift_apply_coe
+#check QuadraticAlgebra.re_mul
+#check QuadraticAlgebra.im_mul
+#check AdjoinRoot.algHom_ext
+#check QuadraticAlgebra.algHom_ext
+#check Polynomial.aeval_sub
+#check Polynomial.eval₂_sub
+#check mul_left_cancel₀

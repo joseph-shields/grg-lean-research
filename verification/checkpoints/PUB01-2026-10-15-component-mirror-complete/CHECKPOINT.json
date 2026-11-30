@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-10-15T19:31:30.242453+11:00",
+  "scope": "PUB01 Theorem 4 component mirror synchronization Lean checked for supplied finite pairwise-coprime factorization, including optional factor 2. Plain non-Git tree.",
+  "files_sha256": {
+    "Continuance.lean": "ef76c3ba6b66e73a2669fac766c1ab172c906348a6f04584852d8a6fdcb1ae3b",
+    "AxiomAudit.lean": "180a6251444e55a05cfc86c6bb4770c793111ae2d62aff3f0059bc58fa396f34",
+    "claim-registry.json": "66c9552eedf07029cc4c139276b70c74d30ec957e4460700e6b6dfa50d913570",
+    "Continuance/NumberOcean/MirrorTimes.lean": "e0b2d9e4b896c57ad79cd3b8c95f3582fa5ecb2d5945095c5aa44d1372f85a5e",
+    "docs/PUB01 - Component mirror synchronization proof.md": "fcf0bc4413c56f78beabb6724cb49451d68b7d05c934e33c5fadbda0252c04da",
+    "docs/PUB01 - Proof Package.md": "aaba7513feb4c678c1417ee9cc683a42f965cfdddd7d0a7f453e7c32d3b79c24",
+    "docs/00 - Proof Packages.md": "527c65760ebdcb2345863c687886c7dbb18d50d9b0fe9b8f680f56156eb58738",
+    "tools/render_indexes.py": "c6cd87441fb90d680a367e894929e6d7517d1680223f3c0f11a930349a7bb220",
+    "verification/current-proof-receipt.json": "6e873097def02d2a9e5e3e22e846fd399bff8a2b75f7196a5197927fc7b6ebdf",
+    "verification/current-build.log": "918615dba2732f24527ef11c0a74a8d9af9e1b94b2d44de182d68d0fd14d46f1",
+    "verification/current-axioms.log": "ba573bf527856c65df602ece7716589d6389c0b11a7cb0a9573098bff1b9288f",
+    "verification/proof-preview/render-receipt.json": "d187d4ce3aa61e6787f55bd63b312a8a34d1a6e9fa6ad31107e98e54b3986b6e"
+  },
+  "source_snapshot_sha256": "a9f94b2ef87921a2f029306d8a3cbc8b9bcbfdca1689df8f1b9eec145de634d1"
+}

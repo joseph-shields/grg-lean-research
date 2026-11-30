@@ -1,0 +1,55 @@
+{
+  "evidence_type": "calculated infinitesimal Jacobi systems; no measured data",
+  "isotropic": {
+    "alpha": 0.2,
+    "omega": [
+      0,
+      0.2,
+      0.5
+    ],
+    "time_range": [
+      0,
+      5
+    ],
+    "time_samples": 201
+  },
+  "finite_samples": {
+    "epsilon": 0.04,
+    "sample_times": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "dense_times": 401,
+    "constant_W": 0
+  },
+  "caustic": {
+    "smallest_scale_range": [
+      0.002,
+      1
+    ],
+    "samples_per_budget": 101,
+    "Gdd_error_budgets": [
+      1e-08,
+      1e-06,
+      0.0001
+    ]
+  },
+  "forward_inverse": {
+    "time_range": [
+      0,
+      3
+    ],
+    "sample_times": 301,
+    "source": "test_tidal.forward_example",
+    "forward_max_step": 0.025,
+    "inverse_max_step": 0.03,
+    "forward_rtol": 2e-12,
+    "forward_atol": 2e-14,
+    "inverse_rtol": 2e-11,
+    "inverse_atol": 2e-13
+  },
+  "no_uncertainty_estimate_for_real_instrument": true
+}

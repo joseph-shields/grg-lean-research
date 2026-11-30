@@ -1,0 +1,24 @@
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:121:14: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:130:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:134:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:152:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:220:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:298:4: warning: Unused tactic linter: `change
+  M / (4 * Real.pi) * solidAngleIntegral obs +
+      M / (4 * Real.pi) * epsilon * solidAngleIntegral (fun n => (n ⬝ᵥ (A *ᵥ n)) * obs n) =
+    _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:337:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:387:6: error: Type mismatch: After simplification, term
+  hunit
+ has type
+  n ⬝ᵥ n = 1
+but is expected to have type
+  ‖x‖ = 1 ∨ ‖x‖ = -1
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:395:4: error: Type mismatch: After simplification, term
+  abs_real_inner_le_norm x y
+ has type
+  |A *ᵥ n ⬝ᵥ n| ≤ ‖x‖ * ‖y‖
+but is expected to have type
+  |n ⬝ᵥ A *ᵥ n| ≤ ‖x‖ * ‖y‖

@@ -1,0 +1,23 @@
+
+This GDB supports auto-downloading debuginfo from the following URLs:
+  <https://debuginfod.archlinux.org>
+Enable debuginfod for this session? (y or [n]) [answered N; input not from terminal]
+Debuginfod has been disabled.
+To make this setting permanent, add 'set debuginfod enabled off' to .gdbinit.
+note: using only cached resource files
+note: Running TeX ...
+
+Program received signal SIGSEGV, Segmentation fault.
+0x00000000006774da in find_native_font ()
+#0  0x00000000006774da in find_native_font ()
+#1  0x0000000000651e6e in load_native_font ()
+#2  0x0000000000652e08 in read_font_info ()
+#3  0x0000000000666da9 in new_font ()
+#4  0x00000000006268a6 in prefixed_command ()
+#5  0x000000000066cb24 in main_control ()
+#6  0x0000000000629109 in tt_run_engine ()
+#7  0x0000000000619a64 in tt_engine_xetex_main ()
+#8  0x000000000061924a in <tectonic_engine_xetex::TexEngine>::process ()
+#9  0x00000000005f199c in <tectonic::driver::ProcessingSession>::tex_pass ()
+#10 0x00000000005eaa36 in <tectonic::driver::ProcessingSession>::default_pass ()
+#11 0x00000000005f0d23 in <tectonic::driver::ProcessingSession>::run ()

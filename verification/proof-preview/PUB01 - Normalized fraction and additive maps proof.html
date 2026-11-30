@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Normalized fraction and additive maps proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — normalized fraction and additive maps</h1>
+<p><strong>Source:</strong> frozen PUB01 paper.tex, lines 233–239. <strong>Status:</strong> the normalized update, scaling, divisor projection and additive-map classification/count are Lean checked. The rational fraction coordinate and the residue state are kept as separate types.</p>
+<h2>The fraction coordinate</h2>
+<p>For a canonical remainder $0\le r&lt;q$ with $q&gt;0$, define $x=r/q$ as a rational number. Lean proves $0\le x&lt;1$, so this is the standard representative of its class in $\mathbb Q/\mathbb Z$. Two rational coordinates have the same fractional part exactly when their difference is an integer (rational_fraction_class_iff).</p>
+<p>The digit and next normalized state are exactly</p>
+<p>$$d=\lfloor\beta x\rfloor=\left\lfloor\frac{\beta r}{q}\right\rfloor,\qquad
+x&#x27;=\operatorname{fract}(\beta x)
+=\beta x-\lfloor\beta x\rfloor
+=\frac{(\beta r\bmod q)}{q}.$$</p>
+<p>The declarations normalized_digit and normalized_update use Mathlib's rational floor and fractional-part identities. They connect the actual integer quotient/remainder engine to the normalized rational coordinate; neither equation is inferred from similar-looking digit strings.</p>
+<h2>Scaling and divisor reduction</h2>
+<p>For $t&gt;0$, replacing $(r,q)$ by $(tr,tq)$ leaves $r/q$ unchanged. Lean also proves the stronger trajectory statements for <strong>every</strong> step $n$:</p>
+<p>$$r_n^{(tq)}=t\,r_n^{(q)},\qquad d_n^{(tq)}=d_n^{(q)}.$$</p>
+<p>These are normalized_scale, scaled_remainder_path and scaled_digit_stream. The individual one-step quotient and remainder identities are checked separately.</p>
+<p>If a positive divisor $h$ divides $q$, reducing a state modulo $h$ is the ring homomorphism $\mathbb Z/q\mathbb Z\to\mathbb Z/h\mathbb Z$. divisor_projection_on_remainder identifies its output with the canonical remainder; divisor_projection_commutes proves it intertwines multiplication by the base. On normalized fractions the same projection is</p>
+<p>$$\frac{r\bmod h}{h}
+=\operatorname{fract}\!\left(\frac qh\frac rq\right).$$</p>
+<p>This is divisor_fraction_projection. It generally changes the fraction: the checked witness $r=1$, $q=6$, $h=3$ sends $1/6$ to $1/3$. A divisor projection is therefore a state factor, not a replacement of the original fraction by an equal rational value.</p>
+<h2>Every additive map and its count</h2>
+<p>Let $F:\mathbb Z/q\mathbb Z\to\mathbb Z/h\mathbb Z$ be additive and put $u=F(1)$. Lean proves for every canonical state $r$ that</p>
+<p>$$F(r)=ur\pmod h.$$</p>
+<p>The value $u$ is allowed exactly when $q u=0\pmod h$, equivalently $h\mid q\,u_{\mathrm{val}}$. additiveMapImageEquiv is an actual equivalence between additive maps and these allowed values: it constructs a map from each allowed $u$ with Mathlib's quotient lift and proves the two directions inverse.</p>
+<p>The allowed values are the kernel of multiplication by $q$ on $\mathbb Z/h\mathbb Z$. The checked scalar-kernel theorem counts that kernel as</p>
+<p>$$\#\operatorname{Hom}_{\mathrm{add}}(\mathbb Z/q\mathbb Z,\mathbb Z/h\mathbb Z)
+=\gcd(q,h).$$</p>
+<p>This is additive_map_count. additive_map_commutes_integer_multiplier proves that <strong>every</strong> such map commutes with multiplication by any common integer multiplier, including negative ones. The count assumes $h&gt;0$; the source's positive moduli satisfy it.</p>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Checked Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rational class and canonical coordinate</td>
+<td>normalizedFraction; normalized_fraction_mem_Ico; normalized_fraction_canonical; rational_fraction_class_iff</td>
+</tr>
+<tr>
+<td>Fractional-part update and digit floor</td>
+<td>normalized_update; normalized_digit</td>
+</tr>
+<tr>
+<td>Common scaling and all-step paths</td>
+<td>normalized_scale; scaled_successor; scaled_digit; scaled_remainder_path; scaled_digit_stream</td>
+</tr>
+<tr>
+<td>Divisor state projection and changed fraction</td>
+<td>divisor_projection_on_remainder; divisor_projection_commutes; divisor_fraction_projection; divisor_projection_changes_fraction_example</td>
+</tr>
+<tr>
+<td>Scalar form, well-definedness and count</td>
+<td>additiveMapImageEquiv; additive_map_canonical_formula; additive_image_condition_iff_dvd; additive_map_count</td>
+</tr>
+<tr>
+<td>All common integer multipliers</td>
+<td>additive_map_commutes_integer_multiplier</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> Continuance/NumberOcean/FractionMaps.lean. The proof uses exact rational and finite-group identities, with no simulation. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Supporting inventory · PUB01 result map</p></body></html>

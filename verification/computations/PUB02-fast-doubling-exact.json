@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "source_tex_sha256": "ff17714066daab4dcb7da941c19698a95deac071faf3b43d0daabcb054be4f59",
+  "implementation_source_sha256": "7b5cfc60ab08fd3501055bdde02421dbb115adf9fc84cf8497b63d16f7b0fb7b",
+  "lean_source_sha256": "1597f33b0f68c61ea0eba5bfac64ea2bb0cde86a3458eb95ab887d99af47ff7b",
+  "method": "Direct integer recurrence for small exact indices; independent 2x2 matrix exponentiation for modular indices",
+  "coefficients": [
+    1,
+    2,
+    7
+  ],
+  "moduli": [
+    2,
+    5,
+    30,
+    89,
+    97
+  ],
+  "exact_cases": 771,
+  "modular_cases": 4065,
+  "largest_index_bits": 128,
+  "scope": "Bounded source-code cross-check; Lean separately proves the abstract binary loop for every natural index. Python runtime semantics and all-input recovery control flow remain separate."
+}

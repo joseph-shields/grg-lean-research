@@ -1,0 +1,8 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1038:4: error: Type mismatch: After simplification, term
+  hj
+ has type
+  v.ofLp ⬝ᵥ ell j = 0
+but is expected to have type
+  ell j ⬝ᵥ (EuclideanSpace.equiv (Fin 3) ℝ) v = 0
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1056:29: error: `simp` made no progress
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1057:23: error: `simp` made no progress

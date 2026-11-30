@@ -1,0 +1,56 @@
+import Continuance.TidalReconstruction.CompleteInverse
+import Mathlib.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Tactic.Group
+
+/-! # GRG T6: ordered comparison and the existing tidal inverse
+
+Source: condensed construction v0.15, T6 and retained tidal geometry;
+atlas T6a, T6c, R6. Geometry/calibration hypotheses are retained.
+-/
+
+namespace Continuance.GRG
+
+/-- Exchange reverses transport; the closed comparison doubles that reversal. -/
+theorem opposed_commutator {G : Type*} [Group G] (S T : G)
+    (hopposed : S * T * S⁻¹ = T⁻¹) :
+    S * T * S⁻¹ * T⁻¹ = (T * T)⁻¹ := by
+  rw [hopposed, mul_inv_rev]
+
+/-- The quadratic mismatch has exactly the kernel of the mismatch readings. -/
+theorem common_response_kernel
+    {E F : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [CompleteSpace E]
+    [NormedAddCommGroup F] [InnerProductSpace ℝ F] [CompleteSpace F]
+    (difference : E →L[ℝ] F) :
+    ((ContinuousLinearMap.adjoint difference).comp difference).ker = difference.ker :=
+  difference.ker_adjoint_comp_self
+
+/-- Enhanced terminology reuses the original sign convention exactly. -/
+abbrev tidalSkew {dimension : ℕ}
+    (position velocity : Matrix (Fin dimension) (Fin dimension) ℝ) :=
+  Continuance.TidalReconstruction.relativeMotionPairing position velocity
+
+/-- The GRG readout is the existing Gram/skew coefficient, without a new model. -/
+noncomputable def tidalVelocity {dimension : ℕ}
+    (position gramInverse gramDerivative skew : Matrix (Fin dimension) (Fin dimension) ℝ) :=
+  position * Continuance.TidalReconstruction.shapeLiftCoefficient
+    gramInverse gramDerivative skew
+
+theorem tidal_velocity_is_existing_inverse {dimension : ℕ}
+    (position positionInverse gramInverse velocity gramDerivative skew :
+      Matrix (Fin dimension) (Fin dimension) ℝ)
+    (hposition : position * positionInverse = 1)
+    (hgram : gramInverse * (position.transpose * position) = 1)
+    (hderivative : gramDerivative =
+      position.transpose * velocity + velocity.transpose * position)
+    (hskew : skew = tidalSkew position velocity) :
+    velocity = tidalVelocity position gramInverse gramDerivative skew := by
+  exact Continuance.TidalReconstruction.compatible_velocity_forced
+    position positionInverse gramInverse velocity gramDerivative skew
+    hposition hgram hderivative hskew
+
+/-- Direct re-export of the full existing existence/uniqueness theorem.
+Its original C², interval, positivity and initial-orientation conditions remain. -/
+abbrev completeTidalInverse :=
+  @Continuance.TidalReconstruction.complete_shape_skew_inverse_forward
+
+end Continuance.GRG

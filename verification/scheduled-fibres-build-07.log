@@ -1,0 +1,23 @@
+✖ [1900/1902] Building Continuance.ScheduledRecovery.Fibres (1.4s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Fibres.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Fibres.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Fibres.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Fibres.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Fibres.setup.json --json
+error: Continuance/ScheduledRecovery/Fibres.lean:337:2: Type mismatch: After simplification, term
+  common_divisor_bezout (lagWeights coefficient lags)
+ has type
+  ∃ modulusCoefficient,
+    ∃ (coefficients : Fin (List.map (recurrenceCoefficient coefficient) lags).length → ℤ),
+      ↑(commonDivisor modulus (List.map (recurrenceCoefficient coefficient) lags)) =
+        modulusCoefficient * ↑modulus + ∑ index, coefficients index * ↑(recurrenceCoefficient coefficient lags[↑index])
+but is expected to have type
+  ∃ modulusCoefficient,
+    ∃ (coefficients : Fin lags.length → ℤ),
+      ↑(commonDivisor modulus (List.map (recurrenceCoefficient coefficient) lags)) =
+        modulusCoefficient * ↑modulus + ∑ x, coefficients x * ↑(recurrenceCoefficient coefficient lags[↑x])
+warning: Continuance/ScheduledRecovery/Fibres.lean:399:0: automatically included section variable(s) unused in theorem `Continuance.ScheduledRecovery.exists_schedule_recovery`:
+  [NeZero modulus]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero modulus] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Fibres
+error: build failed

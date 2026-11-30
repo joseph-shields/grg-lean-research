@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Hermitian input tolerance proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 — input tolerance and certified projection policy</h1>
+<p><strong>Status: mathematical input contract and three source-runtime tolerance certificates Lean checked.</strong> The original source can accept a slightly non-Hermitian matrix. The certificate records that original input and its exact Hermitian part; it does not relabel the original as Hermitian.</p>
+<p>Paper index · Runtime checker and nine earlier cases · Supporting evidence map.</p>
+<h2>The correct target for a complex input</h2>
+<p>For any complex four-by-four matrix $M$, define</p>
+<p>$$
+H=\frac{M+M^*}{2},\qquad K=\frac{M-M^*}{2}.
+$$</p>
+<p>Lean proves $H$ is Hermitian, $K^*=-K$ and $M=H+K$. Every Hermitian competitor $Q$ satisfies</p>
+<p>$$
+\|Q-M\|_F^2=\|Q-H\|_F^2+\|K\|_F^2.
+$$</p>
+<p>The skew-part contribution is the same for every physical matrix. The exact nearest physical matrix to $M$ is therefore the checked spectral projection of $H$. This holds for arbitrary complex input, without a small-error premise.</p>
+<p>The proof uses the actual matrix Frobenius norm and trace expansion. It includes competitors with arbitrary off-diagonal entries.</p>
+<h2>Binding the original input to the certificate</h2>
+<p>The input's real and imaginary entries are interpreted as exact binary rationals. Rational identities bind the certificate's Hermitian target to</p>
+<p>$$
+H_r=(M_r+M_r^T)/2,\qquad H_i=(M_i-M_i^T)/2.
+$$</p>
+<p>The tolerance checker proves the original input satisfies</p>
+<p>$$
+\|M-M^*\|_F\leq10^{-9}.
+$$</p>
+<p>It also checks the candidate's positive-factor identities, trace one, dual slack and stored-return error budget. For any positive rational requested radius $\epsilon$, the checks imply</p>
+<p>$$
+\|R-P_*\|_F\leq\epsilon,
+$$</p>
+<p>where $R$ is the original stored source return and $P_*$ is the exact nearest physical matrix to the original input $M$.</p>
+<p>The three records below use $\epsilon=10^{-6}$. The earlier nine exact-Hermitian certificates retain their same $10^{-6}$ bounds and data.</p>
+<h2>Source-accepted tolerance observations</h2>
+<p>The frozen source and NumPy 2.5.3 accept these deliberately non-Hermitian inputs. Every entry, candidate and factor is retained as an exact rational; the kernel checks the input binding and quantitative guarantees.</p>
+<table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Original input modification</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>real_upper</code></td>
+<td>Add $10^{-10}$ to one upper entry of $I/4$, leaving the lower entry unchanged</td>
+<td>Kernel-certified physical candidate and original-return error $\leq10^{-6}$</td>
+</tr>
+<tr>
+<td><code>imaginary_diagonal</code></td>
+<td>Add $i10^{-10}$ to one diagonal entry of $I/4$</td>
+<td>Same guarantee</td>
+</tr>
+<tr>
+<td><code>dense_upper</code></td>
+<td>Add $10^{-10}$ to one upper entry of the recorded dense complex Hermitian input</td>
+<td>Same guarantee</td>
+</tr>
+</tbody>
+</table>
+<p>“$10^{-10}$” in this table describes the floating-point value supplied to the run. Its exact binary rational is recorded and used in the proof. The tolerance condition is checked exactly on those recorded entries.</p>
+<h2>Retained failures and improved proposal</h2>
+<p>For <code>real_upper</code>, a candidate proposed using the source's original factors failed the requested certificate budget. That is a certificate-budget rejection; it does not establish that the source return has error larger than the requested bound.</p>
+<p>A candidate proposed from the Hermitian target passed the same budget. The stored source return is unchanged and remains in the exact distance check. The certificate therefore accounts for the original computation while using a better witness for its bound. Both observations remain in the receipt.</p>
+<p>A separate input with an upper perturbation written as $10^{-6}$ is rejected by the source. Lean proves its exact adjoint defect exceeds the declared tolerance, so <strong>no</strong> certificate for that input can satisfy the tolerance checks, regardless of the requested output radius.</p>
+<h2>Admission and rejection policy</h2>
+<p>A result is certified only when all stages pass:</p>
+<ol>
+<li>The input has four-by-four shape, finite entries and positive requested error radius. The original source accepts the input.</li>
+<li>The exact recorded input meets the declared domain: exact Hermitian input, or the verified adjoint-defect bound for the tolerance path.</li>
+<li>Exact rational factor identities, nonnegative weights, physical trace and error budgets pass.</li>
+<li>The emitted certificate passes Lean's kernel checks and the transitive axiom audit.</li>
+<li>Fresh source-runtime recomputation matches the checked witness file.</li>
+</ol>
+<p>An invalid factor, failed budget, source exception, nonfinite value, mismatched witness or failed kernel gate yields no certified result. The policy does not promise certificate construction succeeds on every possible source input or backend. The exactly physical candidate is distinct from the original numerical return.</p>
+<h2>Evidence and working manuscript scope</h2>
+<ul>
+<li><code>HermitianInputProjection.lean</code>: decomposition, loss identity and nearest physical matrix for arbitrary complex input.</li>
+<li><code>RationalToleranceCertificate.lean</code>: parameterized checker soundness, exact rational Hermitian-part binding and input-defect bound.</li>
+<li><code>GeneratedInputToleranceCertificates.lean</code>: three admitted source observations and the impossible outside-tolerance certificate.</li>
+<li><code>tools/certify_pub05_input_tolerance.py</code>: fresh source observations, retained failures and witness generation/comparison.</li>
+<li><code>verification/computations/PUB05-input-tolerance-certificates.json</code>: exact data and source/proof/checker/backend identity.</li>
+</ul>
+<p>The 0.1c working manuscript and Markdown now state this quantitative certified-admission contract; the registered parent mathematical claim is checked within that scope. An exact ideal projection theorem and a bounded numerical return are different claims. The earlier trace-one failure remains preserved. Unrestricted numerical generator/backend success is not established by these records.</p></body></html>

@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Quadratic evaluation and scalar fibres proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — quadratic evaluation and scalar fibres</h1>
+<p><strong>Source:</strong> frozen <code>paper.tex</code>, lines 505–512. <strong>Status:</strong> all printed mathematical clauses in this paragraph are Lean checked.</p>
+<h2>Fibonacci specialization</h2>
+<p><code>recurrenceCoefficient κ</code> has initial values $A_0=0$, $A_1=1$ and rule $A_{n+2}=\kappa A_{n+1}+A_n$. <code>recurrenceCoefficient_one_eq_fib</code> proves that setting $\kappa=1$ gives Mathlib's Fibonacci number at <strong>every</strong> index, rather than just matching initial examples. <code>fibonacci_operator_power</code> substitutes these coefficients into the already checked positive-power identity for the actual two-coordinate update. Other values of $\kappa$ retain the stated recurrence definition and the general power theorem.</p>
+<h2>When evaluation is a ring map</h2>
+<p>Write $\mathcal A_\kappa=\mathbb Z[t]/(t^2-\kappa t-1)$ and fix a residue $\beta\in\mathbb Z/q\mathbb Z$. <code>integer_quadratic_eval_iff</code> proves that a ring homomorphism $\mathcal A_\kappa\to\mathbb Z/q\mathbb Z$ sending $t$ to $\beta$ exists <strong>if and only if</strong></p>
+<p>$$\beta^2=\kappa\beta+1\pmod q.$$</p>
+<p>In the forward direction the quotient relation must remain true after applying the map. In the reverse direction the root equation makes evaluation of the defining polynomial zero, so <code>AdjoinRoot.lift</code> gives the ring map. This is the precise universal-property meaning of “well-defined evaluation.” <code>quadratic_evaluation_reads_pair</code> proves that this map sends the quotient element $a+ft$ to $a+\beta f$ modulo $q$.</p>
+<h2>Update and information loss</h2>
+<p><code>scalarProjection</code> is $\Pi_\beta(a,f)=a+\beta f$. Without assuming the root equation, <code>scalar_projection_discrepancy</code> calculates</p>
+<p>$$\Pi_\beta(U_\kappa(a,f))-\beta\Pi_\beta(a,f)
+  =(1+\kappa\beta-\beta^2)f.$$</p>
+<p>The root equation makes this zero, and <code>scalar_projection_intertwines</code> gives $\Pi_\beta U_\kappa=T_\beta\Pi_\beta$, where $T_\beta(r)=\beta r$. This is a scalar image of the pair update; it does not identify a scalar reading with the full pair.</p>
+<p>For any target reading $r$ and any choice of $f\in\mathbb Z/q\mathbb Z$, exactly one pair reads to $r$: $(r-\beta f,f)$. <code>scalarProjectionFibreEquiv</code> proves this correspondence as an equivalence, independent of whether $\beta$ is a root. When $q&gt;0$, <code>scalar_projection_fibre_card</code> gives <strong>exactly $q$ pairs per reading</strong>, and <code>modular_pair_card</code> gives $q^2$ pairs overall. The retained coordinate $f$ allows full recovery; the later dual-reading proof analyzes when two scalars suffice.</p>
+<table>
+<thead>
+<tr>
+<th>Frozen clause</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\kappa=1$ gives Fibonacci coefficients in the power identity</td>
+<td><code>recurrenceCoefficient_one_eq_fib</code>, <code>fibonacci_operator_power</code></td>
+</tr>
+<tr>
+<td>Evaluation $t\mapsto\beta$ exists exactly under the root congruence</td>
+<td><code>integer_quadratic_eval_iff</code></td>
+</tr>
+<tr>
+<td>Evaluation of $a+ft$ is $a+\beta f$</td>
+<td><code>quadratic_evaluation_reads_pair</code></td>
+</tr>
+<tr>
+<td>Exact discrepancy and intertwining</td>
+<td><code>scalar_projection_discrepancy</code>, <code>scalar_projection_intertwines</code></td>
+</tr>
+<tr>
+<td>$q$ preimages of each scalar value among $q^2$ pairs</td>
+<td><code>scalarProjectionFibreEquiv</code>, <code>scalar_projection_fibre_card</code>, <code>modular_pair_card</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/QuadraticEvaluation.lean</code>; it imports the checked quotient, recurrence and modular-carrier modules. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Supporting inventory · Quotient and normal form · Full recovery · PUB01 result map</p></body></html>

@@ -1,0 +1,51 @@
+{
+  "document": "PUB03 working verification supplement 0.1k",
+  "status": "rendered_and_structurally_checked; PUB03 Theorem 8.2 partial with four Gram/inverse clauses Lean checked; nine PUB03 numbered results checked, one partial, one pending",
+  "created_utc": "2026-10-13T02:12:35.585789+00:00",
+  "preserved_source": "/home/joe/Work/continuance-proof-packages/sources/PUB03/source/supplement.tex",
+  "preserved_source_sha256": "d80d1994c8ccaf9df2936c77c3abf032cce677cfe769d5e58afe22efe505ffd6",
+  "derived_source": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-13-lean82partial/workspace/supplement.tex",
+  "derived_source_sha256": "3ba719f5d0bed81410ee6e3aaca7e7a20540d7af14082317856a8d403c933de2",
+  "derived_source_patch": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-13-lean82partial/working-supplement.patch",
+  "derived_source_patch_sha256": "a8e5ff8dd5799e601eec3468acac9acf38dfba95e06398d5db2c9a726591a728",
+  "parent_pdf": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working manuscript 2026-10-12.pdf",
+  "parent_pdf_sha256": "ec8cec6aac57a1a765da7b96e422f91e4fbaf43a60cbc6985b641457e8d006d2",
+  "supplement_pdf": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working supplement 2026-10-13-lean82partial.pdf",
+  "supplement_pdf_sha256": "4c5c18a4ee0564c7ef90050f5afb5dd5c7c5f201e3b27644084dbac1991f1e10",
+  "preserved_prior_working_supplement": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working supplement 2026-10-13-lean81.pdf",
+  "preserved_prior_working_supplement_sha256": "89316435f1b61f378a87b53672765e8e757d4bb17210554576f0b503a170e0aa",
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17"
+  },
+  "build_command": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH /home/joe/.local/bin/tectonic -C --keep-logs --keep-intermediates -o .. supplement.tex > ../tectonic-build-output.log 2>&1",
+  "checks": {
+    "six_pages": true,
+    "partial_status_notice": true,
+    "Theorem_8_2_open_clauses_explicit": true,
+    "parent_hash_in_pdf": true,
+    "bibliography_present": true,
+    "undefined_references": false,
+    "undefined_citations": false,
+    "empty_bibliography": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "all_six_pages_contact_sheet_reviewed": true
+  },
+  "limitations": [
+    "PDF rendering and status notice do not prove mathematical correctness.",
+    "Independent mathematical review and physical measurement validation remain open.",
+    "Actual full-page Obsidian visual QA remains open."
+  ],
+  "proof_receipt_at_build": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-13-lean82partial/PROOF_RECEIPT_AT_BUILD.json",
+  "proof_receipt_at_build_sha256": "a4259e3292f337840db10b98ccbca605d9d2746cbb8d9caf7c76d8081c87418f",
+  "formal_coverage_at_build": {
+    "PUB03_checked": 9,
+    "PUB03_partial": 1,
+    "PUB03_pending": 1,
+    "seven_paper_checked": 25,
+    "seven_paper_partial": 1,
+    "seven_paper_pending": 40,
+    "PUB03_supporting_checked": 1
+  }
+}

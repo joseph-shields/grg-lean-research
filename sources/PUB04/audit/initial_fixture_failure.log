@@ -1,0 +1,46 @@
+test_01_root_geometry (test_filtering.FilteringTests.test_01_root_geometry) ... ok
+test_02_exact_projectors (test_filtering.FilteringTests.test_02_exact_projectors) ... ok
+test_03_table_derived_not_assumed (test_filtering.FilteringTests.test_03_table_derived_not_assumed) ... ok
+test_04_exact_class_inverse (test_filtering.FilteringTests.test_04_exact_class_inverse) ... FAIL
+test_05_balanced_positive_marginals (test_filtering.FilteringTests.test_05_balanced_positive_marginals) ... ok
+test_06_balanced_exact_isolation (test_filtering.FilteringTests.test_06_balanced_exact_isolation) ... ok
+test_07_nonuniform_projector_bound (test_filtering.FilteringTests.test_07_nonuniform_projector_bound) ... ok
+test_08_optimal_pairs_exact (test_filtering.FilteringTests.test_08_optimal_pairs_exact) ... ok
+test_09_optimal_pair_uniform_marginals (test_filtering.FilteringTests.test_09_optimal_pair_uniform_marginals) ... ok
+test_10_optimality_independent_linear_program (test_filtering.FilteringTests.test_10_optimality_independent_linear_program) ... ok
+test_11_contrast_bound_boundary (test_filtering.FilteringTests.test_11_contrast_bound_boundary) ... ok
+test_12_general_response_tables (test_filtering.FilteringTests.test_12_general_response_tables) ... ok
+test_13_individually_pure_intervals (test_filtering.FilteringTests.test_13_individually_pure_intervals) ... ok
+test_14_level58_explicit_example (test_filtering.FilteringTests.test_14_level58_explicit_example) ... ok
+test_15_five_class_numeric_recovery (test_filtering.FilteringTests.test_15_five_class_numeric_recovery) ... ok
+test_16_orthogonal_coordinates (test_filtering.FilteringTests.test_16_orthogonal_coordinates) ... ok
+test_17_finite_pinning_exact (test_filtering.FilteringTests.test_17_finite_pinning_exact) ... ok
+test_18_pinning_direct_inverse (test_filtering.FilteringTests.test_18_pinning_direct_inverse) ... ok
+test_19_pinning_source_eigenstate (test_filtering.FilteringTests.test_19_pinning_source_eigenstate) ... ok
+test_20_finite_source_full_pair_sum (test_filtering.FilteringTests.test_20_finite_source_full_pair_sum) ... ok
+test_21_spherical_source_angular_identity (test_filtering.FilteringTests.test_21_spherical_source_angular_identity) ... ok
+test_22_uniform_ball_factor (test_filtering.FilteringTests.test_22_uniform_ball_factor) ... ok
+test_23_two_distance_inversion (test_filtering.FilteringTests.test_23_two_distance_inversion) ... ok
+test_24_relative_error_bound_and_endpoints (test_filtering.FilteringTests.test_24_relative_error_bound_and_endpoints) ... ok
+test_25_preparation_leakage_bound (test_filtering.FilteringTests.test_25_preparation_leakage_bound) ... ok
+test_26_source_drift_control (test_filtering.FilteringTests.test_26_source_drift_control) ... ok
+test_27_population_covariance (test_filtering.FilteringTests.test_27_population_covariance) ... ok
+test_28_optimal_allocation_exact_inequality (test_filtering.FilteringTests.test_28_optimal_allocation_exact_inequality) ... ok
+test_29_monte_carlo_covariance (test_filtering.FilteringTests.test_29_monte_carlo_covariance) ... ok
+test_30_range_law_and_mutation (test_filtering.FilteringTests.test_30_range_law_and_mutation) ... ok
+test_31_force_and_nonlinear_phase_control (test_filtering.FilteringTests.test_31_force_and_nonlinear_phase_control) ... ok
+test_32_unavailable_controls_and_validation (test_filtering.FilteringTests.test_32_unavailable_controls_and_validation) ... ok
+
+======================================================================
+FAIL: test_04_exact_class_inverse (test_filtering.FilteringTests.test_04_exact_class_inverse)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/Source_Pair_Filtering_Paper_v0.1/code/test_filtering.py", line 38, in test_04_exact_class_inverse
+    self.assertEqual(C.det(),-4147200)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: 2304000 != -4147200
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.906s
+
+FAILED (failures=1)

@@ -1,0 +1,81 @@
+{
+  "q": 30,
+  "kappa": 1,
+  "input": [
+    7,
+    11
+  ],
+  "times": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "original": [
+    7,
+    11,
+    18,
+    29,
+    17,
+    16,
+    3,
+    19,
+    22
+  ],
+  "received": [
+    7,
+    11,
+    1,
+    29,
+    17,
+    16,
+    10,
+    19,
+    22
+  ],
+  "recovered": [
+    7,
+    11
+  ],
+  "distance": 6,
+  "triple_record": [
+    7,
+    29,
+    22
+  ],
+  "triple_recovered": [
+    7,
+    11
+  ],
+  "sharp_difference_state": [
+    0,
+    15
+  ],
+  "sharp_difference_record": [
+    0,
+    15,
+    15,
+    0,
+    15,
+    15,
+    0,
+    15,
+    15
+  ],
+  "three_error_ambiguous_record": [
+    0,
+    15,
+    15,
+    0,
+    15,
+    0,
+    0,
+    0,
+    0
+  ]
+}

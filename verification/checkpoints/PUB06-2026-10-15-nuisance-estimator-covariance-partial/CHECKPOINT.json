@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-10-15T16:32:22.062533+11:00",
+  "scope": "PUB06 Proposition 7.1 partial: actual orthogonal nuisance projector, rank-five criterion, source normal-equation pseudoinverse and global least squares, data-only estimator, centered covariance under L Sigma L^T=I, and 2N-rank residual dimension Lean checked. Gaussian chi-square distribution law pending. Plain non-Git tree.",
+  "files_sha256": {
+    "claim-registry.json": "1ffed2637c6cb1d87997484d4a163293c03c9a18304fbf3506e297ea4837a2a4",
+    "Continuance.lean": "1a89927e8a53133772f28b494228540feff90c043889c0dcac1dc3517f349cd8",
+    "AxiomAudit.lean": "1d84503dd22011c8a53b6545a15ffc24ceb0ebf3667cdd32132f5a3e92b3ebc1",
+    "Continuance/OrbitalQuadrupole/NuisanceIdentifiability.lean": "40cbba4542237ebdd599d6fc6452d3810c19bb0aeb769de364cfd23d92b0c537",
+    "Continuance/OrbitalQuadrupole/NuisanceLeastSquares.lean": "4840d1b9e50ec924c3a528f51ba15c7fb9a897851e3e194d09bf144a1df0e215",
+    "Continuance/OrbitalQuadrupole/NuisanceCovariance.lean": "d7343e634e7c6d89c5a0567f8de6539d80aff4902631d21ffc6b25953b2cf039",
+    "Continuance/OrbitalQuadrupole/NuisanceResidual.lean": "ea85d373a00f3fdb705912fb10307923042f316ff8026f380dc13c11ce6b2a30",
+    "docs/PUB06 - Nuisance removal and rank proof.md": "b518e4709a142eafb5b95a3a2afe08259079cdeeefcaee64de80bba6eee16eb2",
+    "docs/PUB06 - Proof Package.md": "d03e0a5157699f88af8f2b03ad2add40034acafa236643747e38da39aeb69fd8",
+    "docs/00 - Proof Packages.md": "70c5d6d32234af5f007d3781b8df24e3cd43c671d6657f0da81eafa9a5ffdd2b",
+    "tools/render_indexes.py": "61aae2993839fd54b10b2e660a5c6abe329cfe8295317edf347398762d022815",
+    "verification/current-proof-receipt.json": "d9e40514485748b4546bda06fbba3726c36095ad83b92f13fc892e7a554502db",
+    "verification/current-build.log": "8d425d67167c6b9026b1992d0b043c55dfe12e9c4aaeda1f1e0d4cc68595b4ce",
+    "verification/current-axioms.log": "cea4423d3217566f6c26a2bfdda96dfa24a7b9c23534a15814d71c6375bc108c",
+    "verification/proof-preview/render-receipt.json": "2dc768531a3ad0a74179fd8e3d204ae54e344168ca0287d939d12c3368c4a3d4",
+    "verification/statement-bindings.json": "d170ae544cc5baa224229f96b267c93c60c21b8b2c5346c25877d8213a728259"
+  },
+  "source_sha256": "c351d93a6c3a1db1aef506b4ca9dc64b6666cd8e73f419a58e319592f8443ecd"
+}

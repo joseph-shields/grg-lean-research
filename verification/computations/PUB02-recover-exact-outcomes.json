@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "source_tex_sha256": "ff17714066daab4dcb7da941c19698a95deac071faf3b43d0daabcb054be4f59",
+  "implementation_source_sha256": "7b5cfc60ab08fd3501055bdde02421dbb115adf9fc84cf8497b63d16f7b0fb7b",
+  "lean_source_sha256": "ae8b926405d03b8ac2a31d2eb5b6e0d55b45bd0107152b5a07eb4c01ab6ee7aa",
+  "checker_sha256": "64cfd3e1101a6a0aadf230e276520d945df44a9f4714b011d16c4a3bc7c82350",
+  "method": "Independent direct iteration of the defining two-register recurrence and enumeration of all q^2 states for each schedule setting; compare actual source return/exception outcomes and fixed validation-order controls",
+  "domain": "q=2..9, kappa in {1,2,3}, ten declared nonempty distinct schedules, up to three missing words plus attained endpoints and shifted-residue controls per setting",
+  "counts": {
+    "schedule_settings": 240,
+    "ambiguous": 601,
+    "outcome_cases": 2140,
+    "unique_return": 1272,
+    "inconsistent": 267,
+    "validation_controls": 11
+  },
+  "limitation": "Finite source-code comparison. It does not establish unrestricted Python semantics or replace the universal Lean mathematical contract."
+}

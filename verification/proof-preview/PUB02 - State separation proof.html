@@ -1,0 +1,218 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB02 - State separation proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB02 — state separation proof</h1>
+<p><strong>Result:</strong> Theorem 4.3, “Schedule-dependent state separation”.</p>
+<h2>Claim in plain language</h2>
+<p>Two different initial states can give identical readings at some acquisition
+times. This theorem finds the smallest number of readings at which any two
+distinct states differ. For each prime factor of the modulus, group the
+acquisition times by their residue modulo the prime-field sampling rank. The
+answer is the number of readings minus the size of the largest group across
+all those primes. The proof constructs an actual nonzero state difference
+that reaches this bound.</p>
+<h2>Definitions and assumptions</h2>
+<table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$q$</td>
+<td>Integer modulus with $q\ge2$</td>
+</tr>
+<tr>
+<td>$\kappa$</td>
+<td>Integer recurrence coefficient with $\kappa\ge1$ in the manuscript</td>
+</tr>
+<tr>
+<td>$U$</td>
+<td>$\begin{pmatrix}0&amp;1\\1&amp;\kappa\end{pmatrix}$ over $R_q=\mathbb Z/q\mathbb Z$</td>
+</tr>
+<tr>
+<td>$\mathcal T$</td>
+<td>Nonempty schedule $t_0&lt;\cdots&lt;t_{m-1}$ of known nonnegative update counts</td>
+</tr>
+<tr>
+<td>$e$</td>
+<td>First-coordinate row $(1,0)$</td>
+</tr>
+<tr>
+<td>$C_{\mathcal T}(x)$</td>
+<td>Complete labelled record $(eU^{t_i}x)_i$</td>
+</tr>
+<tr>
+<td>$z_\kappa(p)$</td>
+<td>First positive $n$ for which recurrence coefficient $A_n$ vanishes modulo $p$</td>
+</tr>
+<tr>
+<td>$N_{p,r}$</td>
+<td>Number of acquisition indices with $t_i\equiv r\pmod{z_\kappa(p)}$</td>
+</tr>
+<tr>
+<td>$d_{\mathcal T}$</td>
+<td>Minimum output weight among <strong>distinct initial states</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The Lean theorem accepts any finite nonempty type of labelled acquisitions,
+including repeated times and an arbitrary label order. The manuscript's
+strictly increasing schedule is a special case. This stronger domain keeps
+the acquisition count $m$ and counts every output position separately.
+Lean also accepts any natural $\kappa$; the stated positive-coefficient
+case follows directly. The rank used here is the <strong>projective row rank</strong>
+proved equal to the first zero index of $A_n$ in Lemma 4.1.</p>
+<h2>Exact result</h2>
+<p>$$
+d_{\mathcal T}
+=m-\max_{p\mid q,\ p\text{ prime}}
+\ \max_{0\le r&lt;z_\kappa(p)}N_{p,r}(\mathcal T).
+$$</p>
+<p>The minimum ranges over differences of <em>distinct initial states</em>. If a
+nonzero difference gives a zero record, the minimum is zero. Equal records
+are therefore included; collapsing duplicate codewords would change the
+meaning of the theorem.</p>
+<h2>Step 1 — classify one prime-field zero pattern</h2>
+<p>Work over $\mathbb F_p$. At time $t$, the actual sampling row is $eU^t$.
+It is nonzero because $U$ is invertible. A nonzero state difference $h$
+has a one-dimensional annihilator: a row reads zero on $h$ exactly when
+it points in the direction perpendicular to $h$.</p>
+<p>Lemma 4.1 proves that two sampling rows have the same projective direction
+exactly when their times agree modulo $z_\kappa(p)$. If one reading of $h$
+vanishes at time $t_i$, then its zero readings occur <strong>exactly</strong> at the
+labelled acquisitions in the class $t_i\bmod z_\kappa(p)$. If no reading
+vanishes, its zero count is zero. Therefore no nonzero $h$ can have more
+than $\max_r N_{p,r}$ zero readings, and every such output has weight at
+least $m-\max_r N_{p,r}$.</p>
+<p>This proof uses actual vectors and projective directions, so it does not
+assume that the characteristic polynomial splits or has distinct roots.
+In particular, a repeated-root prime such as $p=5$ when $\kappa=1$ is
+included.</p>
+<h2>Step 2 — attain the largest class over the prime field</h2>
+<p>A nonempty schedule has a largest class containing an actual acquisition
+time $t$. Write $eU^t=(u,v)$ over $\mathbb F_p$ and choose</p>
+<p>$$h_p=\binom{v}{-u}.$$</p>
+<p>The row is nonzero, so $h_p$ is nonzero. Its reading at $t$ is
+$uv-vu=0$. Step 1 then shows that its zero positions are <strong>exactly</strong>
+that largest class. Its weight is $m-\max_rN_{p,r}$, which proves the
+prime-field minimum rather than only a lower bound.</p>
+<h2>Step 3 — transfer the exact minimum to the composite modulus</h2>
+<p>Lemma 4.2 applies to any finite-row, two-column matrix over $R_q$.
+The formal schedule matrix has entry $(U^{t_i})_{0j}$, and its reduction
+modulo a prime $p\mid q$ is precisely the schedule matrix over
+$\mathbb F_p$. Thus the composite minimum equals the least prime-field
+minimum. Substituting Step 2 and changing a minimum of $m-N$ into
+$m$ minus the largest $N$ gives the displayed formula.</p>
+<p>The Lean proof defines both nested maxima over the <strong>actual prime factors</strong>
+and rank residues. It proves that a prime factor and a largest class exist.
+There is no selection from an empty or unproved set.</p>
+<h2>Step 4 — construct the composite attaining difference</h2>
+<p>Choose a prime $p\mid q$ and a class with the largest count across all
+prime factors; choose any acquisition $t$ in that class. With
+$eU^t=(u,v)$ modulo $p$, define</p>
+<p>$$h=\frac{q}{p}\binom{v}{-u}\pmod q.$$</p>
+<p>Here $q/p$ is an <strong>integer quotient before reduction</strong>. It does not use
+division by $p$ inside $R_q$. Lemma 4.2 proves that this coordinate lift
+is injective and that its complete matrix output has exactly the same
+nonzero positions as the prime-field output. Consequently $h\ne0$ and
+its record has weight $d_{\mathcal T}$. Every choice of prime and class
+with the global largest count works.</p>
+<p>Lean also proves that the schedule matrix output equals the first register
+after the stated number of updates. It identifies the set of weights from
+all pairs of distinct initial states with the set of weights from all
+nonzero differences. Those links are needed to make the matrix minimum
+the manuscript's complete-record distance.</p>
+<h2>Worked example — three acquisitions modulo six</h2>
+<p>Take $q=6$, $\kappa=1$ and $\mathcal T=(0,1,3)$. Direct powers of $U$
+give the actual schedule matrix</p>
+<p>$$M=\begin{pmatrix}1&amp;0\\0&amp;1\\1&amp;2\end{pmatrix}.$$</p>
+<table>
+<thead>
+<tr>
+<th>Prime</th>
+<th style="text-align: right;">Rank</th>
+<th>Acquisition residues</th>
+<th style="text-align: right;">Largest class</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$2$</td>
+<td style="text-align: right;">$3$</td>
+<td>$0,1,0$</td>
+<td style="text-align: right;">$2$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td style="text-align: right;">$4$</td>
+<td>$0,1,3$</td>
+<td style="text-align: right;">$1$</td>
+</tr>
+</tbody>
+</table>
+<p>The formula gives $d_{\mathcal T}=3-2=1$. The first row modulo two is
+$(u,v)=(1,0)$. Its perpendicular is $(0,1)$ modulo two, and its lift by
+$q/p=3$ is $(0,3)$ modulo six. Its actual record is $(0,3,0)$ and has
+weight one. The earlier prime-support package proves the universal lower
+bound by exhaustive finite-domain certificates; Lean proves that this
+particular $M$ is the actual schedule matrix and that its state distance
+and witness weight are both one. The general theorem is independent of
+this finite example.</p>
+<h2>Exact Lean correspondence</h2>
+<p>All declarations below are in <code>Continuance.ScheduledRecovery</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Main declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Row reading, perpendicular nonzero vector and annihilator</td>
+<td><code>rowReading</code>, <code>perpendicular</code>, <code>perpendicular_nonzero</code>, <code>row_reading_perpendicular</code>, <code>row_reading_zero_iff_annihilator</code></td>
+</tr>
+<tr>
+<td>Projective direction and precise zero class</td>
+<td><code>scheduled_output_zero_iff_direction</code>, <code>scheduled_output_zero_iff_class</code>, <code>perpendicular_output_zero_iff_class</code></td>
+</tr>
+<tr>
+<td>Actual class counts and their attained maxima</td>
+<td><code>acquisitionBucket</code>, <code>largestAcquisitionBucket</code>, <code>exists_largest_acquisition_class</code>, <code>primeFactorBucket</code>, <code>largestPrimeAcquisitionBucket</code>, <code>exists_largest_prime_factor</code></td>
+</tr>
+<tr>
+<td>Lower bound and attaining prime-field state</td>
+<td><code>scheduled_support_lower_bound</code>, <code>perpendicular_attains_largest_class</code>, <code>exists_perpendicular_attaining_support</code>, <code>prime_schedule_minimum_support</code></td>
+</tr>
+<tr>
+<td>Actual schedule matrix and first-register update</td>
+<td><code>scheduledSamplingMatrix</code>, <code>scheduled_matrix_pair_output</code>, <code>scheduled_matrix_actual_reading</code></td>
+</tr>
+<tr>
+<td>Exact reduction of schedule matrix</td>
+<td><code>scheduled_matrix_reduction</code></td>
+</tr>
+<tr>
+<td>Composite minimum formula</td>
+<td><code>composite_schedule_minimum_support</code></td>
+</tr>
+<tr>
+<td>Distinct-state distance and boxed formula</td>
+<td><code>recordSeparationWeights</code>, <code>record_separation_weights_eq</code>, <code>scheduleStateDistance</code>, <code>schedule_state_distance_formula</code></td>
+</tr>
+<tr>
+<td>Explicit lifted perpendicular witness from any largest class</td>
+<td><code>primeClassWitness</code>, <code>prime_class_witness_attains</code>, <code>exists_prime_class_attaining_distance</code></td>
+</tr>
+<tr>
+<td>Exact small schedule example</td>
+<td><code>modulo6_schedule_example</code></td>
+</tr>
+</tbody>
+</table>
+<p>Formal file: <code>Continuance/ScheduledRecovery/Separation.lean</code>.
+Dependencies: <code>PrimeDirections.lean</code> (Lemma 4.1) and <code>PrimeSupport.lean</code>
+(Lemma 4.2). A current build, complete transitive axiom audit and source
+correspondence review are recorded in the verification receipt. Independent
+mathematical review remains open.</p>
+<p>Prime-field directions · Prime support reduction · PUB02 index</p></body></html>

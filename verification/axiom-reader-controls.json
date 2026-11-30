@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "verifier_sha256": "c5554f1bac21eb5f3245d4ef485338b63f7f8021b5d8439ef89425c442666fbf",
+  "cases": [
+    {
+      "case": "wrapped allowed dependencies",
+      "expected_acceptance": true,
+      "actual_acceptance": true,
+      "passed": true
+    },
+    {
+      "case": "unfinished proof axiom",
+      "expected_acceptance": false,
+      "actual_acceptance": false,
+      "passed": true
+    },
+    {
+      "case": "unexpected diagnostic",
+      "expected_acceptance": false,
+      "actual_acceptance": false,
+      "passed": true
+    },
+    {
+      "case": "duplicate declaration",
+      "expected_acceptance": false,
+      "actual_acceptance": false,
+      "passed": true
+    }
+  ]
+}

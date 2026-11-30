@@ -1,0 +1,152 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB02 - Optimal schedule proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB02 — optimal schedule proof</h1>
+<p><strong>Result:</strong> Theorem 5.1, “Optimal worst-case schedule”.</p>
+<h2>Claim in plain language</h2>
+<p>For a fixed recurrence, first-coordinate sensor and number of acquisitions,
+the schedule can move readings in time but cannot separate every pair of
+initial states beyond a precise limit. The limiting prime factor is the one
+whose sampling directions repeat fastest. Taking consecutive update times
+achieves that limit.</p>
+<h2>Definitions and assumptions</h2>
+<table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$q$</td>
+<td>Fixed modulus, $q\ge2$</td>
+</tr>
+<tr>
+<td>$\kappa$</td>
+<td>Fixed recurrence coefficient, $\kappa\ge1$ in the paper</td>
+</tr>
+<tr>
+<td>$m$</td>
+<td>Positive number of labelled acquisitions</td>
+</tr>
+<tr>
+<td>$\mathcal T$</td>
+<td>Nonempty strictly increasing list of $m$ nonnegative update times</td>
+</tr>
+<tr>
+<td>$z_\kappa(p)$</td>
+<td>Prime-field sampling rank for a prime $p\mid q$</td>
+</tr>
+<tr>
+<td>$z_{\min}$</td>
+<td>Least $z_\kappa(p)$ among actual prime factors of $q$</td>
+</tr>
+<tr>
+<td>$d_{\mathcal T}$</td>
+<td>Minimum output weight between distinct initial-state records</td>
+</tr>
+<tr>
+<td>$\lceil m/z\rceil$</td>
+<td>Least integer $c$ such that $m\le zc$</td>
+</tr>
+</tbody>
+</table>
+<p>The Lean upper bound applies to <strong>any</strong> finite nonempty labelled schedule,
+including repeated times. Thus it covers the paper's distinct increasing
+schedule. The constructed consecutive schedule is separately proved
+strictly increasing and injective. Lean accepts any natural $\kappa$;
+the paper's positive case is included. The first-coordinate sensor, update
+rule and modulus stay fixed throughout the comparison.</p>
+<h2>Exact result</h2>
+<p>$$d_{\mathcal T}\le m-\left\lceil\frac{m}{z_{\min}}\right\rceil.$$</p>
+<p>For every starting time $s\ge0$, the schedule
+$\mathcal T_s=(s,s+1,\ldots,s+m-1)$ satisfies equality.</p>
+<h2>Step 1 — make the least rank an actual minimum</h2>
+<p>The modulus has a prime factor because $q\ge2$. For each such factor,
+Lemma 4.1 provides an actual positive projective sampling rank.
+Lean forms the set of these ranks, proves it is nonempty, and obtains a
+prime factor <strong>attaining</strong> its least member. It proves $z_{\min}\ge2$.
+This avoids applying a bound at an unspecified or nonexistent prime.</p>
+<h2>Step 2 — prove the upper bound for every schedule</h2>
+<p>Take a prime factor whose rank is $z_{\min}$. The $m$ acquisition positions
+fall into $z_{\min}$ rank-residue classes. The finite pigeonhole theorem
+gives a class with at least $\lceil m/z_{\min}\rceil$ positions. Theorem
+4.3 says the state distance is $m$ minus the largest class count over all
+prime factors, so the distance cannot exceed the displayed limit.</p>
+<p>Lean proves the ceiling threshold using its order definition:
+$m\le z\lceil m/z\rceil$, while $z(\lceil m/z\rceil-1)&lt;m$ for $m&gt;0$.
+It applies a finite fibre-count pigeonhole theorem to the <strong>actual</strong> map
+$i\mapsto t_i\bmod z$ and identifies that fibre count with the paper's
+acquisition bucket. No distribution assumption is made for an arbitrary
+schedule.</p>
+<h2>Step 3 — bound every class of a consecutive schedule</h2>
+<p>Fix any prime factor with rank $z$. In a block
+$(s,s+1,\ldots,s+m-1)$, a single residue class contains at most
+$\lceil m/z\rceil$ positions. The Lean proof maps each selected position
+$i$ to its integer quotient $i/z$. All these quotients lie below
+$\lceil m/z\rceil$. This map is injective <strong>within one selected class</strong>:
+the class fixes the remainder of $s+i$ modulo $z$, hence fixes the
+remainder of $i$; quotient and remainder together recover $i$.
+The injection proves the cardinality bound for every residue, including
+classes absent from the finite block.</p>
+<p>Every prime rank $z$ is at least $z_{\min}$. A larger divisor cannot
+increase the ceiling count, so all prime classes have size at most
+$\lceil m/z_{\min}\rceil$. Step 2 supplies a class reaching that value.
+Theorem 4.3 then gives equality for consecutive times. A proof of strict
+increase confirms these times form an admitted paper schedule.</p>
+<h2>Small example</h2>
+<p>With $q=6$, $\kappa=1$ and five acquisitions, the ranks are three at
+$p=2$ and four at $p=3$, so $z_{\min}=3$. The bound is
+$5-\lceil5/3\rceil=3$. At times $(0,1,2,3,4)$, the classes modulo rank
+three have counts $(2,2,1)$; the classes modulo rank four have counts
+$(2,1,1,1)$. The largest count is two, and Theorem 4.3 gives distance
+three. This arithmetic illustrates the unrestricted Lean theorem; it is
+not used to justify it.</p>
+<h2>Exact Lean correspondence</h2>
+<p>All declarations below are in <code>Continuance.ScheduledRecovery</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Actual rank at a prime factor and its rank set</td>
+<td><code>primeFieldRank</code>, <code>primeSamplingRanks</code></td>
+</tr>
+<tr>
+<td>Least rank, attainment and lower bound two</td>
+<td><code>leastPrimeSamplingRank</code>, <code>exists_least_prime_sampling_rank</code>, <code>least_prime_sampling_rank_le</code>, <code>least_prime_sampling_rank_two_le</code></td>
+</tr>
+<tr>
+<td>Pigeonhole bound at a prime and across all primes</td>
+<td><code>prime_largest_bucket_ge_ceiling</code>, <code>global_bucket_ge_least_ceiling</code></td>
+</tr>
+<tr>
+<td>State-distance upper bound for every schedule</td>
+<td><code>schedule_distance_optimal_bound</code></td>
+</tr>
+<tr>
+<td>Consecutive times and their distinctness</td>
+<td><code>consecutiveTimes</code>, <code>consecutive_times_strictMono</code>, <code>consecutive_times_injective</code></td>
+</tr>
+<tr>
+<td>Class count via quotient/remainder injection</td>
+<td><code>consecutive_residue_bucket_le_ceiling</code>, <code>consecutive_largest_bucket_le_ceiling</code></td>
+</tr>
+<tr>
+<td>Every prime factor bounded by the least-rank ceiling</td>
+<td><code>consecutive_global_bucket_le_least_ceiling</code></td>
+</tr>
+<tr>
+<td>Attainment of the exact paper bound</td>
+<td><code>consecutive_schedule_optimal</code></td>
+</tr>
+</tbody>
+</table>
+<p>Formal file: <code>Continuance/ScheduledRecovery/Optimal.lean</code>.
+The prime-field direction and composite state-distance formula are proved
+in the earlier packages. A current build, complete transitive axiom audit
+and source correspondence review are recorded in the verification receipt.
+Independent mathematical review remains open.</p>
+<p>State separation theorem · Sampling ranks · PUB02 index</p></body></html>

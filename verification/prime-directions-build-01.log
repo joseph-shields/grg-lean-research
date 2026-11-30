@@ -1,0 +1,63 @@
+✖ [1906/1908] Building Continuance.ScheduledRecovery.PrimeDirections (1.3s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/PrimeDirections.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/PrimeDirections.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/PrimeDirections.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/PrimeDirections.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/PrimeDirections.setup.json --json
+warning: Continuance/ScheduledRecovery/PrimeDirections.lean:27:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/ScheduledRecovery/PrimeDirections.lean:28:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/ScheduledRecovery/PrimeDirections.lean:129:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+error: Continuance/ScheduledRecovery/PrimeDirections.lean:132:2: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+error: Continuance/ScheduledRecovery/PrimeDirections.lean:156:4: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?m.41^[second] ?m.42
+in the target expression
+  (directionUpdate
+            coefficient)^[first %
+            Function.minimalPeriod (directionUpdate coefficient)
+              ((directionUpdate coefficient)^[0] (samplingDirection coefficient 0))]
+        ((directionUpdate coefficient)^[0] (samplingDirection coefficient 0)) =
+      samplingDirection coefficient second ↔
+    first % samplingRank coefficient = second % samplingRank coefficient
+
+K : Type u_1
+inst✝¹ : Field K
+inst✝ : Finite K
+coefficient : K
+first second : ℕ
+positive : 0 < samplingRank coefficient
+⊢ (directionUpdate
+            coefficient)^[first %
+            Function.minimalPeriod (directionUpdate coefficient)
+              ((directionUpdate coefficient)^[0] (samplingDirection coefficient 0))]
+        ((directionUpdate coefficient)^[0] (samplingDirection coefficient 0)) =
+      samplingDirection coefficient second ↔
+    first % samplingRank coefficient = second % samplingRank coefficient
+error: Continuance/ScheduledRecovery/PrimeDirections.lean:171:8: failed to synthesize instance of type class
+  Field (ZMod prime)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: Continuance/ScheduledRecovery/PrimeDirections.lean:171:35: failed to synthesize instance of type class
+  Field (ZMod prime)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: Continuance/ScheduledRecovery/PrimeDirections.lean:172:9: failed to synthesize instance of type class
+  Field (ZMod prime)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: Continuance/ScheduledRecovery/PrimeDirections.lean:172:90: failed to synthesize instance of type class
+  Field (ZMod prime)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.PrimeDirections
+error: build failed

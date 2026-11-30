@@ -1,0 +1,26 @@
+{
+  "edition": "PUB04 authoritative working parent 0.1g, 20 October 2026",
+  "source_paper_sha256": "242338804c9928e2dd15d3d1d888f992042ae2791b030bccc105820ed1293e48",
+  "parent_pdf": "docs/PUB04 - Working manuscript 2026-10-20-0.1g.pdf",
+  "parent_pdf_sha256": "432d0e2667edb22521321fd16ebbd0ab7c1bbac3b359c87ff317b2c91a853884",
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17"
+  },
+  "build_command": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH tectonic -C --keep-logs --keep-intermediates -o .. paper.tex",
+  "source_paper": "sources/PUB04/source/paper.tex",
+  "reading_markdown": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md",
+  "reading_markdown_sha256": "845c45b36786ec01a31167c844ae27d9d53c4e31b7daed1995623bf1b36960ba",
+  "build_workspace": "verification/pdf-build/PUB04-working-2026-10-20-0.1g/workspace",
+  "pdf_pages": 13,
+  "checks": {
+    "copied_build_source_matches_live": true,
+    "pdf_copy_matches_build": true,
+    "bibliography_resolved": true,
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "page_3_rendered_and_inspected": true
+  },
+  "scope": "Regular-source static action variation qualifier and continuous-residual pointwise upgrade. Point-source Green statement unchanged. Native Obsidian inspection and independent review remain open."
+}

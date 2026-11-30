@@ -1,0 +1,64 @@
+{
+  "edition": "PUB07 private working paper 1.4.2 and supplement 0.1a, 17 October 2026",
+  "status": "rendered_with_resolved_references_and_visually_checked; tracked_source_and_reading_aligned",
+  "working_sources": {
+    "sources/PUB07/Reciprocal_Radiation_Consistency_v1_4_1.tex": "6ad1b5631ddda4123e0a060392bfe6d69d743791849c8436756c79596c5be065",
+    "sources/PUB07/verification_supplement_working_2026_10_17.tex": "9ed2eddcaa0df9d0b6634bb716ab038e26cd07448c11377d2a94c6ff231ea70a"
+  },
+  "working_pdfs": {
+    "parent": {
+      "path": "docs/PUB07 - Working manuscript 2026-10-17.pdf",
+      "sha256": "bd125c8e5a4685217cb29c55af17f663363762347b3be426ca3824b3b909fe47",
+      "pages": 11
+    },
+    "supplement": {
+      "path": "docs/PUB07 - Working supplement 2026-10-17.pdf",
+      "sha256": "34104c3b209e771f7a38505936b87a9e34482a44b1ae9c1313a5d8ad7f48ed7a",
+      "pages": 2,
+      "printed_parent_sha256": "bd125c8e5a4685217cb29c55af17f663363762347b3be426ca3824b3b909fe47"
+    }
+  },
+  "preserved_pdfs": {
+    "sources/PUB07/Reciprocal_Radiation_Consistency_v1_4_1.pdf": "c7b0de730a10445e55f3de119056b3ea5446f8eb65c5b7a979b6860bf0da19a6"
+  },
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "python": "isolated venv /home/joe/Work/lola-ds011c3/.venv/bin/python",
+    "sympy": "1.14.0",
+    "fonts": "Bundled Libertinus Serif, Sans, Mono, Math"
+  },
+  "build_workspace": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB07-working-2026-10-17",
+  "build_command": "tectonic -C --keep-logs --keep-intermediates -o . Reciprocal_Radiation_Consistency_v1_4_1.tex; tectonic -C --keep-logs --keep-intermediates -o . verification_supplement_working_2026_10_17.tex",
+  "checks": {
+    "tracked_source_staging_exact": true,
+    "parent_pdf_hash_printed": true,
+    "undefined_citations": false,
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "paper_pages": 11,
+    "paper_contact_sheet_reviewed": true,
+    "paper_detail_pages_reviewed": [
+      1,
+      6,
+      7,
+      10,
+      11
+    ],
+    "supplement_pages": 2,
+    "both_supplement_pages_reviewed": true,
+    "symbolic_groups_passed": 34,
+    "symbolic_groups_total": 34,
+    "symbolic_result_identical_to_preserved": true
+  },
+  "prior_feasibility_failures": [
+    "System Python lacked SymPy; reran in available venv with SymPy 1.14.0.",
+    "Initial companion render used three pages; tightened layout and rebuilt to two clean pages."
+  ],
+  "formal_scope": "Two numbered results Lean checked within declared homogeneous radiation coefficient model. Curvature map, reciprocal coefficient relation and global-model assignment are premises.",
+  "limitations": [
+    "Source notes retain historical access and priority limits.",
+    "Computational result checks finite symbolic identities, not a generic physical crossover.",
+    "Native full-page Obsidian viewing and independent mathematical/physical review remain open."
+  ]
+}

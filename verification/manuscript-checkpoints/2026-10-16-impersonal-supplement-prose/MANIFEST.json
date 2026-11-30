@@ -1,0 +1,36 @@
+{
+  "date_utc": "2026-10-16T07:04:15.935028+00:00",
+  "scope": "Working source and reading supplement prose before impersonal corrections; supplied source ZIPs, originals/markdown and delivered PDFs remain unchanged.",
+  "files": [
+    {
+      "kind": "source",
+      "path": "sources/PUB02/source/supplement.tex",
+      "before_sha256": "ea056f3b6313fe42fb652dd7568490f2184a5c9ac33ae3754a38726afb59fdc0",
+      "after_sha256": "f38a910b9d1e8b33a46e596081541a4d1d88aeed2919f189e47f4708a19da1df"
+    },
+    {
+      "kind": "source",
+      "path": "sources/PUB03/source/supplement.tex",
+      "before_sha256": "d80d1994c8ccaf9df2936c77c3abf032cce677cfe769d5e58afe22efe505ffd6",
+      "after_sha256": "a5b612ce5e69c5ccb63ff57681e71619041255b2fb73fec5f59935fae38942b1"
+    },
+    {
+      "kind": "source",
+      "path": "sources/PUB06/source/supplement.tex",
+      "before_sha256": "fab0e3f33095acbb53ec017a91c27e6ddb24b3fd0f60e86d109b205c27c5f1b7",
+      "after_sha256": "b0deb5b4a52c6383a51d04979ac074b905c2ba0316e963f0974adfa3417c29f4"
+    },
+    {
+      "kind": "reading",
+      "path": "Supplements/PUB02 - Verification Supplement.md",
+      "before_sha256": "2bc35acd696249b6540336c03c78ee88471328ec6a8ac9dac800b2f4b86490d7",
+      "after_sha256": "77a3835bb87d009432e5b4a84c7d02fb7e1a9e35531541cf7ce403eedc3e50d0"
+    },
+    {
+      "kind": "reading",
+      "path": "Supplements/PUB03 - Verification Supplement.md",
+      "before_sha256": "a7345e1533c74a095d5147ad01bb80222f85684cd91d022f6be16231aa0d3e61",
+      "after_sha256": "aef8a5478842d3c3ebeb38e704e0d6248c698a26845a26fa28429a9c5f23f991"
+    }
+  ]
+}

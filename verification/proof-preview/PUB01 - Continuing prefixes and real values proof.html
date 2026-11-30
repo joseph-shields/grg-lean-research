@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Continuing prefixes and real values proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — continuing prefixes and real values</h1>
+<p><strong>Source:</strong> frozen <code>paper.tex</code>, lines 469–470. <strong>Status:</strong> the prefix intervals, unique real value, endpoint convention, rational/eventually-periodic equivalence under that convention, and rational finite cyclic words are Lean checked.</p>
+<h2>A prefix gives an interval</h2>
+<p>Fix an integer base $\beta&gt;1$ and an infinite sequence of digits $d_0,d_1,\ldots$, each in $\{0,\ldots,\beta-1\}$. <code>infinitePrefixWord</code> reads the first $k$ digits as the integer $w_k$. Lean proves the positional recurrence</p>
+<p>$$w_{k+1}=\beta w_k+d_k$$</p>
+<p>and the bound $0\leq w_k&lt;\beta^k$. <code>prefixLower</code> and <code>prefixUpper</code> are the two endpoints $w_k/\beta^k$ and $(w_k+1)/\beta^k$ of the source's half-open prefix interval. <code>prefix_bounds</code> proves they lie in $[0,1]$ in the expected order.</p>
+<h2>The closures select one real value</h2>
+<p><code>prefixClosed</code> is the closure $[w_k/\beta^k,(w_k+1)/\beta^k]$. The digit bound in the recurrence makes lower endpoints increase and upper endpoints decrease. <code>prefixClosed_nested</code> proves that every next closed interval is contained in the preceding one. <code>prefix_interval_width</code> computes its width exactly as $\beta^{-k}$, and <code>prefix_interval_width_tendsto_zero</code> proves that width tends to zero.</p>
+<p>Each closed interval is nonempty; the first is compact. The nested compact intersection theorem gives a common real value. If two values belonged to every interval, their difference in either direction would be at most $\beta^{-k}$ for every $k$, so both differences are at most zero. <code>prefixClosed_exists_unique</code> proves existence and uniqueness with those hypotheses. This is a statement about an arbitrary infinite digit path, with no finite-state assumption.</p>
+<h2>Endpoint expansions and the greedy choice</h2>
+<p>At a boundary $j/\beta$ with $1\leq j&lt;\beta$, there are two paths: digit $j$ followed by zeros, and digit $j-1$ followed by digits $\beta-1$ forever. <code>zeroTail_prefix_succ</code> and <code>maximalTail_prefix_succ</code> compute every finite prefix of both paths. <code>zeroTail_value</code>, <code>maximalTail_value</code> and <code>endpoint_dual_expansions</code> prove that both closed-interval intersections select $j/\beta$.</p>
+<p><code>infinitePathValue_shift</code> proves the first-digit decomposition $x=(d_0+x_{\mathrm{tail}})/\beta$ for <strong>any</strong> infinite digit path. <code>prepend_value_eq</code> applies that formula repeatedly: any finite common prefix preserves equal represented values. Thus <code>endpoint_dual_after_prefix</code> proves the two expansions after an arbitrary common prefix. These give every interior base-adic endpoint after removing any trailing zero digits from its terminating form.</p>
+<p>The half-open intervals state the greedy convention precisely. <code>prepend_zeroTail_greedy</code> proves that the terminating path lies in <strong>every</strong> half-open prefix interval. <code>prepend_maximal_not_halfOpen</code> proves that the trailing-maximal alternative fails the half-open test at the decisive width. <code>same_halfOpen_prefix_word</code> shows two paths whose intervals contain the same real at a given width have the same integer prefix word; <code>halfOpen_digit_path_unique</code> then proves that at most one full path for a given real can satisfy the half-open rule at every width. The value 1 is excluded by this fractional half-open convention; the earlier <code>maximal_word_fraction_is_one</code> checks its all-maximal alternative representation separately.</p>
+<h2>Why eventual repetition gives a rational value</h2>
+<p><code>dropDigits</code> removes a finite prefix. <code>pathValue_prefix</code> proves the exact equation for <strong>every</strong> infinite path:</p>
+<p>$$x=\frac{w_t+x_{\rm tail}}{\beta^t}.$$</p>
+<p>For a positive period $L$, <code>periodic_path_fraction</code> applies the equation with the same path as its tail and solves</p>
+<p>$$x=\frac{W_L}{\beta^L-1}.$$</p>
+<p>For a transient followed by a repeating tail, <code>eventual_path_fraction</code> gives</p>
+<p>$$x=\frac{w_t+W_L/(\beta^L-1)}{\beta^t}.$$</p>
+<p><code>eventual_path_is_rational</code> supplies an actual rational witness with exactly that value. <code>finiteCyclicPath</code> represents <strong>any nonempty</strong> finite indexed digit word by repeating it, and <code>finite_cyclic_word_rational</code> and <code>finite_cyclic_word_is_rational</code> prove its exact fraction and rationality. The all-maximal word evaluates to 1; it lies outside the greedy fractional half-open convention.</p>
+<h2>Why a rational value has an eventual greedy path</h2>
+<p>Every rational $q$ in $[0,1)$ is a fraction $n/m$ with $0\leq n&lt;m$. <code>rational_unit_fraction_state</code> proves this directly from its rational numerator and positive denominator and makes $n$ an actual finite remainder state. <code>canonicalDigitPath</code> uses the source's quotient/remainder recurrence to produce a digit at each step. <code>canonical_prefix_word</code> identifies every prefix integer with the machine's exact width-$k$ quotient word. The quotient/remainder balance, with the retained remainder strictly below $m$, puts $n/m$ in <strong>every</strong> corresponding half-open prefix interval. <code>canonical_fraction_value</code> therefore identifies the selected real with $n/m$. <code>canonical_path_eventually_periodic</code> applies finite-state repetition to this actual path.</p>
+<p><code>rational_has_greedy_eventual_path</code> constructs the path for each $q\in[0,1)$. If another path represents that same rational and obeys every half-open interval, <code>halfOpen_digit_path_unique</code> makes it the canonical path. <code>greedy_path_rational_iff_eventually_periodic</code> proves both directions for <strong>any greedy path</strong>. The restriction is exactly the manuscript's endpoint convention: a trailing-maximal alternative at a base-adic boundary is not a greedy path. A fixed finite machine remains its own retained-state trajectory; these results do not replace it with an arbitrary infinite path.</p>
+<table>
+<thead>
+<tr>
+<th>Printed clause</th>
+<th>Current evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Width-$k$ half-open prefix interval and digit bound</td>
+<td><code>infinitePrefixWord_succ</code>, <code>infinitePrefixWord_lt_pow</code>, <code>prefix_bounds</code> — Lean checked</td>
+</tr>
+<tr>
+<td>Nested closures with vanishing width select one real</td>
+<td><code>prefixClosed_nested</code>, <code>prefix_interval_width_tendsto_zero</code>, <code>prefixClosed_exists_unique</code> — Lean checked</td>
+</tr>
+<tr>
+<td>Dual interior base-adic endpoints and greedy choice</td>
+<td><code>endpoint_dual_after_prefix</code>, <code>prepend_zeroTail_greedy</code>, <code>prepend_maximal_not_halfOpen</code>, <code>halfOpen_digit_path_unique</code> — Lean checked</td>
+</tr>
+<tr>
+<td>Greedy path represents a rational value exactly when eventually periodic</td>
+<td><code>greedy_path_rational_iff_eventually_periodic</code>; arbitrary eventual paths evaluated by <code>eventual_path_fraction</code>, canonical rational paths by <code>rational_has_greedy_eventual_path</code> — Lean checked</td>
+</tr>
+<tr>
+<td>Every nonempty finite cyclic word has a rational value</td>
+<td><code>finite_cyclic_word_rational</code>, <code>finite_cyclic_word_is_rational</code> — Lean checked, including the value-1 endpoint</td>
+</tr>
+<tr>
+<td>One fixed finite machine follows its retained trajectory</td>
+<td><code>canonicalDigitPath</code>, <code>canonical_path_eventually_periodic</code> — Lean checked</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/PrefixIntervals.lean</code>, with finite-machine facts in <code>EventuallyPeriodicSeries.lean</code>. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Supporting inventory · Finite remainder series · PUB01 result map</p></body></html>

@@ -1,0 +1,29 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:235:32: warning: This simp argument is unused:
+  Matrix.mulVecLin_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.mem_ker, L, heig]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:255:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:272:26: warning: This simp argument is unused:
+  Fin.sum_univ_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.trace, hdiag]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:456:4: error: `simp` made no progress
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:462:16: error(lean.unknownIdentifier): Unknown constant `Submodule.eq_span_singleton_of_mem_of_finrank_eq_one`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:453:62: error: unsolved goals
+ι : Type u_1
+ell : ι → Vector3
+hunit : ∀ (j : ι), ell j ⬝ᵥ ell j = 1
+i : ι
+hsmall : Module.finrank ℝ ↥(planeComponentSpan ell i) ≤ 1
+hi0 : ell i ≠ 0
+hpos : 0 < Module.finrank ℝ ↥(planeComponentSpan ell i)
+hdim : Module.finrank ℝ ↥(planeComponentSpan ell i) = 1
+⊢ ∀ (j : ι), (∃ a, ell j = a • ell i) ∨ ell i ⬝ᵥ ell j = 0

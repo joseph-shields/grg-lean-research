@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Eventually periodic series and endpoint proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — eventually periodic series and endpoint</h1>
+<p><strong>Source:</strong> frozen <code>paper.tex</code>, lines 444–453. <strong>Status:</strong> the finite-state eventual-cycle claim, the printed formal generating-function structure, its value at $z=1/\beta$, the pure-cycle word fraction and the maximal-word endpoint are Lean checked with their stated scopes.</p>
+<h2>Why a trajectory eventually repeats</h2>
+<p>The canonical remainder after one digit is a deterministic function on the finite set of states modulo $q$. Some two iterates must agree. Once they do, every later pair of states agrees at the same separation. <code>finite_orbit_eventually_periodic</code> proves this for any function on a finite type; <code>canonical_remainder_eventually_periodic</code> and <code>canonical_digits_eventually_periodic</code> apply it to the actual remainder and emitted-digit maps. A transient of length $t$ is followed by a cycle of positive length $L$.</p>
+<h2>The formal series</h2>
+<p>Write the transient digits as $a_1,\ldots,a_t$ and one repeating block as $e_1,\ldots,e_L$. Their finite polynomials are $A(z)=\sum_{j=1}^{t}a_jz^j$ and $E(z)=\sum_{j=1}^{L}e_jz^j$. <code>repeatedBlockPrefix</code> adds any finite number $N$ of correctly shifted copies of $E$. Lean proves the geometric identity</p>
+<p>$$(1-z^L)(G_N(z)-A(z))=z^tE(z)(1-z^{LN}).$$</p>
+<p>In the formal power-series ring, $1-z^L$ is invertible because its constant coefficient is 1. <code>eventualFormalSeries</code> constructs</p>
+<p>$$G(z)=A(z)+z^t\frac{E(z)}{1-z^L},$$</p>
+<p>and <code>eventual_formal_series_identity</code> and <code>eventual_formal_series_unique</code> check its defining equation and uniqueness. The finite-prefix identity explains the repeated coefficients without an analytic convergence assumption. These are formal identities; numerical substitution is a separate claim.</p>
+<h2>Substituting the reciprocal base</h2>
+<p>For an actual starting remainder, <code>trajectory_digit_word_eq_quotient</code> proves that the positional sum of any finite digit prefix is its actual quotient word. <code>trajectory_digit_sum_at_inverse_base</code> then proves</p>
+<p>$$\sum_{j=1}^{t}a_j\beta^{-j}=\frac{W_t}{\beta^t},$$</p>
+<p>and the same result holds for the cycle block. The two quotient/remainder balances and the tail's period closure yield the exact rational fraction</p>
+<p>$$\frac{r_0}{q}=\frac{W_t}{\beta^t}+\frac{W_L}{\beta^t(\beta^L-1)}.$$</p>
+<p><code>canonical_eventual_word_fraction</code> proves the existence of such $t,L$ for every canonical input; <code>canonical_series_at_inverse_base</code> proves the displayed generating expression evaluated at $z=1/\beta$ equals $r_0/q$, using the actual digit sums. For a purely periodic stream the transient term vanishes and <code>periodic_word_fraction</code> gives the source's $0.\overline W_\beta=W/(\beta^k-1)$.</p>
+<h2>The all-maximal word</h2>
+<p>For a canonical fractional stream that closes after $k$ digits, $r&lt;q$ and the balance is $qW=(\beta^k-1)r$. Thus <code>periodic_word_not_maximal</code> proves $0\le W&lt;\beta^k-1$. <code>maximal_word_fraction_is_one</code> separately checks that the formal all-maximal block $W=\beta^k-1$ has repeating value exactly 1. It is the alternative endpoint expansion, outside the canonical fractional remainder cycle. The requirement $k&gt;0$ and $\beta&gt;1$ keeps the denominator nonzero.</p>
+<table>
+<thead>
+<tr>
+<th>Printed clause</th>
+<th>Lean evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Finite remainders lead to transient and cycle</td>
+<td><code>canonical_remainder_eventually_periodic</code>, <code>canonical_digits_eventually_periodic</code></td>
+</tr>
+<tr>
+<td>Geometric repetition and formal generating function</td>
+<td><code>repeated_block_geometric</code>, <code>eventual_formal_series_identity</code>, <code>eventual_formal_series_unique</code></td>
+</tr>
+<tr>
+<td>Reciprocal-base evaluation equals the input fraction</td>
+<td><code>trajectory_digit_sum_at_inverse_base</code>, <code>canonical_series_at_inverse_base</code></td>
+</tr>
+<tr>
+<td>Purely periodic word fraction</td>
+<td><code>periodic_word_fraction</code></td>
+</tr>
+<tr>
+<td>Canonical strict word bound and endpoint 1</td>
+<td><code>periodic_word_not_maximal</code>, <code>maximal_word_fraction_is_one</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/EventuallyPeriodicSeries.lean</code>, with the circular inverse in <code>PeriodicDigitInverse.lean</code>. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Supporting inventory · Complete-cycle inverse · PUB01 result map</p></body></html>

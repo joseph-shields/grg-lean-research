@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB07 - Subcritical turning proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB07 — subcritical turn and recollapse</h1>
+<p><strong>Source:</strong> Section 4.1, “An explicit check away from the threshold,” and its displayed hyperbolic family. The exact Lean declarations are in <code>Continuance/ReciprocalRadiation/SubcriticalBranches.lean</code>.</p>
+<p><strong>Status:</strong> Lean checked for the printed squared-radius formula, its positive physical interval, turning maximum, second zero, the two displayed equations for $x=a^2$, and both physical Friedmann equations for $a=\sqrt x$ on that interval.</p>
+<p>Let $m,k,\Lambda&gt;0$ and $m\Lambda&lt;9k^2/4$. Set</p>
+<p>$$
+H=\sqrt{\Lambda/3},\quad E=\frac{3k}{2\Lambda},\quad
+r=\frac{4m\Lambda}{9k^2},\quad q=\sqrt r,\quad
+u=2H(t-t_B).
+$$</p>
+<p>Lean proves $0&lt;r&lt;1$ and $0&lt;q&lt;1$. The checked source formula is</p>
+<p>$$
+x(t)=E\,y(u),\qquad y(u)=1-\cosh u+q\sinh u.
+$$</p>
+<p>Put $v=\operatorname{arctanh}q&gt;0$. Since $q=\tanh v$, the exact shift identity is</p>
+<p>$$
+y(u)=\frac{\cosh v-\cosh(u-v)}{\cosh v}.
+$$</p>
+<p>It follows that $y(0)=y(2v)=0$, $y(u)&gt;0$ for $0&lt;u&lt;2v$, and $y(u)&lt;0$ for $u&gt;2v$. Lean also proves $y&#x27;(v)=0$ and $y(u)\le y(v)$ for every real $u$. In proper time the turn is $t_T=t_B+v/(2H)$ and the second zero is $t_R=t_B+v/H$; the physical squared radius is positive throughout $t_B&lt;t&lt;t_R$. These statements identify the finite positive-radius interval without relying on a plotted curve.</p>
+<p>The checked differential identities are</p>
+<p>$$
+\left(\frac{dy}{du}\right)^2=(y-1)^2+q^2-1,
+\qquad \frac{d^2y}{du^2}=y-1,
+$$</p>
+<p>and, after the proper-time substitution,</p>
+<p>$$
+\dot x^2=4H^2\left[(x-E)^2+E^2(r-1)\right],
+\qquad \ddot x=4H^2(x-E).
+$$</p>
+<p>The Lean file proves the first and second derivatives explicitly. It then uses $a=\sqrt x$ only where $x&gt;0$ and verifies the physical equations</p>
+<p>$$
+a^2\dot a^2=\frac m3-ka^2+\frac\Lambda3a^4,
+\qquad
+\frac{\ddot a}{a}=\frac\Lambda3-\frac{m}{3a^4}.
+$$</p>
+<p>The branch remains a supporting calculation and does not change the checked scope of Proposition 4.1. It does not assert that this finite interval can be extended as an expanding history through the forbidden squared-radius range.</p>
+<p>PUB07 package · Working paper.</p></body></html>

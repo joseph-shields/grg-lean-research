@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB02 - Symbol rate proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB02 — base-modulus symbol rate</h1>
+<p><strong>Supporting claim:</strong> An injective $m$-reading schedule over
+$\mathbb Z/q\mathbb Z$ contains $q^2$ distinct state records and has rate
+$2/m$ when information is measured in base-$q$ symbols.</p>
+<p>The model fixes $q\ge2$ and the paper's two-register recurrence. A schedule
+contains one first-coordinate residue per labelled acquisition time. The
+record length is $m=1+\text{length of the lag list}$, so $m\ge1$. The rate
+is defined exactly as</p>
+<p>$$R_q=\frac{\log_q|\operatorname{im} C_{\mathcal T}|}{m}.$$</p>
+<p>This is an information-count ratio for the set of <strong>attained</strong> records. It
+does not claim a noisy-channel capacity or a bitrate per unit of elapsed
+physical time.</p>
+<p>The earlier Lean fibre theorem gives
+$|\operatorname{im} C_{\mathcal T}|=q^2/g_{\mathcal T}$ and says the actual
+finite-vector record is injective exactly when $g_{\mathcal T}=1$. Thus an
+injective schedule has $q^2$ attained words. Since $q&gt;1$,
+$\log_q(q^2)=2$, and division by the positive reading count gives
+$R_q=2/m$. The result includes the precise $q\ge2$ condition: at $q=1$,
+base-$q$ logarithmic information would not have this meaning.</p>
+<table>
+<thead>
+<tr>
+<th>Lean declaration</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>scheduleSymbolRate</code></td>
+<td>Defines $R_q$ from the cardinality of the actual attained range</td>
+</tr>
+<tr>
+<td><code>injective_schedule_image_card</code></td>
+<td>Derives $q^2$ attained words from injectivity</td>
+</tr>
+<tr>
+<td><code>injective_schedule_symbol_rate</code></td>
+<td>Proves the exact $2/m$ identity</td>
+</tr>
+</tbody>
+</table>
+<p>The declarations are in <code>Continuance/ScheduledRecovery/Rate.lean</code>. They
+depend on the already checked <code>vector_schedule_injective_iff</code> and
+<code>vector_schedule_image_card</code>; the logarithm step uses standard Mathlib
+identities. The full build and transitive axiom audit are in
+<code>verification/current-proof-receipt.json</code>.</p>
+<p>PUB02 results · Other supporting claims · Evidence labels</p></body></html>

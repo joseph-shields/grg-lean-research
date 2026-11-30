@@ -1,0 +1,5 @@
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:119:14: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:128:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:132:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:150:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:218:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead

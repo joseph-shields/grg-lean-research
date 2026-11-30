@@ -1,0 +1,41 @@
+⚠ [1909/1911] Built Continuance.ScheduledRecovery.Separation (1.2s)
+warning: Continuance/ScheduledRecovery/Separation.lean:27:0: automatically included section variable(s) unused in theorem `Continuance.ScheduledRecovery.perpendicular_nonzero`:
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Continuance/ScheduledRecovery/Separation.lean:35:0: automatically included section variable(s) unused in theorem `Continuance.ScheduledRecovery.row_reading_perpendicular`:
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Continuance/ScheduledRecovery/Separation.lean:129:0: automatically included section variable(s) unused in theorem `Continuance.ScheduledRecovery.largest_acquisition_bucket_le_card`:
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Continuance/ScheduledRecovery/Separation.lean:136:0: automatically included section variable(s) unused in theorem `Continuance.ScheduledRecovery.acquisition_bucket_le_largest`:
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Continuance/ScheduledRecovery/Separation.lean:167:12: This simp argument is unused:
+  zeroOutputCount
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [acquisitionBucket, scheduled_output_zero_iff_class coefficient times state nonzero base base_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/ScheduledRecovery/Separation.lean:167:29: This simp argument is unused:
+  acquisitionBucket
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [zeroOutputCount, scheduled_output_zero_iff_class coefficient times state nonzero base base_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [1910/1911] Built Continuance (1.0s)
+Build completed successfully (1911 jobs).

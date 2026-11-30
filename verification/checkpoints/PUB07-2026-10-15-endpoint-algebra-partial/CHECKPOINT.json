@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-10-15T18:08:16.452609+11:00",
+  "scope": "PUB07 Proposition 4.1 partial: source potential square completion, strict all-radius positivity iff printed threshold, and fixed-point double root Lean checked. Full expanding history and time-endpoint equivalence remain pending. Plain non-Git tree.",
+  "files_sha256": {
+    "Continuance.lean": "cb89650e0ac8401be09e920a7a4a4504db12618a930e76cfdd693f6bf6e53b95",
+    "AxiomAudit.lean": "7befb5359da1c2cac4f46edd7ea4be2d71380e9f3d822319ca776370e7456dba",
+    "claim-registry.json": "247d93ca92f4fc1a69f4c64f3632b05566a435d0a53ef82589bf9be5504c68a7",
+    "Continuance/ReciprocalRadiation/EndpointAlgebra.lean": "71f7ee0edd0440a0c14ae7e9ebd687023b857b66d2385130fe38bb728fa5b5c5",
+    "docs/PUB07 - Endpoint criterion proof.md": "da27075be23e8c3fc264f84731ca2d613d7bdca16efcfe9e905ab88ba5839290",
+    "docs/PUB07 - Proof Package.md": "cb2906f8dcd57fa3793f95e56c600b4b299436cf32e9357d17f75477d576e7d6",
+    "docs/00 - Proof Packages.md": "4cceb2e7c1a1208d156d7bc78bda0668a44d65df4ed4b3b960970da77d5ab090",
+    "tools/render_indexes.py": "53b27929f505ced25618420eb34d8080a25549e37e7a21dd9dd4a75bcfc13fb9",
+    "verification/current-proof-receipt.json": "5c1b05b9f1fb72b631b59c8bb70c6cd26e548a07b2e2bfc62058eb4039cbe9c5",
+    "verification/current-build.log": "519e5359798ef85a22bd782e3778b714d2ff0f7bca50fc90e198e22a246e346b",
+    "verification/current-axioms.log": "15ce0786c36326cb4fe3f9f88ff50bdaa13bf9e8933730b122c08d9c99408851",
+    "verification/proof-preview/render-receipt.json": "0f9f55daa64cea60e44c6d4547e75bf160a84ff9ba980b6aa0d2881987281c03",
+    "verification/computations/PUB07/verification_results.json": "1e81da3b99cb6b3b2c5c579eb8aa98a2c48ac18d41f91c95ac5f8039642932df"
+  },
+  "source_snapshot_sha256": "2710ad9b68070470d29ee615a537e4d8cba23d82eb4e9c6230326b1177f30d97"
+}

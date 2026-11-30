@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-10-15T11:14:51.406750+11:00",
+  "scope": "PUB06 Theorem 3.1 partial: full-recovery equivalence and sampled-span/complement cross-term elimination Lean checked. Exact kernel dimension formula pending. Plain non-Git tree; full-project identities in verifier receipt.",
+  "files_sha256": {
+    "claim-registry.json": "27958d2faa81f7a8e308f6330d02757d8fb76b30b7001963166d60b8846b2361",
+    "Continuance.lean": "3d835932067cff370daf5e28ea8ea0501f76328f44cbe48e65ba64dcde9a3e15",
+    "AxiomAudit.lean": "107500f7e5c7e3ce2a885a0f5ea3e78a340391e0eaaa77a52ba50097b4446af9",
+    "Continuance/OrbitalQuadrupole/PlaneKernel.lean": "0fac578a4610c416fb263fcc7ff4a322e1534fa5bb5111b107d116893a45fd0f",
+    "Continuance/OrbitalQuadrupole/Readout.lean": "1c164141b031153f32864ee09cee1595f0fc54c41c8fdfe62347169848edda58",
+    "docs/PUB06 - Plane-turn null space proof.md": "ef9633cebdf68e6737a127d38aa1f6928b5c0ee216d9a335fe7e58bbd26e7f12",
+    "docs/PUB06 - Proof Package.md": "d04f2447c749be8d6fc1d5e084a3b4d446f8aadcfcc64ab118b99fa613810b86",
+    "docs/00 - Proof Packages.md": "60b832f0f8a3d123627cfc4c1e8cdf7c5afeec6532f5470b3b3c607b157979cb",
+    "tools/render_indexes.py": "b0f45484e96bd49c5d3aec32e10a3cb44255a8f138d0fa402fdc80c3f3c238cc",
+    "verification/current-proof-receipt.json": "2fe679fb1565f6145e22260cfb2c759ec08af613cde182fce72807b233e2f538",
+    "verification/current-build.log": "273a383c61e2f910fa08fd5b90b425ec009567d4252152e871789e7a458a7b4c",
+    "verification/current-axioms.log": "414998307e0d328a712e90c113e2bcfaa9d74ef867491f319c595b4d87536faa",
+    "verification/proof-preview/render-receipt.json": "a51c19386e5f3ebf022503645ac5598b259a0da25417109aedafbb78c0cf403f",
+    "verification/PUB06-plane-kernel-cross-direct.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verification/PUB06-plane-kernel-cross-verify.log": "9c6dcb74e50b56ce483e97aaf12345031999eaffc4ff013bf1b5b10b45579bc8"
+  }
+}

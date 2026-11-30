@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-10-15T12:37:27.728898+11:00",
+  "scope": "PUB06 Proposition 4.2 partial: exact squared two-full readout equals source tr[Q\u00b2(nn\u1d40+mm\u1d40)], unit-normal Gram plus/minus/cross eigenvector equations, printed weakest scalar ordering and unique c=0 maximum. Actual five-dimensional STF information spectrum and least-eigenvalue binding remain open. Plain non-Git tree; verifier receipt has dependencies.",
+  "files_sha256": {
+    "claim-registry.json": "d8c5656fb5b9b8b67e10cf3a6528d87ae0e60b60089a9b7b93e23f79f2fc1af4",
+    "Continuance.lean": "5600b1cae14b8054d8f91e029ed1cdd120113a089ad1516532b1cddd2f35e001",
+    "AxiomAudit.lean": "27e9cabc8cf4d622d9d53c05018322bc289ca2c94f70b7cadd2328ba20f5e0a9",
+    "Continuance/OrbitalQuadrupole/TwoFullSensitivity.lean": "885c912101aad4ebede8a63f81e2d50948649350d5a83c401eb1cd0141e21950",
+    "Continuance/OrbitalQuadrupole/TwoFullSensitivityBounds.lean": "30a7f3c9c223a4ccf9ca499a006e30cc416fdfeea3ff45ec9e2c8d95ba3244ab",
+    "Continuance/OrbitalQuadrupole/TwoFullReadings.lean": "e788eb0e845c6371141ca0d50f508f70b4be87f46566c06ab133cff42b60a9a6",
+    "Continuance/OrbitalQuadrupole/TwoFullFrame.lean": "97e8a041e61da26d47cae65754d2ac8ba836435c28765b5628a564a3e3b263c5",
+    "docs/PUB06 - Two-orbit sensitivity proof.md": "125d0640f83ff4a28d8eae835e2f262b8ab6cb4d66026c974f388653e5b6da78",
+    "docs/PUB06 - Proof Package.md": "33cbc853a1797307294978ba2f2de61cecccaf9b6cd6c1ccdf7fe82f03b2084c",
+    "docs/00 - Proof Packages.md": "78a03136860af7c55172e2c5cd95e96c923810f2d125b9372a90aec8cc8c6999",
+    "tools/render_indexes.py": "d58dc11602f4769ba03e27de7f3d30ac73b641ce24ec8fdd6bf0fc6af20d9166",
+    "verification/current-proof-receipt.json": "bdaaa61150fb700114cd199fab448867dddd2fde19e9dbe808df880d63a124e0",
+    "verification/current-build.log": "2283b7f93b199ce196b2161a8e8ddf056f1ac2593f5bf8fbecdcba905f696192",
+    "verification/current-axioms.log": "2c4e0a86e8bb1102ed5a0057af73d5d32d090acc2bd4dd2d7efe14b4ca09a1ea",
+    "verification/proof-preview/render-receipt.json": "8da38714cddd0c303211b262a042f52c5cf982bf4cc2d9411d10dc3899ec71c2"
+  }
+}

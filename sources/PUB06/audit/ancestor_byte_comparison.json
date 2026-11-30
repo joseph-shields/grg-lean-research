@@ -1,0 +1,42 @@
+[
+  {
+    "archive": "Continuance_Gravity_Pass07_v0.1.zip",
+    "archive_sha256": "279c55b26f0ce7233a33c2053a62306d2ad7e7943bc2b6a42cde615a15313948",
+    "member": "Continuance_Gravity_Pass07_v0.1/GRAVITY_RESULTS.md",
+    "local": "provenance/pass07/GRAVITY_RESULTS.md",
+    "sha256": "753bc5d82b29b49ee86606de94c8002cfcd79f03be4fdd1ed2c809d57c9af29f",
+    "unchanged": true
+  },
+  {
+    "archive": "Continuance_Gravity_Pass07_v0.1.zip",
+    "archive_sha256": "279c55b26f0ce7233a33c2053a62306d2ad7e7943bc2b6a42cde615a15313948",
+    "member": "Continuance_Gravity_Pass07_v0.1/src/gravity_readout.py",
+    "local": "provenance/pass07/src/gravity_readout.py",
+    "sha256": "eb93842024f699f9e567dd257af582dc17e59139bfcfa773ff2cbc308e325055",
+    "unchanged": true
+  },
+  {
+    "archive": "Continuance_Gravity_Pass07_v0.1.zip",
+    "archive_sha256": "279c55b26f0ce7233a33c2053a62306d2ad7e7943bc2b6a42cde615a15313948",
+    "member": "Continuance_Gravity_Pass07_v0.1/src/verify.py",
+    "local": "provenance/pass07/src/verify.py",
+    "sha256": "e1dbb4bf8079375fade7cbb1b4133ed334b04d8c9bd4a829c6c0a3f4797fe4c7",
+    "unchanged": true
+  },
+  {
+    "archive": "Controlled_Two_Spin_Paper_v0.1.zip",
+    "archive_sha256": "4fc02797dae3098a49f7bc00d0108e7d4d0f395f73c847bced518285bbd34cd7",
+    "member": "Controlled_Two_Spin_Paper_v0.1/tex/continuancepaper.sty",
+    "local": "tex/continuancepaper.sty",
+    "sha256": "983a926dbe2a74cfa0fdd84409a3d6d36c47547576906c491f4f40b8312c3de5",
+    "unchanged": true
+  },
+  {
+    "archive": "Controlled_Two_Spin_Paper_v0.1.zip",
+    "archive_sha256": "4fc02797dae3098a49f7bc00d0108e7d4d0f395f73c847bced518285bbd34cd7",
+    "member": "Controlled_Two_Spin_Paper_v0.1/tex/continuance-evidence.sty",
+    "local": "tex/continuance-evidence.sty",
+    "sha256": "1b69b520c7b8c60bc629ab7030988dd1f2b6969d2fd557fded8ec7597961e694",
+    "unchanged": true
+  }
+]

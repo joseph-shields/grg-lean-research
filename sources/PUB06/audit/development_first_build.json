@@ -1,0 +1,20 @@
+{
+  "successful": false,
+  "jobs": [
+    {
+      "document": "paper",
+      "step": 1,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/orbital-build-5v33eg6c/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-11T02:40:34.978835+00:00",
+      "finished_utc": "2026-10-11T02:40:37.855704+00:00",
+      "exit_code": 1,
+      "log_sha256": "ce1ca22c89ca9ab9213d2e2271203bc816415159f25eaca0f97a69bfcbb3dfd6"
+    }
+  ]
+}

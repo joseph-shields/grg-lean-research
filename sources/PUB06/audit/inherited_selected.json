@@ -1,0 +1,78 @@
+{
+  "started_utc": "2026-10-11T02:28:52.919808+00:00",
+  "finished_utc": "2026-10-11T02:28:56.399282+00:00",
+  "duration_s": 3.479473265000024,
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "code/replay_inherited.py"
+  ],
+  "success": true,
+  "count": 21,
+  "method_names": [
+    "test_01_stf_basis",
+    "test_02_orbit_average_tensor",
+    "test_03_secular_torque_and_apsis",
+    "test_04_secular_decode",
+    "test_05_single_plane_rank",
+    "test_06_orthogonal_blindness",
+    "test_07_two_nodal_oblique_and_axial",
+    "test_08_two_full_nonparallel",
+    "test_09_kernel_classification",
+    "test_10_coplanar_control",
+    "test_11_three_connected_planes",
+    "test_12_icosahedral_isotropy_exact",
+    "test_13_each_normal_information_trace",
+    "test_14_isotropic_upper_bound",
+    "test_15_tensor_recovery",
+    "test_16_two_full_recovery",
+    "test_17_closed_form_inverse",
+    "test_18_noise_bound",
+    "test_19_rotation_covariance",
+    "test_20_incomplete_rejected",
+    "test_34_positive_mass_shell_realization"
+  ],
+  "source_hashes_before": {
+    "verify.py": "e1dbb4bf8079375fade7cbb1b4133ed334b04d8c9bd4a829c6c0a3f4797fe4c7",
+    "gravity_readout.py": "eb93842024f699f9e567dd257af582dc17e59139bfcfa773ff2cbc308e325055"
+  },
+  "source_hashes_after": {
+    "verify.py": "e1dbb4bf8079375fade7cbb1b4133ed334b04d8c9bd4a829c6c0a3f4797fe4c7",
+    "gravity_readout.py": "eb93842024f699f9e567dd257af582dc17e59139bfcfa773ff2cbc308e325055"
+  },
+  "unchanged": true,
+  "scopes": {
+    "orbit_average": {
+      "eccentricities": 4,
+      "max_error": 4.823983535954153e-16
+    },
+    "secular_averaging": {
+      "eccentricities": 3,
+      "max_error": 1.3010426069826053e-17
+    },
+    "secular_decode": {
+      "states": 100
+    },
+    "plane_families": {
+      "subsets": 127
+    },
+    "isotropic_design": {
+      "random_six_plane_controls": 120,
+      "max_random_minimum_eigenvalue": 0.7212230537621873,
+      "exact_optimum": 1.2
+    },
+    "tensor_recovery": {
+      "states": 200,
+      "max_frobenius_error": 3.1577990563142793e-15
+    },
+    "noise": {
+      "perturbations": 120,
+      "max_error": 0.000416409182277651
+    },
+    "positive_shell": {
+      "states": 64,
+      "quadrature_nodes": 128,
+      "max_error": 1.8314437227595064e-14
+    }
+  },
+  "scope": "21 selected unchanged Pass07 methods (1-20 and 34); no S301 replay, cosmological run, planetary inverse, or ancestral gravity execution."
+}

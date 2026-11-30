@@ -1,0 +1,1 @@
+Development failure summary, not a verbatim log: the first RootDynamics target build failed in root_quarter_turn_lattice because omega did not instantiate a universal coordinate-parity premise. An explicit coordinate permutation/mod-two identity resolved it. The final target and integration builds and selected axiom checks passed.

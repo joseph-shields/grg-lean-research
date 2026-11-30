@@ -1,0 +1,261 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB06 - Normalized secular channels proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB06 — normalized secular channels</h1>
+<p><strong>Proposition 2.1 is Lean checked within the stated leading quadrupole Kepler-conic model.</strong> The constructed clock and inverse time signal turn the exact force integrals into actual period-time averages. Lean derives both printed rates, the intrinsic orbital-angle identity and the normalized reconstruction. The source model evaluates first-order perturbing forces on an unperturbed Kepler orbit; full perturbed-trajectory remainder bounds and physical validation are separate.</p>
+<p>Source statement · Paper proof map.</p>
+<h2>Objects and assumptions</h2>
+<p>The source tensor $Q$ is a real symmetric trace-free $3\times3$ matrix. The orbital normal $n$ has unit length. For $\mu&gt;0$, $a&gt;0$ and $0\le e&lt;1$, the source constants are</p>
+<p>$$
+h=\sqrt{\mu a(1-e^2)},\qquad
+C=\frac{3}{4a^3(1-e^2)^{3/2}}.
+$$</p>
+<p>Lean proves $h&gt;0$ and $C&gt;0$, so their normalization denominators cannot vanish. A physical apsidal reading additionally requires $e&gt;0$; no periapsis observation is assigned to an exactly circular orbit.</p>
+<p>The force averages evaluate the perturbing acceleration at the unperturbed Kepler conic and use its areal-law time weight. Averaging those instantaneous responses gives the adopted leading-order quadrupole model. The local history derivative identities are exact under their displayed Newton-law hypotheses. Bounds for full perturbed trajectories and truncation error remain separate physical-model obligations.</p>
+<h2>1. The two readings assemble into one vector</h2>
+<p>Define the transverse projection and longitudinal reading by</p>
+<p>$$
+P_n v=v-(n^Tv)n,\qquad
+y_n=P_nQn,\qquad s_n=n^TQn.
+$$</p>
+<p>Lean proves the exact matrix identity $P_n=I-nn^T$, the tangency $n^TP_nv=0$, and</p>
+<p>$$
+y_n+s_n n=Qn.
+$$</p>
+<p>It also proves $y_n=0$ exactly when $Qn=s_n n$. This is the eigenvector condition used in the later plane-turn kernel theorem; that theorem's graph and dimension calculation remain separate pending results.</p>
+<h2>2. Normalization has the printed sign and scale</h2>
+<p>For rates satisfying the stated leading secular model,</p>
+<p>$$
+\dot n=-\frac{2C}{h}\,n\times Qn,
+\qquad
+\dot\varpi_{\rm int}=-\frac{3C}{h}\,n^TQn,
+$$</p>
+<p>Lean checks the vector triple product and all cancellations to obtain</p>
+<p>$$
+\frac{h}{2C}\,n\times\dot n=y_n,
+\qquad
+-\frac{h}{3C}\dot\varpi_{\rm int}=s_n.
+$$</p>
+<p><code>normalized_channels_of_model</code> states those rate hypotheses explicitly and proves their algebraic consequences. Sections 6–9 derive the rates from period-time averages of the perturbing force and establish the coordinate expression.</p>
+<h2>3. The angular integral is exact</h2>
+<p>In an orthonormal orbital plane, let</p>
+<p>$$
+\widehat r(f)=u\cos f+v\sin f.
+$$</p>
+<p>Lean proves that this radial vector is unit and, for every pair of coordinates $i,j$ and every real $e$,</p>
+<p>$$
+\int_0^{2\pi}(1+e\cos f)\widehat r_i(f)\widehat r_j(f)\,df
+=\pi(u_i u_j+v_i v_j).
+$$</p>
+<p>An explicit trigonometric antiderivative is differentiated and evaluated at both endpoints. The terms proportional to $e$ cancel. This is a kernel-checked integral identity, independent of numerical quadrature.</p>
+<p>Lean now derives $uu^T+vv^T=I-nn^T$ from ordinary orthonormality of $u,v,n$. The angular expression therefore equals</p>
+<p>$$
+\frac{I-nn^T}{2a^3(1-e^2)^{3/2}}.
+$$</p>
+<p>Contracting the frame identity with a trace-free $Q$ gives</p>
+<p>$$
+\sum_{i,j}Q_{ij}(u_i u_j+v_i v_j)=-n^TQn.
+$$</p>
+<p>The source's Kepler radius and period are</p>
+<p>$$
+r(f)=\frac{a(1-e^2)}{1+e\cos f},\qquad
+T=2\pi\sqrt{a^3/\mu}.
+$$</p>
+<p>Lean proves $r(f)&gt;0$ for every $f$ and $T&gt;0$, then proves the exact time-weight identity</p>
+<p>$$
+\frac{1}{r^3}\frac{r^2}{hT}
+=\frac{1+e\cos f}{2\pi a^3(1-e^2)^{3/2}}.
+$$</p>
+<p>Consequently the radial tensor integral with the areal-law Jacobian $r^2/h$ is the printed tensor average. Finite contraction commutes with the integral, giving the literal quadrupole-potential integral</p>
+<p>$$
+\int_0^{2\pi}-\frac{3}{2r^3}\widehat r^TQ\widehat r\,
+\frac{r^2}{hT}\,df=Cn^TQn.
+$$</p>
+<p>The older <code>kepler_time_average_of_clock</code> theorem is conditional on a supplied clock and matching density. The new <code>keplerClock</code> is explicitly built from the eccentric anomaly $E$: on $0&lt;f&lt;2\pi$, $E=\pi-2\arctan[\sqrt{(1+e)/(1-e)}\cos(f/2)/\sin(f/2)]$ and $t=\sqrt{a^3/\mu}(E-e\sin E)$. Lean derives $E\prime=\sqrt{1-e^2}/(1+e\cos f)$, $t\prime=r^2/h&gt;0$, $t(0)=0$, and $t(2\pi)=T$. It proves continuity on the closed turn, strict monotonicity, and $\int_0^{2\pi}(r^2/h)\,df=T$. The source conic position and velocity satisfy $dx/df=(r^2/h)v$ and $dv/df=(r^2/h)(-\mu x/r^3)$, tying this clock to the monopole motion. The interval homeomorphism constructs an inverse time coordinate; <code>orbit_time_signal_matches</code> and <code>orbit_time_signal_integral</code> prove value matching and exact period-time substitution without supplied clock or rate hypotheses.</p>
+<h2>4. The Hamiltonian derivative is derived</h2>
+<p>For angular-momentum vector $H$, define</p>
+<p>$$
+\mathcal H(H)=k\frac{H^TQH}{|H|^5}.
+$$</p>
+<p>At $H=hn$ with $h&gt;0$ and fixed $k=Ch^3$, Lean proves the derivative along every direction $d$:</p>
+<p>$$
+\left.\frac{d}{dt}\mathcal H(hn+td)\right|_{t=0}
+=g^Td,
+\qquad
+g=\frac{C}{h}\left[2Qn-5(n^TQn)n\right].
+$$</p>
+<p>The proof expands the quadratic numerator, differentiates the square-root length and fifth-power denominator, and applies the quotient rule. Symmetry of $Q$ is explicit. Lean additionally proves</p>
+<p>$$
+Ch^3=\frac{3[\sqrt{\mu a}]^3}{4a^3},
+$$</p>
+<p>which is independent of eccentricity at fixed $\mu,a$. <code>kepler_energy_directional_derivative</code> binds the derivative to that source coefficient; holding $k$ fixed is justified by the orbital constants.</p>
+<p>Lean then checks</p>
+<p>$$
+g\times(hn)=h\left(-\frac{2C}{h}n\times Qn\right),
+\qquad n^Tg=-\frac{3C}{h}n^TQn.
+$$</p>
+<p>The direct force time averages below reproduce both generator formulas. This direct route establishes the rates; the Hamiltonian derivative independently checks their scale and sign.</p>
+<h2>5. The exterior force is a proved gradient</h2>
+<p>The quadrupole potential and its candidate acceleration are</p>
+<p>$$
+\Phi_Q(x)=-\frac{3x^TQx}{2|x|^5},\qquad
+F_Q(x)=\frac{3Qx}{|x|^5}-\frac{15(x^TQx)x}{2|x|^7}.
+$$</p>
+<p>For every unit $w$, radius $r&gt;0$ and direction $d$, Lean proves</p>
+<p>$$
+\left.\frac{d}{dt}\Phi_Q(rw+td)\right|_{t=0}=-F_Q(rw)^Td.
+$$</p>
+<p>Thus the force formula is derived from the potential. The radial part contributes zero torque, and Lean checks</p>
+<p>$$
+(rw)\times F_Q(rw)=\frac{3}{r^3}\,w\times Qw.
+$$</p>
+<p>The following steps evaluate the torque and eccentricity-vector force averages, rather than assuming their secular values.</p>
+<h2>6. Direction normalization and the actual plane derivative</h2>
+<p>For a differentiable vector history with $X(t)=rw$, $r&gt;0$, $w^Tw=1$ and $\dot X(t)=d$, Lean proves</p>
+<p>$$
+\frac{d}{dt}\frac{X}{|X|}=\frac{1}{r}(I-ww^T)d.
+$$</p>
+<p>For actual position and velocity histories satisfying the adopted Newton equation, the central acceleration exerts zero torque. Lean derives</p>
+<p>$$
+\dot H=x\times F_Q(x),\qquad
+\dot n=\frac{1}{h}(I-nn^T)\dot H.
+$$</p>
+<p>The literal torque integral, divided by $h$, evaluates to</p>
+<p>$$
+\frac{1}{hT}\int_0^{2\pi}
+ x\times F_Q(x)\,\frac{r^2}{h}\,df
+=-\frac{2C}{h}\,n\times Qn.
+$$</p>
+<p>Its longitudinal component is therefore zero. Lean proves that the fixed transverse projection commutes with integration, so removing the instantaneous longitudinal torque before averaging gives this same plane rate. Zero instantaneous longitudinal torque is not assumed.</p>
+<h2>7. The eccentricity-vector derivative comes from the force</h2>
+<p>For the adopted monopole parameter $\mu$, the eccentricity record is</p>
+<p>$$
+E=\frac{v\times(x\times v)}{\mu}-\frac{x}{|x|}.
+$$</p>
+<p>Lean differentiates this expression for actual differentiable histories under monopole plus additional acceleration $F$. The central term cancels the radial-direction derivative, leaving</p>
+<p>$$
+\dot E=\frac{F\times H+v\times(x\times F)}{\mu}.
+$$</p>
+<p>No secular rate is an input to this identity. On the explicit source conic,</p>
+<p>$$
+x=r(u\cos f+v_{\!\rm frame}\sin f),\qquad
+v=\frac{\mu}{h}[-u\sin f+v_{\!\rm frame}(e+\cos f)],
+$$</p>
+<p>Lean proves $x\times v=h(u\times v_{\!\rm frame})$ and $E=eu$. The frame's second unit vector is written as $v_{\!\rm frame}$ here to distinguish it from the orbital velocity.</p>
+<p>For an oriented orthonormal frame $n=u\times v_{\!\rm frame}$ and $e&gt;0$, the intrinsic direction rate is</p>
+<p>$$
+n^T\left[u\times\frac{(I-uu^T)\dot E}{e}\right]
+=\frac{v_{\!\rm frame}^T\dot E}{e}.
+$$</p>
+<p>This connects the normalized eccentricity direction to the scalar component used in the force integral.</p>
+<h2>8. The apsidal average and both normalized channels</h2>
+<p>Set $U=u^TQu$, $V=v_{\!\rm frame}^TQv_{\!\rm frame}$ and $W=u^TQv_{\!\rm frame}$. Substituting the proved force and conic data into the intrinsic-rate integrand gives a polynomial $P$ in $\cos f,\sin f$, divided by</p>
+<p>$$
+e\mu T[a(1-e^2)]^2.
+$$</p>
+<p>The binding to that literal force integrand is itself Lean checked. The polynomial is reduced using $\sin^2f+\cos^2f=1$ and integrated exactly:</p>
+<p>$$
+\int_0^{2\pi}P\,df=\frac{9\pi e}{2}(U+V).
+$$</p>
+<p>Mixed sine terms and odd cosine powers cancel. The remaining second and fourth cosine moments are $\pi$ and $3\pi/4$. Trace freedom gives $U+V=-n^TQn$, and the checked orbital constants give</p>
+<p>$$
+\left\langle\dot\varpi_{\rm int}\right\rangle
+=-\frac{3C}{h}\,n^TQn.
+$$</p>
+<p><code>force_averaged_normalized_channels</code> now assembles both literal weighted force averages into the printed readings $y_n,s_n$ and the reconstruction $y_n+s_nn=Qn$. It assumes symmetry, trace freedom, ordinary orthonormality, $\mu,a&gt;0$ and $0&lt;e&lt;1$. It assumes no secular-rate formula.</p>
+<p>The constructed time signal evaluates each instantaneous force observable at the inverse Kepler clock. <code>mean_plane_time_velocity_eq</code> and <code>mean_apsidal_time_rate_eq</code> prove that their actual period-time means equal the weighted integrals above. <code>kepler_time_averaged_rates</code> derives both printed rates from these time means; <code>kepler_time_normalized_channels</code> recovers $y_n$, $s_n$, and $Qn$ without supplying a rate formula.</p>
+<h2>9. The intrinsic rate in orbital coordinates</h2>
+<p>Let $P=(\cos\Omega,\sin\Omega,0)$ and $B=(-\sin\Omega\cos i,\cos\Omega\cos i,\sin i)$. Define the periapsis direction $u=\cos\omega\,P+\sin\omega\,B$ and its in-plane transverse direction $v=-\sin\omega\,P+\cos\omega\,B$. Lean proves $u,v$ are orthonormal and $u\times v=n$. It differentiates $u$ for differentiable $\Omega(t),i(t),\omega(t)$ and proves</p>
+<p>$$n\cdot(u\times\dot u)=\dot\omega+\cos i\,\dot\Omega.$$</p>
+<p>The inclination derivative cancels from this intrinsic projection. <code>coordinate_eccentricity_intrinsic_rate</code> also checks that differentiating $E(t)=e(t)u(t)$ gives the same in-plane angular rate for $e(t)&gt;0$: $\dot e$ changes magnitude and contributes no intrinsic rotation. The identity is algebraic at every inclination; separate node and periapsis angles are observational coordinates only in a nonsingular chart.</p>
+<h2>Formal correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Source obligation</th>
+<th>Current evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Positive orbital constants</td>
+<td><code>orbit_constants_positive</code></td>
+</tr>
+<tr>
+<td>Transverse matrix and complete vector</td>
+<td><code>plane_projection_matrix</code>, <code>full_readout_reconstruction</code></td>
+</tr>
+<tr>
+<td>Printed normalization and signs</td>
+<td><code>normalize_model_plane_rate</code>, <code>normalize_model_apsidal_rate</code>, <code>normalized_channels_of_model</code></td>
+</tr>
+<tr>
+<td>Weighted angular integral</td>
+<td><code>angular_moment_primitive_hasDerivAt</code>, <code>weighted_radial_angular_moment</code></td>
+</tr>
+<tr>
+<td>Orbital frame and radius/period weighting</td>
+<td><code>orthonormal_orbital_frame_identity</code>, <code>orbit_radial_time_weight</code>, <code>kepler_weighted_moment_entry</code></td>
+</tr>
+<tr>
+<td>Literal potential average and trace-free contraction</td>
+<td><code>mean_potential_integral_eq</code>, <code>trace_free_plane_contraction</code></td>
+</tr>
+<tr>
+<td>Physical clock and full-period substitution</td>
+<td><code>eccentric_anomaly_interior_hasDerivAt</code>, <code>kepler_clock_start</code>, <code>kepler_clock_end</code>, <code>kepler_clock_hasDerivAt</code>, <code>kepler_clock_strictMonoOn</code>, <code>kepler_clock_time_substitution</code></td>
+</tr>
+<tr>
+<td>Averaged energy derivative</td>
+<td><code>momentum_energy_directional_derivative</code></td>
+</tr>
+<tr>
+<td>Source coefficient and its derivative binding</td>
+<td><code>orbit_scale_momentum_cube</code>, <code>kepler_energy_directional_derivative</code></td>
+</tr>
+<tr>
+<td>Generator components</td>
+<td><code>rotation_generator_plane_rate</code>, <code>rotation_generator_apsidal_rate</code></td>
+</tr>
+<tr>
+<td>Exterior force and torque</td>
+<td><code>quadrupole_potential_directional_derivative</code>, <code>quadrupole_torque_on_ray</code></td>
+</tr>
+<tr>
+<td>Actual direction/eccentricity history derivatives</td>
+<td><code>angular_normal_hasDerivAt</code>, <code>eccentricity_vector_hasDerivAt</code></td>
+</tr>
+<tr>
+<td>Source conic momentum, eccentricity and Newton motion</td>
+<td><code>kepler_position_cross_velocity</code>, <code>kepler_eccentricity_vector</code>, <code>kepler_position_hasDerivAt</code>, <code>kepler_velocity_hasDerivAt</code></td>
+</tr>
+<tr>
+<td>Literal projected torque average</td>
+<td><code>mean_plane_velocity_eq</code></td>
+</tr>
+<tr>
+<td>Exact apsidal polynomial and physical-force binding</td>
+<td><code>apsidal_angular_polynomial_integral</code>, <code>apsidal_force_integrand_polynomial</code></td>
+</tr>
+<tr>
+<td>Literal intrinsic apsidal average</td>
+<td><code>mean_apsidal_force_eq</code></td>
+</tr>
+<tr>
+<td>Actual period-time rate and channel assembly</td>
+<td><code>kepler_time_averaged_rates</code>, <code>kepler_time_normalized_channels</code></td>
+</tr>
+<tr>
+<td>Inverse clock and actual time signals</td>
+<td><code>clockIntervalHomeomorph</code>, <code>orbit_time_signal_matches</code>, <code>orbit_time_signal_integral</code></td>
+</tr>
+<tr>
+<td>Nonsingular orbital-angle coordinate expression</td>
+<td><code>orbital_coordinate_history</code>, <code>coordinate_eccentricity_intrinsic_rate</code></td>
+</tr>
+</tbody>
+</table>
+<p>Sources are in <code>Continuance/OrbitalQuadrupole/</code> within <code>/home/joe/Work/continuance-proof-packages</code>: the earlier readout/average/force modules plus <code>OrbitalKinematics.lean</code>, <code>KeplerKinematics.lean</code>, <code>SecularPlane.lean</code>, <code>ApsidalAngularIntegral.lean</code> and <code>ApsidalForce.lean</code>. The latest build and transitive axiom audit are recorded in <code>verification/current-proof-receipt.json</code>.</p>
+<h2>Next proof obligations</h2>
+<ol>
+<li>Continue PUB06 Lemma 2.2, positive-source realization, with exact second/fourth sphere moments and positivity.</li>
+<li>Continue the remaining PUB06 graph, inverse and uncertainty results. Keep numerical simulations as cross-checks, with generated data and reproducible commands.</li>
+</ol>
+<p>The checked proposition concerns the declared leading quadrupole model. It does not prove a quantitative error bound for fully perturbed orbits, measurement calibration, or physical agreement with astronomical observations.</p></body></html>

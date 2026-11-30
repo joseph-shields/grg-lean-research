@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Prime-power transient proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — prime-power transient and eventual image</h1>
+<p><strong>Source:</strong> frozen <code>PUB01/paper.tex</code>, lines 201–206. <strong>Status:</strong> the complete prime-power split, its CRT dynamics, the printed maximum entry time and eventual image size are Lean checked for the manuscript's positive modulus and nonzero base.</p>
+<h2>Split the actual modulus</h2>
+<p>Write the nonzero modulus as its product of <strong>complete</strong> prime powers. Put the entire factor $p^{v_p(q)}$ in $q_{\rm tr}$ when $p\mid\beta$, and put it in $q_{\rm cyc}$ otherwise. Lean defines both products from Mathlib's canonical factorization and proves</p>
+<p>$$q=q_{\rm tr}q_{\rm cyc},\qquad \gcd(q_{\rm tr},q_{\rm cyc})=1,\qquad \gcd(q_{\rm cyc},\beta)=1.$$</p>
+<p>The CRT ring equivalence then gives coordinates in $\mathbb Z/q_{\rm tr}\mathbb Z\times\mathbb Z/q_{\rm cyc}\mathbb Z$. Lean checks that <strong>every iterate</strong> of the full state update maps to multiplication by $\beta^n$ in each component. The cyclic component update is bijective.</p>
+<h2>The exact transient bound</h2>
+<p>Mathlib's natural ceiling division represents the printed ratio. The maximum is taken over the primes dividing $\gcd(q,\beta)$:</p>
+<p>$$h=\max_{p\mid\gcd(q,\beta)}\left\lceil\frac{v_p(q)}{v_p(\beta)}\right\rceil.$$</p>
+<p>An empty set has maximum zero. The decisive Lean equivalence is</p>
+<p>$$q_{\rm tr}\mid\beta^n\quad\Longleftrightarrow\quad h\le n.$$</p>
+<p>Therefore every state on the transient component is zero at step $n$ exactly when $n\ge h$. At an earlier step, the component state $1$ has not reached zero. This proves <strong>the least uniform entry time</strong>, not just an upper bound for a chosen trajectory. When $q_{\rm tr}=1$, the condition already holds at step zero.</p>
+<h2>Eventual image</h2>
+<p>The finite-step formula proved on the preceding page gives $\lvert\operatorname{im}T^n\rvert=q/\gcd(q,\beta^n)$. Lean instantiates the canonical split and proves the sharper equivalence</p>
+<p>$$\lvert\operatorname{im}T^n\rvert=q_{\rm cyc}\quad\Longleftrightarrow\quad h\le n.$$</p>
+<p>The image <strong>sets themselves</strong> first stabilize at $h$: Lean proves $\operatorname{im}T^n=\operatorname{im}T^h$ exactly when $h\le n$. Their nestedness and equal finite cardinalities prove the forward stabilization; the converse follows from the exact size test. The CRT coordinates identify the zero transient component and the permuted cyclic component. When $q_{\rm cyc}=1$, the eventual image is the single zero state.</p>
+<h2>Exact Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Products of complete prime powers and $q=q_{\rm tr}q_{\rm cyc}$</td>
+<td><code>transientFactor</code>; <code>cyclicFactor</code>; <code>transient_mul_cyclic</code></td>
+</tr>
+<tr>
+<td>Coprimality and CRT coordinate update at every step</td>
+<td><code>cyclic_factor_coprime</code>; <code>transient_cyclic_coprime</code>; <code>chinese_remainder_iterate</code></td>
+</tr>
+<tr>
+<td>Printed valuation maximum and empty maximum convention</td>
+<td><code>transientEntry</code>; <code>transient_entry_source_form</code></td>
+</tr>
+<tr>
+<td>Exact killing threshold and maximum entry time</td>
+<td><code>transient_factor_dvd_pow_iff</code>; <code>transient_all_zero_iff</code></td>
+</tr>
+<tr>
+<td>Eventual image size, first occurrence and equality of image sets</td>
+<td><code>eventual_image_card</code>; <code>image_card_eq_eventual_iff</code>; <code>image_stabilizes_iff</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/CycleTransient.lean</code>. All source assumptions $q,\beta\ge2$ satisfy the formal nonzero assumptions. The following unit-base shell cycle inventory at lines 211–212 remains a separate open audit. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Finite-step formulas · Supporting inventory · PUB01 result map</p></body></html>

@@ -1,0 +1,20 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:841:71: error: Application type mismatch: The argument
+  hab
+has type
+  Sum.inl p ≠ Sum.inl q
+but is expected to have type
+  p ≠ q
+in the application
+  OrthogonalFamily.pairwise (plane_component_euclidean_spaces_orthogonal ell) hab
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:846:74: error: Application type mismatch: The argument
+  hvU
+has type
+  v ∈ planeSampledEuclideanSpan ell
+but is expected to have type
+  w ∈ planeSampledEuclideanSpan ell
+in the application
+  Submodule.inner_right_of_mem_orthogonal hvU
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:875:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidableEq (Quotient (planeComponentSetoid ell) ⊕ Unit)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.

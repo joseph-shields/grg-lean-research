@@ -1,0 +1,24 @@
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:80:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  Real.pi * 2
+in the target expression
+  ∫ (x : ℝ) in 0..2 * Real.pi, Real.sin x ^ q * Real.cos x ^ (2 * n + 1) =
+    ∫ (u : ℝ) in Real.sin 0..Real.sin (2 * Real.pi), u ^ q * (1 - u ^ 2) ^ n
+
+n q : ℕ
+h :
+  ∫ (x : ℝ) in 0..2 * Real.pi, Real.sin x ^ q * Real.cos x ^ (2 * n + 1) =
+    ∫ (u : ℝ) in Real.sin 0..Real.sin (2 * Real.pi), u ^ q * (1 - u ^ 2) ^ n
+hperiod : Real.pi * 2 = 2 * Real.pi
+⊢ ∫ (phi : ℝ) in 0..2 * Real.pi, Real.cos phi ^ (2 * n + 1) * Real.sin phi ^ q = 0
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:89:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  Real.pi * 2
+in the target expression
+  ∫ (x : ℝ) in 0..2 * Real.pi, Real.sin x ^ (2 * n + 1) * Real.cos x ^ p =
+    ∫ (u : ℝ) in Real.cos (2 * Real.pi)..Real.cos 0, u ^ p * (1 - u ^ 2) ^ n
+
+p n : ℕ
+h :
+  ∫ (x : ℝ) in 0..2 * Real.pi, Real.sin x ^ (2 * n + 1) * Real.cos x ^ p =
+    ∫ (u : ℝ) in Real.cos (2 * Real.pi)..Real.cos 0, u ^ p * (1 - u ^ 2) ^ n
+hperiod : Real.pi * 2 = 2 * Real.pi
+⊢ ∫ (phi : ℝ) in 0..2 * Real.pi, Real.cos phi ^ p * Real.sin phi ^ (2 * n + 1) = 0

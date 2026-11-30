@@ -1,0 +1,25 @@
+test_01_quotient_carry_composition (__main__.ReviewControls.test_01_quotient_carry_composition) ... ok
+test_02_exact_word_boundary (__main__.ReviewControls.test_02_exact_word_boundary) ... ok
+test_03_reflection_boundary_term (__main__.ReviewControls.test_03_reflection_boundary_term) ... ok
+test_04_acquired_vs_absent_identity (__main__.ReviewControls.test_04_acquired_vs_absent_identity) ... ok
+test_05_joint_views_not_composition (__main__.ReviewControls.test_05_joint_views_not_composition) ... ok
+test_06_mirror_component_conditions (__main__.ReviewControls.test_06_mirror_component_conditions) ... ok
+test_07_dual_roots_and_triangular_repair (__main__.ReviewControls.test_07_dual_roots_and_triangular_repair) ... ok
+test_08_eigen_sensor_is_not_full_carrier (__main__.ReviewControls.test_08_eigen_sensor_is_not_full_carrier) ... ok
+test_09_full_orbit_language (__main__.ReviewControls.test_09_full_orbit_language) ... ok
+test_10_original_debruijn_word (__main__.ReviewControls.test_10_original_debruijn_word) ... ok
+test_11_nine_symbol_distance_and_sharp_failure (__main__.ReviewControls.test_11_nine_symbol_distance_and_sharp_failure) ... ok
+test_12_reciprocal_coefficients (__main__.ReviewControls.test_12_reciprocal_coefficients) ... ok
+test_13_fixed_point_and_threshold (__main__.ReviewControls.test_13_fixed_point_and_threshold) ... ok
+test_14_both_critical_branches (__main__.ReviewControls.test_14_both_critical_branches) ... ok
+test_15_complete_bang_family (__main__.ReviewControls.test_15_complete_bang_family) ... ok
+test_16_signed_critical_bridge (__main__.ReviewControls.test_16_signed_critical_bridge) ... ok
+test_17_tod_alternative (__main__.ReviewControls.test_17_tod_alternative) ... ok
+test_18_dust_power_and_sign (__main__.ReviewControls.test_18_dust_power_and_sign) ... ok
+test_19_common_unit_covariance (__main__.ReviewControls.test_19_common_unit_covariance) ... ok
+test_20_source_pair_contrast_from_independent_inverse (__main__.ReviewControls.test_20_source_pair_contrast_from_independent_inverse) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.517s
+
+OK

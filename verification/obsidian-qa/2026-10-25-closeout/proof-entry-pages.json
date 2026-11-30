@@ -1,0 +1,44 @@
+[
+  {
+    "paper": "PUB01",
+    "proof": "PUB01 - Canonical division and state distinction proof",
+    "title_match": true,
+    "screenshot": "/home/joe/Work/continuance-proof-packages/verification/obsidian-qa/2026-10-25-closeout/PUB01 - Canonical division and state distinction proof.png"
+  },
+  {
+    "paper": "PUB02",
+    "proof": "PUB02 - Recurrence and sampling proof",
+    "title_match": true,
+    "screenshot": "/home/joe/Work/continuance-proof-packages/verification/obsidian-qa/2026-10-25-closeout/PUB02 - Recurrence and sampling proof.png"
+  },
+  {
+    "paper": "PUB03",
+    "proof": "PUB03 - Conserved motion pairing proof",
+    "title_match": true,
+    "screenshot": "/home/joe/Work/continuance-proof-packages/verification/obsidian-qa/2026-10-25-closeout/PUB03 - Conserved motion pairing proof.png"
+  },
+  {
+    "paper": "PUB04",
+    "proof": "PUB04 - Spectral Green function proof",
+    "title_match": true,
+    "screenshot": "/home/joe/Work/continuance-proof-packages/verification/obsidian-qa/2026-10-25-closeout/PUB04 - Spectral Green function proof.png"
+  },
+  {
+    "paper": "PUB05",
+    "proof": "PUB05 - Free first-spin readout class proof",
+    "title_match": true,
+    "screenshot": "/home/joe/Work/continuance-proof-packages/verification/obsidian-qa/2026-10-25-closeout/PUB05 - Free first-spin readout class proof.png"
+  },
+  {
+    "paper": "PUB06",
+    "proof": "PUB06 - Opening diagonal example proof",
+    "title_match": true,
+    "screenshot": "/home/joe/Work/continuance-proof-packages/verification/obsidian-qa/2026-10-25-closeout/PUB06 - Opening diagonal example proof.png"
+  },
+  {
+    "paper": "PUB07",
+    "proof": "PUB07 - Endpoint criterion proof",
+    "title_match": true,
+    "screenshot": "/home/joe/Work/continuance-proof-packages/verification/obsidian-qa/2026-10-25-closeout/PUB07 - Endpoint criterion proof.png"
+  }
+]

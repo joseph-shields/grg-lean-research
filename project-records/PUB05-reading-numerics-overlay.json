@@ -1,0 +1,66 @@
+{
+  "edition": "PUB05 working review 0.1c",
+  "files": {
+    "Papers/PUB05 - Two-Spin State Reconstruction from One-Spin Readout.md": [
+      {
+        "old": "version: \"0.1\"",
+        "new": "version: \"0.1c\""
+      },
+      {
+        "old": "date: 2026-10-11",
+        "new": "date: 2026-10-14"
+      },
+      {
+        "old": "Imagine a pair of coupled spin-$1/2$ systems, of which only the first can be directly read. The detector can estimate that spin's polarization along a chosen axis. A controlled local rotation can also be applied to it before the pair is left to interact. The question is not whether enough arbitrary quantum operations could reveal the whole state. It is what can be recovered using this smaller sequence: one chosen local preparation, one interval of fixed exchange, and a first-spin measurement.",
+        "new": "The model comprises two coupled spin-$1/2$ systems, with direct readout restricted to the first spin. The detector estimates its polarization along a chosen axis. A controlled local rotation precedes a fixed interval of isotropic exchange. The reconstruction problem uses this declared sequence: one chosen local preparation, one free-exchange interval and a first-spin measurement."
+      },
+      {
+        "old": "The projection is implemented by projecting the Hermitian eigenvalues onto the probability simplex [[#^ref-smolin2012|Smolin et al. (2012)]]. Here it is a least-squares physicality operation, not a claim of maximum likelihood for the present unequal, binary-outcome measurement noise. There is no assertion that projection always decreases the actual trace distance relative to the raw estimate; the retained statement is the Frobenius guarantee above.",
+        "new": "In exact arithmetic, the projection is obtained by projecting the Hermitian eigenvalues onto the probability simplex [[#^ref-smolin2012|Smolin et al. (2012)]]. The numbered projection guarantees concern this exact mathematical operation. It is a least-squares physicality operation, not a claim of maximum likelihood for unequal binary-outcome noise. There is no assertion that projection always decreases the actual trace distance relative to the raw estimate.\n\nThe stored floating-point return and a certified physical candidate are distinguished. For a Hermitian input $A$, a candidate $P\\succeq0$ with $\\operatorname{tr} P=1$ and a real scalar $t$ has the positive-slack certificate\n\n$$\n Z=tI-(A-P)\\succeq0,\\qquad\n g=t-\\operatorname{Re}\\operatorname{tr}((A-P)P).\n$$\n\nIt implies $g\\geq0$ and $\\lVert P-P_*\\rVert_F\\leq\\sqrt{2g}$, where $P_*$ is the exact physical projection. For any target $\\rho$, the numerical allowance is\n\n$$\n \\lVert P-\\rho\\rVert_F\\leq\\lVert P_*-\\rho\\rVert_F+\\sqrt{2g}.\n$$\n\nFor a possibly non-Hermitian stored input $M$, the target is the projection of $H=(M+M^*)/2$; every Hermitian competitor has the same additional skew-part loss. Exact rational factor identities, trace and error budgets certify admitted numerical records. The source's raw numerical return need not be exactly trace one. The supplement records the measured failure, the quantitative certificate and the admission/rejection policy; success on every input or backend is not assumed.\n\n[[PUB05 - Spectral simplex projection proof|Exact projection proof]] \u00b7 [[PUB05 - Hermitian input tolerance proof|Numerical admission and tolerance proof]]."
+      },
+      {
+        "old": "#### Proposition 7.3 \u2014 Minimax allocation for the fixed linear inverse",
+        "new": "This confidence statement concerns the exact mathematical projection. A certified numerical candidate requires its additional deterministic error allowance. Admission of only some numerical outcomes does not establish unconditional $1-\\delta$ coverage for that selected subset.\n\n#### Proposition 7.3 \u2014 Minimax allocation for the fixed linear inverse"
+      }
+    ],
+    "Supplements/PUB05 - Verification Supplement.md": [
+      {
+        "old": "version: \"0.1\"",
+        "new": "version: \"0.1c\""
+      },
+      {
+        "old": "date: 2026-10-11",
+        "new": "date: 2026-10-14"
+      },
+      {
+        "old": "This companion records the proof-to-source map, exact acquisition convention, statistical assumptions and executed checks for the parent paper. It is not another experimental study or a claim of formal proof-assistant verification. The parent contains the essential hypotheses, arguments and physical limitations. This supplement uses the same scientific version and separate section numbering.",
+        "new": "This companion records the proof-to-source map, exact acquisition convention, statistical assumptions and executed checks for the parent paper. Numbered mathematical results and registered supporting statements are linked to Lean declarations and verification receipts. Numerical certificate admission, physical validation and external review have distinct scopes. The parent contains the essential hypotheses and physical limitations. This supplement has separate section numbering."
+      },
+      {
+        "old": "### A direct bounded-outcome proof",
+        "new": "### Exact projection and numerical admission\n\nThe mathematical eigenvalue/simplex algorithm and its finite sorting, active-prefix and reconstruction steps are Lean checked. Numerical proposals are admitted through an exact rational certificate. The certificate contains the original input $M$, its exact Hermitian part $H=(M+M^*)/2$, the stored return $R$, an exactly physical candidate $P$, and positive-factor witnesses for $P$ and $Z=tI-(H-P)$. Nonnegative factor weights and exact matrix identities prove positivity; trace one is checked separately.\n\nLet $P_*$ denote the exact nearest physical matrix to $M$, equivalently to $H$, and set\n\n$$\n g=t-\\operatorname{Re}\\operatorname{tr}((H-P)P),\\qquad e^2=\\lVert R-P\\rVert_F^2.\n$$\n\nThe posterior certificate proves $g\\geq0$, excess squared Frobenius loss at most $2g$, and $\\lVert P-P_*\\rVert_F\\leq\\sqrt{2g}$. For a positive requested radius $\\epsilon$, checks of $g\\leq\\epsilon^2/8$ and $e^2\\leq\\epsilon^2/4$ imply $\\lVert R-P_*\\rVert_F\\leq\\epsilon$. These are universal certificate-soundness theorems; numerical eigensolver correctness is not a premise. A weighted reconstruction $V\\operatorname{diag}(p)V^*$ with nonnegative $p$ is positive even if $V$ is not exactly unitary, and positive-trace normalization yields the physical candidate.\n\nTwelve recorded source-runtime cases have Lean kernel certificates with $\\epsilon=10^{-6}$: nine exact-Hermitian inputs, including dense real/complex and one-, two- and three-active-eigenvalue outputs, and three deliberately non-Hermitian inputs accepted by the source tolerance. Exact input binding verifies $\\lVert M-M^*\\rVert_F\\leq10^{-9}$ for the tolerance path. Fresh source recomputation must match the checked witnesses. These finite records do not assert that certificate production succeeds on every possible input or numerical backend.\n\nThe diagonal floating-point input written as $(0.1,0.2,0.3,0.4)$ has exact binary-rational trace $1+2^{-55}$. Its recorded numerical return has trace $1+5\\,2^{-55}$, so exact trace one fails. A separate kernel witness proves its exact nearest physical matrix is $A-2^{-57}I$ and its returned squared Frobenius error is $33\\,2^{-112}$, giving error below $10^{-15}$. An original-factor proposal for a slightly non-Hermitian input failed the certificate budget; a proposal from its Hermitian target passed the same budget while retaining the original return in the distance check. An outside-tolerance input was rejected by the source, and its certificate impossibility is kernel proved. These failures remain in the evidence.\n\nA result is certified only after finite-input/source acceptance, exact domain and factor/trace/budget checks, Lean kernel verification and axiom audit, and fresh source-to-witness matching. Failure at any stage yields no certified result. The actual candidate, stored return, bound and backend identity are retained. The ideal confidence event below is not replaced by conditional coverage among admitted records.\n\n[[PUB05 - Numerical projection certificates proof|Posterior proof and trace defect]] \u00b7 [[PUB05 - Runtime projection certificate proof|Runtime records]] \u00b7 [[PUB05 - Hermitian input tolerance proof|Tolerance and rejection policy]].\n\n### A direct bounded-outcome proof"
+      },
+      {
+        "old": "We have not reconstructed or relied on unseen figure details.",
+        "new": "Unseen figure details have not been reconstructed or used."
+      },
+      {
+        "old": "## Actual execution record",
+        "new": "## Archived source-edition execution record"
+      },
+      {
+        "old": "The dedicated suite has 32 named methods, run in normal and optimized Python. Both runs passed without errors or failures.",
+        "new": "The source-edition suite has 32 named methods, run in normal and optimized Python. Both archived runs passed without errors or failures."
+      },
+      {
+        "old": "d711b8b08164a632d91883c2485257357b1bb7f0461cabb0b33b880b3c8d4d2f",
+        "new": "b30fe0d03c0b6f2efc1ce3ebd83585a05a27453bcb98c8140ef91846a2384df8"
+      },
+      {
+        "old": "The parent source and bibliography hashes, actual build commands and timestamps are in `audit/parent_manuscript.json` and `audit/build_execution.json`. A rebuild can change PDF metadata and therefore its byte hash; the newly generated companion is bound to that rebuilt parent.",
+        "new": "The matched working parent, source and bibliography hashes, build commands and timestamps are recorded in [[PUB05 - Working PDF and build evidence|the working-edition manifest]]. Original `audit/` records remain evidence of the archived edition. PDF metadata can change on rebuild; this companion is bound to the actual rebuilt parent."
+      }
+    ]
+  },
+  "scope": "Numerical scope alignment and neutral prose; numbered statement bodies and originals retained."
+}

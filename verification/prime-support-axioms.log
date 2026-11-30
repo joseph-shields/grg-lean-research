@@ -1,0 +1,312 @@
+'Continuance.NumberOcean.carryNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.signedWrapCarry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.state_carry_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.carry_to_digit_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.integral_carries_to_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.successor' does not depend on any axioms
+'Continuance.NumberOcean.emittedQuotient' does not depend on any axioms
+'Continuance.NumberOcean.quotient_remainder_balance' depends on axioms: [propext]
+'Continuance.NumberOcean.successor_is_valid' does not depend on any axioms
+'Continuance.NumberOcean.successor_composition' depends on axioms: [propext]
+'Continuance.NumberOcean.successor_commutation' depends on axioms: [propext]
+'Continuance.NumberOcean.emitted_quotient_composition' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.emitted_quotient_composition_reversed' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.modulo89_root' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.modulo89_complement' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.modulo89_gap_inverse' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.modulo89_joint_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.modulo89_fibre_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.modulo89_explicit_inverse' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.modulo5_root' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.modulo5_complement' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.modulo5_fibre_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.modulo5_joint_not_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.modulo5_retained_recovery' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.scalarReading' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.scalar_reading_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.scalar_reading_image_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.scalar_reading_kernel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.jointReading' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.jointKernelEquiv' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.joint_reading_kernel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.joint_reading_fibre_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.joint_reading_injective_iff_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.residue_is_unit_iff_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.joint_reading_injective_iff_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.joint_reading_diagonal_update' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.joint_recovery_iff_discriminant_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.NumberOcean.joint_recovery_iff_discriminant_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.modular_dual_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.run' does not depend on any axioms
+'Continuance.NumberOcean.FutureEquivalent' does not depend on any axioms
+'Continuance.NumberOcean.futureSetoid' does not depend on any axioms
+'Continuance.NumberOcean.future_equivalence_preserved_by_update' does not depend on any axioms
+'Continuance.NumberOcean.quotientUpdate' depends on axioms: [Quot.sound]
+'Continuance.NumberOcean.quotientRead' does not depend on any axioms
+'Continuance.NumberOcean.quotient_preserves_update' depends on axioms: [Quot.sound]
+'Continuance.NumberOcean.quotient_preserves_readout' does not depend on any axioms
+'Continuance.NumberOcean.quotient_equality_iff_future_equivalence' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.encoding_preserves_sequences' depends on axioms: [propext]
+'Continuance.NumberOcean.exact_encoding_implies_future_equivalence' depends on axioms: [propext]
+'Continuance.NumberOcean.advance' does not depend on any axioms
+'Continuance.NumberOcean.reverse' does not depend on any axioms
+'Continuance.NumberOcean.reverse_after_continue' depends on axioms: [propext]
+'Continuance.NumberOcean.continue_after_reverse' depends on axioms: [propext]
+'Continuance.NumberOcean.orientedArea' does not depend on any axioms
+'Continuance.NumberOcean.oriented_area_changes_sign' depends on axioms: [propext]
+'Continuance.NumberOcean.recurrenceCoefficient' does not depend on any axioms
+'Continuance.NumberOcean.repeated_continuation' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.successor_determinant' depends on axioms: [propext]
+'Continuance.NumberOcean.complementary_root' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.complementary_roots_product' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.scalar_root_is_unit' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.complementary_root_is_unit' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.retainedCoordinates' does not depend on any axioms
+'Continuance.NumberOcean.restoreCoordinates' does not depend on any axioms
+'Continuance.NumberOcean.restore_retained_coordinates' depends on axioms: [propext]
+'Continuance.NumberOcean.retain_restored_coordinates' depends on axioms: [propext]
+'Continuance.NumberOcean.retained_update_is_triangular' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.dual_reading_product' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.root_gap_discriminant' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.dual_readings_recover_second' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.dual_readings_recover_first' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.quadraticPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.carrierElement' does not depend on any axioms
+'Continuance.NumberOcean.quotient_root_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.quotientToCarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.carrierToQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.quotient_to_carrier_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.carrier_to_quotient_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.quadraticQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.quotientCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.quotient_normal_form_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.quotient_coordinate_expression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.carrier_multiplication' depends on axioms: [propext]
+'Continuance.NumberOcean.quotient_coordinate_multiplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.generator_multiplication_is_update' depends on axioms: [propext]
+'Continuance.NumberOcean.quotient_generator_is_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.recurrence_operator_power' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.successor_matrix_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.recurrence_matrix_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.NumberOcean.quotient_generator_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.commonDivisor' does not depend on any axioms
+'Continuance.ScheduledRecovery.common_divisor_dvd_modulus' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.common_divisor_positive' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.annihilator_of_dvd' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.gcd_annihilator' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.common_annihilator' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.lagRecord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.lag_record_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.lagWeights' depends on axioms: [propext]
+'Continuance.ScheduledRecovery.lagKernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.lag_record_kernel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.lag_record_fibre_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.updateEquiv' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.shiftEquiv' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.shift_equiv_iterate' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.scheduleRecord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.scheduleKernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.schedule_record_kernel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.schedule_record_fibre_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.schedule_record_injective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.schedule_record_image_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.lag_record_actual_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.schedule_first_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.schedule_later_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.shift_equiv_reverse_iterate' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.common_divisor_bezout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.schedule_bezout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.recoverLag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.recover_lag_from_bezout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.recoverSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.recover_schedule_from_bezout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.exists_schedule_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.recordVectorEquiv' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.vectorScheduleRecord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.vector_schedule_first_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.vector_schedule_later_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.vector_schedule_kernel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.vector_schedule_fibre_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.vector_schedule_injective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.vector_schedule_image_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.recover_vector_schedule_from_bezout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.schedule_record_consistency_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.coefficient_zero' does not depend on any axioms
+'Continuance.ScheduledRecovery.coefficient_one' does not depend on any axioms
+'Continuance.ScheduledRecovery.coefficient_step' does not depend on any axioms
+'Continuance.ScheduledRecovery.coefficient_map' depends on axioms: [propext]
+'Continuance.ScheduledRecovery.coefficient_addition' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.coefficient_adjacent_coprime' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.coefficient_gcd_add' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.coefficient_gcd_add_multiple' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.coefficient_strong_divisibility' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.coefficient_natCast' depends on axioms: [propext]
+'Continuance.ScheduledRecovery.coefficient_integer_strong_divisibility' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.updateMatrix' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.update_matrix_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.update_matrix_operator_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.samplingRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_rows_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.initial_sampling_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_determinant_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.schedule_gcd_reduction' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.common_divisor_dvd_member' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.dvd_common_divisor' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.uniformLags' does not depend on any axioms
+'Continuance.ScheduledRecovery.uniform_index_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.uniform_schedule_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.uniform_schedule_fibre_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.reduced_schedule_fibre_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.modulo30_pair03_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.modulo30_pair08_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.modulo30_pair38_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.modulo30_triple_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.modulo30_triple_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.modulo30_pair03_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.modulo30_pair08_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.modulo30_pair38_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.modulo30_triple_explicit_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.modulo30_worked_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.rowUpdate' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.samplingRow' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.row_update_iterate_zero' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_row_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_row_matrix_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_row_second' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.samplingDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.directionUpdate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.direction_update_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_direction_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_direction_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_direction_return_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.samplingRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_direction_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_rank_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_rank_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.coefficient_zero_iff_rank_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_rank_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_direction_eq_iff_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_rows_proportional_iff_mod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.prime_sampling_rank_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_rank_first_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sampling_rank_eq_of_first_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.update_matrix_at_sampling_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.sampling_rank_return_scalar_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.sampling_rows_nonzero_proportional_iff_mod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.modulo3_sampling_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.modulo3_projective_return_not_state_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.divisorLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.divisor_lift_intCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.divisor_lift_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.divisor_lift_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.divisor_lift_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.divisor_lift_range_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.divisor_lift_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.nonzero_prime_order_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.outputSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.supportWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.output_support_nsmul_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.support_weight_nsmul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.liftVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.lift_vector_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.lift_vector_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.annihilated_vector_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.reduceMatrix' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.matrix_lift_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.output_support_lift_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.matrix_lift_support_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.exists_prime_reduction_weight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.compositeSupportWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.minimumCompositeSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.primeMinimumWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.minimumPrimeSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.composite_support_weights_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.prime_minimum_weights_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.minimum_support_eq_prime_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.exists_prime_lift_attaining_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.minimum_support_eq_of_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.supportExampleMatrix' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.modulo6_prime_support_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sensorReading' depends on axioms: [propext]
+'Continuance.ScheduledRecovery.sensorCoordinates' depends on axioms: [propext]
+'Continuance.ScheduledRecovery.sensorMatrix' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.sensor_matrix_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sensor_matrix_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sensor_coordinates_are_two_readings' depends on axioms: [propext]
+'Continuance.ScheduledRecovery.sensor_coordinates_commute' depends on axioms: [propext]
+'Continuance.ScheduledRecovery.sensor_coordinates_iterate' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.sensor_temporal_coordinate_equivalence' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.sensor_temporal_span' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.sensorHistory' depends on axioms: [propext]
+'Continuance.ScheduledRecovery.sensor_history_eq_iff' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.sensor_history_injective_iff' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.restoreSensor' depends on axioms: [propext]
+'Continuance.ScheduledRecovery.restore_sensor_coordinates' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.sensor_restore_coordinates' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.sensorEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sensor_coordinates_unit_of_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.sensor_coordinates_injective_iff_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.sensor_history_injective_iff_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.sensor_nonunit_invisible_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.sensorSchedule' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.sensor_schedule_coordinate_equivalence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Continuance.ScheduledRecovery.sensor_nonunit_no_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sensor_matrix_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sensor_schedule_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sensorFibreEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sensor_schedule_fibre_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sensor_schedule_injective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.sensor_distinct_record_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.modulo89_sensor_determinant' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.modulo89_sensor_invisible_coordinates' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.modulo89_sensor_invisible_all_times' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.modulo89_sensor_eigen_reading' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.modulo89_sensor_history_formula' depends on axioms: [propext, Quot.sound]
+'Continuance.ScheduledRecovery.sensor_schedule_image_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.ScheduledRecovery.recover_sensor_schedule_from_bezout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

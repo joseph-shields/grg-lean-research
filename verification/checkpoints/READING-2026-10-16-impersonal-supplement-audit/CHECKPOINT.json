@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-10-16T12:25:38.771133+11:00",
+  "scope": "Live Obsidian reading edition: PUB02 supplement impersonal wording aligned with already clean matched working PDF; all seven paper and seven supplement notes scanned for first/second-person pronouns. Preserved imported TeX and original Markdown archive unchanged. Plain non-Git tree.",
+  "files_sha256": {
+    "reading-tree/Supplements/PUB02 - Verification Supplement.md": "2bc35acd696249b6540336c03c78ee88471328ec6a8ac9dac800b2f4b86490d7",
+    "verification/reading-edit-receipt.json": "ad9cfd29846bf07449fce63e0b2256ffbe34d0839fd6ffb33d510e7e01375e2e",
+    "project-records/reading-edition-changes.json": "bb427bb4eb879a01732e84f7b23951160038ed3a81bde5e5104f6de061bd7f40",
+    "verification/reading-impersonal-audit.json": "f72f834b8cf7801f2399025560abd38b669fd8cff2c6d962b2016b41b86b5045",
+    "verification/current-proof-receipt.json": "92ea18d02e1b3c3500454ff37f494937a7ebf787ffd65ee4e99ce1364d03ebc5"
+  },
+  "source_paths": {
+    "reading-tree/Supplements/PUB02 - Verification Supplement.md": "/home/joe/Work/Continuance_Papers_Obsidian/Supplements/PUB02 - Verification Supplement.md",
+    "verification/reading-edit-receipt.json": "/home/joe/Work/continuance-proof-packages/verification/reading-edit-receipt.json",
+    "project-records/reading-edition-changes.json": "/home/joe/Work/continuance-proof-packages/project-records/reading-edition-changes.json",
+    "verification/reading-impersonal-audit.json": "/home/joe/Work/continuance-proof-packages/verification/reading-impersonal-audit.json",
+    "verification/current-proof-receipt.json": "/home/joe/Work/continuance-proof-packages/verification/current-proof-receipt.json"
+  }
+}

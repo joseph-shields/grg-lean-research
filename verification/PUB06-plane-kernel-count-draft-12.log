@@ -1,0 +1,52 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:767:26: error: expected token
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:754:7: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  SupSet Type
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:756:8: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fintype (Quotient (planeComponentSetoid ell))
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:765:22: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  SupSet Type
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:767:25: error: (↥) must have a function type, not
+  Type ?u.66
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:765:74: error: unsolved goals
+ι : Type u_1
+inst✝ : Fintype ι
+ell : ι → Vector3
+V : Quotient (planeComponentSetoid ell) → Submodule ℝ (EuclideanSpace ℝ (Fin 3)) := planeComponentEuclideanSpace ell
+L : (DirectSum (Quotient (planeComponentSetoid ell)) fun i => ↥(V i)) →ₗ[ℝ] EuclideanSpace ℝ (Fin 3) :=
+  DirectSum.coeLinearMap V
+hlin : Function.Injective ⇑L
+⊢ sorry = Module.finrank ℝ ↥(⨆ i, V i)
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:757:65: error: unsolved goals
+case calc_1
+ι : Type u_1
+inst✝ : Fintype ι
+ell : ι → Vector3
+V : Quotient (planeComponentSetoid ell) → Submodule ℝ (EuclideanSpace ℝ (Fin 3)) := ⋯
+L : (DirectSum (Quotient (planeComponentSetoid ell)) fun i => ↥(V i)) →ₗ[ℝ] EuclideanSpace ℝ (Fin 3) := ⋯
+hlin : Function.Injective ⇑L
+⊢ AddCommMonoid sorry
+
+case calc_2
+ι : Type u_1
+inst✝ : Fintype ι
+ell : ι → Vector3
+V : Quotient (planeComponentSetoid ell) → Submodule ℝ (EuclideanSpace ℝ (Fin 3)) := ⋯
+L : (DirectSum (Quotient (planeComponentSetoid ell)) fun i => ↥(V i)) →ₗ[ℝ] EuclideanSpace ℝ (Fin 3) := ⋯
+hlin : Function.Injective ⇑L
+⊢ Module ℝ sorry
+
+case calc.step
+ι : Type u_1
+inst✝ : Fintype ι
+ell : ι → Vector3
+V : Quotient (planeComponentSetoid ell) → Submodule ℝ (EuclideanSpace ℝ (Fin 3)) := planeComponentEuclideanSpace ell
+L : (DirectSum (Quotient (planeComponentSetoid ell)) fun i => ↥(V i)) →ₗ[ℝ] EuclideanSpace ℝ (Fin 3) :=
+  DirectSum.coeLinearMap V
+hlin : Function.Injective ⇑L
+⊢ Module.finrank ℝ sorry = ∑ q ∈ sorry, Module.finrank ℝ ↥(planeComponentEuclideanSpace ell q)

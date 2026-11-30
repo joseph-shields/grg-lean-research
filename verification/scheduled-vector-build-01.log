@@ -1,0 +1,37 @@
+✖ [1900/1903] Building Continuance.ScheduledRecovery.Fibres (1.5s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Fibres.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Fibres.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Fibres.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Fibres.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Fibres.setup.json --json
+error: Continuance/ScheduledRecovery/Fibres.lean:460:2: Type mismatch: After simplification, term
+  schedule_later_reading coefficient firstTime lags state index
+ has type
+  @Eq (ZMod modulus) (((scheduleRecord coefficient firstTime lags) state).2 index)
+    ((advance ↑coefficient)^[lags.get index + firstTime] state).1
+but is expected to have type
+  @Eq (ZMod modulus)
+    (↑{ toFun := fun readings => Fin.cons readings.1 readings.2,
+          invFun := fun readings => (readings 0, fun index => readings index.succ), left_inv := ⋯, right_inv := ⋯,
+          map_add' := ⋯ }
+      ((scheduleRecord coefficient firstTime lags) state) index.succ)
+    ((advance ↑coefficient)^[lags.get index + firstTime] state).1
+error: Continuance/ScheduledRecovery/Fibres.lean:481:6: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  Nat.card
+    ↑(⇑(vectorScheduleRecord coefficient firstTime lags) ⁻¹' {(vectorScheduleRecord coefficient firstTime lags) state})
+in the target expression
+  Nat.card
+      ↑{candidate |
+          (vectorScheduleRecord coefficient firstTime lags) candidate =
+            (vectorScheduleRecord coefficient firstTime lags) state} =
+    commonDivisor modulus (lagWeights coefficient lags)
+
+modulus : ℕ
+inst✝ : NeZero modulus
+coefficient firstTime : ℕ
+lags : List ℕ
+state : ZMod modulus × ZMod modulus
+⊢ Nat.card
+      ↑{candidate |
+          (vectorScheduleRecord coefficient firstTime lags) candidate =
+            (vectorScheduleRecord coefficient firstTime lags) state} =
+    commonDivisor modulus (lagWeights coefficient lags)
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Fibres
+error: build failed

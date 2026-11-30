@@ -1,0 +1,20 @@
+{
+  "created_local": "2026-10-16T12:29:26.141425+11:00",
+  "purpose": "Test whether one flat 240-root source-bound array lowers kernel certificate cost compared with fifteen 16-row blocks; outside verified Lean library.",
+  "source_csv": "sources/PUB04/data/roots_doubled.csv",
+  "source_csv_sha256": "fec9758f0acabc2bf822ebb253af71fbc4dad944890ef233ece63de905a4ecf6",
+  "experiment_files": {
+    "experiments/PUB04-root-flat-data-only.lean": "d0f94e59bf486d8b425df32b96503838c0be2e501cd246ae7a794ff4ccfe7a34",
+    "experiments/PUB04-root-flat-one-row.lean": "036aadcba08b506c8d108f464c15b3a78b543399529394645350a8bf5ed923c7"
+  },
+  "run": {
+    "file": "experiments/PUB04-root-flat-data-only.lean",
+    "command": "timeout 45s /home/joe/.elan/bin/lake env lean experiments/PUB04-root-flat-data-only.lean",
+    "exit_code": 124,
+    "elapsed_seconds": 45.105,
+    "result": "TIMEOUT during data-only elaboration; no theorem or certificate checked",
+    "memory_note": "A live ps sample showed the Lean grandchild at about 3,406,812 KiB RSS after 18 seconds. The post-timeout Python resource.getrusage value did not include the killed Lean grandchild and is not reported as a peak."
+  },
+  "not_run": "experiments/PUB04-root-flat-one-row.lean",
+  "conclusion": "The flat array representation is slower than the previously measured fifteen-block baseline (2.774 s); do not replace the verified source model or claim any root graph result from this experiment."
+}

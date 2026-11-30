@@ -1,0 +1,6 @@
+⚠ [744/746] Built Continuance.NumberOcean.QuadraticCarrier (878ms)
+warning: Continuance/NumberOcean/QuadraticCarrier.lean:63:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [745/746] Built Continuance (712ms)
+Build completed successfully (746 jobs).

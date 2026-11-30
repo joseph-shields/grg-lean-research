@@ -1,0 +1,12 @@
+{
+  "changes": [
+    {
+      "date_local": "2026-10-16T12:25:00.686892+11:00",
+      "path": "Supplements/PUB02 - Verification Supplement.md",
+      "before_working_sha256": "191694c260f38c4c893ad6f6ce60b9b4236b56162be4f3466ae90cac9c10c2aa",
+      "after_working_sha256": "2bc35acd696249b6540336c03c78ee88471328ec6a8ac9dac800b2f4b86490d7",
+      "original_archive_sha256": "e5157c8e591b51ad19aaeabc2c43d1ea00abdcad771ca0e5f04e520e0c3523f6",
+      "reason": "Align the live PUB02 Obsidian verification supplement with its already impersonal matched working PDF; only the first-person possessive in the predecessor comparison changed."
+    }
+  ]
+}

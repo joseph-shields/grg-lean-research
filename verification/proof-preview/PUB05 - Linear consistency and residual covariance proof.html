@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Linear consistency and residual covariance proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 Proposition 8.1 — linear consistency and residual covariance</h1>
+<p><strong>Status: Lean checked for the exact eighteen-mean source design.</strong> Lean binds the extra physical measurements to their rational matrix, proves the residual rank and exact kernel, states physical consistency as an equivalence for positive trace-one density matrices, and derives residual covariance from finite expectations.</p>
+<h2>The three extra measurements</h2>
+<p>The frozen statement is <code>sources/PUB05/source/paper.tex</code>, lines 332–349. The first fifteen means and their exact inverse $K=M^{-1}$ are checked in Theorem 5.1. The three extra means use the same pre-rotation settings, all at exchange phase $\pi/2$:</p>
+<table>
+<thead>
+<tr>
+<th>Extra coordinate</th>
+<th>Preparation and measured axis</th>
+<th>Mean in the source Bloch coordinates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>$R_y$, then $z$</td>
+<td>$(-a_x+b_z+T_{yx}-T_{zy})/2$</td>
+</tr>
+<tr>
+<td>2</td>
+<td>$R_z$, then $x$</td>
+<td>$(-a_y+b_x-T_{xz}+T_{zy})/2$</td>
+</tr>
+<tr>
+<td>3</td>
+<td>$R_z$, then $y$</td>
+<td>$(a_x+b_y-T_{yz}-T_{zx})/2$</td>
+</tr>
+</tbody>
+</table>
+<p>Lean derives each expression from the actual quarter-turn history and identifies its row in the exact $3\times15$ rational matrix $E$. The three rows appear in precisely this order. The exact negative block $-EK$ also matches the supplied consistency CSV; its rational coefficients are checked by Lean's kernel.</p>
+<h2>Model and residual</h2>
+<p>Write the eighteen data entries as $z=(y,e)$, where $y$ contains the original fifteen means and $e$ the extra three. The model and residual matrices are</p>
+<p>$$
+\widetilde M=\begin{pmatrix}M\\E\end{pmatrix},\qquad
+C=\begin{pmatrix}-EK&amp;I_3\end{pmatrix}.
+$$</p>
+<p>Consequently,</p>
+<p>$$
+r=Cz=e-EKy.
+$$</p>
+<p>The Lean index labels each entry as either an original mean or an extra mean. This preserves the block order without using an unlabeled eighteen-coordinate vector internally.</p>
+<h2>Rank and exact consistency</h2>
+<p>Every model vector is annihilated by the residual:</p>
+<p>$$
+C\widetilde M=-EKM+E=0.
+$$</p>
+<p>The identity block makes $C$ surjective: the input $(0,r)$ has residual $r$. Its rank is therefore exactly three. The model map is injective because its first fifteen rows are $M$, which is invertible; its rank is fifteen.</p>
+<p>The kernel equality has a constructive proof. If $Cz=0$, then $e=EKy$. Set $v=Ky$. The inverse identities give $Mv=y$, and the residual equality gives $Ev=e$, so $\widetilde Mv=z$. Conversely, every such model vector has zero residual. Thus Lean proves</p>
+<p>$$
+\ker C=\operatorname{col}(\widetilde M),\qquad
+Cz=0\ \Longleftrightarrow\ \exists v\in\mathbb R^{15}:\widetilde Mv=z.
+$$</p>
+<h2>Physical consistency</h2>
+<p>An unrestricted real coordinate vector can reconstruct a Hermitian trace-one matrix that fails positivity. Lean proves the stronger physical equivalence:</p>
+<p>$$
+\begin{aligned}
+&amp;\exists\rho\succeq0,\ \operatorname{tr}\rho=1:
+\text{the actual eighteen physical means of }\rho\text{ equal }z\\
+&amp;\quad\Longleftrightarrow\quad Cz=0\ \text{ and }\rho(Ky)\succeq0.
+\end{aligned}
+$$</p>
+<p>The forward direction uses the complete Pauli coordinate decoder. The reverse direction takes the recovered positive trace-one matrix itself and proves its physical histories produce all eighteen given entries. Positivity is the remaining physical condition; Hermiticity and unit trace already follow from the source coordinate construction.</p>
+<h2>Residual covariance from finite expectations</h2>
+<p>For finite observation data $Z$, define their mean and covariance by actual finite expectations:</p>
+<p>$$
+\mu=\mathbb E Z,\qquad
+\Sigma_{ij}=\mathbb E[(Z_i-\mu_i)(Z_j-\mu_j)].
+$$</p>
+<p>Linearity of finite expectation gives $\mathbb E(CZ)=C\mu$. Expanding the centered residual entry by entry gives</p>
+<p>$$
+\operatorname{Cov}(CZ)=C\Sigma C^T.
+$$</p>
+<p>Lean proves this transformation for arbitrary observation functions on the finite shot space. It also constructs the explicit independent binary-shot experiment for all eighteen configurations: positive integer shot counts, physical means in $[-1,1]$, nonnegative product probabilities with total mass one, unbiased sample means, and expected residual zero for an ideal physical model state. Here $\Sigma$ is the covariance of those sample means, rather than an assumed surrogate distribution. The binary probability construction is explained in Proposition 7.3.</p>
+<h2>Scope and proof files</h2>
+<p>A residual detects departure from the specified model column space. Any shift $\widetilde M\Delta v$ leaves the residual unchanged, which Lean checks separately. A zero residual does not certify the controls or every possible source of error. The positivity equivalence checks whether the data admit a physical state within this exact model.</p>
+<p>The Lean sources are <code>Continuance/SpinReadout/Consistency.lean</code> and <code>ConsistencyShots.lean</code>. The assembled declaration is <code>source_complete_consistency_theorem</code>. The physical criterion is <code>source_physical_consistency_iff</code>; the actual eighteen-shot covariance is <code>source_extended_shot_residual_covariance</code>. Computational source checks and formal proofs provide evidence for this model; experimental validation remains separate.</p></body></html>

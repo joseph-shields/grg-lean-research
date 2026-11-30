@@ -1,0 +1,374 @@
+{
+  "success": true,
+  "finished_utc": "2026-10-19T01:56:14.985812+00:00",
+  "scope": "PUB02 exact finite data and archived-count provenance; not an infinite-family proof or software refinement proof",
+  "source_sha256": {
+    "tools/check_pub02_support.py": "0e41eaa0b065939a5eae7f41f556e161879c96c5fabe37a800e40ade4d91d2af",
+    "sources/PUB02/source/paper.tex": "57671c97be4761220bb30d70df86806a7e7677e51bf1ca0f72240b4ed788fbff",
+    "sources/PUB02/source/supplement.tex": "0efddc9a5a529469ee89a55eeb57bc1bc0642fb0303d507a8baa192472551579",
+    "sources/PUB02/code/test_recovery.py": "b9b9e2d52234accde851205c35a96a3903a3820424a44b43270e65dde7bd08a4",
+    "sources/PUB02/code/generate_data.py": "15bd288dacd13a045e511d36ecda1c60edf79fd7f401e699ce79552d613e1f8b",
+    "sources/PUB02/code/make_figures.py": "56216c9f8643dde020500da91c6204956e444280ed0063aa25a6af4618d2289b",
+    "sources/PUB02/data/sampling_ambiguity.csv": "c80cf8e1c055fdf7d7e9002e46a3dfcddf0a4326e0cdcde0a7784551617c7463",
+    "sources/PUB02/data/corrupted_record.csv": "206bcf1a20d89221b72d89ac931626ce1a196cbf8cb234ab145f3517c661eaa8",
+    "sources/PUB02/data/prime_period_comparisons.csv": "e379fde86faa15956535b3e73fe2cff4991a3d8e661a25e589cb729aa4007e0f"
+  },
+  "figures": {
+    "strobe_series": [
+      {
+        "number_readings": 1,
+        "five_step_fibre": 30,
+        "repaired_fibre": 30
+      },
+      {
+        "number_readings": 2,
+        "five_step_fibre": 5,
+        "repaired_fibre": 5
+      },
+      {
+        "number_readings": 3,
+        "five_step_fibre": 5,
+        "repaired_fibre": 1
+      },
+      {
+        "number_readings": 4,
+        "five_step_fibre": 5,
+        "repaired_fibre": 1
+      },
+      {
+        "number_readings": 5,
+        "five_step_fibre": 5,
+        "repaired_fibre": 1
+      },
+      {
+        "number_readings": 6,
+        "five_step_fibre": 5,
+        "repaired_fibre": 1
+      },
+      {
+        "number_readings": 7,
+        "five_step_fibre": 5,
+        "repaired_fibre": 1
+      },
+      {
+        "number_readings": 8,
+        "five_step_fibre": 5,
+        "repaired_fibre": 1
+      },
+      {
+        "number_readings": 9,
+        "five_step_fibre": 5,
+        "repaired_fibre": 1
+      },
+      {
+        "number_readings": 10,
+        "five_step_fibre": 5,
+        "repaired_fibre": 1
+      }
+    ],
+    "damaged_series": [
+      {
+        "time": 0,
+        "original": 7,
+        "received": 7,
+        "reconstructed": 7
+      },
+      {
+        "time": 1,
+        "original": 11,
+        "received": 11,
+        "reconstructed": 11
+      },
+      {
+        "time": 2,
+        "original": 18,
+        "received": 1,
+        "reconstructed": 18
+      },
+      {
+        "time": 3,
+        "original": 29,
+        "received": 29,
+        "reconstructed": 29
+      },
+      {
+        "time": 4,
+        "original": 17,
+        "received": 17,
+        "reconstructed": 17
+      },
+      {
+        "time": 5,
+        "original": 16,
+        "received": 16,
+        "reconstructed": 16
+      },
+      {
+        "time": 6,
+        "original": 3,
+        "received": 10,
+        "reconstructed": 3
+      },
+      {
+        "time": 7,
+        "original": 19,
+        "received": 19,
+        "reconstructed": 19
+      },
+      {
+        "time": 8,
+        "original": 22,
+        "received": 22,
+        "reconstructed": 22
+      }
+    ],
+    "damaged_two_error_candidates": [
+      [
+        7,
+        11
+      ]
+    ],
+    "caption_labels": [
+      "fig:damaged",
+      "fig:strobe"
+    ],
+    "asset_hashes_verified": 6
+  },
+  "prime_period_table": {
+    "7": {
+      "period": 16,
+      "rank": 8,
+      "distance": 14,
+      "weight_multiplicities": {
+        "0": 1,
+        "14": 48
+      },
+      "states_enumerated": 49
+    },
+    "11": {
+      "period": 10,
+      "rank": 10,
+      "distance": 9,
+      "weight_multiplicities": {
+        "0": 1,
+        "9": 100,
+        "10": 20
+      },
+      "states_enumerated": 121
+    },
+    "19": {
+      "period": 18,
+      "rank": 18,
+      "distance": 17,
+      "weight_multiplicities": {
+        "0": 1,
+        "17": 324,
+        "18": 36
+      },
+      "states_enumerated": 361
+    }
+  },
+  "test_counts": {
+    "named_methods": 26,
+    "archived_modes": [
+      "normal",
+      "optimized"
+    ],
+    "fresh_source_bound_method_passes": {
+      "0": 26,
+      "1": 26
+    },
+    "archived_counter_ledger": [
+      {
+        "label": "candidate schedules for optimality",
+        "method": "test_14_optimality_all_schedules",
+        "count_per_mode": 7425,
+        "independently_derived_from_loop_bounds": true
+      },
+      {
+        "label": "complete triple reconstructions",
+        "method": "test_06_triple_all_states",
+        "count_per_mode": 900,
+        "independently_derived_from_loop_bounds": false
+      },
+      {
+        "label": "distance attaining witnesses",
+        "method": "test_13_distance_attainers",
+        "count_per_mode": 1500,
+        "independently_derived_from_loop_bounds": false
+      },
+      {
+        "label": "distance systems",
+        "method": "test_12_distance_by_enumeration",
+        "count_per_mode": 621,
+        "independently_derived_from_loop_bounds": true
+      },
+      {
+        "label": "fibre systems",
+        "method": "test_04_fibres_by_enumeration",
+        "count_per_mode": 621,
+        "independently_derived_from_loop_bounds": true
+      },
+      {
+        "label": "five-erasure decodings",
+        "method": "test_17_all_five_erasure_positions",
+        "count_per_mode": 504,
+        "independently_derived_from_loop_bounds": true
+      },
+      {
+        "label": "inconsistent record controls",
+        "method": "test_21_inconsistent_record",
+        "count_per_mode": 2,
+        "independently_derived_from_loop_bounds": false
+      },
+      {
+        "label": "integer determinant comparisons",
+        "method": "test_02_integer_determinants",
+        "count_per_mode": 975,
+        "independently_derived_from_loop_bounds": true
+      },
+      {
+        "label": "invalid request controls",
+        "method": "test_24_reject_invalid_requests",
+        "count_per_mode": 10,
+        "independently_derived_from_loop_bounds": false
+      },
+      {
+        "label": "irregular injective reconstructions",
+        "method": "test_05_general_irregular_inverse",
+        "count_per_mode": 2224,
+        "independently_derived_from_loop_bounds": false
+      },
+      {
+        "label": "mixed-damage decodings",
+        "method": "test_19_mixed_damage",
+        "count_per_mode": 180,
+        "independently_derived_from_loop_bounds": false
+      },
+      {
+        "label": "nonzero differences in distance checks",
+        "method": "test_12_distance_by_enumeration",
+        "count_per_mode": 131652,
+        "independently_derived_from_loop_bounds": true
+      },
+      {
+        "label": "pairwise ambiguity examples",
+        "method": "test_07_pairwise_ambiguity",
+        "count_per_mode": 3,
+        "independently_derived_from_loop_bounds": false
+      },
+      {
+        "label": "permanently blind readings",
+        "method": "test_23_eigen_sensor",
+        "count_per_mode": 80,
+        "independently_derived_from_loop_bounds": false
+      },
+      {
+        "label": "prime zero-index comparisons",
+        "method": "test_11_prime_projective_periods",
+        "count_per_mode": 30984,
+        "independently_derived_from_loop_bounds": false
+      },
+      {
+        "label": "prime-power contrast",
+        "method": "test_16_prime_power_fibres",
+        "count_per_mode": 2,
+        "independently_derived_from_loop_bounds": false
+      },
+      {
+        "label": "published complete-period weight comparisons",
+        "method": "test_25_published_prime_period_examples",
+        "count_per_mode": 3,
+        "independently_derived_from_loop_bounds": true
+      },
+      {
+        "label": "radical invariance comparisons",
+        "method": "test_15_radical_invariance",
+        "count_per_mode": 534,
+        "independently_derived_from_loop_bounds": true
+      },
+      {
+        "label": "row comparisons",
+        "method": "test_01_rows_against_iteration",
+        "count_per_mode": 5270,
+        "independently_derived_from_loop_bounds": true
+      },
+      {
+        "label": "sensor systems",
+        "method": "test_09_sensor_criterion",
+        "count_per_mode": 1947,
+        "independently_derived_from_loop_bounds": true
+      },
+      {
+        "label": "sharp ambiguous records",
+        "method": "test_20_sharp_ambiguity",
+        "count_per_mode": 2,
+        "independently_derived_from_loop_bounds": false
+      },
+      {
+        "label": "states enumerated for fibres",
+        "method": "test_04_fibres_by_enumeration",
+        "count_per_mode": 132273,
+        "independently_derived_from_loop_bounds": true
+      },
+      {
+        "label": "strobe and repair cases",
+        "method": "test_08_strobe_and_repair",
+        "count_per_mode": 120,
+        "independently_derived_from_loop_bounds": false
+      },
+      {
+        "label": "strong divisibility comparisons",
+        "method": "test_03_strong_divisibility",
+        "count_per_mode": 26244,
+        "independently_derived_from_loop_bounds": true
+      },
+      {
+        "label": "syndrome word checks",
+        "method": "test_26_consecutive_syndrome",
+        "count_per_mode": 9350,
+        "independently_derived_from_loop_bounds": true
+      },
+      {
+        "label": "two-error decodings",
+        "method": "test_18_two_errors",
+        "count_per_mode": 180,
+        "independently_derived_from_loop_bounds": false
+      },
+      {
+        "label": "unit-sensor conjugacy checks",
+        "method": "test_10_sensor_conjugacy",
+        "count_per_mode": 538,
+        "independently_derived_from_loop_bounds": false
+      },
+      {
+        "label": "work and ambiguity controls",
+        "method": "test_22_work_limit",
+        "count_per_mode": 2,
+        "independently_derived_from_loop_bounds": false
+      }
+    ],
+    "independent_domain_counts": {
+      "row comparisons": 5270,
+      "integer determinant comparisons": 975,
+      "strong divisibility comparisons": 26244,
+      "fibre systems": 621,
+      "states enumerated for fibres": 132273,
+      "distance systems": 621,
+      "nonzero differences in distance checks": 131652,
+      "sensor systems": 1947,
+      "candidate schedules for optimality": 7425,
+      "radical invariance comparisons": 534,
+      "five-erasure decodings": 504,
+      "published complete-period weight comparisons": 3,
+      "syndrome word checks": 9350
+    },
+    "printed_summary_totals_reconciled": true
+  },
+  "limitations": [
+    "The direct enumerator is an independent finite implementation of the stated recurrence, not Lean certification of Table 2.",
+    "Archived counter values were compared across modes and mapped to source methods; only labelled independent_domain_counts were recomputed from loop bounds here.",
+    "Fresh source-bound receipts verify method pass status but do not themselves reproduce the archived instrumentation counters.",
+    "Visual inspection of the figure assets and software-refinement proofs remain separate gates."
+  ]
+}

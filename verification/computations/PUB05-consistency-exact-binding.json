@@ -1,0 +1,64 @@
+{
+  "success": true,
+  "utc": "2026-10-14T00:56:23.802713+00:00",
+  "scope": "Exact source-design E and residual CSV correspondence; Lean independently binds these rows to physical histories.",
+  "extra_rows": [
+    [
+      "-1/2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/2",
+      "0",
+      "0",
+      "0",
+      "1/2",
+      "0",
+      "0",
+      "0",
+      "-1/2",
+      "0"
+    ],
+    [
+      "0",
+      "-1/2",
+      "0",
+      "1/2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1/2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/2",
+      "0"
+    ],
+    [
+      "1/2",
+      "0",
+      "0",
+      "0",
+      "1/2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1/2",
+      "-1/2",
+      "0",
+      "0"
+    ]
+  ],
+  "residual_matches_csv": true,
+  "source_sha256": {
+    "sources/PUB05/code/test_two_spin.py": "1ca3e50501df68523aadc5512a4c10db2e333e002a1349f762bbdeaa317fff9c",
+    "sources/PUB05/code/two_spin.py": "9d7884826de27b65ff600556a77018ccd49e2961cd817683481d192229478619",
+    "sources/PUB05/data/consistency_matrix_exact.csv": "c45a499422280adbf88b5db70db9597df96230e70f134d8f6e535045e01fb5cc"
+  }
+}

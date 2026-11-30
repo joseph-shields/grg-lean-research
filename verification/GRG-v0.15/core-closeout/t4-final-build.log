@@ -1,0 +1,9 @@
+⚠ [3190/3192] Replayed Continuance.GRG.RootCarrier
+warning: Continuance/GRG/RootCarrier.lean:245:6: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Continuance/GRG/RootCarrier.lean:245:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+✔ [3192/3192] Built Continuance.GRG.RootCompletion (40s)
+Build completed successfully (3192 jobs).

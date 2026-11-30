@@ -1,0 +1,40 @@
+{
+  "created_local": "2026-10-16T12:24:00+11:00",
+  "purpose": "Bounded trusted Lean kernel decide feasibility test for exact PUB04 root relation counts; experiments outside the verified library.",
+  "source_csv": "sources/PUB04/data/roots_doubled.csv",
+  "source_csv_sha256": "fec9758f0acabc2bf822ebb253af71fbc4dad944890ef233ece63de905a4ecf6",
+  "method": "Each experiment launched in a fresh Python process using subprocess.run, /usr/bin/timeout 45s and /home/joe/.elan/bin/lake env lean; elapsed measured by time.monotonic and peak child RSS by resource.getrusage(RUSAGE_CHILDREN).",
+  "runs": [
+    {
+      "name": "baseline",
+      "file": "experiments/PUB04-root-data-only-benchmark.lean",
+      "file_sha256": "f21ece102488a62033262dab6d8b2739de4709590aa13a8ab23d0e40b2cdea6d",
+      "exit_code": 0,
+      "timeout_seconds": 45,
+      "elapsed_seconds": 2.774,
+      "peak_child_rss_kib": 3419956,
+      "result": "Lean data-only elaboration PASS"
+    },
+    {
+      "name": "one_16_root_block_class0",
+      "file": "experiments/PUB04-root-one-block-kernel.lean",
+      "file_sha256": "ece8e4a4c5b506ce72b14fa881b0b9b09545026a8a5a5a046060cc558f098802",
+      "exit_code": 0,
+      "timeout_seconds": 45,
+      "elapsed_seconds": 4.41,
+      "peak_child_rss_kib": 3685028,
+      "result": "Lean elaboration PASS; no native_decide"
+    },
+    {
+      "name": "one_240_root_row_class0",
+      "file": "experiments/PUB04-root-one-row-kernel.lean",
+      "file_sha256": "9432b706b650cfa307d9f6b8447f870401303ebe04b01013c790b41af6c2c40b",
+      "exit_code": 0,
+      "timeout_seconds": 45,
+      "elapsed_seconds": 9.627,
+      "peak_child_rss_kib": 4399056,
+      "result": "Lean elaboration PASS; no native_decide"
+    }
+  ],
+  "conclusion": "One row/class proof succeeds but adds about 0.94 GiB over the data-only baseline. A 16-root block adds about 0.25 GiB; even split certificates would require many proofs and a substantial import baseline. This is feasibility evidence only, not a full relation-count or projector certificate."
+}

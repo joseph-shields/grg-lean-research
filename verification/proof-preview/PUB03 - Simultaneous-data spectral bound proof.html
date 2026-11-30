@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB03 - Simultaneous-data spectral bound proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB03 — simultaneous-data spectral bound</h1>
+<p><strong>Result:</strong> Theorem 8.2.
+<strong>Formal status:</strong> Lean checked. Gram positivity, conditioning, the material-form budget, the inverse-root budget and the ordered spectral inequality follow from the stated hypotheses. Independent specialist review remains open.</p>
+<h2>Data and error budgets</h2>
+<p>At a fixed time, let $G$ be a positive-definite Gram matrix. Its least eigenvalue is $\mu&gt;0$. Let the symmetric error $E_0$ satisfy $\|E_0\|\leq\epsilon_0&lt;\mu$, and write $\widetilde G=G+E_0$ and $\nu=\mu-\epsilon_0&gt;0$. The norm is the Euclidean operator norm. The paper also allows errors in $H$, $K$ and the skew record $W$; those errors enter the material-form budget below.</p>
+<h2>Checked: the perturbed Gram stays positive</h2>
+<p>The ordered eigenvalue inequality already checked for real symmetric matrices gives, for every index $i$,</p>
+<p>$$|\lambda_i(\widetilde G)-\lambda_i(G)|\leq\|E_0\|.$$</p>
+<p>Every eigenvalue of $G$ is at least $\mu$, so every eigenvalue of $\widetilde G$ is at least $\mu-\epsilon_0=\nu&gt;0$. Lean derives positive definiteness from this bound. It then uses the positive spectrum of $\widetilde G$ to prove</p>
+<p>$$\|\widetilde G^{-1}\|\leq\frac1\nu.$$</p>
+<p>The proof takes $\mu$ from the actual least eigenvalue of $G$. It does not replace it by a freely chosen lower-bound parameter.</p>
+<h2>Checked: the inverse changes by at most the resolvent bound</h2>
+<p>Both matrices are invertible, and Lean checks the exact identity</p>
+<p>$$\widetilde G^{-1}-G^{-1}=-\widetilde G^{-1}E_0G^{-1}.$$</p>
+<p>The original inverse obeys $\|G^{-1}\|\leq1/\mu$. Submultiplicativity therefore gives the manuscript's bound</p>
+<p>$$\|\widetilde G^{-1}-G^{-1}\|
+ \leq\frac{\epsilon_0}{\mu\nu}.$$</p>
+<p>These statements are in <code>Continuance/TidalReconstruction/JointBounds.lean</code> as <code>gram_posDef_of_norm_error_lt_least_eigenvalue</code>, <code>perturbed_gram_eigenvalues_ge</code>, <code>perturbed_gram_inverse_norm_le</code>, and <code>perturbed_gram_inverse_difference_norm_le</code>. Lean checks each theorem; the proof audit lists its transitive axioms.</p>
+<h2>Checked: simultaneous material-form error</h2>
+<p>Put $M=H+W$, $\Delta M=E_1+E_W$, $a=\|M\|$ and $\eta=\epsilon_1+\epsilon_W$. Lean uses the symmetric and skew input hypotheses to check the exact identity</p>
+<p>$$\widetilde B-B_W=\tfrac14\bigl[(M+\Delta M)^T\widetilde G^{-1}(M+\Delta M)-M^TG^{-1}M\bigr]-\tfrac12 E_2.$$</p>
+<p>The quadratic bracket splits into four terms: $M^T\widetilde G^{-1}\Delta M$, $\Delta M^T\widetilde G^{-1}M$, $\Delta M^T\widetilde G^{-1}\Delta M$ and $M^T(\widetilde G^{-1}-G^{-1})M$. Triangle inequality, $\|\Delta M\|\leq\eta$, and the checked Gram bounds give the exact manuscript budget</p>
+<p>$$\|\widetilde B-B_W\|\leq d_B=
+\tfrac14\left[\frac{2a\eta+\eta^2}{\nu}+
+\frac{a^2\epsilon_0}{\mu\nu}\right]+\frac{\epsilon_2}{2}.$$</p>
+<p>The general quadratic expansion, source-form identity, unbudgeted norm estimate and full budgeted result are separate checked declarations in <code>JointBounds.lean</code>; the last is <code>simultaneous_material_form_difference_norm_le</code>.</p>
+<h2>Checked: the square-root and inverse-root budgets</h2>
+<p>Let $S=G^{1/2}$, $\widetilde S=\widetilde G^{1/2}$ and $D=\widetilde S-S$. Lean checks the exact Sylvester identity</p>
+<p>$$\widetilde S D+DS=E_0.$$</p>
+<p>Both square roots are real symmetric. Choose a unit eigenvector $v$ of $D$ with eigenvalue $\delta$ such that $|\delta|=\|D\|$. Applying its quadratic form to the Sylvester identity gives</p>
+<p>$$v^TE_0v=\delta\bigl(v^T\widetilde Sv+v^TSv\bigr).$$</p>
+<p>The positive square roots satisfy $S\succeq\sqrt\mu I$ and $\widetilde S\succeq\sqrt{\widetilde\mu}I$, where $\widetilde\mu=\lambda_{\min}(\widetilde G)\geq\nu$. Since $|v^TE_0v|\leq\|E_0\|$, the sharp estimate follows:</p>
+<p>$$\|D\|\leq\frac{\|E_0\|}{\sqrt\mu+\sqrt{\widetilde\mu}}
+\leq\frac{\epsilon_0}{\sqrt\mu+\sqrt\nu}.$$</p>
+<p>The Lean proof obtains the extremal vector from the self-adjoint operator's real spectrum, proves both quadratic lower bounds through spectral order, and applies this argument directly. This finite-dimensional argument yields the same constant as the source proof's convergent integral. The checked inverse identity $\widetilde J-J=-\widetilde S^{-1}DS^{-1}$ and Gram conditioning bounds then give</p>
+<p>$$\|\widetilde J-J\|\leq d_J=
+\frac{\epsilon_0}{\sqrt\mu\sqrt\nu(\sqrt\mu+\sqrt\nu)}.$$</p>
+<p><code>positive_gram_sqrt_difference_norm_le_budget</code> proves the square-root estimate; <code>inverse_root_difference_norm_le</code> proves $d_J$ without an extra premise. Lean checks the source's final three-term whitening expansion and proves the inequality for <strong>every ordered eigenvalue</strong>, including repeated ones:</p>
+<p>$$|\widetilde\lambda_i-\lambda_i|\leq\frac{d_B}{\nu}
+ +\|B_W\|d_J\left(\frac1{\sqrt\mu}+\frac1{\sqrt\nu}\right).$$</p>
+<p>This is <code>simultaneous_ordered_tidal_eigenvalues_le</code>. <code>simultaneous_max_ordered_tidal_eigenvalue_error_le</code> then checks the source's displayed maximum over the finite index set. The earlier conditional theorem remains available as an intermediate step.</p>
+<h2>Scope of the result</h2>
+<p>The proof is deterministic, for finite real matrices with the source's symmetry, skew symmetry, positivity and operator-norm error hypotheses. Supplied computational methods 24–25 are finite supporting checks, not the proof. Applying the error budgets to measurements requires an independently justified measurement and differentiation model; the theorem does not provide a statistical confidence interval.</p>
+<p>PUB03 package · Evidence labels</p></body></html>

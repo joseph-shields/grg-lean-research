@@ -1,0 +1,67 @@
+\usepackage[a4paper,left=24mm,right=24mm,top=23mm,bottom=23mm,headheight=21pt,headsep=9mm,footskip=12mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{LibertinusSerif-Regular.otf}[BoldFont=LibertinusSerif-Bold.otf,ItalicFont=LibertinusSerif-Italic.otf,BoldItalicFont=LibertinusSerif-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[BoldFont=LibertinusSans-Bold.otf,ItalicFont=LibertinusSans-Italic.otf]
+\setmonofont{LibertinusMono-Regular.otf}[Scale=0.82]
+\usepackage{amsmath,amsthm,mathtools}
+\usepackage{unicode-math}
+\setmathfont{LibertinusMath-Regular.otf}
+\usepackage{microtype}
+\usepackage{xcolor}
+\definecolor{Ink}{HTML}{183039}
+\definecolor{Ocean}{HTML}{176A72}
+\definecolor{Mist}{HTML}{EFF5F5}
+\definecolor{Slate}{HTML}{52666B}
+\definecolor{Rule}{HTML}{C7D7D9}
+\definecolor{Warm}{HTML}{A77B43}
+\usepackage{graphicx,booktabs,array,tabularx}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,positioning,calc,fit,decorations.pathreplacing}
+\pgfplotsset{compat=1.18}
+\usepackage[most]{tcolorbox}
+\usepackage{caption}
+\captionsetup{font={small},labelfont={bf,sf,color=Ocean},textfont={color=Slate},labelsep=period,skip=7pt}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\titleformat{\section}{\sffamily\bfseries\color{Ink}\Large}{\color{Ocean}\thesection}{0.65em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{Ocean}\normalsize}{\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{2pt}{13pt}
+\titlespacing*{\subsection}{0pt}{12pt}{6pt}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\fontsize{8}{10}\selectfont\color{Slate}NUMBER OCEAN}
+\fancyhead[R]{\sffamily\fontsize{8}{10}\selectfont\color{Slate}DYNAMICS, RECURRENCE AND RECOVERY}
+\fancyfoot[L]{\sffamily\fontsize{7.5}{9}\selectfont\color{Slate}JOSEPH SHIELDS\enspace /\enspace WORKING PAPER 1.0a}
+\fancyfoot[R]{\sffamily\fontsize{9}{10}\selectfont\color{Ocean}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{Rule}\leaders\hrule height \headrulewidth\hfill}}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=Ocean,citecolor=Ocean,urlcolor=Ocean,pdfauthor={Joseph Shields},pdftitle={Number Ocean: A Quotient--Remainder Engine for Dynamics, Recurrence and Recovery},pdfsubject={A self-contained synthesis of arithmetic dynamics, exact readout recovery and quadratic carriers},bookmarksnumbered=true}
+\usepackage{bookmark}
+\usepackage[nameinlink,noabbrev]{cleveref}
+\newtheoremstyle{readable}{9pt}{6pt}{\normalfont}{} {\sffamily\bfseries\color{Ocean}}{.}{0.5em}{}
+\theoremstyle{readable}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\renewcommand{\proofname}{\normalfont\sffamily\bfseries Proof}
+\newcommand{\Z}{\mathbb Z}\newcommand{\Q}{\mathbb Q}\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}\newcommand{\N}{\mathbb N}
+\newcommand{\ind}{\mathbf1}\newcommand{\id}{I}
+\DeclareMathOperator{\ord}{ord}\DeclareMathOperator{\im}{im}\DeclareMathOperator{\lcm}{lcm}
+\DeclareMathOperator{\Cent}{Cent}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\labelword}[1]{{\sffamily\fontsize{8.3}{11}\selectfont\bfseries\color{Ocean}#1}}
+\newcommand{\pagebreakhere}{\clearpage}
+\newtcolorbox{keyresult}[1][]{enhanced,colback=Mist,colframe=Rule,boxrule=0.4pt,arc=1.5mm,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=10pt,after skip=10pt,#1}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\linespread{1.06}
+\setlength{\emergencystretch}{2em}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{5pt}
+\setlist{itemsep=3pt,topsep=4pt,leftmargin=1.5em}
+\raggedbottom
+\tikzset{state/.style={draw=Ocean,fill=Mist,rounded corners=1.2mm,minimum width=14mm,minimum height=9mm,inner sep=4pt,font=\sffamily\small},flow/.style={-{Stealth[length=2mm]},draw=Ocean,line width=0.65pt},smalllabel/.style={font=\sffamily\scriptsize,text=Slate,align=center}}

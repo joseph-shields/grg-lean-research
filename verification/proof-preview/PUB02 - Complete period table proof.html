@@ -1,0 +1,113 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB02 - Complete period table proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB02 — complete-period table proof</h1>
+<p><strong>Status:</strong> The three finite cases in Table 2 are Lean checked. This page
+explains a supporting table, separate from the eleven numbered PUB02 results.</p>
+<h2>What is being counted</h2>
+<p>At modulus $p$, the state is a pair in $(\mathbb Z/p\mathbb Z)^2$. The sensor
+reads the first register after each recurrence update. For a stated period
+$L$, <code>completePeriodWeight</code> counts nonzero readings at times
+$0,1,\ldots,L-1$. <code>completePeriodWeightCount</code> counts <strong>every</strong> initial state
+whose complete record has a specified weight. The zero state is included.</p>
+<table>
+<thead>
+<tr>
+<th>Modulus $p$</th>
+<th style="text-align: right;">First row return $L$</th>
+<th style="text-align: right;">First scalar zero $z$</th>
+<th style="text-align: right;">Minimum state distance $d$</th>
+<th>Complete-period weight counts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>7</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">14</td>
+<td>$0:1,\ 14:48$</td>
+</tr>
+<tr>
+<td>11</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">9</td>
+<td>$0:1,\ 9:100,\ 10:20$</td>
+</tr>
+<tr>
+<td>19</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">17</td>
+<td>$0:1,\ 17:324,\ 18:36$</td>
+</tr>
+</tbody>
+</table>
+<p>The counts sum to $p^2$ in each row: $49$, $121$ and $361$ states. Lean also
+checks directly that no state has an unlisted weight. The separate
+first-return certificates show that $L$ is the <strong>first positive</strong> time when
+the actual sampling row returns to $(1,0)$; the first-zero certificates show
+no earlier positive zero. Thus the table does not merely use an arbitrary
+record length.</p>
+<h2>How the finite proof works</h2>
+<p>The definitions call the same <code>sampledRecord</code>, <code>supportWeight</code> and
+<code>scheduleStateDistance</code> functions used in the general PUB02 development.
+For each prime, Lean evaluates finite propositions with ordinary <code>decide</code>:
+all states for the weight counts and classes, all nonzero differences for the
+distance lower bound, and each earlier index for rank and period. An explicit
+nonzero state difference, $(1,0)$, attains each stated distance. The existing
+<code>minimum_support_eq_of_certificate</code> theorem connects these finite checks to
+the actual minimum distance definition. The proof terms are checked by Lean's
+kernel and included in the transitive axiom audit.</p>
+<p>This is an exact proof for these three finite inputs. It does not assert a
+new formula for every prime or certify the paper's Python implementation.
+The independent direct-enumeration receipt uses a separate, simple recurrence
+and agrees on the table values; see
+supporting evidence.</p>
+<h2>Exact Lean correspondence</h2>
+<p>All declarations are in <code>Continuance/ScheduledRecovery/PeriodTables.lean</code> under
+<code>Continuance.ScheduledRecovery</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Table part</th>
+<th>Modulo 7</th>
+<th>Modulo 11</th>
+<th>Modulo 19</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Weight multiplicities</td>
+<td><code>modulo7_complete_period_weights</code></td>
+<td><code>modulo11_complete_period_weights</code></td>
+<td><code>modulo19_complete_period_weights</code></td>
+</tr>
+<tr>
+<td>No other weights</td>
+<td><code>modulo7_complete_period_weight_classes</code></td>
+<td><code>modulo11_complete_period_weight_classes</code></td>
+<td><code>modulo19_complete_period_weight_classes</code></td>
+</tr>
+<tr>
+<td>Minimum distance</td>
+<td><code>modulo7_complete_period_distance</code></td>
+<td><code>modulo11_complete_period_distance</code></td>
+<td><code>modulo19_complete_period_distance</code></td>
+</tr>
+<tr>
+<td>First scalar zero</td>
+<td><code>modulo7_complete_period_rank</code></td>
+<td><code>modulo11_complete_period_rank</code></td>
+<td><code>modulo19_complete_period_rank</code></td>
+</tr>
+<tr>
+<td>First sampling-row return</td>
+<td><code>modulo7_complete_period_length</code></td>
+<td><code>modulo11_complete_period_length</code></td>
+<td><code>modulo19_complete_period_length</code></td>
+</tr>
+</tbody>
+</table>
+<p>Run <code>python3 tools/verify.py</code> from the proof-tree root for the full Lean
+build, axiom audit, statement binding and link/source checks. The independent
+finite enumeration can be rerun with <code>python3 tools/check_pub02_support.py</code>.</p>
+<p>PUB02 results · Other supporting claims · Evidence labels</p></body></html>

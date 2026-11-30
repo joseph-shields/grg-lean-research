@@ -1,0 +1,101 @@
+{
+  "manuscript": "PUB06",
+  "version": "0.1",
+  "completed_utc": "2026-10-11T02:50:38.304718+00:00",
+  "renderer": "pypdfium2 5.8.0",
+  "scale": 1.7,
+  "manuscript_pages": 11,
+  "supplement_pages": 7,
+  "all_pages_rendered": true,
+  "all_pages_visually_inspected": true,
+  "reviewer": "Astra; internal visual review, not independent peer review",
+  "findings": [
+    "No clipping, overlapping text, missing glyphs or unresolved references in final PDFs.",
+    "Shortened nuisance plot axis label without changing input data.",
+    "Kept the erasure-corollary opening and reproduction command block together across page breaks.",
+    "Source-defined equations and final-size figures reviewed; source records distinguish theoretical outputs from measurements."
+  ],
+  "not_certified": [
+    "PDF/UA tagging",
+    "printer-specific reproduction",
+    "external scientific approval"
+  ],
+  "pdf_sha256": {
+    "Orbital_Quadrupole_Recovery_v0.1.pdf": "9dfef8f06cad966b22818f2861265671e8b466b527efa45fa1daf9289a7b034b",
+    "Verification_Supplement_v0.1.pdf": "b7a3c0da1232eeb0e59884413851eefc5c62d7c23fa670c9c21fcaf7b0dc5244"
+  },
+  "rendered_pages": [
+    {
+      "name": "paper_01.png",
+      "sha256": "15739fa103b0e2650ee2e123c8a090ec5514b1d8de744aba3479ca316b9cda21"
+    },
+    {
+      "name": "paper_02.png",
+      "sha256": "4806544444187fd6338c5cd003efd6ae218f553309d3658587f4e6050509c917"
+    },
+    {
+      "name": "paper_03.png",
+      "sha256": "c168d1d00a6c8d96cb85f90673a284ee9adb3149c9458da2e86cbdb0f694baa6"
+    },
+    {
+      "name": "paper_04.png",
+      "sha256": "cce0c58c3493d63483eab9b28508697f0c9d45dcc2114ae72d1ba3f67b8c8efc"
+    },
+    {
+      "name": "paper_05.png",
+      "sha256": "859db3bd8197f03711fb8a52ee2064ef2768a9af86a9487080e2eee9c2a14c75"
+    },
+    {
+      "name": "paper_06.png",
+      "sha256": "169182a14687e2259fe0a342d0b103ebc396d8a2ef024e103859cf6c1336bd60"
+    },
+    {
+      "name": "paper_07.png",
+      "sha256": "0fa2e68d79fdff9dcf77ef01027502447b999e6e9b52731b8c5d07e19553bc8e"
+    },
+    {
+      "name": "paper_08.png",
+      "sha256": "edfbe59c8538a8cd60bc7f920ad1ba8fdf871e82ba064e5a05f47833c53b0abb"
+    },
+    {
+      "name": "paper_09.png",
+      "sha256": "4ac18374c425c1026fa57ccc841ee3aef657e9e8e0f6b8ad4735a0c0d31f72bb"
+    },
+    {
+      "name": "paper_10.png",
+      "sha256": "3472826770309d826a5e186cb278088b2ed441cdc8999d93369289dc67c940d8"
+    },
+    {
+      "name": "paper_11.png",
+      "sha256": "f6fbc61eb7af69f47a23518c8416fba106cc8ab43a17e03a415e8c7d33315c22"
+    },
+    {
+      "name": "supplement_01.png",
+      "sha256": "66872e37ceb524ca0b3a6c60977b22d938a4a234869a9e66d90e7090edf760e2"
+    },
+    {
+      "name": "supplement_02.png",
+      "sha256": "ae7421738931bafb1408cc52fb652b4dc357b0ed2db74c4856f6e3fe491e038c"
+    },
+    {
+      "name": "supplement_03.png",
+      "sha256": "b9950da0b040780edfe83d0e7b4d7cb3e9ef16fc22abb871c7798e95162c0384"
+    },
+    {
+      "name": "supplement_04.png",
+      "sha256": "f693255f69916253503210bb7c7ce9440c7970eb1a631aae98861ef91d0d47b0"
+    },
+    {
+      "name": "supplement_05.png",
+      "sha256": "39756950ff51c59b271b1d71817af9670ca28287c4ef550c3aa6f75ed1440974"
+    },
+    {
+      "name": "supplement_06.png",
+      "sha256": "005b7621af82af413d6f6df551771484a49986541813d2e0232f6079e15174db"
+    },
+    {
+      "name": "supplement_07.png",
+      "sha256": "7bd5104ccf4f1011fa85929d0e214e42cb4803693bde251822e40f33d45fb7e1"
+    }
+  ]
+}

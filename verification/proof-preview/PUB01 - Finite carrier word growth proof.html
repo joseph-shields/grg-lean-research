@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Finite carrier word growth proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — finite-carrier word growth</h1>
+<p><strong>Source:</strong> frozen <code>paper.tex</code>, line 356, after Corollary 7. <strong>Status:</strong> the actual attained-word count bound and its zero logarithmic limsup are Lean checked. Corollary 7 itself has a separate numbered proof.</p>
+<h2>Count actual words</h2>
+<p>Fix a finite set $S$ of canonical remainder states. For each width $k$, the source's $N_k$ counts distinct words <strong>attained from states in $S$</strong>:</p>
+<p>$$N_k=|\{W_k(r):r\in S\}|.$$</p>
+<p><code>attainedWords</code> is exactly the image of the finite carrier under the already checked <code>wordValue</code> map. <code>mem_attainedWords_iff</code> proves the membership characterization in both directions. The image cannot contain more elements than its source:</p>
+<p>$$N_k\le |S|\qquad\text{for every }k.$$</p>
+<p>This is <code>attained_words_card_le</code>. It needs only finiteness; the source's forward-invariance assumption is needed for Corollary 7, but not for this counting inequality.</p>
+<h2>Zero asymptotic growth</h2>
+<p>For the logarithmic expression, assume $S$ is nonempty. Then every width has at least one attained word, so $N_k&gt;0$ (<code>attained_words_card_pos</code>). The count bound gives</p>
+<p>$$0\le\log N_k\le\log|S|.$$</p>
+<p>Dividing by $k$ and letting $k\to\infty$ gives an actual limit of zero (<code>finite_word_growth_tendsto_zero</code>), hence the printed statement</p>
+<p>$$\limsup_{k\to\infty}\frac{\log N_k}{k}=0$$</p>
+<p>(<code>finite_word_growth_limsup_zero</code>). The Lean sequence is defined at $k=0$ by real division's totalized convention; this has no effect on its limit at infinity.</p>
+<h2>Graph paths are a different count</h2>
+<p>The argument counts words of genuine states. A projected graph can assemble edges from incompatible hidden-state histories, so its path language can be larger. The separately checked modulo-1553 example gives a zero-to-zero one-digit edge but no actual nonzero-state four-digit word <code>0000</code> (<code>mod1553_one_digit_zero_self_edge</code>, <code>mod1553_four_digit_zero_absent</code>). Thus a growth rate calculated from unrestricted graph paths cannot be substituted for $N_k$ without a history-lifting proof. This is a scope warning, not a claim that the particular modulo-1553 graph has positive entropy.</p>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Checked Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attained words are precisely words of states in $S$</td>
+<td><code>mem_attainedWords_iff</code></td>
+</tr>
+<tr>
+<td>Every width has $N_k\le\#S$</td>
+<td><code>attained_words_card_le</code></td>
+</tr>
+<tr>
+<td>Nonempty carrier gives $N_k&gt;0$</td>
+<td><code>attained_words_card_pos</code></td>
+</tr>
+<tr>
+<td>Limit and limsup of $k^{-1}\log N_k$ are zero</td>
+<td><code>finite_word_growth_tendsto_zero</code>; <code>finite_word_growth_limsup_zero</code></td>
+</tr>
+<tr>
+<td>Exact graph-path cautionary example</td>
+<td><code>mod1553_one_digit_zero_self_edge</code>; <code>mod1553_four_digit_zero_absent</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/FiniteWordGrowth.lean</code>, with the graph example in <code>Mod1553Language.lean</code>. The proof uses finite image cardinality and a bounded-sequence limit, with no simulation. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Supporting inventory · PUB01 result map</p></body></html>

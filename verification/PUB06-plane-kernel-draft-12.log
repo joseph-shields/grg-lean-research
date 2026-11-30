@@ -1,0 +1,20 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:91:32: warning: This simp argument is unused:
+  Matrix.mulVecLin_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.mem_ker, L, heig]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:111:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:128:26: warning: This simp argument is unused:
+  Fin.sum_univ_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.trace, hdiag]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:194:24: error(lean.unknownIdentifier): Unknown identifier `EuclideanSpace`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:195:5: error(lean.unknownIdentifier): Unknown identifier `EuclideanSpace.equiv`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:196:23: error(lean.unknownIdentifier): Unknown identifier `EuclideanSpace`

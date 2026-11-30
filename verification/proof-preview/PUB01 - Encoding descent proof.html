@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Encoding descent proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — when an encoding supports exact updates</h1>
+<p><strong>Source:</strong> the unnumbered fixed-encoding paragraph after <code>eq:lift</code>, <code>PUB01/paper.tex</code>, lines 322–326. <strong>Status:</strong> the update and readout criteria, finite compositions, and a precise optional-update admissibility contract are Lean checked.</p>
+<h2>The exact condition</h2>
+<p>Let $E:X\to Y$ encode a state, and let $U_a:X\to X$ be an update for each action $a$. An update on the <strong>attained image</strong> $E(X)$ must send $E(x)$ to $E(U_a(x))$. This assignment is well-defined exactly when</p>
+<p>$$E(x)=E(y)\quad\Longrightarrow\quad E(U_a(x))=E(U_a(y))$$</p>
+<p>for every action and pair of states. Necessity follows by applying one image update to the common encoded input. For sufficiency, choose any state representing an attained encoded value, update it, and encode the result. The condition makes the answer independent of the representative. Lean proves both directions and constructs the induced map on $E(X)$, including an empty image when $X$ is empty.</p>
+<p>A readout $O_j$ descends by the same argument exactly when $E(x)=E(y)$ implies $O_j(x)=O_j(y)$. The induced readout is defined only on attained encoded states, as the source says.</p>
+<p>If the update condition holds for each generator, Lean applies the checked <code>run</code> recursion to show that encoding commutes with <strong>every finite action sequence</strong>, including the empty one. This makes the ordered-composition claim explicit.</p>
+<h2>Partial updates and admissibility</h2>
+<p>For a partial update represented as $U:X\to\operatorname{Option}(X)$, the exact image-level condition is equality of the optional encoded outputs whenever $E(x)=E(y)$. Lean proves that this is equivalent to two concrete requirements:</p>
+<ol>
+<li>Equivalent states agree on whether the update is available.</li>
+<li>When it is available at both, the resulting encoded states agree.</li>
+</ol>
+<p>The first requirement is the paper’s admissibility caveat stated as a domain condition. The partial result uses this explicit <code>Option</code> model; no claim is made about another unstated partial-update convention.</p>
+<h2>Exact Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attained encoded space and state embedding</td>
+<td><code>EncodingImage</code>; <code>imageState</code></td>
+</tr>
+<tr>
+<td>Update exists iff its output is constant on encoding fibres</td>
+<td><code>UpdateFibreCondition</code>; <code>ExactImageUpdate</code>; <code>induced_image_update_spec</code>; <code>exact_image_update_iff_fibre_condition</code></td>
+</tr>
+<tr>
+<td>Readout has the analogous fibre criterion</td>
+<td><code>ReadoutFibreCondition</code>; <code>ExactImageReadout</code>; <code>exact_image_readout_iff_fibre_condition</code></td>
+</tr>
+<tr>
+<td>Every finite ordered composition commutes with encoding</td>
+<td><code>induced_image_updates_preserve_sequences</code></td>
+</tr>
+<tr>
+<td>Partial update preserves admissibility and encoded outputs</td>
+<td><code>PartialUpdateFibreCondition</code>; <code>exact_image_partial_update_iff_fibre_condition</code>; <code>partial_update_fibre_condition_iff_domain_and_output</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/EncodingDescent.lean</code>. The proof uses representative choice to construct an image map from the fibre condition; it is an existence proof, not an executable lookup table. Independent mathematical review remains open.</p>
+<p>PUB01 result map · Compatible histories · Theorem 6 proof · All proof packages</p></body></html>

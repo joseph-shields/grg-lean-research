@@ -1,0 +1,39 @@
+test_01_basis_and_coordinates (test_orbital.Checks.test_01_basis_and_coordinates) ... ok
+test_02_quadrupole_force_gradient (test_orbital.Checks.test_02_quadrupole_force_gradient) ... ok
+test_03_kepler_average (test_orbital.Checks.test_03_kepler_average) ... ok
+test_04_force_to_secular_readout (test_orbital.Checks.test_04_force_to_secular_readout) ... ok
+test_05_positive_sources (test_orbital.Checks.test_05_positive_sources) ... ok
+test_06_complete_exact_kernel_inventory (test_orbital.Checks.test_06_complete_exact_kernel_inventory) ... ok
+test_07_perpendicular_blind_witness (test_orbital.Checks.test_07_perpendicular_blind_witness) ... ok
+test_08_two_full_inverse (test_orbital.Checks.test_08_two_full_inverse) ... ok
+test_09_two_full_invalid_and_consistency (test_orbital.Checks.test_09_two_full_invalid_and_consistency) ... ok
+test_10_two_full_spectrum (test_orbital.Checks.test_10_two_full_spectrum) ... ok
+test_11_two_full_exact_spectrum_block (test_orbital.Checks.test_11_two_full_exact_spectrum_block) ... ok
+test_12_balanced_moments (test_orbital.Checks.test_12_balanced_moments) ... ok
+test_13_balanced_symbolic_information (test_orbital.Checks.test_13_balanced_symbolic_information) ... ok
+test_14_balanced_inverse (test_orbital.Checks.test_14_balanced_inverse) ... ok
+test_15_trace_bound (test_orbital.Checks.test_15_trace_bound) ... ok
+test_16_single_orbit_singular_values (test_orbital.Checks.test_16_single_orbit_singular_values) ... ok
+test_17_all_erasure_ranks_and_bounds (test_orbital.Checks.test_17_all_erasure_ranks_and_bounds) ... ok
+test_18_three_orbit_exact_characteristics (test_orbital.Checks.test_18_three_orbit_exact_characteristics) ... ok
+test_19_two_erasure_eigenvalues (test_orbital.Checks.test_19_two_erasure_eigenvalues) ... ok
+test_20_subspace_overlap (test_orbital.Checks.test_20_subspace_overlap) ... ok
+test_21_reconstruction_after_erasure (test_orbital.Checks.test_21_reconstruction_after_erasure) ... ok
+test_22_normal_and_gain_error_bound (test_orbital.Checks.test_22_normal_and_gain_error_bound) ... ok
+test_23_pseudoinverse_error_bound (test_orbital.Checks.test_23_pseudoinverse_error_bound) ... ok
+test_24_weighted_noise (test_orbital.Checks.test_24_weighted_noise) ... ok
+test_25_nuisance_profile (test_orbital.Checks.test_25_nuisance_profile) ... ok
+test_26_nuisance_degeneracy_rejected (test_orbital.Checks.test_26_nuisance_degeneracy_rejected) ... ok
+test_27_residual_blind_and_visible_errors (test_orbital.Checks.test_27_residual_blind_and_visible_errors) ... ok
+test_28_gaussian_covariance_and_residual (test_orbital.Checks.test_28_gaussian_covariance_and_residual) ... ok
+test_29_reversal_separation (test_orbital.Checks.test_29_reversal_separation) ... ok
+test_30_reversal_raw_rate_signs (test_orbital.Checks.test_30_reversal_raw_rate_signs) ... ok
+test_31_pair_covariance (test_orbital.Checks.test_31_pair_covariance) ... ok
+test_32_mismatched_reversal_is_not_cancelled (test_orbital.Checks.test_32_mismatched_reversal_is_not_cancelled) ... ok
+test_33_rotation_covariance (test_orbital.Checks.test_33_rotation_covariance) ... ok
+test_34_input_guards_and_circular_limit (test_orbital.Checks.test_34_input_guards_and_circular_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 6.229s
+
+OK

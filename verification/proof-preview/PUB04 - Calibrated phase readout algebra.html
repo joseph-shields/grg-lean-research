@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB04 - Calibrated phase readout algebra</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB04 — calibrated two-distance phase algebra</h1>
+<p><strong>Source:</strong> current working PUB04 paper, lines 435–440. <strong>Status:</strong> the algebra is Lean checked as <code>PUB04/CALIBRATED-PHASE-ALGEBRA</code> under an explicit linear phase-calibration premise.</p>
+<p>Numbered results · Force readout · Source-line map</p>
+<h2>Exact contract</h2>
+<p>Let the fixed-sector potential at separation $R&gt;0$ be $V(R)=\mathcal C F(R)/R$. Assume an <strong>unwrapped, calibrated linear phase readout</strong> with fixed dwell time $T$ and nonzero $\hbar$:</p>
+<p>$$
+\phi_{12}=-\frac{T}{\hbar}\bigl(V(R_1)-V(R_2)\bigr).
+$$</p>
+<p>Lean substitutes the same potential at both distances and checks the printed formula:</p>
+<p>$$
+\phi_{12}=-\frac{\mathcal C T}{\hbar}
+\left[\frac{F(R_1)}{R_1}-\frac{F(R_2)}{R_2}\right].
+$$</p>
+<p>The proof permits any fixed radial envelope $F$, with $R_1,R_2&gt;0$. It checks the sign, common coupling and two-distance subtraction in <code>Continuance/SourcePairFiltering/CalibratedPhase.lean</code>. The linear calibration law itself is an input assumption. Establishing it for an apparatus, resolving a wrapped phase and modelling count likelihoods require measurement evidence. The theorem does not equate a signed mean of raw fringe intensities with a signed mean of phases.</p></body></html>

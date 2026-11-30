@@ -1,0 +1,1 @@
+First main-paper build produced a 2.56529pt overfull line in the range-residual proof. Reworded the already-defined reciprocal-level vector reference; no equation or hypothesis changed. Final build repeated.

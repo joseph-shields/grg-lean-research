@@ -1,0 +1,38 @@
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:119:14: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:128:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:132:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:150:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:218:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:296:4: warning: Unused tactic linter: `change
+  M / (4 * Real.pi) * solidAngleIntegral obs +
+      M / (4 * Real.pi) * epsilon * solidAngleIntegral (fun n => (n ⬝ᵥ (A *ᵥ n)) * obs n) =
+    _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:312:48: error: unsolved goals
+A : Tensor3
+G M R epsilon : ℝ
+hsym : Aᵀ = A
+htrace : trace A = 0
+i j : Fin 3
+⊢ G * R ^ 2 * M * epsilon * A i j * (2 / 15) = ((G * R ^ 2 * M * epsilon * (2 / 15)) • A) i j
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:314:37: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [continuousSourceMoment, Pi.smul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:314:50: warning: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [continuousSourceMoment, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

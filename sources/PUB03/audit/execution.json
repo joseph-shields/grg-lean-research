@@ -1,0 +1,80 @@
+{
+  "jobs": [
+    {
+      "label": "normal",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "code/test_tidal.py",
+        "--output",
+        "audit/tests_normal.json"
+      ],
+      "started_utc": "2026-10-10T15:09:15.128797+00:00",
+      "finished_utc": "2026-10-10T15:09:19.958760+00:00",
+      "returncode": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "30b167abbf97a5c791f6425442f8dd151b76e3ab68971449b67012252c4f8544"
+    },
+    {
+      "label": "optimized",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-O",
+        "code/test_tidal.py",
+        "--output",
+        "audit/tests_optimized.json"
+      ],
+      "started_utc": "2026-10-10T15:09:19.959597+00:00",
+      "finished_utc": "2026-10-10T15:09:24.683446+00:00",
+      "returncode": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "d25a991d5f7fc00c6c06c42ef52dc59cd89e0a2586e2af54b5065784b3648385"
+    },
+    {
+      "label": "inherited",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "code/replay_inherited.py"
+      ],
+      "started_utc": "2026-10-10T15:09:24.684184+00:00",
+      "finished_utc": "2026-10-10T15:09:27.368056+00:00",
+      "returncode": 0,
+      "stdout_sha256": "7f450184b5f0cb1a8546b431e08ad654ba0806568fed9b1b6439a04bae821243",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "data",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "code/generate_data.py"
+      ],
+      "started_utc": "2026-10-10T15:09:27.368851+00:00",
+      "finished_utc": "2026-10-10T15:09:29.176875+00:00",
+      "returncode": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "source_hashes_before": {
+    "code/make_figures.py": "55b716ccfa49a78653704138264c523e17ef866cb06d8b63c0d7318a57977baa",
+    "code/generate_data.py": "15e94f14a6a016a423fba52ecd7b32eac776f0406dc3e981ae0e0d711946dd43",
+    "code/run_checks.py": "bff6b02670f3686be06363bb143be04922c0814fe97fd6ec930e39271f0a4cb4",
+    "code/replay_inherited.py": "044a5373f45da0428accb7bedc415b973193273a4c4e7599ce6b29b6583cbcd1",
+    "code/test_tidal.py": "d9e0700a28fa7cfd84fe4edaa32dbb3d4cae40bdbdce00d97e804db531cad4b7",
+    "code/build_papers.py": "8ab3df48288e169e1525a44a52e812d856eea9bd12729f09caebfcdea5a83eff",
+    "code/tidal.py": "f813e27039e0314f5ce9ce2e77ad13740bea6dfde8f2c154aa72de32c33bd75b",
+    "provenance/pass05/geometry_recovery.py": "1f415bf80cbeb5bc2bc90b786c1ae36ef44a4517c32508461d6e96536a5c28f5",
+    "provenance/pass05/verify_pass05.py": "ca4d2544293ad3b77e1e8a83a12b0307b61df3b1bfc4b03fec56ad4ab361af33"
+  },
+  "source_hashes_after": {
+    "code/make_figures.py": "55b716ccfa49a78653704138264c523e17ef866cb06d8b63c0d7318a57977baa",
+    "code/generate_data.py": "15e94f14a6a016a423fba52ecd7b32eac776f0406dc3e981ae0e0d711946dd43",
+    "code/run_checks.py": "bff6b02670f3686be06363bb143be04922c0814fe97fd6ec930e39271f0a4cb4",
+    "code/replay_inherited.py": "044a5373f45da0428accb7bedc415b973193273a4c4e7599ce6b29b6583cbcd1",
+    "code/test_tidal.py": "d9e0700a28fa7cfd84fe4edaa32dbb3d4cae40bdbdce00d97e804db531cad4b7",
+    "code/build_papers.py": "8ab3df48288e169e1525a44a52e812d856eea9bd12729f09caebfcdea5a83eff",
+    "code/tidal.py": "f813e27039e0314f5ce9ce2e77ad13740bea6dfde8f2c154aa72de32c33bd75b",
+    "provenance/pass05/geometry_recovery.py": "1f415bf80cbeb5bc2bc90b786c1ae36ef44a4517c32508461d6e96536a5c28f5",
+    "provenance/pass05/verify_pass05.py": "ca4d2544293ad3b77e1e8a83a12b0307b61df3b1bfc4b03fec56ad4ab361af33"
+  },
+  "sources_unchanged": true
+}

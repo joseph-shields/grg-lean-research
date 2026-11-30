@@ -1,0 +1,36 @@
+{
+  "edition": "PUB02 private working 2026-10-12",
+  "created_utc": "2026-10-12T04:28:34.769117+00:00",
+  "inputs_sha256": {
+    "verification/pdf-build/PUB02-working-2026-10-12/workspace/paper.tex": "3e14653115c1cb13c328b71d41efc2a7e4b8f58410b2c5920e17dbc6107e6060",
+    "verification/pdf-build/PUB02-working-2026-10-12/workspace/supplement.tex": "731b5775d7b2330e6dbe4b6fe2eddd67e386e401d6ccae8a22ef931c756d6b5a",
+    "verification/pdf-build/PUB02-working-2026-10-12/workspace/source/parent_identity.tex": "59d535e4532a4cfbf796a487dad28cc2a3f3c7518d5eb82ae55bdc3c79617717",
+    "verification/pdf-build/PUB02-working-2026-10-12/workspace/source/references.bib": "e85ed93e595c650758b571eb044ecf6fe7ca9a5760a4f27e0e9e11456653da7b",
+    "verification/pdf-build/PUB02-working-2026-10-12/workspace/tex/continuancepaper.sty": "983a926dbe2a74cfa0fdd84409a3d6d36c47547576906c491f4f40b8312c3de5",
+    "verification/pdf-build/PUB02-working-2026-10-12/workspace/tex/continuance-evidence.sty": "1b69b520c7b8c60bc629ab7030988dd1f2b6969d2fd557fded8ec7597961e694",
+    "verification/pdf-build/PUB02-working-2026-10-12/workspace/figures/sampling_ambiguity.pdf": "4dd4bfcec3eb8e2194fe1f3acb223e230f0c2cfec9b3ee9379f7c3c3f28dc222",
+    "verification/pdf-build/PUB02-working-2026-10-12/workspace/figures/corrupted_record.pdf": "19fd4745847915ae725f0b7d1919e915a0bef4aaba5c6aa361f49d2aa42bcf8c"
+  },
+  "outputs_sha256": {
+    "docs/PUB02 - Working manuscript 2026-10-12.pdf": "077df29fc6c2f0653d19a268700669f2ded7bbacb6cd4a7e079a6e058545af88",
+    "docs/PUB02 - Working supplement 2026-10-12.pdf": "b92e634b99254d890153d2e0b3764baddaebe8184c178af2810312508d0986ab"
+  },
+  "receipts_and_patches_sha256": {
+    "verification/pdf-build/PUB02-working-2026-10-12/RECEIPT.json": "bb6d8159ac38bf7593cbcc59a0a48f5696e5100a22a2a4324542dca81968d696",
+    "verification/pdf-build/PUB02-working-2026-10-12/working-paper.patch": "eefaae901d9e26a67ca77dcfc2590d77faf786e46e7ff903b91fff580a4eaa6d",
+    "verification/pdf-build/PUB02-working-2026-10-12/working-supplement.patch": "84badb2c2268a87104e0f4fc1e477e2842d921c4b213f0aaf4671664afbbc136",
+    "verification/pdf-build/PUB02-working-2026-10-12/working-parent-identity.patch": "a9aa3d637298e1f7308e8d8c4090d653dd95f111a771065fa328ae1f1139570d"
+  },
+  "preserved_originals_sha256": {
+    "sources/PUB02/Scheduled_Scalar_Recovery_v0.1.pdf": "42f69e36c5121074e945323e74aabbc86a4314264c8801afcf4b4d62bba8f69e",
+    "sources/PUB02/Verification_Supplement_v0.1.pdf": "6bf0fcf0180efd3be5dc96f531e488a0a378d36d38285813cc003b663bd41640",
+    "sources/PUB02/source/paper.tex": "57671c97be4761220bb30d70df86806a7e7677e51bf1ca0f72240b4ed788fbff",
+    "sources/PUB02/source/supplement.tex": "ea056f3b6313fe42fb652dd7568490f2184a5c9ac33ae3754a38726afb59fdc0",
+    "sources/PUB02/source/parent_identity.tex": "223af2d94d808e1d5977edd8bbeeae2a89f77d523ad2b44dad585869bd119e22"
+  },
+  "parent_pdf": "docs/PUB02 - Working manuscript 2026-10-12.pdf",
+  "parent_pdf_sha256": "077df29fc6c2f0653d19a268700669f2ded7bbacb6cd4a7e079a6e058545af88",
+  "supplement_pdf": "docs/PUB02 - Working supplement 2026-10-12.pdf",
+  "supplement_pdf_sha256": "b92e634b99254d890153d2e0b3764baddaebe8184c178af2810312508d0986ab",
+  "claim": "working PDF edition and exact identities only; no publication or whole-paper completion"
+}

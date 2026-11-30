@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB07 - Alternative normalization proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB07 — parameter preserving alternative normalization</h1>
+<p><strong>Source:</strong> Section 5, “An alternative that removes the obstruction,” including the displayed normalization, bridge-curvature ratio and exact illustrative values. The checked Lean file is <code>Continuance/ReciprocalRadiation/AlternativeNormalization.lean</code>.</p>
+<p><strong>Status:</strong> Lean checks the coefficient map and scalar-curvature algebra in the source's homogeneous reciprocal ansatz. The local signed ODE continuation is checked separately; general metric-level curvature derivation remains open.</p>
+<p>For $m,\Lambda&gt;0$, choose the positive representatives</p>
+<p>$$
+c_1=\sqrt{\sqrt{\Lambda/m}},\qquad b=\sqrt{m/\Lambda}.
+$$</p>
+<p>Lean proves $c_1^4=\Lambda/m$, $b^2=m/\Lambda$, $c_1^2b=1$ and $b&gt;0$. Substituting this $b$ into the previously checked reciprocal coefficient map gives</p>
+<p>$$
+m_+=b^2\Lambda=m,\qquad \Lambda_+=m/b^2=\Lambda.
+$$</p>
+<p>The source's stipulated bridge scalar-curvature formula is $R[g]=6k/b$. For $k&gt;0$, Lean proves</p>
+<p>$$
+\frac{R[g]}{4\Lambda}=\frac1{\sqrt r},
+\qquad r=\frac{4m\Lambda}{9k^2}.
+$$</p>
+<p>When $m\Lambda&gt;9k^2/4$, $r&gt;1$ and therefore $R[g]&lt;4\Lambda$. This makes the distinction from the equal-curvature prescription explicit. The exact source example $k=1$, $\Lambda=3$, $m=3$ is checked as $r=4$, $b=1$, $R[g]=6$, and the stipulated old physical scalar curvature $4\Lambda=12$.</p>
+<p>The checked supercritical endpoint history has positive branch solutions under the strict threshold. This page proves that the alternative normalization preserves its <strong>coefficients</strong> and changes the bridge curvature. The local scalar continuation is in its own proof page; correspondence with a specified global old history and any generic cosmological crossover remain open.</p>
+<p>PUB07 package · Working paper.</p></body></html>

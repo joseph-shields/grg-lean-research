@@ -1,0 +1,29 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1687:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?f (?c • ?x)
+in the target expression
+  (LinearMap.trace ℝ ↥(planeComponentEuclideanSpace ell q)) (p.1 q • LinearMap.id) =
+    ↑(Module.finrank ℝ ↥(planeComponentEuclideanSpace ell q)) * p.1 q
+
+ι : Type u_1
+inst✝ : Fintype ι
+ell : ι → Vector3
+p :
+  (Quotient (planeComponentSetoid ell) → ℝ) ×
+    ↥(symmetricMatrixSubspace (Fin (Module.finrank ℝ ↥(planeSampledEuclideanSpan ell)ᗮ)))
+q : Quotient (planeComponentSetoid ell)
+⊢ (LinearMap.trace ℝ ↥(planeComponentEuclideanSpace ell q)) (p.1 q • LinearMap.id) =
+    ↑(Module.finrank ℝ ↥(planeComponentEuclideanSpace ell q)) * p.1 q
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    instHSMul
+  has type
+    HSMul ℝ (↥(planeBlockSpace ell (Sum.inl q)) →ₗ[ℝ] ↥(planeBlockSpace ell (Sum.inl q)))
+      (↥(planeBlockSpace ell (Sum.inl q)) →ₗ[ℝ] ↥(planeBlockSpace ell (Sum.inl q)))
+  but is expected to have type
+    HSMul ℝ (↥(planeBlockSpace ell (Sum.inl q)) →ₗ[ℝ] ↥(planeBlockSpace ell (Sum.inl q)))
+      (↥(planeComponentEuclideanSpace ell q) →ₗ[ℝ] ↥(planeComponentEuclideanSpace ell q))
+  in the application
+    @HSMul.hSMul ℝ (↥(planeBlockSpace ell (Sum.inl q)) →ₗ[ℝ] ↥(planeBlockSpace ell (Sum.inl q)))
+      (↥(planeComponentEuclideanSpace ell q) →ₗ[ℝ] ↥(planeComponentEuclideanSpace ell q)) instHSMul

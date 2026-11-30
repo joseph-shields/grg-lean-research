@@ -1,0 +1,8 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:822:2: error: Type mismatch: After simplification, term
+  hdim
+ has type
+  Module.finrank ℝ ↥(Submodule.span ℝ (Set.range ell)) +
+      Module.finrank ℝ ↥(Submodule.map (↑planeVectorEuclideanEquiv) (Submodule.span ℝ (Set.range ell)))ᗮ =
+    Module.finrank ℝ (EuclideanSpace ℝ (Fin 3))
+but is expected to have type
+  Module.finrank ℝ ↥(Submodule.span ℝ (Set.range ell)) + Module.finrank ℝ ↥(planeSampledEuclideanSpan ell)ᗮ = 3

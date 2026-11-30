@@ -1,0 +1,206 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{eschenburg1980}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=41ec526a00d9517c6f59ecfb8ba7eb87}{%
+           family={Eschenburg},
+           familyi={E\bibinitperiod},
+           given={Jost-Hinrich},
+           giveni={J\bibinithyphendelim H\bibinitperiod}}}%
+        {{hash=60741ab690913e7208bdecf61001f0fb}{%
+           family={O'Sullivan},
+           familyi={O\bibinitperiod},
+           given={John\bibnamedelima J.},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{c4da8509fccc3e557ade3931e138f62e}
+      \strng{fullhash}{c4da8509fccc3e557ade3931e138f62e}
+      \strng{fullhashraw}{c4da8509fccc3e557ade3931e138f62e}
+      \strng{bibnamehash}{c4da8509fccc3e557ade3931e138f62e}
+      \strng{authorbibnamehash}{c4da8509fccc3e557ade3931e138f62e}
+      \strng{authornamehash}{c4da8509fccc3e557ade3931e138f62e}
+      \strng{authorfullhash}{c4da8509fccc3e557ade3931e138f62e}
+      \strng{authorfullhashraw}{c4da8509fccc3e557ade3931e138f62e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mathematische Annalen}
+      \field{number}{1}
+      \field{title}{Jacobi Tensors and {Ricci} Curvature}
+      \field{volume}{252}
+      \field{year}{1980}
+      \field{pages}{1\bibrangedash 26}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1007/BF01420210
+      \endverb
+    \endentry
+    \entry{cariglia2018}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=f9294c635952c20d38067210daaae6a6}{%
+           family={Cariglia},
+           familyi={C\bibinitperiod},
+           given={Marco},
+           giveni={M\bibinitperiod}}}%
+        {{hash=d9a5c87279c3d9e20272e02b9df5fc36}{%
+           family={Houri},
+           familyi={H\bibinitperiod},
+           given={Tsuyoshi},
+           giveni={T\bibinitperiod}}}%
+        {{hash=68faa3679a2b1d3a8d124819b7814432}{%
+           family={Krtouš},
+           familyi={K\bibinitperiod},
+           given={Pavel},
+           giveni={P\bibinitperiod}}}%
+        {{hash=3f09d31b851288e054a0e2cb2a5bd7d9}{%
+           family={Kubizňák},
+           familyi={K\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{ac8b35450ca7cd493e7ea9a5eb0bd0b3}
+      \strng{fullhash}{08fcdf1d91e6f2b35977ca16f3dd8c18}
+      \strng{fullhashraw}{08fcdf1d91e6f2b35977ca16f3dd8c18}
+      \strng{bibnamehash}{08fcdf1d91e6f2b35977ca16f3dd8c18}
+      \strng{authorbibnamehash}{08fcdf1d91e6f2b35977ca16f3dd8c18}
+      \strng{authornamehash}{ac8b35450ca7cd493e7ea9a5eb0bd0b3}
+      \strng{authorfullhash}{08fcdf1d91e6f2b35977ca16f3dd8c18}
+      \strng{authorfullhashraw}{08fcdf1d91e6f2b35977ca16f3dd8c18}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{661}
+      \field{eprintclass}{gr-qc}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{The European Physical Journal C}
+      \field{title}{On integrability of the geodesic deviation equation}
+      \field{volume}{78}
+      \field{year}{2018}
+      \verb{doi}
+      \verb 10.1140/epjc/s10052-018-6133-1
+      \endverb
+      \verb{eprint}
+      \verb 1805.07677
+      \endverb
+    \endentry
+    \entry{puetzfeld2016}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=ae109de14cbd699a84513c03f025e7a2}{%
+           family={Puetzfeld},
+           familyi={P\bibinitperiod},
+           given={Dirk},
+           giveni={D\bibinitperiod}}}%
+        {{hash=a43faa50d6f45f11c80345d6dd8384d9}{%
+           family={Obukhov},
+           familyi={O\bibinitperiod},
+           given={Yuri\bibnamedelima N.},
+           giveni={Y\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \strng{namehash}{76e8b36e148e6770caeb13df1ab2bee6}
+      \strng{fullhash}{76e8b36e148e6770caeb13df1ab2bee6}
+      \strng{fullhashraw}{76e8b36e148e6770caeb13df1ab2bee6}
+      \strng{bibnamehash}{76e8b36e148e6770caeb13df1ab2bee6}
+      \strng{authorbibnamehash}{76e8b36e148e6770caeb13df1ab2bee6}
+      \strng{authornamehash}{76e8b36e148e6770caeb13df1ab2bee6}
+      \strng{authorfullhash}{76e8b36e148e6770caeb13df1ab2bee6}
+      \strng{authorfullhashraw}{76e8b36e148e6770caeb13df1ab2bee6}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{044073}
+      \field{eprintclass}{gr-qc}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Physical Review D}
+      \field{title}{Generalized deviation equation and determination of the curvature in {General Relativity}}
+      \field{volume}{93}
+      \field{year}{2016}
+      \verb{doi}
+      \verb 10.1103/PhysRevD.93.044073
+      \endverb
+      \verb{eprint}
+      \verb 1511.08465
+      \endverb
+    \endentry
+    \entry{raychaudhuri1955}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=fde9282c0ecf245a63e4e9e3897fcc27}{%
+           family={Raychaudhuri},
+           familyi={R\bibinitperiod},
+           given={Amalkumar},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{fde9282c0ecf245a63e4e9e3897fcc27}
+      \strng{fullhash}{fde9282c0ecf245a63e4e9e3897fcc27}
+      \strng{fullhashraw}{fde9282c0ecf245a63e4e9e3897fcc27}
+      \strng{bibnamehash}{fde9282c0ecf245a63e4e9e3897fcc27}
+      \strng{authorbibnamehash}{fde9282c0ecf245a63e4e9e3897fcc27}
+      \strng{authornamehash}{fde9282c0ecf245a63e4e9e3897fcc27}
+      \strng{authorfullhash}{fde9282c0ecf245a63e4e9e3897fcc27}
+      \strng{authorfullhashraw}{fde9282c0ecf245a63e4e9e3897fcc27}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review}
+      \field{title}{Relativistic Cosmology. {I}}
+      \field{volume}{98}
+      \field{year}{1955}
+      \field{pages}{1123\bibrangedash 1126}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1103/PhysRev.98.1123
+      \endverb
+    \endentry
+    \entry{shields2026}{unpublished}{}{}
+      \name{author}{1}{}{%
+        {{hash=e9d5bb1585b403f899a1bd58dae8284f}{%
+           family={Shields},
+           familyi={S\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{fullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{fullhashraw}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{bibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorbibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authornamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorfullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorfullhashraw}{e9d5bb1585b403f899a1bd58dae8284f}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{10}
+      \field{month}{10}
+      \field{note}{Continuance Geometry Pass 05, version 0.1, Sections 2--7. Unpublished research source; a text snapshot is included in the companion package}
+      \field{title}{The shape, the carried turn, the clock and the complete history}
+      \field{year}{2026}
+      \field{dateera}{ce}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

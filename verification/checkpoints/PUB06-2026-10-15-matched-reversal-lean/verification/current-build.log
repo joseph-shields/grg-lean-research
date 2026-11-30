@@ -1,0 +1,375 @@
+⚠ [3493/3990] Replayed Continuance.OrbitalQuadrupole.ContinuousSphere
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:317:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:318:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:319:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:320:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:321:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:322:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:323:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:324:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:325:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:327:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:328:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:329:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:330:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:331:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:332:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:333:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:334:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:335:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:336:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:393:47: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:393:47: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:367:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:368:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:370:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:371:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:373:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:374:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:376:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:377:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:379:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:380:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:382:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:383:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:385:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:386:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:388:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:389:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:391:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSphere.lean:392:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3506/3990] Replayed Continuance.OrbitalQuadrupole.ContinuousSource
+warning: Continuance/OrbitalQuadrupole/ContinuousSource.lean:121:14: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Continuance/OrbitalQuadrupole/ContinuousSource.lean:130:8: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Continuance/OrbitalQuadrupole/ContinuousSource.lean:134:10: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Continuance/OrbitalQuadrupole/ContinuousSource.lean:152:10: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Continuance/OrbitalQuadrupole/ContinuousSource.lean:220:10: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Continuance/OrbitalQuadrupole/ContinuousSource.lean:298:4: Unused tactic linter: `change
+  M / (4 * Real.pi) * solidAngleIntegral obs +
+      M / (4 * Real.pi) * epsilon * solidAngleIntegral (fun n => (n ⬝ᵥ (A *ᵥ n)) * obs n) =
+    _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Continuance/OrbitalQuadrupole/ContinuousSource.lean:337:10: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+⚠ [3522/3990] Replayed Continuance.OrbitalQuadrupole.TwoFullInformationCoordinates
+warning: Continuance/OrbitalQuadrupole/TwoFullInformationCoordinates.lean:68:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3524/3990] Replayed Continuance.OrbitalQuadrupole.TwoFullInformationEigenbasis
+info: Continuance/OrbitalQuadrupole/TwoFullInformationEigenbasis.lean:64:72: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: Continuance/OrbitalQuadrupole/TwoFullInformationEigenbasis.lean:64:77: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullInformationEigenbasis.lean:210:22: This simp argument is unused:
+  vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullUpperEigenvector, twoFullLowerEigenvector, Pi.add_apply, vecTail]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullInformationEigenbasis.lean:210:31: This simp argument is unused:
+  vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullUpperEigenvector, twoFullLowerEigenvector, Pi.add_apply, vecHead]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3526/3990] Replayed Continuance.OrbitalQuadrupole.TwoFullFrobeniusEquiv
+warning: Continuance/OrbitalQuadrupole/TwoFullFrobeniusEquiv.lean:29:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullFrobeniusEquiv.lean:41:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3527/3990] Replayed Continuance.OrbitalQuadrupole.TwoFullDiagonalFrame
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:100:38: This simp argument is unused:
+  dotProduct_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullPlusAxis, twoFullCrossAxis, smul_dotProduct, dotProduct_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:105:38: This simp argument is unused:
+  dotProduct_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullMinusAxis, twoFullCrossAxis, smul_dotProduct, dotProduct_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:130:6: This simp argument is unused:
+  dotProduct_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullDiagonalFrameRows, two_full_plus_axis_unit n m hn hm hc0, two_full_minus_axis_unit n m hn hm hc1,
+    two_full_cross_axis_unit n m hn hm hc0 hc1, two_full_plus_minus_axis_orthogonal n m hn hm,
+    two_full_plus_cross_axis_orthogonal n m, two_full_minus_cross_axis_orthogonal n m]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:196:10: This simp argument is unused:
+  Matrix.col
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullDiagonalNormalGram, Matrix.mul_diagonal, Pi.smul_apply, hc, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:196:37: This simp argument is unused:
+  hc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullDiagonalNormalGram, Matrix.mul_diagonal, Matrix.col, Pi.smul_apply, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:211:10: This simp argument is unused:
+  Matrix.col
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullDiagonalNormalGram, Matrix.mul_diagonal, Pi.smul_apply, hc, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:211:37: This simp argument is unused:
+  hc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullDiagonalNormalGram, Matrix.mul_diagonal, Matrix.col, Pi.smul_apply, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:261:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:304:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:359:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:397:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:432:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:486:32: This simp argument is unused:
+  hE
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_assoc, hEEt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3528/3990] Replayed Continuance.OrbitalQuadrupole.TwoFullPhysicalCoordinates
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalCoordinates.lean:26:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalCoordinates.lean:56:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalCoordinates.lean:65:4: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullPhysicalCoordinateTensor, rotatePrintedTensor, two_full_frobenius_coordinates_smul,
+    stf_matrix_smul, Matrix.smul_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalCoordinates.lean:65:21: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullPhysicalCoordinateTensor, rotatePrintedTensor, two_full_frobenius_coordinates_smul,
+    stf_matrix_smul, Matrix.mul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3529/3990] Replayed Continuance.OrbitalQuadrupole.TwoFullPhysicalInformation
+info: Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean:281:18: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean:281:14: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean:359:20: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean:359:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean:371:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean:449:21: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean:449:39: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3533/3990] Replayed Continuance.OrbitalQuadrupole.IcosahedralOptimality
+info: Continuance/OrbitalQuadrupole/IcosahedralOptimality.lean:85:46: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: Continuance/OrbitalQuadrupole/IcosahedralOptimality.lean:86:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3685/3990] Replayed Continuance.TidalReconstruction.Covariance
+warning: Continuance/TidalReconstruction/Covariance.lean:317:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3688/3990] Replayed Continuance.TidalReconstruction.LocalMetric
+warning: Continuance/TidalReconstruction/LocalMetric.lean:301:76: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/TidalReconstruction/LocalMetric.lean:468:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+ℹ [3690/3990] Replayed Continuance.TidalReconstruction.OneChannelBounds
+info: Continuance/TidalReconstruction/OneChannelBounds.lean:35:2: Try this:
+  [apply] abel_nf
+⚠ [3763/3990] Replayed Continuance.TidalReconstruction.JointBounds
+info: Continuance/TidalReconstruction/JointBounds.lean:117:4: Try this:
+  [apply] abel_nf
+warning: Continuance/TidalReconstruction/JointBounds.lean:637:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Continuance/TidalReconstruction/JointBounds.lean:643:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3835/3990] Replayed Continuance.SpinReadout.QuarterUnitary
+warning: Continuance/SpinReadout/QuarterUnitary.lean:112:19: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/SpinReadout/QuarterUnitary.lean:112:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/SpinReadout/QuarterUnitary.lean:144:19: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/SpinReadout/QuarterUnitary.lean:144:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3839/3990] Replayed Continuance.SpinReadout.AngleOptimum
+warning: Continuance/SpinReadout/AngleOptimum.lean:565:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3840/3990] Replayed Continuance.SpinReadout.CalibrationBound
+warning: Continuance/SpinReadout/CalibrationBound.lean:44:13: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: Continuance/SpinReadout/CalibrationBound.lean:47:42: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+warning: Continuance/SpinReadout/CalibrationBound.lean:95:13: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: Continuance/SpinReadout/CalibrationBound.lean:98:15: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+✔ [3988/3990] Built Continuance.OrbitalQuadrupole.MatchedReversal (2.2s)
+✔ [3989/3990] Built Continuance (1.7s)
+Build completed successfully (3990 jobs).

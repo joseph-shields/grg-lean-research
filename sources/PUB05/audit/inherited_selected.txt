@@ -1,0 +1,23 @@
+test_01_swap_hyperfine_identity (verify_quantum.Checks.test_01_swap_hyperfine_identity) ... ok
+test_02_exchange_unitary (verify_quantum.Checks.test_02_exchange_unitary) ... ok
+test_03_local_formula (verify_quantum.Checks.test_03_local_formula) ... ok
+test_04_same_marginals_energy_opposite_readout (verify_quantum.Checks.test_04_same_marginals_energy_opposite_readout) ... ok
+test_05_uncontrolled_rank (verify_quantum.Checks.test_05_uncontrolled_rank) ... ok
+test_06_positive_hidden_state_witness (verify_quantum.Checks.test_06_positive_hidden_state_witness) ... ok
+test_07_exact_rank_ladder (verify_quantum.Checks.test_07_exact_rank_ladder) ... ok
+test_08_two_axes_obstruction (verify_quantum.Checks.test_08_two_axes_obstruction) ... ok
+test_09_three_axes_complete (verify_quantum.Checks.test_09_three_axes_complete) ... ok
+test_10_minimal_measurement_matrix (verify_quantum.Checks.test_10_minimal_measurement_matrix) ... ok
+test_11_all_mixed_and_pure_states (verify_quantum.Checks.test_11_all_mixed_and_pure_states) ... ok
+test_12_fifteen_real_parameter_necessity (verify_quantum.Checks.test_12_fifteen_real_parameter_necessity) ... ok
+test_13_noise_bound (verify_quantum.Checks.test_13_noise_bound) ... ok
+test_14_shot_covariance (verify_quantum.Checks.test_14_shot_covariance) ... ok
+test_15_nonideal_control_detected (verify_quantum.Checks.test_15_nonideal_control_detected) ... ok
+test_17_golden_identical_spin_state_stationary (verify_quantum.Checks.test_17_golden_identical_spin_state_stationary) ... ok
+test_18_local_pulse_selects_singlet_weight (verify_quantum.Checks.test_18_local_pulse_selects_singlet_weight) ... ok
+test_19_golden_local_pulse_phase_response (verify_quantum.Checks.test_19_golden_local_pulse_phase_response) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.745s
+
+OK

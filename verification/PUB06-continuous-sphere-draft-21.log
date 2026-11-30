@@ -1,0 +1,343 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+case e'_2
+⊢ (solidAngleIntegral fun n => n 0 ^ 4) = solidAngleMonomial 1 1 2
+
+case e'_3
+⊢ Real.pi * (4 / 5) = 0
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 ^ 3 * n 1) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 ^ 3 * n 2) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 ^ 3 * n 1) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+case e'_2
+⊢ (solidAngleIntegral fun n => n 0 ^ 2 * n 1 ^ 2) = solidAngleMonomial 1 1 2
+
+case e'_3
+⊢ Real.pi * (4 / 15) = 0
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 ^ 2 * n 1 * n 2) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 ^ 3 * n 2) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 ^ 2 * n 2 * n 1) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+case e'_2
+⊢ (solidAngleIntegral fun n => n 0 ^ 2 * n 2 ^ 2) = solidAngleMonomial 1 1 2
+
+case e'_3
+⊢ Real.pi * (4 / 15) = 0
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 ^ 3 * n 1) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+case e'_2
+⊢ (solidAngleIntegral fun n => n 0 ^ 2 * n 1 ^ 2) = solidAngleMonomial 1 1 2
+
+case e'_3
+⊢ Real.pi * (4 / 15) = 0
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 ^ 2 * n 1 * n 2) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+case e'_2
+⊢ (solidAngleIntegral fun n => n 0 ^ 2 * n 1 ^ 2) = solidAngleMonomial 1 1 2
+
+case e'_3
+⊢ Real.pi * (4 / 15) = 0
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 * n 1 ^ 3) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 * n 1 ^ 2 * n 2) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 ^ 2 * n 1 * n 2) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 * n 1 ^ 2 * n 2) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 * n 1 * n 2 ^ 2) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 ^ 3 * n 2) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 ^ 2 * n 2 * n 1) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+case e'_2
+⊢ (solidAngleIntegral fun n => n 0 ^ 2 * n 2 ^ 2) = solidAngleMonomial 1 1 2
+
+case e'_3
+⊢ Real.pi * (4 / 15) = 0
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 ^ 2 * n 2 * n 1) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 * n 2 * n 1 ^ 2) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 * n 2 ^ 2 * n 1) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+case e'_2
+⊢ (solidAngleIntegral fun n => n 0 ^ 2 * n 2 ^ 2) = solidAngleMonomial 1 1 2
+
+case e'_3
+⊢ Real.pi * (4 / 15) = 0
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 * n 2 ^ 2 * n 1) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 0 * n 2 ^ 3) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 1 * n 0 ^ 3) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+case e'_2
+⊢ (solidAngleIntegral fun n => n 1 ^ 2 * n 0 ^ 2) = solidAngleMonomial 1 1 2
+
+case e'_3
+⊢ Real.pi * (4 / 15) = 0
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+⊢ (solidAngleIntegral fun n => n 1 * n 0 ^ 2 * n 2) = solidAngleMonomial 1 1 2
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:286:4: error: unsolved goals
+case e'_2
+⊢ (solidAngleIntegral fun n => n 1 ^ 2 * n 0 ^ 2) = solidAngleMonomial 1 1 2
+
+case e'_3
+⊢ Real.pi * (4 / 15) = 0
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:277:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.

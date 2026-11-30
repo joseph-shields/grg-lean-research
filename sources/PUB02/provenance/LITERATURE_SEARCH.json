@@ -1,0 +1,22 @@
+{
+  "review_date": "2026-10-11",
+  "question": "Closest predecessors to exact scheduled observation and symbol-distance classification of rank-two invertible modular recurrences",
+  "query_groups": [
+    "Fibonacci recurrence linear codes Hamming distance finite fields",
+    "Lucas sequence codes arbitrary sampling schedules composite modulus",
+    "observability over commutative rings injective observability map",
+    "linear systems sampled observability data losses",
+    "rank of apparition zero indices Fibonacci Vinson",
+    "coding errors erasures minimum distance"
+  ],
+  "primary_sources": [
+    "koroglu2017",
+    "hermida2021",
+    "jungers2016",
+    "vinson1963",
+    "grs2014"
+  ],
+  "substantial_overlap": "Koroglu et al. 2017 complete-period prime-field cases; p=11 generator matches exactly.",
+  "not_asserted": "Exhaustive priority search or first discovery of recurrence-based codes.",
+  "review_endpoint": "Bounded predecessor comparison complete for author-review wording; specialist scrutiny and author approval pending."
+}

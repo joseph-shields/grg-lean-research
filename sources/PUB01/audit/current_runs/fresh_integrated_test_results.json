@@ -1,0 +1,74 @@
+{
+  "saved_regime_rows_checked": 3588,
+  "saved_recurrence_rows_reproduced": 1423,
+  "polynomial_normal_forms_checked": 19602,
+  "polynomial_state_actions_checked": 74052,
+  "scalar_kernel_image_pairs_checked": 8255,
+  "two_channel_readout_systems_checked": 31394,
+  "CRT_mirror_systems_checked": 1914,
+  "recurrence_starting_states_carry_checked": 118593,
+  "exact_cycle_word_shift_identities_checked": 38324,
+  "Fourier_cycle_width_cases": 32,
+  "Fourier_max_normalized_floating_residual": 6.775535486096496e-16,
+  "Fourier_tolerance": 1e-11,
+  "invariant_cycle_word_partitions_checked": 5991,
+  "q1553_language": [
+    {
+      "digits": 1,
+      "distinct_words": 10,
+      "alphabet_possible_words": 10
+    },
+    {
+      "digits": 2,
+      "distinct_words": 100,
+      "alphabet_possible_words": 100
+    },
+    {
+      "digits": 3,
+      "distinct_words": 1000,
+      "alphabet_possible_words": 1000
+    },
+    {
+      "digits": 4,
+      "distinct_words": 1552,
+      "alphabet_possible_words": 10000
+    },
+    {
+      "digits": 5,
+      "distinct_words": 1552,
+      "alphabet_possible_words": 100000
+    },
+    {
+      "digits": 6,
+      "distinct_words": 1552,
+      "alphabet_possible_words": 1000000
+    },
+    {
+      "digits": 7,
+      "distinct_words": 1552,
+      "alphabet_possible_words": 10000000
+    },
+    {
+      "digits": 8,
+      "distinct_words": 1552,
+      "alphabet_possible_words": 100000000
+    }
+  ],
+  "q1553_forbidden_four_digit_example": "0000",
+  "q1553_smallest_real_four_digit_word": "0006",
+  "centralizer_counts_bruteforce_systems": 14,
+  "q99_full_dynamical_centralizer": "1527301220708047044242522942002479551553132394691453628177815961600000000000",
+  "q99_cycle_type": {
+    "1": 9,
+    "2": 45
+  },
+  "q99_affine_centralizer": 540,
+  "additive_source_target_modulus_pairs": 3481,
+  "fraction_coordinate_checks": 58302,
+  "polynomial_rule_onset_state_cases_checked": 121134,
+  "q178_recurrence_onset_from_one": 1,
+  "test_methods_run": 15,
+  "test_method_failures": 0,
+  "test_method_errors": 0,
+  "seconds": 2.1976311819999808
+}

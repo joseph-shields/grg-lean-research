@@ -1,0 +1,22 @@
+[
+  {
+    "document": "Controlled_Two_Spin_Reconstruction_v0.1.pdf",
+    "pages": 11,
+    "changed_pages_from_inspected_layout": [
+      2,
+      5,
+      7,
+      10
+    ],
+    "pdf_sha256": "3004365269b72dfd504c98626acba19a11daa62e8e814519786ea9bd746d1c35"
+  },
+  {
+    "document": "Verification_Supplement_v0.1.pdf",
+    "pages": 7,
+    "changed_pages_from_inspected_layout": [
+      1,
+      4
+    ],
+    "pdf_sha256": "d711b8b08164a632d91883c2485257357b1bb7f0461cabb0b33b880b3c8d4d2f"
+  }
+]

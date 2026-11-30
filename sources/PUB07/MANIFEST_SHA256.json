@@ -1,0 +1,19 @@
+{
+  "SOURCE_NOTES.md": "6b99d5c90fd9b9d80ae0eea8f5758fd7aca02599bbe7979c496f5c8c0d260540",
+  "verification_results.json": "1e81da3b99cb6b3b2c5c579eb8aa98a2c48ac18d41f91c95ac5f8039642932df",
+  "verification_checks.py": "8d3275d6020d51d6cb00fdbc324e3d3dd67027f718beeb0e7c29894dbc175a36",
+  "BRANCH_EXCHANGE_CHECK.md": "b71bd1132388c40ae4d9b0e42510644a9e2273cfa784b817a0c14f53831b1e0c",
+  "requirements.txt": "a9029fbebed80d5530d9a770340843cfd032aac6af297d237cc24b758537ea81",
+  "Reciprocal_Radiation_Consistency_v1_4_1.tex": "2710ad9b68070470d29ee615a537e4d8cba23d82eb4e9c6230326b1177f30d97",
+  "Reciprocal_Radiation_Consistency_v1_4_1.log": "40a0a680780fba58a1dcb30813df48467c885d1699ae25c3e2e06359ccd71ba4",
+  "page_comparison.json": "64812c2fb7d15e92cacfac675612bd338117836d3c4787e09e045433b56f379e",
+  "relationalpaper.sty": "77d805724f17b00881ef44cb7ea6ecf01ff2d93b32e71b27cf33cbae480721b6",
+  "Reciprocal_Radiation_Consistency_v1_4_1.pdf": "c7b0de730a10445e55f3de119056b3ea5446f8eb65c5b7a979b6860bf0da19a6",
+  "abstract_only.patch": "4bccc41108658e041d393caa84adbcf8ccbf2a970911d886cdb192cd2c5503b0",
+  "README.md": "7c0cf4b507631bb9eb512f6d32ec179693531fa17de36c3d9c0bfe8a65c0f5be",
+  "CHANGELOG.md": "e46f0fce231fa4f8bad73a9f798788becaa76786057711db8dd46ef294648832",
+  "qa_summary.json": "8f4bd36ce220e4cc9668df11402d669c49063476a86098090be6674ca153e3ae",
+  "SOURCE_NOTES_v1_4_original.md": "8653a3486fbe6e1405b37a04d4c93e29202fbd8cc653e0121f1edc14440f2382",
+  "scientificpaper.sty": "4aa450d04367cca2e9219b5490d440af38c43f8f82ff514b150028d497b94346",
+  "build.sh": "4e22841efced63e8189c8c16242d2f26eef0bb8ab0ea3dffaa4822c73537933a"
+}

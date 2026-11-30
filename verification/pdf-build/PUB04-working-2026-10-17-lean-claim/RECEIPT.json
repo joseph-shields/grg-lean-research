@@ -1,0 +1,50 @@
+{
+  "document": "PUB04 proof-aligned working manuscript 0.1d, 17 October 2026",
+  "status": "rendered_with_resolved_bibliography_and_visually_checked; frozen_source_Proposition_2_1_remains_partial",
+  "working_source": "/home/joe/Work/continuance-proof-packages/sources/PUB04/source/paper.tex",
+  "working_source_sha256": "76cf2e9b909770ca9e7db516fd9c53a81557c32d0bbf17d5ba4f0983b28c3e7a",
+  "bibliography_source": "/home/joe/Work/continuance-proof-packages/sources/PUB04/source/references.bib",
+  "bibliography_source_sha256": "08aeaa1e8f30736875fc25d9c8015de7e4d25114bb078620aebd538e87fb7cef",
+  "working_pdf": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Working manuscript 2026-10-17.pdf",
+  "working_pdf_sha256": "059f7dac1f15456cc87592805ddbab77ac2d80581f598d2bb74f69bbcafe9734",
+  "preserved_delivered_pdf": "/home/joe/Work/continuance-proof-packages/sources/PUB04/Source_Pair_Filtering_v0.1.pdf",
+  "preserved_delivered_pdf_sha256": "4fc4b8015510ab867302d12709c0c6bb63c2d85c4d5faff351112965465aa140",
+  "build_workspace": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB04-working-2026-10-17-lean-claim/workspace",
+  "build_command": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH tectonic -C --keep-logs --keep-intermediates -o .. paper.tex",
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17",
+    "biber_binary_sha256": "ff87e30fbc1958acf16a1772973d40eeb7635a9d5ea59f5162df549802c611df"
+  },
+  "build_logs": [
+    "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB04-working-2026-10-17-lean-claim/tectonic-biber217.stdout",
+    "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB04-working-2026-10-17-lean-claim/tectonic-biber217.stderr",
+    "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB04-working-2026-10-17-lean-claim/paper.log",
+    "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB04-working-2026-10-17-lean-claim/paper.blg"
+  ],
+  "checks": {
+    "pages": 13,
+    "working_source_copy_exact": true,
+    "published_pdf_copy_exact": true,
+    "frozen_delivered_pdf_unchanged": true,
+    "references_entries": 10,
+    "references_page": 13,
+    "undefined_citations": false,
+    "undefined_references": false,
+    "empty_bibliography": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "all_pages_contact_sheet_reviewed": true,
+    "detail_pages_reviewed": [
+      3,
+      13
+    ],
+    "contact_sheet": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB04-working-2026-10-17-lean-claim/qa-contact-sheet.png"
+  },
+  "limitations": [
+    "The frozen author-review Proposition 2.1 has a broader uniqueness wording than the Lean-checked globally C² decaying difference class; its registry result remains partial.",
+    "A rendered PDF does not establish mathematical correctness or independent review.",
+    "Native full-page viewing inside Obsidian remains open."
+  ],
+  "failed_attempt_reference": "verification/working-pdfs/PUB04-2026-10-17-admissible-claim/README.md; prior no-op Biber QA render has unresolved citations and empty bibliography and is retained as historical evidence."
+}

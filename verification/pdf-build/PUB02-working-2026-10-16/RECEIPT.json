@@ -1,0 +1,22 @@
+{
+  "edition": "PUB02 working supplement 2026-10-16 paired with unchanged 2026-10-12 working parent",
+  "build_command": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH tectonic -C --keep-logs --keep-intermediates -o .. supplement.tex",
+  "working_directory": "verification/pdf-build/PUB02-working-2026-10-16/workspace",
+  "tectonic_version": "Tectonic 0.17.0",
+  "biber_binary_sha256": "ff87e30fbc1958acf16a1772973d40eeb7635a9d5ea59f5162df549802c611df",
+  "source_sha256": "be47dcbf711b4daa63c6ac61b3cc03a486a8c6e6d31fde9d95d2646a4bf6d804",
+  "parent_pdf_sha256": "077df29fc6c2f0653d19a268700669f2ded7bbacb6cd4a7e079a6e058545af88",
+  "supplement_pdf_sha256": "669ade9c7b2c03fe2c43bb8685bde74f92fed70692c5959154a9d7a8c54c08ce",
+  "published_copy_sha256": "669ade9c7b2c03fe2c43bb8685bde74f92fed70692c5959154a9d7a8c54c08ce",
+  "page_count": 6,
+  "page_size": "A4",
+  "checks": {
+    "corrected_impersonal_phrase_in_extracted_text": true,
+    "old_personal_phrase_absent": true,
+    "parent_hash_printed": true,
+    "no_undefined_citations_or_references": true,
+    "no_overfull_boxes": true,
+    "corrected_page_5_visually_inspected": true
+  },
+  "scope": "Local working supplement rendering. Parent paper unchanged; delivered source package PDFs and prior working PDF retained. Independent mathematical review and native Obsidian full-page viewing remain open."
+}

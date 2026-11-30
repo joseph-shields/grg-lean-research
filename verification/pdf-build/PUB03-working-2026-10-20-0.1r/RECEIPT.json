@@ -1,0 +1,50 @@
+{
+  "edition": "PUB03 authoritative matched 0.1r paper/supplement, 20 October 2026",
+  "status": "conditional angular-speed wording corrected and two unnumbered source clauses Lean checked",
+  "working_sources": {
+    "sources/PUB03/source/paper.tex": "04b82961345ba742d5bf46e4bc903b5d6cac944851ea147abbeafee0298cf9b7",
+    "sources/PUB03/source/supplement.tex": "624d460bdd1ffc7793602f8889a69e4ca8e1b4e5b2e84ff8141ce67fdf104d4b",
+    "sources/PUB03/source/parent_identity.tex": "fb9a5cb1e12857cdbd8f7342b54b498a9e677c051f51fa20be1c6a210b3a5c51",
+    "sources/PUB03/source/references.bib": "09e4afea70d07fe720d215be039ad2eccfe833ec4754f12e9b7aac862701ac75"
+  },
+  "reading_files_sha256": {
+    "Papers/PUB03 - Tidal Reconstruction from Distance Histories.md": "e01517e427eb60e7b9696d72c6ea25d05239f83d953c8811f3c50098bea8b20d",
+    "Supplements/PUB03 - Verification Supplement.md": "d0c50b3a050ff9455d3bcc511229b75cd17243e34b6dec89b8a134beaa0b7907",
+    "00 - Papers Index.md": "353a806715002c3100ac992a97b34de0c6743e4852fba1dd37c1c072c6250f27"
+  },
+  "working_pdfs": {
+    "parent": {
+      "path": "docs/PUB03 - Working manuscript 2026-10-20-0.1r.pdf",
+      "sha256": "c3c7669433723041d6dfd7bb3ca174defb3dd140476156b04e99cf8ce9ff8f0a",
+      "pages": 14
+    },
+    "supplement": {
+      "path": "docs/PUB03 - Working supplement 2026-10-20-0.1r.pdf",
+      "sha256": "e5f4baf59ce9173fdfa7118eae77a56d69c7752d4d46e086773dea0789a2ef5d",
+      "pages": 7,
+      "printed_parent_sha256": "c3c7669433723041d6dfd7bb3ca174defb3dd140476156b04e99cf8ce9ff8f0a"
+    }
+  },
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17"
+  },
+  "build_command": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH tectonic -C --keep-logs --keep-intermediates -o .. paper.tex / supplement.tex in copied workspace",
+  "checks": {
+    "source_copies_match_live": true,
+    "pdf_copies_match_build": true,
+    "printed_parent_hash_matches_pdf": true,
+    "parent_page_7_inspected": true,
+    "supplement_pages_1_and_2_inspected": true,
+    "final_logs_undefined_references": false,
+    "final_logs_undefined_citations": false,
+    "final_logs_overfull_boxes": false,
+    "final_logs_missing_characters": false,
+    "transient_tectonic_output_overfull_warning_on_parent_page_2": true
+  },
+  "preserved_previous_edition": "verification/working-editions/PUB03-0.1q/",
+  "limitations": [
+    "Selected PDF pages inspected; native full-page Obsidian QA remains open.",
+    "The cited-literature comparison and physical input calibration still require independent review."
+  ]
+}

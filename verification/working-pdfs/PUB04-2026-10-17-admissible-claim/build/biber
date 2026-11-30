@@ -1,0 +1,3 @@
+#!/bin/sh
+# Existing paper.bbl is unchanged because this revision adds no citation.
+exit 0

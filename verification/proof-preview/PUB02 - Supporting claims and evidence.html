@@ -1,0 +1,224 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB02 - Supporting claims and evidence</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB02 — supporting claims and evidence</h1>
+<p><strong>Status:</strong> The eleven numbered results are Lean checked. This map covers the
+additional claims that must be resolved before the whole paper can be called
+complete. A finite check is evidence for its stated inputs; it does not prove a
+general algorithm correct.</p>
+<p><strong>Reading order:</strong> Result index →
+Manuscript →
+the sections below. The original source edition and archived supplement remain
+under <code>sources/PUB02/</code>; the checked formal files are under
+<code>Continuance/ScheduledRecovery/</code>.</p>
+<h2>Frozen-source readiness sweep (19 October 2026)</h2>
+<p>This 19 October sweep used the then-current 422-line working <code>sources/PUB02/source/paper.tex</code>, SHA-256
+<code>57671c97be4761220bb30d70df86806a7e7677e51bf1ca0f72240b4ed788fbff</code>. The preserved 423-line frozen review snapshot is <code>review/source_snapshots/PUB02/paper.tex</code> in the supplied review tree, SHA-256 <code>16fe42670752b586d2d4d8261babad71f44ac5343b8bbf13e15ac9ccac6b41ff</code>; current working edition 0.1b has SHA-256 <code>ff17714066daab4dcb7da941c19698a95deac071faf3b43d0daabcb054be4f59</code>.
+Its 11 numbered statements are Lean checked. The source-order comparison found
+one unnumbered mathematical bridge needing its own binding: the two-reading
+determinant criterion at line 115. It is now registered as
+<code>PUB02/TWO-READING-DETERMINANT-RECOVERY</code> with two checked Lean declarations
+and the readable explanation in PUB02 - Recurrence and sampling proof.</p>
+<p>The remaining source material falls into the finite examples, table, figures,
+algorithm claims, citation comparisons and scope limits mapped below. The
+mathematical examples have the listed Lean or independent finite checks.
+The <strong>whole paper remains open</strong> because unrestricted Python inverse, distance
+and decoder input/runtime semantics have not been fully refined against their
+formal contracts; the decoder's typed validation, row, <code>zip</code>, cap and search loops have a Lean bridge,
+and source-level finite comparisons are recorded separately.
+The <code>sequence_pair</code> binary arithmetic now has a general Lean proof and a
+bounded independent source-code check in PUB02 - Fast doubling implementation proof.
+The claimed $O(mq^2)$ decoder cost, fast doubling and trial-division/projective
+search are descriptions of the supplied implementation, not Lean complexity
+proofs. External historical comparison and independent mathematical/software
+review remain open, as does full-page visual inspection in Obsidian. The source
+edition and dated working PDFs have distinct build and execution provenance.</p>
+<h2>Mathematical examples and explanatory claims</h2>
+<table>
+<thead>
+<tr>
+<th>Manuscript location</th>
+<th>Claim</th>
+<th>Current evidence</th>
+<th>Remaining work</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model and recovery problem; opening record</td>
+<td>State $(7,11)$ modulo 30 produces $(7,11,18,29,17,16,3,19,22)$</td>
+<td>Lean: <code>modulo30_nine_readings</code> in <code>Examples.lean</code>; exact data in <code>data/examples.json</code></td>
+<td>None for this finite equality</td>
+</tr>
+<tr>
+<td>Dynamics</td>
+<td>$U$ has determinant $-1$ and the displayed predecessor; the full state is reversible</td>
+<td>Lean: <code>updateEquiv</code>, <code>shiftEquiv</code> in <code>Fibres.lean</code> and matrix identities in <code>Identities.lean</code></td>
+<td>State the exact matrix-to-pair correspondence together in the proof narrative</td>
+</tr>
+<tr>
+<td>After Lemma 2.1</td>
+<td>Two readings recover the state exactly when their determinant is a unit</td>
+<td>Lean: <code>sampling_determinant</code>, <code>two_reading_determinant_unit_iff_gcd</code>, <code>two_reading_recovery_iff_determinant_unit</code>; readable bridge</td>
+<td>None for the mathematical criterion</td>
+</tr>
+<tr>
+<td>Three readings and Table 1</td>
+<td>Pair fibres have sizes 2, 3, 5; joint fibre 1; image counts 450, 300, 180, 900</td>
+<td>Lean: <code>modulo30_pair03_fibre</code> through <code>modulo30_triple_image</code> in <code>LagReduction.lean</code></td>
+<td>None for the stated finite counts</td>
+</tr>
+<tr>
+<td>Three-reading inverse</td>
+<td>$f=y_8-10y_3-3y_0$ for all 900 states; $(7,29,22)$ returns $(7,11)$</td>
+<td>Lean: <code>modulo30_triple_explicit_inverse</code>, <code>modulo30_worked_readings</code>; supplied test 06</td>
+<td>None for the stated formula</td>
+</tr>
+<tr>
+<td>Sampling plateau and Figure 1</td>
+<td>Sampling every five updates leaves five states; adding time six removes the ambiguity</td>
+<td>General Lean: <code>uniform_schedule_fibre_card</code>; finite Lean: <code>modulo30_strobe_and_repair</code>; independent direct enumeration checks all ten plotted row pairs in <code>verification/pub02-support-audit.json</code></td>
+<td>None for the plotted finite series; retain the general Lean theorem and source model distinction</td>
+</tr>
+<tr>
+<td>Sensor example</td>
+<td>Modulo 89, $(1,10)$ is an eigen-reading and $(79,1)$ is invisible at every time</td>
+<td>Lean: <code>modulo89_sensor_determinant</code>, <code>modulo89_sensor_invisible_all_times</code>, <code>modulo89_sensor_history_formula</code> in <code>Sensors.lean</code></td>
+<td>None for the stated mathematical example</td>
+</tr>
+<tr>
+<td>Prime ranks in nine-reading example</td>
+<td>$z_1(2)=3$, $z_1(3)=4$, $z_1(5)=5$</td>
+<td>Lean: <code>modulo2_sampling_rank</code>, <code>modulo3_sampling_rank</code>, <code>modulo5_sampling_rank</code></td>
+<td>None for the three rank values</td>
+</tr>
+<tr>
+<td>Nine-reading separation</td>
+<td>The nine consecutive readings modulo 30 have state distance 6; hence two substitutions, five erasures, or one substitution and three erasures are uniformly correctable</td>
+<td>Lean: <code>modulo30_nine_distance</code>, <code>modulo30_nine_damage_limits</code> in <code>Examples.lean</code>; general theorem in <code>Damage.lean</code>; supplied tests 17–19</td>
+<td>None for the stated mathematical distance and uniform budgets</td>
+</tr>
+<tr>
+<td>Printed damaged word</td>
+<td>With substitutions at times 2 and 6, the printed received word identifies one in-budget state</td>
+<td>Lean: <code>modulo30_printed_damaged_unique</code>, with the actual state $(7,11)$ supplied as the fitting witness</td>
+<td>None under the stated recurrence and two-substitution model; real-world model validity remains an assumption</td>
+</tr>
+<tr>
+<td>Sharpness example</td>
+<td>$(0,15)$ differs from zero in six readings; printed received word is three substitutions from each</td>
+<td>Lean: <code>modulo30_sharp_difference_readings</code>, <code>modulo30_three_error_boundary</code>, and failure at three substitutions in <code>modulo30_nine_damage_limits</code>; general converse in <code>Damage.lean</code></td>
+<td>None for the exact boundary; the displayed record and abstract non-uniqueness are both checked</td>
+</tr>
+<tr>
+<td>Prime-power contrast</td>
+<td>Modulo 5 and 25, times $(0,25)$ have fibre sizes 5 and 25, while state separation remains zero</td>
+<td>Lean: general radical theorem and existing finite contrast in <code>Radical.lean</code></td>
+<td>None for the numerical contrast; keep fibre and distance meanings distinct</td>
+</tr>
+<tr>
+<td>Complete-period comparison, Table 2</td>
+<td>Finite codes at primes 7, 11 and 19 have the displayed lengths, ranks, distances and weight counts</td>
+<td>Readable Lean certificate checks all three cases; independent direct enumeration of all 49, 121 and 361 states in <code>verification/pub02-support-audit.json</code> agrees, as does supplied test 25</td>
+<td>Independent specialist comparison remains open before any priority claim</td>
+</tr>
+<tr>
+<td>Rate statement</td>
+<td>An injective $m$-reading record carries $q^2$ states and rate $2/m$ base-$q$ symbols</td>
+<td>Lean rate definition and theorem uses the actual vector record, $q\ge2$ and its positive sample count</td>
+<td>None for the stated mathematical rate; operational channel capacity is not asserted</td>
+</tr>
+</tbody>
+</table>
+<h2>Algorithms and verification claims</h2>
+<p>The nine-reading certificate is a finite Lean proof, separate from the
+general distance theorem. <code>modulo30_nine_distance</code> reduces the actual
+sampling matrix to its nine explicit rows. It checks the lower bound for
+every nonzero vector in $(\mathbb Z/30\mathbb Z)^2$ and checks that $(0,15)$
+attains weight six. The Lean kernel audits the resulting proof term; this
+uses ordinary <code>decide</code>, not native computation as an extra axiom. The
+general theorem then turns distance six into the stated damage thresholds.</p>
+<table>
+<thead>
+<tr>
+<th>Manuscript location</th>
+<th>Claim</th>
+<th>Current evidence</th>
+<th>Remaining work</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reference algorithms</td>
+<td>Consecutive-word syndrome equations are necessary and sufficient for consistency</td>
+<td>Lean: <code>consecutive_syndrome_iff_record</code> in <code>Algorithms.lean</code>; supplied exhaustive test 26 over 9,350 short words</td>
+<td>None for the mathematical criterion; Python implementation correspondence remains part of software review</td>
+</tr>
+<tr>
+<td>Reference inverse</td>
+<td>Extended Euclidean recovery returns the unique state for an attained injective record; it checks the entire supplied word</td>
+<td>Mathematical inverse and consistency proved in <code>Fibres.lean</code>; closed <code>backward</code> coordinates, <code>sequence_pair</code> arithmetic, sorting/replay, nonnegative Bézout loop, mathematical return path, three-way scheduled result contract, ordinary tagged finite-list validation, and validated caller-order to scheduled-record bridge Lean checked; source-order branch audit and 2,140 independently enumerated source outcomes checked in a bounded domain; supplied methods 04–08, 21</td>
+<td>Prove unrestricted Python object/exception refinement; standalone negative Bézout inputs remain outside the checked domain</td>
+</tr>
+<tr>
+<td>Damage decoder</td>
+<td>Exhaustive search returns one state only if exactly one candidate fits; its stated cap is $10^6$ states</td>
+<td>Lean typed validation, row, zip, cap and search proof for tagged finite inputs; 45,680 independent source-bound comparisons, 24 cap controls and 13 invalid-input controls in <code>verification/pub02-decoder-audit.json</code>; ten Python-object boundary controls in <code>verification/pub02-decoder-object-boundary.json</code>; supplied tests 17–24</td>
+<td>Full Python-semantics/source-to-Lean refinement on unrestricted inputs and independent software review remain open</td>
+</tr>
+<tr>
+<td>Distance implementation</td>
+<td>Trial division, projective-period search, list buckets, lifted witness and optimal-distance integer expression implement their typed mathematical formulas</td>
+<td>prime factors, rank search, distance and witness and optimum runner Lean checked; bounded source audit: 249 factor outputs, 368 ranks, 56 composite rejections, 1,887 distances, 1,887 witnesses, 1,440 optimum settings and six validation controls</td>
+<td>Unrestricted Python object/exception and <code>Counter</code> runtime semantics; independent review remains open</td>
+</tr>
+<tr>
+<td>Test-suite counts</td>
+<td>26 methods, 621 fibre systems, 621 distance systems, 7,425 schedule comparisons, and other supplement counts</td>
+<td><code>verification/pub02-support-audit.json</code> maps all 28 archived counters to their source methods, matches normal/optimized values and fresh 26-method pass lists, and independently derives 13 loop-bound totals</td>
+<td>None for count provenance; software correctness on unrestricted inputs remains a separate gate</td>
+</tr>
+<tr>
+<td>Figure values</td>
+<td>Two figures plot exact constructed residues and fibre counts</td>
+<td>Independent recurrence enumeration checks all 19 CSV rows and source caption semantics; archived figure-ledger input and six output hashes match; both PNGs and working PDF pages visually inspected</td>
+<td>Actual full-page viewing in Obsidian remains open</td>
+</tr>
+</tbody>
+</table>
+<h2>Finite data and count audit</h2>
+<p>Run <code>python3 tools/check_pub02_support.py</code> from the proof-tree root to recreate
+<code>verification/pub02-support-audit.json</code>. The checker does <strong>not</strong> import the
+paper's fast-doubling, fibre, distance or decoder implementation. It iterates
+the recurrence directly and enumerates all 900 modulo-30 states for the
+plotted schedules and damaged word. All ten sampling-figure row pairs and all
+nine damaged-record rows match their CSVs. Only $(7,11)$ is within two
+substitutions of the plotted received word.</p>
+<p>For Table 2 it independently enumerates the complete state sets at primes
+7, 11 and 19, obtaining respectively periods 16, 10, 18; ranks 8, 10, 18;
+distances 14, 9, 17; and weight multiplicities $(0:1,14:48)$,
+$(0:1,9:100,10:20)$, and $(0:1,17:324,18:36)$. These direct-enumeration
+checks are independent of the paper's optimized routines. The separate Lean
+certificates prove the same finite table entries from the defined sampled
+records; neither method establishes a literature priority claim.</p>
+<p>The same receipt maps each of 28 archived counters to its named test method.
+The archived normal and optimized counters agree, and both fresh source-bound
+26-method pass lists match the source method names. Thirteen domain totals,
+including the 621 fibre/distance systems, 132,273 states, 131,652 nonzero
+differences, 7,425 candidate schedules and 9,350 syndrome words, are
+recomputed from the explicit loop bounds. Other archived counters retain
+their execution provenance but were not independently rederived here.
+Both supplied figure PNGs were inspected: labels, square/circle or cross/open
+circle markers, and solid/dashed lines distinguish the series without relying
+only on colour. Obsidian full-page visual QA remains open.</p>
+<h2>Prose and provenance</h2>
+<p>The working main manuscript and its Obsidian reading copy use impersonal
+scientific prose. Authorship, citations and contribution disclosures identify
+provenance and are not personal appeals. The archived source supplement retains
+one first-person phrase ("Our complete-period modulo-11 generator"). The
+separately labelled working supplement
+replaces it with "The complete-period modulo-11 generator" and records the
+exact source patch. Preserved originals and archived evidence remain intact.</p>
+<p>The supplied source, its tests and the new Lean certificates have different
+roles. The paper's infinite-family conclusions rest on the numbered proofs.
+The finite table now has concrete Lean certificates. Software outputs still
+need the implementation correspondence and review listed above. No whole-paper
+completion is claimed.</p>
+<p>PUB02 proof package · Evidence labels</p></body></html>

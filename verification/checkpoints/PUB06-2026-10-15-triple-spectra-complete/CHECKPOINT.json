@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-10-15T18:01:38.149899+11:00",
+  "scope": "PUB06 supplement complete: actual five-dimensional information characteristic polynomials and one simple/two doubled roots Lean checked for all twenty source triples. Numbered Corollary 5.2 remains previously checked. Plain non-Git tree.",
+  "files_sha256": {
+    "Continuance.lean": "fef821543ee781975e6ff01a690345d8e96c286d30c31d8f5dd0021020afb521",
+    "AxiomAudit.lean": "0d55296bd10a8072a0ef94b279a2b0b1cc91a94b642eaaf96b0948c1264aa9bb",
+    "claim-registry.json": "df3593dbf8395bf9bf315535e79c11f71daffaa0c9191fb903f05ff89002784a",
+    "Continuance/OrbitalQuadrupole/IcosahedralTripleSigns.lean": "f117919b8313338c90090833a198a713937a6517209dff6ec511a1bbd0502316",
+    "Continuance/OrbitalQuadrupole/IcosahedralTripleInformation.lean": "494b187d50893468c61a47a45f992c8bef09a0b5b9ca3f0069688aadfecf678d",
+    "Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrum.lean": "56200e4d680a0846ef535cd4bcd8f64c971440f7cc6551f9d517854949f21b68",
+    "Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumSymmetry.lean": "afb1f25084d1543e2aac13c16de0c72a011dd1deb2978d27a48fa0aba3744ab4",
+    "Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumTransport.lean": "dcc87370a421c86bf0ad1b1c481227a5551683d4297fa182d0d254a8f5c56b70",
+    "Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.lean": "e520116e91c40d8cad58ee4e9fcc860754f409014c7de4541564c4453115b9d0",
+    "docs/PUB06 - Triple orientation classes proof.md": "5cda3ccc2c2f5e2122df81c07dd310ceb45f43a6ad2116c7a7180787a11652fa",
+    "docs/PUB06 - Orbit-record erasure proof.md": "fd2b6b7b9a4225e825bce489b0cebed790f3fb6871ae399eeddf942f14182012",
+    "docs/PUB06 - Proof Package.md": "d23fa624ddfafe9dce533db38667a8d01768334daf8b15528173441b2d326bd3",
+    "docs/00 - Proof Packages.md": "43058cd5811fbb64f380ecb6c940e96e691730b76c31a442850a6df3e595a0a5",
+    "verification/current-proof-receipt.json": "c2475da1f5facbf38d662fa05de0ec126b5e6fd6659ac066e34193f3c2bf71db",
+    "verification/current-build.log": "0f8f4570bdbfe63af41cd112d67320f19c17bb3f495a5e4fe961965051a1d9e7",
+    "verification/current-axioms.log": "4d598fed1a4ccfccc86bb566b24f3520fa3470bd966b872d5787a00207cd3751",
+    "verification/proof-preview/render-receipt.json": "f410d53fe22b09981825d1839887517321e51f40070b90a354b8bb8589db9246",
+    "verification/computations/PUB06-three-plane-exact.json": "e45d4cfa65ee34a3ccf1f63a447f172b94ef579cea4542bd8cf0c0138c329693"
+  },
+  "supplement_source_sha256": "fab0e3f33095acbb53ec017a91c27e6ddb24b3fd0f60e86d109b205c27c5f1b7"
+}

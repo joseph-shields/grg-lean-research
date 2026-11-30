@@ -1,0 +1,93 @@
+import Continuance.NumberOcean.QuadraticCarrier
+import Mathlib.NumberTheory.Real.GoldenRatio
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+
+/-! # GRG T3: golden continuation is the existing unit-copy recurrence
+
+Source: condensed construction v0.15, T3; atlas T3a–b.
+The state update is definitionally NumberOcean.advance at coefficient one.
+-/
+
+namespace Continuance.GRG
+
+noncomputable section
+
+/-- The same retained/forward update already formalized in Number Ocean. -/
+abbrev copyUpdate : ℝ × ℝ → ℝ × ℝ := Continuance.NumberOcean.advance 1
+
+theorem copy_update_coordinates (state : ℝ × ℝ) :
+    copyUpdate state = (state.2, state.1 + state.2) := by
+  simp [copyUpdate, Continuance.NumberOcean.advance]
+
+theorem copy_update_reversible (state : ℝ × ℝ) :
+    Continuance.NumberOcean.reverse 1 (copyUpdate state) = state :=
+  Continuance.NumberOcean.reverse_after_continue 1 state
+
+def goldenShare : ℝ := Real.goldenRatio⁻¹
+
+theorem golden_share_equation : goldenShare ^ 2 + goldenShare = 1 := by
+  unfold goldenShare
+  rw [Real.inv_goldenRatio]
+  nlinarith [Real.goldenConj_sq]
+
+theorem golden_ratio_eq_share_add_one : Real.goldenRatio = goldenShare + 1 := by
+  unfold goldenShare
+  rw [Real.inv_goldenRatio]
+  linarith [Real.goldenRatio_add_goldenConj]
+
+def ratioUpdate (x : ℝ) : ℝ := 1 / (1 + x)
+
+def goldenContrast (x : ℝ) : ℝ :=
+  (x - goldenShare) / (x + Real.goldenRatio)
+
+theorem positive_copy_ratio (P F : ℝ) (hF : 0 < F) (hP : 0 < P) :
+    (copyUpdate (P, F)).1 / (copyUpdate (P, F)).2 = ratioUpdate (P / F) := by
+  rw [copy_update_coordinates]
+  dsimp [ratioUpdate]
+  have hsum : P + F ≠ 0 := ne_of_gt (add_pos hP hF)
+  field_simp
+  ring
+
+theorem golden_contrast_step (x : ℝ) (hx : 0 < x) :
+    goldenContrast (ratioUpdate x) = -goldenShare ^ 2 * goldenContrast x := by
+  have ha : 0 < goldenShare := inv_pos.mpr Real.goldenRatio_pos
+  have hstep : 0 < ratioUpdate x := by unfold ratioUpdate; positivity
+  have hden : x + Real.goldenRatio ≠ 0 := ne_of_gt (add_pos hx Real.goldenRatio_pos)
+  have hden' : ratioUpdate x + Real.goldenRatio ≠ 0 :=
+    ne_of_gt (add_pos hstep Real.goldenRatio_pos)
+  have hx1 : 1 + x ≠ 0 := ne_of_gt (by linarith)
+  unfold goldenContrast
+  rw [golden_ratio_eq_share_add_one] at *
+  dsimp [ratioUpdate] at *
+  field_simp
+  linear_combination
+    (goldenShare ^ 2 * (-x - 1) + goldenShare * (x ^ 2 + x - 1) - x - 1) *
+      golden_share_equation
+
+theorem golden_ratio_orbit_positive (x : ℝ) (hx : 0 < x) (n : ℕ) :
+    0 < ratioUpdate^[n] x := by
+  induction n with
+  | zero => exact hx
+  | succ n ih =>
+      rw [Function.iterate_succ_apply']
+      unfold ratioUpdate
+      positivity
+
+theorem golden_contrast_iterate (x : ℝ) (hx : 0 < x) (n : ℕ) :
+    goldenContrast (ratioUpdate^[n] x) =
+      (-goldenShare ^ 2) ^ n * goldenContrast x := by
+  induction n with
+  | zero => simp
+  | succ n ih =>
+      rw [Function.iterate_succ_apply',
+        golden_contrast_step _ (golden_ratio_orbit_positive x hx n), ih]
+      ring
+
+theorem golden_fixed_point_has_zero_contrast : goldenContrast goldenShare = 0 := by
+  simp [goldenContrast]
+
+end
+
+end Continuance.GRG

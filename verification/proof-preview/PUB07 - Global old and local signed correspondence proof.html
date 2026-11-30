@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB07 - Global old and local signed correspondence proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB07 — explicit old history and local signed continuation</h1>
+<p><strong>Source:</strong> Section 5's claim that the chosen expanding radiation branch extends locally through inverse scale $s=0$. The exact Lean theorem is <code>supercritical_global_old_matches_local_signed</code> in <code>Continuance/ReciprocalRadiation/GlobalOldLocalCorrespondence.lean</code>.</p>
+<p><strong>Status:</strong> Lean identifies a signed local scalar solution with the <strong>specified explicit supercritical old history</strong> on a nonempty interval ending at its finite conformal future. Together with the separately checked local uniqueness theorem, this proves uniqueness among local solutions of the same scalar ODE through zero. The result is homogeneous and does not establish a generic metric, matter-field or quantum-state crossover.</p>
+<p>Let $a_-(t)$ be the explicit old expanding radiation branch with $m,k,\Lambda&gt;0$ and $m\Lambda&gt;9k^2/4$. Fix $t_0&gt;0$. Its conformal coordinate has finite future endpoint $E$, and the unique image inverse gives $t(\eta)\to+\infty$ and $1/a_-(t(\eta))\to0$ as $\eta\uparrow E$. The old-side extension has value zero and left derivative $-\sqrt{\Lambda/3}$ at $E$.</p>
+<p>Independently, the local ODE proof constructs $s(x)$ through $s(0)=0$ with</p>
+<p>$$
+s&#x27;=-\sqrt{\frac\Lambda3-ks^2+\frac m3s^4},
+\qquad s(x)&gt;0\quad(x&lt;0),
+\qquad s(x)&lt;0\quad(x&gt;0)
+$$</p>
+<p>on sufficiently short intervals. Shift this solution to the old endpoint by $x=\eta-E$. Lean uses the continuous endpoint value, both old-side derivatives and a local Lipschitz neighborhood of the vector field to apply <strong>backward ODE uniqueness</strong> on $[E-\delta,E]$ for some $\delta&gt;0$. It proves</p>
+<p>$$
+\frac1{a_-(t(\eta))}=s(\eta-E)
+\qquad (E-\delta\le\eta&lt;E).
+$$</p>
+<p>At $\eta=E$, both inverse-scale extensions equal zero. Lean proves $0&lt;\delta&lt;\min(\varepsilon,E)$, so the old overlap is inside the actual positive-time coordinate image and the local ODE interval. The previously checked local uniqueness theorem says any other solution of this scalar ODE through zero agrees near zero. On the next side, $s&lt;0$ and $a_+=-bs&gt;0$ for the positive alternative bridge scale; its conformal radiation equation and proper-time orientation were checked in the local proof.</p>
+<p>This identifies the specified <strong>homogeneous scalar branch</strong> and its local signed continuation. It does not splice a positive physical radius across zero; old and next positive radii occupy disjoint domains. Generic CCC metrics, fields, quantum states and dust-era matching remain outside this theorem.</p>
+<p>Supporting-claim inventory · PUB07 package · Working paper.</p></body></html>

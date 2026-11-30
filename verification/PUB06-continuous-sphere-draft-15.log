@@ -1,0 +1,12 @@
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:264:6: error: Type mismatch: After simplification, term
+  solid_angle_monomial_y_odd 0 0 1
+ has type
+  (solidAngleIntegral fun n => n 1 * n 2) = 0
+but is expected to have type
+  (solidAngleIntegral fun n => n 1 * n 0) = 0
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:264:6: error: Type mismatch: After simplification, term
+  solid_angle_monomial_y_odd 0 0 1
+ has type
+  (solidAngleIntegral fun n => n 1 * n 2) = 0
+but is expected to have type
+  (solidAngleIntegral fun n => n 1 * n 0) = 0

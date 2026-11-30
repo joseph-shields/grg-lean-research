@@ -1,0 +1,28 @@
+{
+  "edition": "PUB02 working supplement 2026-10-16; unchanged 2026-10-12 parent paper",
+  "inputs_sha256": {
+    "verification/pdf-build/PUB02-working-2026-10-16/workspace/supplement.tex": "be47dcbf711b4daa63c6ac61b3cc03a486a8c6e6d31fde9d95d2646a4bf6d804",
+    "verification/pdf-build/PUB02-working-2026-10-16/workspace/source/parent_identity.tex": "59d535e4532a4cfbf796a487dad28cc2a3f3c7518d5eb82ae55bdc3c79617717",
+    "verification/pdf-build/PUB02-working-2026-10-16/workspace/source/references.bib": "e85ed93e595c650758b571eb044ecf6fe7ca9a5760a4f27e0e9e11456653da7b",
+    "verification/pdf-build/PUB02-working-2026-10-16/workspace/tex/continuancepaper.sty": "983a926dbe2a74cfa0fdd84409a3d6d36c47547576906c491f4f40b8312c3de5",
+    "verification/pdf-build/PUB02-working-2026-10-16/workspace/tex/continuance-evidence.sty": "1b69b520c7b8c60bc629ab7030988dd1f2b6969d2fd557fded8ec7597961e694"
+  },
+  "outputs_sha256": {
+    "verification/pdf-build/PUB02-working-2026-10-12/paper.pdf": "077df29fc6c2f0653d19a268700669f2ded7bbacb6cd4a7e079a6e058545af88",
+    "docs/PUB02 - Working supplement 2026-10-16.pdf": "669ade9c7b2c03fe2c43bb8685bde74f92fed70692c5959154a9d7a8c54c08ce",
+    "verification/pdf-build/PUB02-working-2026-10-16/supplement.pdf": "669ade9c7b2c03fe2c43bb8685bde74f92fed70692c5959154a9d7a8c54c08ce"
+  },
+  "receipts_and_patches_sha256": {
+    "verification/pdf-build/PUB02-working-2026-10-16/RECEIPT.json": "48895cc2c046863df38946a769f4ad400f7fba7fe239807306bf2e02fa788099",
+    "verification/pdf-build/PUB02-working-2026-10-16/supplement.log": "9392396ac028d896792fc8c8c5bd1009e335d56f10cc6fedda6c4531e67e5b02",
+    "verification/pdf-build/PUB02-working-2026-10-16/corrected-page-5.png": "8577c5503c09630e7d4713eee361f7f77d9aa6f14ef224a0528c3c17e627f213"
+  },
+  "preserved_originals_sha256": {
+    "sources/PUB02/Verification_Supplement_v0.1.pdf": "6bf0fcf0180efd3be5dc96f531e488a0a378d36d38285813cc003b663bd41640",
+    "docs/PUB02 - Working supplement 2026-10-12.pdf": "b92e634b99254d890153d2e0b3764baddaebe8184c178af2810312508d0986ab"
+  },
+  "parent_pdf": "verification/pdf-build/PUB02-working-2026-10-12/paper.pdf",
+  "parent_pdf_sha256": "077df29fc6c2f0653d19a268700669f2ded7bbacb6cd4a7e079a6e058545af88",
+  "supplement_pdf": "docs/PUB02 - Working supplement 2026-10-16.pdf",
+  "supplement_pdf_sha256": "669ade9c7b2c03fe2c43bb8685bde74f92fed70692c5959154a9d7a8c54c08ce"
+}

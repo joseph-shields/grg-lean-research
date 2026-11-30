@@ -1,0 +1,34 @@
+Continuance/OrbitalQuadrupole/PositiveSource.lean:89:25: warning: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finiteSphereMoment, finiteSphereWeights, finiteSphereDirections, Fin.sum_univ_succ, smul_eq_mul, hsq,
+    h10, h20, h21]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Continuance/OrbitalQuadrupole/PositiveSource.lean:112:2: error: `simp` made no progress
+Continuance/OrbitalQuadrupole/PositiveSource.lean:117:5: warning: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Continuance/OrbitalQuadrupole/PositiveSource.lean:117:18: warning: Variable name `hG` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hG
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Continuance/OrbitalQuadrupole/PositiveSource.lean:117:31: warning: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Continuance/OrbitalQuadrupole/PositiveSource.lean:131:10: warning: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

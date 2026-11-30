@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-10-15T12:19:41.527706+11:00",
+  "scope": "PUB06 Theorem 4.1 partial: actual two-vector injectivity for nonparallel unit normals and exact compatibility iff STF preimage; source displayed Gram-Schmidt inverse and written-proof exact single-vector kernel count remain open. Plain non-Git tree; full verifier receipt includes dependencies.",
+  "files_sha256": {
+    "claim-registry.json": "da6f52b71bc6bd4244d02dad99b0bc375e3dc3c57bd493d67a6769f81949bb84",
+    "Continuance.lean": "3fd547d765e4aa410820685d8ae7b9340fbefea9a5a2893203a67a58a246a152",
+    "AxiomAudit.lean": "408b2dd877593f0035eae22c2467695ab5069d415793d998322f5c2ffd5362ec",
+    "Continuance/OrbitalQuadrupole/TwoFullReadings.lean": "e788eb0e845c6371141ca0d50f508f70b4be87f46566c06ab133cff42b60a9a6",
+    "Continuance/OrbitalQuadrupole/PlaneKernel.lean": "ecb9882cdf1da670114b03659fd2971e3c8fb4e9d4141ab314a79ca10bd4d8a8",
+    "Continuance/OrbitalQuadrupole/Readout.lean": "1c164141b031153f32864ee09cee1595f0fc54c41c8fdfe62347169848edda58",
+    "docs/PUB06 - Two full orbital readings proof.md": "6527b0f48b081aaeea3c1659ed7608da562042b6221bf64b4950c6391ec6f2c1",
+    "docs/PUB06 - Proof Package.md": "5d5b7a9d7e9100bfe1d16bcba1058032b179d1e3ce2987bc72cfa9e3b4108ebb",
+    "docs/00 - Proof Packages.md": "68b990b75d0e4e7b603b15053e4b7e0bb30b2b852c862b4f4be48e32803fa42b",
+    "tools/render_indexes.py": "ac2d122d819a03f177734d7100e9a4ff4749ddf078171cfc74d657777529e8eb",
+    "verification/current-proof-receipt.json": "546c4cbfe5bde50e85e9b3d78c40c22884df52c288d7376091eac4e91e85a561",
+    "verification/current-build.log": "49dbaacf24ab6ec2c674dde51720cb2c0413c35fa4d6b8de1dd7209136f0bee8",
+    "verification/current-axioms.log": "aa9367049aedf882e858f4b767c17c3a6c59ae22e2c07964257ffa0c3073d7cd",
+    "verification/proof-preview/render-receipt.json": "c4b8f8b08abfc954764df197181f66753c2e8c0580be21a51148405616dfa8ba"
+  }
+}

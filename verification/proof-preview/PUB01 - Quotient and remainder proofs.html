@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Quotient and remainder proofs</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — quotient and remainder proofs</h1>
+<p><strong>Manuscript result:</strong> Proposition 1, <em>State composition and quotient balance</em>.</p>
+<h2>Definitions</h2>
+<p>Let $q$ be a positive integer. For a multiplier $a$ and a nonnegative state $r$, define</p>
+<p>$$
+T_a(r)=(ar)\bmod q,\qquad D_a(r)=\left\lfloor\frac{ar}{q}\right\rfloor.
+$$</p>
+<p>The retained state is the remainder. The emitted output is the quotient.
+Together they satisfy $ar=qD_a(r)+T_a(r)$.</p>
+<p>The manuscript uses $0\le r&lt;q$ and positive multipliers. The Lean identities
+hold for every nonnegative state and multiplier, so they include that domain.</p>
+<h2>State composition</h2>
+<p>Multiplying a remainder by $a$ changes the full product only by a multiple
+of $q$. Taking a remainder again removes that multiple. Therefore</p>
+<p>$$
+T_a(T_b(r))=(abr)\bmod q=T_{ab}(r).
+$$</p>
+<p>Since integer multiplication commutes, the same expression equals $T_b(T_a(r))$.</p>
+<h2>Quotient composition</h2>
+<p>Start with the division identity for the first operation:</p>
+<p>$$br=qD_b(r)+T_b(r).$$</p>
+<p>Multiply by $a$, then divide the remaining term $aT_b(r)$:</p>
+<p>$$
+abr=q\bigl(aD_b(r)+D_a(T_b(r))\bigr)+T_a(T_b(r)).
+$$</p>
+<p>The last term is the canonical remainder of $abr$. Its coefficient of $q$
+is therefore the quotient $D_{ab}(r)$. Interchanging $a$ and $b$ proves
+the second equality in the manuscript.</p>
+<h2>Example</h2>
+<p>With $q=7$, $r=5$, $b=3$ and $a=2$, the first operation gives</p>
+<p>$$15=7\cdot2+1.$$</p>
+<p>The second operation gives $2=7\cdot0+2$. The combined operation gives</p>
+<p>$$30=7\cdot4+2,\qquad 4=2\cdot2+0.$$</p>
+<p>This example illustrates the identity; the Lean proof covers the whole stated domain.</p>
+<h2>Formal correspondence</h2>
+<p>File: <code>Continuance/NumberOcean/Division.lean</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Manuscript assertion</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Division identity</td>
+<td><code>quotient_remainder_balance</code></td>
+</tr>
+<tr>
+<td>Remainder lies in the state space</td>
+<td><code>successor_is_valid</code></td>
+</tr>
+<tr>
+<td>$T_aT_b=T_{ab}$</td>
+<td><code>successor_composition</code></td>
+</tr>
+<tr>
+<td>$T_aT_b=T_bT_a$</td>
+<td><code>successor_commutation</code></td>
+</tr>
+<tr>
+<td>Quotient identity, first order</td>
+<td><code>emitted_quotient_composition</code></td>
+</tr>
+<tr>
+<td>Quotient identity, reversed order</td>
+<td><code>emitted_quotient_composition_reversed</code></td>
+</tr>
+</tbody>
+</table>
+<p>Acceptance requires the current build, axiom audit and source-bound receipt.
+The status in PUB01 - Proof Package records that acceptance.</p>
+<p>Return to PUB01 · Proof and evidence labels</p></body></html>

@@ -1,0 +1,13 @@
+{
+  "manuscript_id": "PUB03",
+  "version": "0.1",
+  "manuscript_date": "2026-10-11",
+  "title": "Tidal Reconstruction from Distance Histories and a Conserved Relative-Motion Record",
+  "pdf_sha256": "c8e2f799d9a15bc9a3be4c3d67ddf1488c8a297aa826f5312902dae0dce75fbb",
+  "source_sha256": "7009dd0f424bc2a0fc8f0b78f2d9fa90e4236a1289ed1984660ef1b185b82b11",
+  "bib_sha256": "09e4afea70d07fe720d215be039ad2eccfe833ec4754f12e9b7aac862701ac75",
+  "status": "author_review_draft",
+  "published": false,
+  "submitted": false,
+  "doi": null
+}

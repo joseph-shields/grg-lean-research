@@ -1,0 +1,29 @@
+{
+  "public_release_authorized": false,
+  "entries": [
+    {
+      "class": "new manuscript and code",
+      "status": "Prepared for Joseph; public licence and rights approval pending"
+    },
+    {
+      "class": "unchanged project ancestor files",
+      "status": "Private working provenance; public reuse scope still to review"
+    },
+    {
+      "class": "house style files",
+      "status": "Unchanged user-supplied style sources; not a publisher class endorsement"
+    },
+    {
+      "class": "external scientific articles",
+      "status": "Cited only; article PDF bytes not redistributed"
+    },
+    {
+      "class": "generated figures and model CSV data",
+      "status": "Generated here from declared formulas and computations; not measured data"
+    },
+    {
+      "class": "font binaries",
+      "status": "Excluded; installed fonts used only for typesetting and ordinary PDF embedding"
+    }
+  ]
+}

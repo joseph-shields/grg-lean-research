@@ -1,0 +1,379 @@
+{
+  "files": [
+    {
+      "path": "00 - Papers Index.md",
+      "before_sha256": "67090f9621c20f30705993742e4c48803c02267315dc77c86d12eb8247adc2d5",
+      "after_sha256": "460c572f4b1f989ad0109942318902bef52ad2084fab93848300a6a9c89bbd40",
+      "changed": true
+    },
+    {
+      "path": "Papers/PUB01 - Number Ocean.md",
+      "before_sha256": "2a01fd683fa6b4d99f34bee003ced00791b9b3418342d237aa3676069be746f2",
+      "after_sha256": "5dd39846da2d943dbf17913bb23c1048935205267ccdb6a3ba9853eda53b568d",
+      "changed": true
+    },
+    {
+      "path": "Papers/PUB02 - Scheduled Scalar Recovery and Error Correction for Modular Recurrences.md",
+      "before_sha256": "106ecf1e6bfbd43439ca1f0b6df0ff90b0e036575a0eb41de58d4b43906864d2",
+      "after_sha256": "33cf98e756a11d666657287b4e5501b2b543f513bd86baf900fcbb0d10f4daed",
+      "changed": true
+    },
+    {
+      "path": "Papers/PUB03 - Tidal Reconstruction from Distance Histories.md",
+      "before_sha256": "9898b17ebf723b8cfb8aae5c49a973faa90ceccaf5ba6694e150da943921f0ed",
+      "after_sha256": "e01517e427eb60e7b9696d72c6ea25d05239f83d953c8811f3c50098bea8b20d",
+      "changed": true
+    },
+    {
+      "path": "Papers/PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md",
+      "before_sha256": "441f92ddedea2b0ad2d6ff981669fc9b9afe72ea5872966b06443067f4fc5938",
+      "after_sha256": "845c45b36786ec01a31167c844ae27d9d53c4e31b7daed1995623bf1b36960ba",
+      "changed": true
+    },
+    {
+      "path": "Papers/PUB05 - Two-Spin State Reconstruction from One-Spin Readout.md",
+      "before_sha256": "f077586df401a1ad0ffa34c3990eb7c2237ac98acfeb55304869f0a08be3e9f3",
+      "after_sha256": "8c5a6695e846e7763e14b328eecf8798c66deacfd568c8d8687241cfcbd02d16",
+      "changed": true
+    },
+    {
+      "path": "Papers/PUB06 - Quadrupole Recovery from Orbital Precession.md",
+      "before_sha256": "4bc323c5c8cdb78481620943b860ebdcaf0a2665ac1653622535983748ceb74f",
+      "after_sha256": "b3408a0025927f919878f74d1a12f928dd7e9340e47a53b52cb0f8ea90e4113f",
+      "changed": true
+    },
+    {
+      "path": "Papers/PUB07 - A Global Consistency Test for Reciprocal Radiation Cosmologies.md",
+      "before_sha256": "272d8c19ca779ba4ce7af631be97ac8b221b5e499852771d04f813b4373a5cd0",
+      "after_sha256": "6791b3095a7717f151bcfa0c56e243634a39c31cec037cd9094985e38cbdbe3e",
+      "changed": true
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "425a156289add198820768e84314fdb386f43fd35899686929352fc02392adfa",
+      "after_sha256": "425a156289add198820768e84314fdb386f43fd35899686929352fc02392adfa",
+      "changed": false
+    },
+    {
+      "path": "Reference Material/Seven-Paper Review Round01.md",
+      "before_sha256": "d3217b19743a60bd82a0e69745149096d0a21fcbb2636b3fcc3f578ae8d670d2",
+      "after_sha256": "d3217b19743a60bd82a0e69745149096d0a21fcbb2636b3fcc3f578ae8d670d2",
+      "changed": false
+    },
+    {
+      "path": "Supplements/PUB01 - Verification Supplement.md",
+      "before_sha256": "ff65d28c07ebd318f6b68edc36b4318c2bd85b960efece7f838008e117297ed4",
+      "after_sha256": "cb40b9d84f1a35aea35a480e4c2a1b764a0603d5b7d92a1fb19a09a1eabd72fb",
+      "changed": true
+    },
+    {
+      "path": "Supplements/PUB02 - Verification Supplement.md",
+      "before_sha256": "e5157c8e591b51ad19aaeabc2c43d1ea00abdcad771ca0e5f04e520e0c3523f6",
+      "after_sha256": "670354d3ede19396be70505cec9b5a0ba2705ff0a26d5058ae7928fefd2c3115",
+      "changed": true
+    },
+    {
+      "path": "Supplements/PUB03 - Verification Supplement.md",
+      "before_sha256": "e4f75e5306fd69b52e85431adc410ac29f2e3280ce944a58824656145d173627",
+      "after_sha256": "d0c50b3a050ff9455d3bcc511229b75cd17243e34b6dec89b8a134beaa0b7907",
+      "changed": true
+    },
+    {
+      "path": "Supplements/PUB04 - Verification Supplement.md",
+      "before_sha256": "ca9e1290c74a907dda272d67385dc1fdedde2096e3dc93f169da288bc17fd905",
+      "after_sha256": "5caef2b2cd22a561c922be6e8b48fb96a3e29c754138cb68560c4598ee132a53",
+      "changed": true
+    },
+    {
+      "path": "Supplements/PUB05 - Verification Supplement.md",
+      "before_sha256": "e5a35f99b762e0e4a901a53d7a510f708b932335f01a5f778c19505bb56441a9",
+      "after_sha256": "6c95bf04f45666a557491dbf16cc51c51aa47a3d13da8fddfe6186b9c31e5153",
+      "changed": true
+    },
+    {
+      "path": "Supplements/PUB06 - Verification Supplement.md",
+      "before_sha256": "09eb72052eb0b59bc7837516e5e9b6fbd971b123ab5f7f8d32dc2fc53bab07c3",
+      "after_sha256": "d5ee43d4b96548c26477356781532a3afe71f932631ecd5e36431b25986cc7bb",
+      "changed": true
+    },
+    {
+      "path": "Supplements/PUB07 - Source Notes.md",
+      "before_sha256": "e7f9ce2ddafeb892690342d947e58f51a0688353e77817260baa92d14f4ba346",
+      "after_sha256": "e7f9ce2ddafeb892690342d947e58f51a0688353e77817260baa92d14f4ba346",
+      "changed": false
+    },
+    {
+      "path": "Supplements/PUB07 - Verification Supplement.md",
+      "before_sha256": null,
+      "after_sha256": "62d8ca09d96739c90a9599d96d2e5f8b42dd4a44bd7b58c8d04a6918b8fa3f5d",
+      "changed": true
+    }
+  ],
+  "scope": "Working reading edition; original copies retained. General proofs not re-certified by editing.",
+  "edition_history": [
+    {
+      "path": "Papers/PUB05 - Two-Spin State Reconstruction from One-Spin Readout.md",
+      "before_working_sha256": "db0334541986afc36e65c7ed235f4ce160902e1f8c85e79ef411b96171d66b32",
+      "after_working_sha256": "1c464bba8028fb5174919142ce19b3784ecabca897ecc2145b738a6e3020c3c8",
+      "reason": "PUB05 0.1c numerical contract; checkpoint preserved."
+    },
+    {
+      "path": "Supplements/PUB05 - Verification Supplement.md",
+      "before_working_sha256": "649354b4e0a9a747e07393bd9096220af3f732cf604a9c78be87464024b2a234",
+      "after_working_sha256": "8d68910b7400826e69fb409ecd4643aaad2906cf4803ff9d854a1f82fdb2df48",
+      "reason": "PUB05 0.1c numerical contract; checkpoint preserved."
+    },
+    {
+      "path": "Supplements/PUB05 - Verification Supplement.md",
+      "before_working_sha256": "8d68910b7400826e69fb409ecd4643aaad2906cf4803ff9d854a1f82fdb2df48",
+      "after_working_sha256": "7462fbc153047fc9df9f9ba48fd3f550507658d835cf463251d7390299f75a4e",
+      "reason": "Matched current working parent PDF identity and manifest reference."
+    },
+    {
+      "path": "Supplements/PUB02 - Verification Supplement.md",
+      "before_working_sha256": "2bc35acd696249b6540336c03c78ee88471328ec6a8ac9dac800b2f4b86490d7",
+      "after_working_sha256": "77a3835bb87d009432e5b4a84c7d02fb7e1a9e35531541cf7ce403eedc3e50d0",
+      "date_utc": "2026-10-16T07:04:15.935028+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/2026-10-16-impersonal-supplement-prose",
+      "reason": "Remove personal local-PC wording; technical portability statement preserved."
+    },
+    {
+      "path": "Supplements/PUB03 - Verification Supplement.md",
+      "before_working_sha256": "a7345e1533c74a095d5147ad01bb80222f85684cd91d022f6be16231aa0d3e61",
+      "after_working_sha256": "aef8a5478842d3c3ebeb38e704e0d6248c698a26845a26fa28429a9c5f23f991",
+      "date_utc": "2026-10-16T07:04:15.935028+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/2026-10-16-impersonal-supplement-prose",
+      "reason": "Remove personal local-PC wording; technical portability statement preserved."
+    },
+    {
+      "path": "Papers/PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md",
+      "before_working_sha256": "41c38255428218b26fbe3f38fc2c8fb3c1710d67cb0415627aa55a63a397b53c",
+      "after_working_sha256": "08be9ef1f8dd954101ee9eefcbf7e0fee0d25804407c7480e260dcc3583c538b",
+      "date_utc": "2026-10-17T07:07:29.397207+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB04-2026-10-17-before-admissible-claim",
+      "reason": "Align PUB04 Obsidian Proposition 2.1 and proof with the checked admissible competitor class; original Markdown archive preserved. Working edition metadata updated to 0.1d, 17 October 2026."
+    },
+    {
+      "path": "Papers/PUB06 - Quadrupole Recovery from Orbital Precession.md",
+      "before_working_sha256": "58ad1129af57ec77d684d7184ada82423988c8c673f47fe2b9ab7858a01fd1c8",
+      "after_working_sha256": "b3408a0025927f919878f74d1a12f928dd7e9340e47a53b52cb0f8ea90e4113f",
+      "date_utc": "2026-10-17T07:25:20.411995+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB06-2026-10-17-before-working-status",
+      "reason": "PUB06 working 0.1a: report exact Lean scope, match the working parent hash and link the working PDFs; frozen reading archive unchanged."
+    },
+    {
+      "path": "Supplements/PUB06 - Verification Supplement.md",
+      "before_working_sha256": "757d0e59e2ab91794696f453f1b559a1f57a96a9c13bf4f6892053065e624dc7",
+      "after_working_sha256": "d5ee43d4b96548c26477356781532a3afe71f932631ecd5e36431b25986cc7bb",
+      "date_utc": "2026-10-17T07:25:20.411995+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB06-2026-10-17-before-working-status",
+      "reason": "PUB06 working 0.1a: report exact Lean scope, match the working parent hash and link the working PDFs; frozen reading archive unchanged."
+    },
+    {
+      "path": "Supplements/PUB04 - Verification Supplement.md",
+      "before_working_sha256": "fba9c133751576f2f5c4ec6976f9f0a6e028d88f463f7ac2cfa02cc79645ce14",
+      "after_working_sha256": "96c2a49558373a77d915ae82120f67161e8c1440ace74e77bd428a67524904e5",
+      "date_utc": "2026-10-17T07:31:55.907835+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB04-2026-10-17-before-matched-supplement",
+      "reason": "PUB04 live Obsidian supplement 0.1a matched to working parent PDF and current Lean scope; original Markdown archive preserved."
+    },
+    {
+      "path": "Supplements/PUB05 - Verification Supplement.md",
+      "before_working_sha256": "7462fbc153047fc9df9f9ba48fd3f550507658d835cf463251d7390299f75a4e",
+      "after_working_sha256": "6c95bf04f45666a557491dbf16cc51c51aa47a3d13da8fddfe6186b9c31e5153",
+      "date_utc": "2026-10-17T07:36:38.826714+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB05-2026-10-17-before-formal-status",
+      "reason": "PUB05 reading supplement 0.1d matches current Lean scope and new PDF link; original archive preserved."
+    },
+    {
+      "path": "Supplements/PUB02 - Verification Supplement.md",
+      "before_working_sha256": "77a3835bb87d009432e5b4a84c7d02fb7e1a9e35531541cf7ce403eedc3e50d0",
+      "after_working_sha256": "f08c112a60b11ebf0cb6afe00c2492aee355e5ab0229c8dd841c3b37b39e852b",
+      "date_utc": "2026-10-17T07:41:10.059411+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB02-2026-10-17-before-source-alignment",
+      "reason": "PUB02 live reading supplement aligned to matched working PDF, current Lean status and parent identity; original Markdown archive retained."
+    },
+    {
+      "path": "Supplements/PUB03 - Verification Supplement.md",
+      "before_working_sha256": "aef8a5478842d3c3ebeb38e704e0d6248c698a26845a26fa28429a9c5f23f991",
+      "after_working_sha256": "e02f4fff740c7f82490c8cc6f9a4ae4a625c6280d6c4527360d807b3cd24906b",
+      "date_utc": "2026-10-17T07:45:22.271783+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB03-2026-10-17-before-source-alignment",
+      "reason": "PUB03 reading supplement 0.1o matched to current Lean scope, working parent and current PDF; original archive preserved."
+    },
+    {
+      "path": "Papers/PUB01 - Number Ocean.md",
+      "before_working_sha256": "105a342f0f680422cac8657a9f067002fe79b625440d7852e1b2241e273db5d3",
+      "after_working_sha256": "ce4bd498182d270f4d91ef58f1b25770224a9ff03365eda4a3a873c082e343e1",
+      "date_utc": "2026-10-17T07:52:19.097462+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB01-2026-10-17-before-working-pdfs",
+      "reason": "PUB01 live reading edition 1.0a aligned to matched PDFs, current Lean status and archived execution scope; original archive preserved."
+    },
+    {
+      "path": "Supplements/PUB01 - Verification Supplement.md",
+      "before_working_sha256": "03a480b4457bbe645f765afe48eaec08a02d57b04789b209b31504c686a12673",
+      "after_working_sha256": "42e7c162b2d3e026bb5ffb5dda6c55e37cb900982afe6e967393c5f500b8423e",
+      "date_utc": "2026-10-17T07:52:19.097462+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB01-2026-10-17-before-working-pdfs",
+      "reason": "PUB01 live reading edition 1.0a aligned to matched PDFs, current Lean status and archived execution scope; original archive preserved."
+    },
+    {
+      "path": "Papers/PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md",
+      "before_working_sha256": "08be9ef1f8dd954101ee9eefcbf7e0fee0d25804407c7480e260dcc3583c538b",
+      "after_working_sha256": "736897e0813f3e4990b43fd19e3944e1c11173996834f5e896e3dab65243f415",
+      "date_utc": "2026-10-18T04:28:35.751056+00:00",
+      "checkpoint": "verification/working-editions/PUB04-0.1d/paper.md",
+      "reason": "PUB04 live reading edition 0.1e adds a separately scoped global L1 same-source almost-everywhere result after the existing global C2 pointwise proposition; prior 0.1d and original source preserved."
+    },
+    {
+      "path": "Papers/PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md",
+      "before_working_sha256": "736897e0813f3e4990b43fd19e3944e1c11173996834f5e896e3dab65243f415",
+      "after_working_sha256": "23c96c600757e2ce089598d6ec2295411c492a0800fa15f635396dbc8c243169",
+      "date_utc": "2026-10-18T05:41:04.624477+00:00",
+      "checkpoint": "verification/working-editions/PUB04-0.1e/paper.md",
+      "reason": "PUB04 live reading edition 0.1f aligns Proposition 2.1 with the checked globally continuous decaying pointwise theorem, adds its readable mollifier proof, and restores the full field equation in the Markdown display; prior 0.1e and original source preserved."
+    },
+    {
+      "path": "Supplements/PUB04 - Verification Supplement.md",
+      "before_working_sha256": "96c2a49558373a77d915ae82120f67161e8c1440ace74e77bd428a67524904e5",
+      "after_working_sha256": "b4000519c6e6405f30f072092d68299b8b8e0b05e94a2f2a7daa7b7c7b09d464",
+      "date_utc": "2026-10-18T05:49:00+00:00",
+      "checkpoint": "verification/working-editions/PUB04-supplement-0.1a/paper.md",
+      "reason": "PUB04 live supplement 0.1b matches 0.1f parent PDF hash and Lean-checked continuous-decay pointwise scope; prior 0.1a preserved."
+    },
+    {
+      "path": "00 - Papers Index.md",
+      "before_working_sha256": "b3e8775d415bc0d9536e8790a5a82ce1e74213a7788ad05ba93a749b5b0f8827",
+      "after_working_sha256": "236c1c301a69b85ce0d9b4e90d1d575dc477f6557f44b1c79f1ee118ff25fc98",
+      "date_utc": "2026-10-18T06:07:00+00:00",
+      "checkpoint": "verification/working-editions/INDEX-2026-10-18-before-edition-reconcile.md",
+      "reason": "Seven-paper Obsidian navigation now identifies current live Markdown paper and companion editions, per-paper PDF evidence, frozen 65/66 status and preserved-original boundary."
+    },
+    {
+      "path": "Papers/PUB01 - Number Ocean.md",
+      "before_working_sha256": "ce4bd498182d270f4d91ef58f1b25770224a9ff03365eda4a3a873c082e343e1",
+      "after_working_sha256": "5dd39846da2d943dbf17913bb23c1048935205267ccdb6a3ba9853eda53b568d",
+      "date_utc": "2026-10-19T07:21:42.839332+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB01-2026-10-19-before-abstract-reading-alignment",
+      "reason": "PUB01 reading edition 1.0c aligned with concise abstract, archived-run label, current parent PDF hash and index. Original archive preserved."
+    },
+    {
+      "path": "Supplements/PUB01 - Verification Supplement.md",
+      "before_working_sha256": "42e7c162b2d3e026bb5ffb5dda6c55e37cb900982afe6e967393c5f500b8423e",
+      "after_working_sha256": "cb40b9d84f1a35aea35a480e4c2a1b764a0603d5b7d92a1fb19a09a1eabd72fb",
+      "date_utc": "2026-10-19T07:21:42.839332+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB01-2026-10-19-before-abstract-reading-alignment",
+      "reason": "PUB01 reading edition 1.0c aligned with concise abstract, archived-run label, current parent PDF hash and index. Original archive preserved."
+    },
+    {
+      "path": "00 - Papers Index.md",
+      "before_working_sha256": "236c1c301a69b85ce0d9b4e90d1d575dc477f6557f44b1c79f1ee118ff25fc98",
+      "after_working_sha256": "fe909b78acc6f679562e142e649281def0878687dae85b267f9ada03e4778f19",
+      "date_utc": "2026-10-19T07:21:42.839332+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB01-2026-10-19-before-abstract-reading-alignment",
+      "reason": "PUB01 reading edition 1.0c aligned with concise abstract, archived-run label, current parent PDF hash and index. Original archive preserved."
+    },
+    {
+      "path": "Papers/PUB02 - Scheduled Scalar Recovery and Error Correction for Modular Recurrences.md",
+      "before_working_sha256": "499c0c8d9c83aadd452f727df2f928cebe7299803a89d80a89e728bc90196ea9",
+      "after_working_sha256": "33cf98e756a11d666657287b4e5501b2b543f513bd86baf900fcbb0d10f4daed",
+      "date_utc": "2026-10-20T01:15:03.308470+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB02-2026-10-20-before-abstract",
+      "reason": "PUB02 reading edition 0.1b aligned to source abstract, matched PDF identity and index; supplied original preserved."
+    },
+    {
+      "path": "Supplements/PUB02 - Verification Supplement.md",
+      "before_working_sha256": "f08c112a60b11ebf0cb6afe00c2492aee355e5ab0229c8dd841c3b37b39e852b",
+      "after_working_sha256": "7af8b8da30e8b2e4f99dd57a261a037facc122a553dbcb60f66d077a54172791",
+      "date_utc": "2026-10-20T01:15:03.308470+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB02-2026-10-20-before-abstract",
+      "reason": "PUB02 reading edition 0.1b aligned to source abstract, matched PDF identity and index; supplied original preserved."
+    },
+    {
+      "path": "00 - Papers Index.md",
+      "before_working_sha256": "fe909b78acc6f679562e142e649281def0878687dae85b267f9ada03e4778f19",
+      "after_working_sha256": "25ddb37cc97e16bde5dbe13436cce4db5068c28aa49af1aea5ce38cfa098a176",
+      "date_utc": "2026-10-20T01:15:03.308470+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB02-2026-10-20-before-abstract",
+      "reason": "PUB02 reading edition 0.1b aligned to source abstract, matched PDF identity and index; supplied original preserved."
+    },
+    {
+      "path": "Supplements/PUB04 - Verification Supplement.md",
+      "before_working_sha256": "b4000519c6e6405f30f072092d68299b8b8e0b05e94a2f2a7daa7b7c7b09d464",
+      "after_working_sha256": "9237e9d6196663b0e3369ee31ef3c4449d2de744783da44100d940bd69f50fa6",
+      "date_utc": "2026-10-20T01:23:25.768513+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB04-2026-10-20-before-supplement-status",
+      "reason": "PUB04 current authoritative statement and 66/66 current working numbered-status alignment; 0.1c supplement matched to 0.1f parent."
+    },
+    {
+      "path": "00 - Papers Index.md",
+      "before_working_sha256": "25ddb37cc97e16bde5dbe13436cce4db5068c28aa49af1aea5ce38cfa098a176",
+      "after_working_sha256": "c2fc69dc56273359a02b83bd4295b0aee596b1085d0d818cfa406099fa2f3c1a",
+      "date_utc": "2026-10-20T01:23:25.768513+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB04-2026-10-20-before-supplement-status",
+      "reason": "PUB04 current authoritative statement and 66/66 current working numbered-status alignment; 0.1c supplement matched to 0.1f parent."
+    },
+    {
+      "path": "Papers/PUB03 - Tidal Reconstruction from Distance Histories.md",
+      "before_working_sha256": "0dd7d4ee7fdace9300fc080566a09683d103f3cf6a04931fb83223e85b714f21",
+      "after_working_sha256": "90ffc25db4ba4aab77b76c5e68cdc7697fe6a05a2050f48c39e3ad417ffbb540",
+      "date_utc": "2026-10-20T01:27:49.878895+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB03-2026-10-20-before-readable-abstract",
+      "reason": "PUB03 0.1q reading paper/supplement and index aligned to matched current PDFs and scope."
+    },
+    {
+      "path": "Supplements/PUB03 - Verification Supplement.md",
+      "before_working_sha256": "e02f4fff740c7f82490c8cc6f9a4ae4a625c6280d6c4527360d807b3cd24906b",
+      "after_working_sha256": "7e22250754282e5262741dc646a0c80bb0f4d4114f0ec18685f1b1fc964085cf",
+      "date_utc": "2026-10-20T01:27:49.878895+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB03-2026-10-20-before-readable-abstract",
+      "reason": "PUB03 0.1q reading paper/supplement and index aligned to matched current PDFs and scope."
+    },
+    {
+      "path": "00 - Papers Index.md",
+      "before_working_sha256": "c2fc69dc56273359a02b83bd4295b0aee596b1085d0d818cfa406099fa2f3c1a",
+      "after_working_sha256": "d2ae40a8607f846ad6b049cee7b1c4fe10fdcef627b3f854725408b4c74689a8",
+      "date_utc": "2026-10-20T01:27:49.878895+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB03-2026-10-20-before-readable-abstract",
+      "reason": "PUB03 0.1q reading paper/supplement and index aligned to matched current PDFs and scope."
+    },
+    {
+      "path": "Papers/PUB07 - A Global Consistency Test for Reciprocal Radiation Cosmologies.md",
+      "before_working_sha256": "ceb11772d68a9197a77771fae96d0f2ab288710c26679322c3b49c72955bea87",
+      "after_working_sha256": "6791b3095a7717f151bcfa0c56e243634a39c31cec037cd9094985e38cbdbe3e",
+      "date_utc": "2026-10-20T01:32:04.555606+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB07-2026-10-20-before-readable-abstract",
+      "reason": "PUB07 readable 1.4.3 paper, matched 0.1b companion and current index."
+    },
+    {
+      "path": "Supplements/PUB07 - Verification Supplement.md",
+      "before_working_sha256": "e25ac8e198533f62310a5462ed7cc108f860f3dd913b8b2166da521730a1ce27",
+      "after_working_sha256": "62d8ca09d96739c90a9599d96d2e5f8b42dd4a44bd7b58c8d04a6918b8fa3f5d",
+      "date_utc": "2026-10-20T01:32:04.555606+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB07-2026-10-20-before-readable-abstract",
+      "reason": "PUB07 readable 1.4.3 paper, matched 0.1b companion and current index."
+    },
+    {
+      "path": "00 - Papers Index.md",
+      "before_working_sha256": "d2ae40a8607f846ad6b049cee7b1c4fe10fdcef627b3f854725408b4c74689a8",
+      "after_working_sha256": "5d9c3bd008ab9037bd668f04d448a504c8a9cb5e5295ea4a533d4275c21ecb7d",
+      "date_utc": "2026-10-20T01:32:04.555606+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB07-2026-10-20-before-readable-abstract",
+      "reason": "PUB07 readable 1.4.3 paper, matched 0.1b companion and current index."
+    },
+    {
+      "path": "00 - Papers Index.md",
+      "before_working_sha256": "353a806715002c3100ac992a97b34de0c6743e4852fba1dd37c1c072c6250f27",
+      "after_working_sha256": "460c572f4b1f989ad0109942318902bef52ad2084fab93848300a6a9c89bbd40",
+      "date_utc": "2026-10-25T02:31:01.694239+00:00",
+      "reason": "Clarify that the live table names current editions through 20 October and link the native Obsidian finish checklist."
+    },
+    {
+      "path": "Supplements/PUB02 - Verification Supplement.md",
+      "before_working_sha256": "7af8b8da30e8b2e4f99dd57a261a037facc122a553dbcb60f66d077a54172791",
+      "after_working_sha256": "670354d3ede19396be70505cec9b5a0ba2705ff0a26d5058ae7928fefd2c3115",
+      "date_utc": "2026-10-25T02:31:01.694239+00:00",
+      "reason": "Correct the current 0.1b supplement PDF navigation label from 17 October to 20 October; mathematics and parent hash unchanged."
+    }
+  ]
+}

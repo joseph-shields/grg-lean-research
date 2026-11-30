@@ -1,0 +1,215 @@
+{
+  "paper": "PUB04",
+  "started_utc": "2026-10-11T15:25:45.548177+00:00",
+  "finished_utc": "2026-10-11T15:25:48.103813+00:00",
+  "python": "3.14.7",
+  "optimization": 1,
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sympy": "1.14.0"
+  },
+  "source_sha256": {
+    "sources/PUB04/code/build_papers.py": "0709911da2bf459a2e7b03687d558e578679a822379cfcc1e4922b4fd86e4c42",
+    "sources/PUB04/code/check_package.py": "c2b521e5c93c28ad3c7b3f679c320832ba679ac4835882dc3e04aa3c33256687",
+    "sources/PUB04/code/demo.py": "f85d8643e9eb6e2b3be934f1cdeb1f34c1eba6ea9af842682cf67934745c62a1",
+    "sources/PUB04/code/filtering.py": "fbdd0fc045b0b8e0480fbd6def810b856b176811ccac80253798e4d792b7a720",
+    "sources/PUB04/code/generate_data.py": "b08f060585917070cb38b19b63ee40e435a57f136bf1ad35682b571752ce5dea",
+    "sources/PUB04/code/make_figures.py": "7e16b8a66c14d9027aeca78526c02ac3c899c10ec7d710528a83ec5567a07f57",
+    "sources/PUB04/code/replay_inherited.py": "43f27eb5ba274c6a5bcb5a7df0abf5cf02f220b4f5a3d1f61889822bd0b4e9cc",
+    "sources/PUB04/code/run_checks.py": "87759d766b9cb38db232b7c3df3d4e6e99cd236852fe5fc00ebc5b743ff62845",
+    "sources/PUB04/code/test_filtering.py": "6db22d27068c34350c0e601c536fa75b2d660e01a0895433e45f32de4f38d0bb"
+  },
+  "method_count": 32,
+  "success": true,
+  "methods": [
+    {
+      "method": "supplied_checks.FilteringTests.test_01_root_geometry",
+      "passed": true,
+      "elapsed_seconds": 0.17100334699989617
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_02_exact_projectors",
+      "passed": true,
+      "elapsed_seconds": 0.25030255499950727
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_03_table_derived_not_assumed",
+      "passed": true,
+      "elapsed_seconds": 0.0019621150004240917
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_04_exact_class_inverse",
+      "passed": true,
+      "elapsed_seconds": 0.003529237000293506
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_05_balanced_positive_marginals",
+      "passed": true,
+      "elapsed_seconds": 0.0008121989994833712
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_06_balanced_exact_isolation",
+      "passed": true,
+      "elapsed_seconds": 0.0004928680000375607
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_07_nonuniform_projector_bound",
+      "passed": true,
+      "elapsed_seconds": 0.01433535700016364
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_08_optimal_pairs_exact",
+      "passed": true,
+      "elapsed_seconds": 0.0005185469999560155
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_09_optimal_pair_uniform_marginals",
+      "passed": true,
+      "elapsed_seconds": 0.003944428000068001
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_10_optimality_independent_linear_program",
+      "passed": true,
+      "elapsed_seconds": 0.005528321000383585
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_11_contrast_bound_boundary",
+      "passed": true,
+      "elapsed_seconds": 0.00024106399996526306
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_12_general_response_tables",
+      "passed": true,
+      "elapsed_seconds": 0.12720696900032635
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_13_individually_pure_intervals",
+      "passed": true,
+      "elapsed_seconds": 0.0004152920000706217
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_14_level58_explicit_example",
+      "passed": true,
+      "elapsed_seconds": 0.00016773599963926245
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_15_five_class_numeric_recovery",
+      "passed": true,
+      "elapsed_seconds": 0.010392260999651626
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_16_orthogonal_coordinates",
+      "passed": true,
+      "elapsed_seconds": 0.000384092999411223
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_17_finite_pinning_exact",
+      "passed": true,
+      "elapsed_seconds": 0.0010009150000769296
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_18_pinning_direct_inverse",
+      "passed": true,
+      "elapsed_seconds": 0.19327562999933434
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_19_pinning_source_eigenstate",
+      "passed": true,
+      "elapsed_seconds": 0.005686169000000518
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_20_finite_source_full_pair_sum",
+      "passed": true,
+      "elapsed_seconds": 0.009081502999833901
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_21_spherical_source_angular_identity",
+      "passed": true,
+      "elapsed_seconds": 0.00042621300053724553
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_22_uniform_ball_factor",
+      "passed": true,
+      "elapsed_seconds": 0.0010939500007225433
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_23_two_distance_inversion",
+      "passed": true,
+      "elapsed_seconds": 0.12947213499955978
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_24_relative_error_bound_and_endpoints",
+      "passed": true,
+      "elapsed_seconds": 0.00509298100041633
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_25_preparation_leakage_bound",
+      "passed": true,
+      "elapsed_seconds": 0.01970531899951311
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_26_source_drift_control",
+      "passed": true,
+      "elapsed_seconds": 0.000950148999436351
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_27_population_covariance",
+      "passed": true,
+      "elapsed_seconds": 0.00018853500023396919
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_28_optimal_allocation_exact_inequality",
+      "passed": true,
+      "elapsed_seconds": 0.012535608000689535
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_29_monte_carlo_covariance",
+      "passed": true,
+      "elapsed_seconds": 0.005230571000538475
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_30_range_law_and_mutation",
+      "passed": true,
+      "elapsed_seconds": 0.002508104000298772
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_31_force_and_nonlinear_phase_control",
+      "passed": true,
+      "elapsed_seconds": 0.0016396870005337405
+    },
+    {
+      "method": "supplied_checks.FilteringTests.test_32_unavailable_controls_and_validation",
+      "passed": true,
+      "elapsed_seconds": 0.01686256599987246
+    }
+  ],
+  "scopes": {
+    "METRICS": {
+      "maximum_five_class_error": 2.3869795029440866e-15,
+      "max_pinning_projector_error": 1.3358203432289883e-12,
+      "maximum_relative_rate_error": 7.771561172376096e-15,
+      "largest_error_to_leakage_bound_ratio": 0.6422957378714456,
+      "drifted_pinning_apparent_rate": 3.98789968913392
+    },
+    "SCOPES": {
+      "integer_roots": 240,
+      "ordered_root_pairs": 57600,
+      "projector_products": 25,
+      "balanced_probability_entries": 460800,
+      "nonconstant_diagonal_projector_cases": 90,
+      "optimal_exact_mode_comparisons": 20,
+      "optimal_probability_entries": 460800,
+      "independent_linear_programs": 4,
+      "general_invertible_table_targets": 225,
+      "general_response_reconstructions": 200,
+      "rational_pin_depths": 5,
+      "two_distance_mode_cases": 144,
+      "endpoint_rate_uncertainty_cases": 600,
+      "leakage_bounds": 200,
+      "heteroscedastic_allocation_cases": 300,
+      "synthetic_gaussian_batches": 30000
+    }
+  },
+  "limitation": "Supplied bounded exact/symbolic/numerical checks; no universal formal-proof or empirical validation claim."
+}

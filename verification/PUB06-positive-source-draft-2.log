@@ -1,0 +1,116 @@
+Continuance/OrbitalQuadrupole/PositiveSource.lean:88:4: error: ring failed, ring expressions not equal
+A : Tensor3
+M K : ℝ
+hsym : Aᵀ = A
+htrace : trace A = 0
+hd : A 0 0 + A 1 1 + A 2 2 = 0
+hs : diagonalCoordinate ^ 2 = 1 / 2
+hsq : diagonalCoordinate * diagonalCoordinate = 1 / 2
+h10 : A 1 0 = A 0 1
+h20 : A 2 0 = A 0 2
+h21 : A 2 1 = A 1 2
+⊢ K * A 0 0 * (-2 / 3) + K * A 1 1 * (-2 / 3) + K * A 2 2 * (-2 / 3) = 0
+Continuance/OrbitalQuadrupole/PositiveSource.lean:88:4: error: ring failed, ring expressions not equal
+A : Tensor3
+M K : ℝ
+hsym : Aᵀ = A
+htrace : trace A = 0
+hd : A 0 0 + A 1 1 + A 2 2 = 0
+hs : diagonalCoordinate ^ 2 = 1 / 2
+hsq : diagonalCoordinate * diagonalCoordinate = 1 / 2
+h10 : A 1 0 = A 0 1
+h20 : A 2 0 = A 0 2
+h21 : A 2 1 = A 1 2
+⊢ K * A 0 0 * (-1 / 3) + K * A 1 1 * (-1 / 3) + K * A 2 2 * (-1 / 3) = 0
+Continuance/OrbitalQuadrupole/PositiveSource.lean:88:4: error: ring failed, ring expressions not equal
+A : Tensor3
+M K : ℝ
+hsym : Aᵀ = A
+htrace : trace A = 0
+hd : A 0 0 + A 1 1 + A 2 2 = 0
+hs : diagonalCoordinate ^ 2 = 1 / 2
+hsq : diagonalCoordinate * diagonalCoordinate = 1 / 2
+h10 : A 1 0 = A 0 1
+h20 : A 2 0 = A 0 2
+h21 : A 2 1 = A 1 2
+⊢ K * A 0 0 * (-1 / 3) + K * A 1 1 * (-1 / 3) + K * A 2 2 * (-1 / 3) = 0
+Continuance/OrbitalQuadrupole/PositiveSource.lean:88:4: error: ring failed, ring expressions not equal
+A : Tensor3
+M K : ℝ
+hsym : Aᵀ = A
+htrace : trace A = 0
+hd : A 0 0 + A 1 1 + A 2 2 = 0
+hs : diagonalCoordinate ^ 2 = 1 / 2
+hsq : diagonalCoordinate * diagonalCoordinate = 1 / 2
+h10 : A 1 0 = A 0 1
+h20 : A 2 0 = A 0 2
+h21 : A 2 1 = A 1 2
+⊢ K * A 0 0 * (-1 / 3) + K * A 1 1 * (-1 / 3) + K * A 2 2 * (-1 / 3) = 0
+Continuance/OrbitalQuadrupole/PositiveSource.lean:88:4: error: ring failed, ring expressions not equal
+A : Tensor3
+M K : ℝ
+hsym : Aᵀ = A
+htrace : trace A = 0
+hd : A 0 0 + A 1 1 + A 2 2 = 0
+hs : diagonalCoordinate ^ 2 = 1 / 2
+hsq : diagonalCoordinate * diagonalCoordinate = 1 / 2
+h10 : A 1 0 = A 0 1
+h20 : A 2 0 = A 0 2
+h21 : A 2 1 = A 1 2
+⊢ K * A 0 0 * (-2 / 3) + K * A 1 1 * (-2 / 3) + K * A 2 2 * (-2 / 3) = 0
+Continuance/OrbitalQuadrupole/PositiveSource.lean:88:4: error: ring failed, ring expressions not equal
+A : Tensor3
+M K : ℝ
+hsym : Aᵀ = A
+htrace : trace A = 0
+hd : A 0 0 + A 1 1 + A 2 2 = 0
+hs : diagonalCoordinate ^ 2 = 1 / 2
+hsq : diagonalCoordinate * diagonalCoordinate = 1 / 2
+h10 : A 1 0 = A 0 1
+h20 : A 2 0 = A 0 2
+h21 : A 2 1 = A 1 2
+⊢ K * A 0 0 * (-1 / 3) + K * A 1 1 * (-1 / 3) + K * A 2 2 * (-1 / 3) = 0
+Continuance/OrbitalQuadrupole/PositiveSource.lean:88:4: error: ring failed, ring expressions not equal
+A : Tensor3
+M K : ℝ
+hsym : Aᵀ = A
+htrace : trace A = 0
+hd : A 0 0 + A 1 1 + A 2 2 = 0
+hs : diagonalCoordinate ^ 2 = 1 / 2
+hsq : diagonalCoordinate * diagonalCoordinate = 1 / 2
+h10 : A 1 0 = A 0 1
+h20 : A 2 0 = A 0 2
+h21 : A 2 1 = A 1 2
+⊢ K * A 0 0 * (-1 / 3) + K * A 1 1 * (-1 / 3) + K * A 2 2 * (-1 / 3) = 0
+Continuance/OrbitalQuadrupole/PositiveSource.lean:88:4: error: ring failed, ring expressions not equal
+A : Tensor3
+M K : ℝ
+hsym : Aᵀ = A
+htrace : trace A = 0
+hd : A 0 0 + A 1 1 + A 2 2 = 0
+hs : diagonalCoordinate ^ 2 = 1 / 2
+hsq : diagonalCoordinate * diagonalCoordinate = 1 / 2
+h10 : A 1 0 = A 0 1
+h20 : A 2 0 = A 0 2
+h21 : A 2 1 = A 1 2
+⊢ K * A 0 0 * (-1 / 3) + K * A 1 1 * (-1 / 3) + K * A 2 2 * (-1 / 3) = 0
+Continuance/OrbitalQuadrupole/PositiveSource.lean:88:4: error: ring failed, ring expressions not equal
+A : Tensor3
+M K : ℝ
+hsym : Aᵀ = A
+htrace : trace A = 0
+hd : A 0 0 + A 1 1 + A 2 2 = 0
+hs : diagonalCoordinate ^ 2 = 1 / 2
+hsq : diagonalCoordinate * diagonalCoordinate = 1 / 2
+h10 : A 1 0 = A 0 1
+h20 : A 2 0 = A 0 2
+h21 : A 2 1 = A 1 2
+⊢ K * A 0 0 * (-2 / 3) + K * A 1 1 * (-2 / 3) + K * A 2 2 * (-2 / 3) = 0
+Continuance/OrbitalQuadrupole/PositiveSource.lean:87:25: warning: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finiteSphereMoment, finiteSphereWeights, finiteSphereDirections, Fin.sum_univ_succ, smul_eq_mul, hsq,
+    h10, h20, h21]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

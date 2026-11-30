@@ -1,0 +1,27 @@
+{
+  "edition": "PUB05 working review 0.1c",
+  "checks": {
+    "paper": {
+      "pages": 12,
+      "no_overfull_boxes": true,
+      "no_undefined_references": true,
+      "no_missing_characters": true,
+      "new_numerical_contract_present": true,
+      "all_pages_contact_sheet_reviewed": true,
+      "new_math_pages_reviewed_at_140_dpi": true
+    },
+    "supplement": {
+      "pages": 8,
+      "no_overfull_boxes": true,
+      "no_undefined_references": true,
+      "no_missing_characters": true,
+      "new_numerical_contract_present": true,
+      "all_pages_contact_sheet_reviewed": true,
+      "new_math_pages_reviewed_at_140_dpi": true
+    }
+  },
+  "matched_parent_sha256": "b30fe0d03c0b6f2efc1ce3ebd83585a05a27453bcb98c8140ef91846a2384df8",
+  "parent_pdf_sha256": "b30fe0d03c0b6f2efc1ce3ebd83585a05a27453bcb98c8140ef91846a2384df8",
+  "supplement_pdf_sha256": "7364e384b26d914203852cd486310584840402cb444016d1bb770237d3585247",
+  "visual_scope": "All twenty pages inspected in contact sheet; paper pages 8-9 and supplement pages 3-4 inspected at full detail. No clipping or collisions found. Native Obsidian QA separate."
+}

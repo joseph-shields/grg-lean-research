@@ -1,0 +1,244 @@
+[
+  {
+    "id": "PUB02/lem:identities",
+    "latex_label": "lem:identities",
+    "display_number": "2.1",
+    "title": "Recurrence and sampling identities",
+    "source": "source/paper.tex",
+    "proof": "Proof immediately following statement",
+    "upstream_ids": [
+      "P08/A08-CARRIER",
+      "P08/A08-FIBRE"
+    ],
+    "test_methods": [
+      "test_01",
+      "test_02",
+      "test_03"
+    ],
+    "kind": "mathematical result",
+    "endpoint": "exact under stated hypotheses; proof supplied",
+    "reproduction": "dedicated exact checks and selected original replay passed",
+    "external_peer_review": "not_obtained",
+    "formal_verification": "not_claimed",
+    "author_approval": "pending"
+  },
+  {
+    "id": "PUB02/thm:fibre",
+    "latex_label": "thm:fibre",
+    "display_number": "2.2",
+    "title": "Scheduled fibres and recovery",
+    "source": "source/paper.tex",
+    "proof": "Proof immediately following statement",
+    "upstream_ids": [
+      "P08/A08-FIBRE",
+      "P08/A08-TRIPLE"
+    ],
+    "test_methods": [
+      "test_04",
+      "test_05",
+      "test_06",
+      "test_07",
+      "test_21"
+    ],
+    "kind": "mathematical result",
+    "endpoint": "exact under stated hypotheses; proof supplied",
+    "reproduction": "dedicated exact checks and selected original replay passed",
+    "external_peer_review": "not_obtained",
+    "formal_verification": "not_claimed",
+    "author_approval": "pending"
+  },
+  {
+    "id": "PUB02/cor:lag",
+    "latex_label": "cor:lag",
+    "display_number": "2.3",
+    "title": "One lag controls the fibre",
+    "source": "source/paper.tex",
+    "proof": "Proof immediately following statement",
+    "upstream_ids": [
+      "P08/A08-FIBRE",
+      "P08/A08-STROBE"
+    ],
+    "test_methods": [
+      "test_03",
+      "test_04",
+      "test_05",
+      "test_08"
+    ],
+    "kind": "mathematical result",
+    "endpoint": "exact under stated hypotheses; proof supplied",
+    "reproduction": "dedicated exact checks and selected original replay passed",
+    "external_peer_review": "not_obtained",
+    "formal_verification": "not_claimed",
+    "author_approval": "pending"
+  },
+  {
+    "id": "PUB02/prop:sensor",
+    "latex_label": "prop:sensor",
+    "display_number": "3.1",
+    "title": "Sensor obstruction and coordinate equivalence",
+    "source": "source/paper.tex",
+    "proof": "Proof immediately following statement",
+    "upstream_ids": [
+      "P08/A08-SENSOR"
+    ],
+    "test_methods": [
+      "test_09",
+      "test_10",
+      "test_23"
+    ],
+    "kind": "mathematical result",
+    "endpoint": "exact under stated hypotheses; proof supplied",
+    "reproduction": "dedicated exact checks and selected original replay passed",
+    "external_peer_review": "not_obtained",
+    "formal_verification": "not_claimed",
+    "author_approval": "pending"
+  },
+  {
+    "id": "PUB02/lem:prime",
+    "latex_label": "lem:prime",
+    "display_number": "4.1",
+    "title": "Sampling directions over a prime field",
+    "source": "source/paper.tex",
+    "proof": "Proof immediately following statement",
+    "upstream_ids": [
+      "P08/A08-DISTANCE"
+    ],
+    "test_methods": [
+      "test_11"
+    ],
+    "kind": "mathematical result",
+    "endpoint": "exact under stated hypotheses; proof supplied",
+    "reproduction": "dedicated exact checks and selected original replay passed",
+    "external_peer_review": "not_obtained",
+    "formal_verification": "not_claimed",
+    "author_approval": "pending"
+  },
+  {
+    "id": "PUB02/lem:socle",
+    "latex_label": "lem:socle",
+    "display_number": "4.2",
+    "title": "Reduction of minimum support to primes",
+    "source": "source/paper.tex",
+    "proof": "Proof immediately following statement",
+    "upstream_ids": [
+      "P08/A08-DISTANCE"
+    ],
+    "test_methods": [
+      "test_12",
+      "test_13",
+      "test_15"
+    ],
+    "kind": "mathematical result",
+    "endpoint": "exact under stated hypotheses; proof supplied",
+    "reproduction": "dedicated exact checks and selected original replay passed",
+    "external_peer_review": "not_obtained",
+    "formal_verification": "not_claimed",
+    "author_approval": "pending"
+  },
+  {
+    "id": "PUB02/thm:distance",
+    "latex_label": "thm:distance",
+    "display_number": "4.3",
+    "title": "Schedule-dependent state separation",
+    "source": "source/paper.tex",
+    "proof": "Proof immediately following statement",
+    "upstream_ids": [
+      "P08/A08-DISTANCE"
+    ],
+    "test_methods": [
+      "test_12",
+      "test_13"
+    ],
+    "kind": "mathematical result",
+    "endpoint": "exact under stated hypotheses; proof supplied",
+    "reproduction": "dedicated exact checks and selected original replay passed",
+    "external_peer_review": "not_obtained",
+    "formal_verification": "not_claimed",
+    "author_approval": "pending"
+  },
+  {
+    "id": "PUB02/cor:radical",
+    "latex_label": "cor:radical",
+    "display_number": "4.4",
+    "title": "Prime powers affect counts, not weakest separation",
+    "source": "source/paper.tex",
+    "proof": "Proof immediately following statement",
+    "upstream_ids": [
+      "P08/A08-DISTANCE"
+    ],
+    "test_methods": [
+      "test_15",
+      "test_16"
+    ],
+    "kind": "mathematical result",
+    "endpoint": "exact under stated hypotheses; proof supplied",
+    "reproduction": "dedicated exact checks and selected original replay passed",
+    "external_peer_review": "not_obtained",
+    "formal_verification": "not_claimed",
+    "author_approval": "pending"
+  },
+  {
+    "id": "PUB02/thm:optimal",
+    "latex_label": "thm:optimal",
+    "display_number": "5.1",
+    "title": "Optimal worst-case schedule",
+    "source": "source/paper.tex",
+    "proof": "Proof immediately following statement",
+    "upstream_ids": [
+      "P08/A08-OPTIMAL"
+    ],
+    "test_methods": [
+      "test_14"
+    ],
+    "kind": "mathematical result",
+    "endpoint": "exact under stated hypotheses; proof supplied",
+    "reproduction": "dedicated exact checks and selected original replay passed",
+    "external_peer_review": "not_obtained",
+    "formal_verification": "not_claimed",
+    "author_approval": "pending"
+  },
+  {
+    "id": "PUB02/cor:allschedules",
+    "latex_label": "cor:allschedules",
+    "display_number": "5.2",
+    "title": "All optimal schedules",
+    "source": "source/paper.tex",
+    "proof": "Proof immediately following statement",
+    "upstream_ids": [
+      "P08/A08-OPTIMAL"
+    ],
+    "test_methods": [
+      "test_14"
+    ],
+    "kind": "mathematical result",
+    "endpoint": "exact under stated hypotheses; proof supplied",
+    "reproduction": "dedicated exact checks and selected original replay passed",
+    "external_peer_review": "not_obtained",
+    "formal_verification": "not_claimed",
+    "author_approval": "pending"
+  },
+  {
+    "id": "PUB02/thm:damage",
+    "latex_label": "thm:damage",
+    "display_number": "5.3",
+    "title": "Sharp substitution and erasure guarantee",
+    "source": "source/paper.tex",
+    "proof": "Proof immediately following statement",
+    "upstream_ids": [
+      "P08/A08-DAMAGE"
+    ],
+    "test_methods": [
+      "test_17",
+      "test_18",
+      "test_19",
+      "test_20",
+      "test_22"
+    ],
+    "kind": "mathematical result",
+    "endpoint": "exact under stated hypotheses; proof supplied",
+    "reproduction": "dedicated exact checks and selected original replay passed",
+    "external_peer_review": "not_obtained",
+    "formal_verification": "not_claimed",
+    "author_approval": "pending"
+  }
+]

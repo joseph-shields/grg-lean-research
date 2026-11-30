@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB03 - Reversed rotation proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB03 — opposite rotations, one tidal spectrum</h1>
+<p><strong>Source:</strong> current PUB03 <code>paper.tex</code>, line 238, after Proposition 6.1. <strong>Status:</strong> the opposite-rotation and conditional angular-speed clauses are Lean checked as <code>PUB03/REVERSED-ROTATION</code> and <code>PUB03/ANGULAR-SPEED-CONDITION</code>.</p>
+<p>Numbered results · Source-line map · Full family derivation</p>
+<p>The paper's explicit family has</p>
+<p>$$
+W_\omega=2\omega J,
+\qquad
+\mathsf T_\omega(t)=\frac{\omega^2}{(1+\alpha t)^4}
+\operatorname{diag}(1,1,0),
+\qquad
+G_\omega(t)=(1+\alpha t)^2I_3.
+$$</p>
+<p>Replacing $\omega$ by $-\omega$ therefore gives $W_{-\omega}=-W_\omega$ and $\mathsf T_{-\omega}(t)=\mathsf T_\omega(t)$ as <strong>matrix equalities</strong>, stronger than equality of spectra. For $\omega\ne0$, the $(1,2)$ entries of the skew records are respectively $2\omega$ and $-2\omega$, so the records differ. Since the pairing is determined by a motion and its velocity, these cannot be the same carried motion. The common Gram history follows from the source family's checked identity.</p>
+<p><code>Continuance/TidalReconstruction/SphericalFamily.lean</code> proves these statements as <code>spherical_skew_reversed</code>, <code>spherical_tide_reversed</code> and <code>spherical_skew_reversal_distinct</code>. This is an exact Jacobi-model construction. It does not claim two observed physical fields were measured or that a finite range experiment distinguishes the motions.</p>
+<h2>When the rotation slows</h2>
+<p>The angular-rate magnitude is $|\dot\theta|=|\omega|/s(t)^2$, where $s(t)=1+\alpha t$. For $\alpha&gt;0$, $\omega\ne0$, $t_1&lt;t_2$ and $s(t_1)&gt;0$, one has $0&lt;s(t_1)&lt;s(t_2)$, hence</p>
+<p>$$
+\frac{|\omega|}{s(t_2)^2}&lt;\frac{|\omega|}{s(t_1)^2}.
+$$</p>
+<p><code>spherical_angular_speed_decreases</code> checks this strict inequality for the displayed source family. For $\alpha=0$ the magnitude is constant; for a contracting positive scale it grows as time increases. The current working paper states the expanding, nonzero condition explicitly.</p></body></html>

@@ -1,0 +1,16 @@
+Continuance/OrbitalQuadrupole/PositiveSource.lean:114:6: error: Tactic `apply` failed: could not unify the conclusion of `Finset.sum_congr rfl`
+  Finset.sum ?m.77 ?m.74 = Finset.sum ?m.77 ?m.75
+with the goal
+  ∑ k, (finiteSphereWeights A M K k / 2) • R • finiteSphereDirections k +
+      (finiteSphereWeights A M K k / 2) • R • -finiteSphereDirections k =
+    ∑ _k, 0
+
+Note: The full type of `Finset.sum_congr rfl` is
+  (∀ x ∈ ?m.77, ?m.74 x = ?m.75 x) → Finset.sum ?m.77 ?m.74 = Finset.sum ?m.77 ?m.75
+
+k : Fin 9
+A : Tensor3
+M K R : ℝ
+⊢ ∑ k, (finiteSphereWeights A M K k / 2) • R • finiteSphereDirections k +
+      (finiteSphereWeights A M K k / 2) • R • -finiteSphereDirections k =
+    ∑ _k, 0

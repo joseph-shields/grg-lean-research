@@ -1,0 +1,57 @@
+{
+  "document": "PUB03 working manuscript PDF",
+  "status": "rendered_and_structurally_checked; formal theorem status remains partial",
+  "working_source": "/home/joe/Work/continuance-proof-packages/sources/PUB03/source/paper.tex",
+  "working_source_sha256": "a9156f9bc4a48105bf7168dd8d39addc9fab61f056388c2c7e5ac30ab94f1623",
+  "bibliography_source": "/home/joe/Work/continuance-proof-packages/sources/PUB03/source/references.bib",
+  "bibliography_source_sha256": "09e4afea70d07fe720d215be039ad2eccfe833ec4754f12e9b7aac862701ac75",
+  "working_pdf": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working manuscript 2026-10-12.pdf",
+  "working_pdf_sha256": "ec8cec6aac57a1a765da7b96e422f91e4fbaf43a60cbc6985b641457e8d006d2",
+  "preserved_delivered_pdf": "/home/joe/Work/continuance-proof-packages/sources/PUB03/Tidal_Reconstruction_v0.1.pdf",
+  "preserved_delivered_pdf_sha256": "c8e2f799d9a15bc9a3be4c3d67ddf1488c8a297aa826f5312902dae0dce75fbb",
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17",
+    "biber_binary_sha256": "ff87e30fbc1958acf16a1772973d40eeb7635a9d5ea59f5162df549802c611df",
+    "biber_archive_sha256": "129d2e0332a57e985ffa253e5e9fbd28ef99af5a068d1b141145211969aa8999",
+    "biber_archive_url": "https://downloads.sourceforge.net/project/biblatex-biber/biblatex-biber/2.17/binaries/Linux/biber-linux_x86_64.tar.gz"
+  },
+  "build_command": "PATH=<isolated Biber 2.17 bin>:$PATH tectonic -C --keep-logs --keep-intermediates -o .. paper.tex",
+  "build_workspace": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-12/workspace",
+  "successful_run_logs": [
+    "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-12/tectonic-biber217.stdout",
+    "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-12/tectonic-biber217.stderr",
+    "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-12/paper.log",
+    "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-12/paper.blg"
+  ],
+  "checks": {
+    "pages": 14,
+    "source_copy_exact": true,
+    "delivered_pdf_copy_exact": true,
+    "admitted_class_clarification_present": true,
+    "bibliography_present": true,
+    "undefined_references": false,
+    "undefined_citations": false,
+    "empty_bibliography": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "all_14_pages_contact_sheet_reviewed": true,
+    "detail_pages_reviewed": [
+      3,
+      10
+    ]
+  },
+  "limitations": [
+    "The delivered supplement remains bound to the original delivered PDF; a separately labelled matched working supplement now exists.",
+    "Tectonic/XeTeX emitted font-feature chatter; rendered contact sheet and inspected detail pages were legible.",
+    "This PDF render does not prove mathematical claims or replace independent review.",
+    "Full-page visual inspection inside Obsidian is still open."
+  ],
+  "failed_attempts": [
+    "Offline Tectonic lacked cached TeX files.",
+    "Tectonic without Biber stopped before PDF.",
+    "Reusing the supplied incompatible Biber 3.3 .bbl under BibLaTeX 3.17 produced undefined citations; that PDF was overwritten by the successful real-Biber build."
+  ],
+  "matched_working_supplement": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working supplement 2026-10-12.pdf",
+  "matched_working_supplement_sha256": "74ab270a5970272abc2dfe677be13df4402bb00b5fa9f4b6907d94bc03bd3a0a"
+}

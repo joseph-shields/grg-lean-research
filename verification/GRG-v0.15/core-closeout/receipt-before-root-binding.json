@@ -1,0 +1,451 @@
+{
+  "success": true,
+  "scope": "The selected core T1\u2013T8 finish line only; explanatory geometry/atlas and historical numerical reproduction gates are separate.",
+  "finished_utc": "2026-11-30T03:32:59.475118+00:00",
+  "core_results": [
+    {
+      "address": "T1",
+      "statement": "Whole and signed difference",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.whole_square",
+        "Continuance.GRG.ordered_parts_recovered",
+        "Continuance.GRG.quadratic_polarization",
+        "Continuance.GRG.quadratic_reflection_formula"
+      ]
+    },
+    {
+      "address": "T2",
+      "statement": "Sufficient relational description",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.profile_eq_iff_future_equivalent",
+        "Continuance.GRG.profile_quotient_equality",
+        "Continuance.GRG.exact_encoding_preserves_profile",
+        "Continuance.GRG.context_profile_congruence"
+      ]
+    },
+    {
+      "address": "T3",
+      "statement": "Golden continuation",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.golden_contrast_iterate",
+        "Continuance.GRG.golden_occurrence_readout",
+        "Continuance.GRG.golden_no_nonfixed_period",
+        "Continuance.GRG.golden_flip_stretch",
+        "Continuance.GRG.golden_stretch_positive"
+      ]
+    },
+    {
+      "address": "T4",
+      "statement": "Equivalent E8 completion",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.standard_lattice_minimum",
+        "Continuance.GRG.code_lattice_minimum",
+        "Continuance.GRG.standardShortestEquiv",
+        "Continuance.GRG.codeShortestEquiv",
+        "Continuance.GRG.standard_shortest_vector_count",
+        "Continuance.GRG.code_shortest_vector_count",
+        "Continuance.GRG.existing_root_split",
+        "Continuance.GRG.code_root_split_checked",
+        "Continuance.GRG.code_pair_reflection_intertwines",
+        "Continuance.GRG.eight_generators_reach_every_root"
+      ]
+    },
+    {
+      "address": "T5",
+      "statement": "Retained occurrence",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.four_turns_retain_four",
+        "Continuance.GRG.signed_turn_vector_fibre_card",
+        "Continuance.GRG.signed_turn_vector_encoding_optimal"
+      ]
+    },
+    {
+      "address": "T6",
+      "statement": "Ordered exponential comparison",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.complex_generator_is_quarter_turn",
+        "Continuance.GRG.exchange_reverses_opposed_generator",
+        "Continuance.GRG.opposed_transport_coordinates",
+        "Continuance.GRG.opposed_transport_inverse",
+        "Continuance.GRG.opposed_exponential_commutator",
+        "Continuance.GRG.opposed_quarter_turn_commutator"
+      ]
+    },
+    {
+      "address": "T7",
+      "statement": "Prime-power valuation identity",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.prime_power_valuation_identity",
+        "Continuance.GRG.prime_power_rounding_bound"
+      ]
+    },
+    {
+      "address": "T8",
+      "statement": "Square-root optimization",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.square_root_balance",
+        "Continuance.GRG.square_root_lower_bound",
+        "Continuance.GRG.square_root_equality_iff"
+      ]
+    }
+  ],
+  "core_results_checked": 8,
+  "new_declarations_audited": 50,
+  "selected_axiom_checks": 71,
+  "selected_axioms": {
+    "Continuance.GRG.opposedGenerator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.complex_generator_is_quarter_turn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.exchange_reverses_opposed_generator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.opposedTransport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.opposed_transport_coordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.opposed_transport_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.opposed_transport_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.opposed_exponential_commutator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.opposed_quarter_turn_commutator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.integerSquaredNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.integer_coordinate_square_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.even_coordinate_options": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.odd_coordinate_options": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.nonzeroCoordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.even_norm_from_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.standard_lattice_minimum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.diagonalVector": [],
+    "Continuance.GRG.halfVector": [],
+    "Continuance.GRG.diagonalIndexData": [],
+    "Continuance.GRG.halfIndexData": [],
+    "Continuance.GRG.diagonalIndexCode": [],
+    "Continuance.GRG.diagonal_index_bound": [],
+    "Continuance.GRG.diagonalIndex": [],
+    "Continuance.GRG.halfIndexCode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.half_index_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.halfIndex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.diagonal_lookup_checked": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.half_lookup_checked": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.existing_root_lattice_checked": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.existing_root_coordinates_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.code_root_split_checked": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.standard_root_exhaustion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.existing_root_is_shortest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.standard_shortest_vectors_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.doubled_map_squared_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.code_lattice_minimum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.code_shortest_vectors_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.standardShortestEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.codeShortestEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.standard_shortest_vector_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.code_shortest_vector_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.root_word_append": [
+      "propext"
+    ],
+    "Continuance.GRG.eight_generators_reach_every_root": [
+      "propext"
+    ],
+    "Continuance.GRG.innerProductFromQuadraticNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.quadratic_polarization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.quadraticReflection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.quadratic_reflection_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.quadratic_reflection_preserves_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.quadratic_reflection_involution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.quadratic_reflection_fixes_perpendicular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.whole_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.ordered_parts_recovered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.profile_eq_iff_future_equivalent": [
+      "Quot.sound"
+    ],
+    "Continuance.GRG.profile_quotient_equality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.exact_encoding_preserves_profile": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.context_profile_congruence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.golden_contrast_iterate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.golden_occurrence_readout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.golden_no_nonfixed_period": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.golden_flip_stretch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.golden_stretch_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.existing_root_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.code_pair_reflection_intertwines": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.four_turns_retain_four": [
+      "propext"
+    ],
+    "Continuance.GRG.signed_turn_vector_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.signed_turn_vector_encoding_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.prime_power_valuation_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.prime_power_rounding_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.square_root_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.square_root_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.square_root_equality_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "catalog_declarations": 5277,
+  "fresh_full_catalog_audit": false,
+  "integration_build": "PASS; cached dependencies reused",
+  "numerical_suite_rerun": false,
+  "prior_definitions_preserved": true,
+  "input_sha256": {
+    "Continuance.lean": "a56d5e7468629f21ba417195acc91907caa5027a4cb784d8ab797ce3d53cbd91",
+    "AxiomAudit.lean": "b6a2488f6c1616bc60c674870645e2ca2c9c21e3b7c9d4cc9989c439b7327ec3",
+    "project-records/grg-v015-migration.json": "038274cd64fcbd7886d1ed18a00266dd653dc7f572361498b650d30176aa973f",
+    "docs/GRG v0.15 - Definition migration.md": "1b1b2b67169a5262898b74fb44ba0ee39e5cec9107aff95f52502bcf91701a19",
+    "README.md": "524c3373f5cce29f3e4a57c6c009cc0fa0802bc8d97bedc1470b4fcdf64f59a6",
+    "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+    "lakefile.toml": "cb9d788d1bdae28fa9078425fc3695f3ee4268501a4c0070879f4762f1b2e629",
+    "lake-manifest.json": "236bcd43ce276b918ead67604bde4a1712735b69145c9c57ed4e213fbf14d3b6",
+    "sources/GRG-v0.15/01_Current/GRG_Condensed_Construction_2026-11-29_v0.15.md": "8fa9eb7944949f8923b8918664d9dbaf0227ff9e2a73102c82ee44ff941e8ad7",
+    "sources/PUB04/data/roots_doubled.csv": "fec9758f0acabc2bf822ebb253af71fbc4dad944890ef233ece63de905a4ecf6",
+    "verification/GRG-v0.15/core-closeout/CoreAxioms.lean": "65486e767efb59bbebf56e20448fda7c340009389d10e474b5214e67970711af",
+    "verification/GRG-v0.15/core-closeout/audit-selection.json": "ebe80534222fcfdf86d96870b4f40ad7de8fcad2ee3310043677caa592d59963",
+    "verification/GRG-v0.15/core-closeout/integration-build.log": "7fbadff17b3617f386e9eb65521857a462a934df24badb890339a7bb65458c9a",
+    "verification/GRG-v0.15/core-closeout/axioms.log": "38f4d3f11d248d7e207894d56cbe94d78cf11e348949a8084095a92446079d18",
+    "Continuance/GRG/ArithmeticContinuation.lean": "96c80acb70c504782a04648ff2ee1e51d738fb17168295fa324d26f3e8f20225",
+    "Continuance/GRG/GeometricResponse.lean": "a58f7b1781189b4a8fbe37fd37a0e6334e1a78edcd2c7c1f09732180643b8ab2",
+    "Continuance/GRG/GoldenContinuation.lean": "4fcba2d982b552eebec14dd3b3bf22b0a482db9178af5c62ead5c97027113f95",
+    "Continuance/GRG/RelationalDescription.lean": "b235f515a6c2e9d9f3c8c1aad38935f7abfb430660f4a6a88c09b3eb6b1008d9",
+    "Continuance/GRG/RetainedOccurrence.lean": "170dbb11a7fcbd7ace9789dc0921ac5b27638812d4457ec8511296cd501ed94d",
+    "Continuance/GRG/RootCarrier.lean": "ca20e66905d73f4db0dfda8aaf73a576702a5128da9cfbcb894cbc3116a7fcf8",
+    "Continuance/GRG/RootCompletion.lean": "41938c3d86fa9a5921e23f7acc5d157d8d9dd9471c3ca85a8b523d4a41962e52",
+    "Continuance/GRG/WholeContrast.lean": "d255a3bdc3d4bcd71c7fa2216e95f74883513a46d7d94f1ebb51c0cb9eb03f1d"
+  }
+}

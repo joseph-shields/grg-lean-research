@@ -1,0 +1,27 @@
+test_01_stf_basis (verify.Checks.test_01_stf_basis) ... ok
+test_02_orbit_average_tensor (verify.Checks.test_02_orbit_average_tensor) ... ok
+test_03_secular_torque_and_apsis (verify.Checks.test_03_secular_torque_and_apsis) ... ok
+test_04_secular_decode (verify.Checks.test_04_secular_decode) ... ok
+test_05_single_plane_rank (verify.Checks.test_05_single_plane_rank) ... ok
+test_06_orthogonal_blindness (verify.Checks.test_06_orthogonal_blindness) ... ok
+test_07_two_nodal_oblique_and_axial (verify.Checks.test_07_two_nodal_oblique_and_axial) ... ok
+test_08_two_full_nonparallel (verify.Checks.test_08_two_full_nonparallel) ... ok
+test_09_kernel_classification (verify.Checks.test_09_kernel_classification) ... ok
+test_10_coplanar_control (verify.Checks.test_10_coplanar_control) ... ok
+test_11_three_connected_planes (verify.Checks.test_11_three_connected_planes) ... ok
+test_12_icosahedral_isotropy_exact (verify.Checks.test_12_icosahedral_isotropy_exact) ... ok
+test_13_each_normal_information_trace (verify.Checks.test_13_each_normal_information_trace) ... ok
+test_14_isotropic_upper_bound (verify.Checks.test_14_isotropic_upper_bound) ... ok
+test_15_tensor_recovery (verify.Checks.test_15_tensor_recovery) ... ok
+test_16_two_full_recovery (verify.Checks.test_16_two_full_recovery) ... ok
+test_17_closed_form_inverse (verify.Checks.test_17_closed_form_inverse) ... ok
+test_18_noise_bound (verify.Checks.test_18_noise_bound) ... ok
+test_19_rotation_covariance (verify.Checks.test_19_rotation_covariance) ... ok
+test_20_incomplete_rejected (verify.Checks.test_20_incomplete_rejected) ... ok
+test_34_positive_mass_shell_realization (verify.Checks.test_34_positive_mass_shell_realization) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 3.479s
+
+OK
+

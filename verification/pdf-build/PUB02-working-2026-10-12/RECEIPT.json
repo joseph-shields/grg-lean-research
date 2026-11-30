@@ -1,0 +1,39 @@
+{
+  "edition": "PUB02 private working 2026-10-12",
+  "created_utc": "2026-10-12T04:28:34.769117+00:00",
+  "build": {
+    "paper": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH tectonic -C --keep-logs --keep-intermediates -o .. paper.tex",
+    "supplement": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH tectonic -C --keep-logs --keep-intermediates -o .. supplement.tex",
+    "working_directory": "verification/pdf-build/PUB02-working-2026-10-12/workspace",
+    "tectonic_version": "0.17.0",
+    "biber_version": "2.17",
+    "biber_binary_sha256": "ff87e30fbc1958acf16a1772973d40eeb7635a9d5ea59f5162df549802c611df"
+  },
+  "checks": {
+    "paper_pages": 14,
+    "supplement_pages": 6,
+    "paper_page_size": "504 x 720 pt",
+    "supplement_page_size": "595.28 x 841.89 pt",
+    "parent_pdf_hash_printed": true,
+    "current_Lean_status_printed": true,
+    "first_person_predecessor_phrase_removed": true,
+    "bibliography_resolved": true,
+    "undefined_citation_or_reference": false,
+    "missing_character": false,
+    "overfull_box": false,
+    "paper_contact_sheet_reviewed": true,
+    "supplement_contact_sheet_reviewed": true,
+    "supplement_dense_page_5_reviewed": true
+  },
+  "formal_status_at_build": {
+    "PUB02_numbered_results_lean_checked": 11,
+    "PUB02_complete_period_table_lean_checked": true,
+    "decoder_python_refinement": "open",
+    "independent_specialist_review": "open"
+  },
+  "limitations": [
+    "This is a PDF rendering and finite/formal-status linkage, not whole-paper completion or independent mathematical review.",
+    "Historical source audit and delivered PDFs remain tied to their original edition.",
+    "Actual full-page inspection inside Obsidian remains open."
+  ]
+}

@@ -1,0 +1,4 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1866:4: error: 'change' tactic failed, pattern
+  (planeTensorEuclideanAction (planeParameterTensor ell ↑p)) ↑v = ↑(↑(e.symm (↑p).2) v)
+is not definitionally equal to target
+  (planeParameterEuclideanOperator ell ↑p) ↑v = ↑((planeParameterBlockOperator ell (↑p) (Sum.inr ())) v)

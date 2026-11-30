@@ -1,0 +1,12 @@
+✖ [1902/1904] Building Continuance.ScheduledRecovery.Sensors (1.5s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Sensors.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Sensors.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Sensors.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Sensors.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Sensors.setup.json --json
+error: Continuance/ScheduledRecovery/Sensors.lean:388:37: unsolved goals
+case succ
+histories : sensorHistory 1 1 10 (79, 1) = sensorHistory 1 1 10 0
+time : ℕ
+induction_hypothesis : sensorHistory 1 1 10 (79, 1) time = sensorHistory 1 1 10 0 time → (advance 1)^[time] 0 = 0
+reading : sensorHistory 1 1 10 (79, 1) (time + 1) = sensorHistory 1 1 10 0 (time + 1)
+⊢ sensorHistory 1 1 10 (79, 1) time = sensorHistory 1 1 10 0 time
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Sensors
+error: build failed

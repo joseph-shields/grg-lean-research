@@ -1,0 +1,401 @@
+\documentclass[11pt]{article}
+\usepackage[folio]{tex/continuancepaper}
+\usepackage{tex/continuance-evidence}
+\usepackage[backend=biber,style=numeric-comp,sorting=none,maxbibnames=6,giveninits=true,doi=true,isbn=false,url=false]{biblatex}
+\addbibresource{source/references.bib}
+\setlength{\bibitemsep}{5pt}\renewcommand*{\bibfont}{\small}
+\renewcommand{\CPRunning}{Distance histories and tidal reconstruction}
+\renewcommand{\CPEdition}{Author-review draft 0.1}
+\fancyfoot[L]{\sffamily\fontsize{8}{10}\selectfont\color{CPMuted}11 October 2026}
+\hypersetup{pdftitle={Tidal Reconstruction from Distance Histories and a Conserved Relative-Motion Record},pdfauthor={Joseph Shields},pdfsubject={Complete inverse for a nonsingular Jacobi cloud, trace bound and stability}}
+\newcommand{\TT}{\mathcal T}\newcommand{\BB}{\mathcal B}\newcommand{\SSp}{\mathrm{Sym}_{++}}
+\newcommand{\tr}{\operatorname{tr}}\newcommand{\skw}{\operatorname{skew}}\newcommand{\sym}{\operatorname{sym}}\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}\newcommand{\Id}{I_d}
+\begin{document}
+\CPTitle{Inverse geometry / geodesic probe clouds}{Tidal Reconstruction from Distance Histories}{A conserved relative-motion record completes the inverse}{Joseph Shields}{11 October 2026 \;|\; Version 0.1 \;|\; Author-review manuscript}
+\begin{CPAbstract}
+The changing distances within a freely falling probe cloud do not, by themselves, determine its tidal field. The analysis gives an explicit inverse for the nonsingular Jacobi model. A twice continuously differentiable positive-definite Gram history, together with one constant skew-symmetric relative-motion matrix, determines the connecting-vector motion and its symmetric tidal operator up to fixed orthogonal axes. Conversely, every compatible motion is obtained in this way. The remaining motion ambiguity therefore has $d(d-1)/2$ real parameters in $d$ dimensions. A symmetric matrix pencil recovers the tidal eigenvalues without integrating the axes, and its trace has a sharp distance-only lower bound. The construction gives equal-distance histories with different tides and a local Lorentzian realization of each. Deterministic error bounds cover simultaneous errors in the Gram matrix, its first two derivatives and the retained motion record. Explicit controls distinguish constant ruler freedom from scale drift, physical motion from rotating-frame artifacts, and a caustic from a curvature singularity. Finite samples alone do not supply the required differentiable history. The result is a self-contained inverse-data construction using classical Jacobi and Wronskian identities, not a reconstruction of all spacetime curvature or a new gravitational field equation.
+\end{CPAbstract}
+
+\section{Distance histories and motion ambiguity}
+A cloud of freely falling markers can expand at the same rate, retain the same shape and exhibit the same labelled distances as another cloud, yet experience different relative gravitational accelerations. Distances discard an overall orientation at each instant. Whether that discarded orientation is stationary or evolving matters when the second derivative of the connecting vectors is interpreted as a tide.
+
+The relevant missing record is not an arbitrary additional function. Symmetry of the tidal operator conserves the antisymmetric part of position--velocity pairing. Once this finite record is specified at one time, the distance history determines how the axes must be carried. In three spatial dimensions it consists of three numbers. The distance history itself remains a function of time; the statement is not that three numbers encode an arbitrary gravitational field.
+
+The distinction leads to an inverse question: given a differentiable history of all relative distances in an infinitesimal, labelled probe arrangement, what additional initial information recovers its motion and the tide producing it? The result answers this question over the full class of continuous symmetric tidal operators, rather than first selecting a known metric and integrating its geodesics.
+
+\subsection{Relation to the existing machinery}
+Jacobi tensors, their Riccati equation and conserved Wronskians are classical \cite[Section 2]{eschenburg1980}. Cariglia and collaborators use conserved Wronskians to obtain first-order equations for Jacobi fields in a prescribed geodesic problem \cite[Section IV]{cariglia2018}. Gravitational-compass constructions recover curvature from controlled test-body accelerations and velocities \cite[Section IV]{puetzfeld2016}. These supply the mathematical and physical setting, not the unknown answer to the present inverse problem.
+
+Here the supplied data are the Gram history and an initial skew record; the tidal operator is an output. The main contribution is the resulting complete parameterization, direct spectral inverse and associated limits in one explicitly stated data model. The trace identity is a shape-variable expression of the rotation term in Raychaudhuri's relation, not a new focusing law \cite{raychaudhuri1955,eschenburg1980}. The core construction was developed in an unpublished research note \cite[Sections 2--7]{shields2026}; this manuscript supplies a standalone proof sequence, a simultaneous-data error bound and explicit finite-sampling controls. No first-priority claim for the constituent identities is made.
+
+\section{The physical data and their mathematical type}\label{sec:data}
+Fix a geodesic reference observer and a parallel-propagated orthonormal frame in its rest space. Let $t$ be the observer's proper time. In the infinitesimal geodesic-deviation model, $d$ independent connecting vectors form the columns of a real matrix $X(t)$. The Jacobi equation is
+\begin{equation}
+ \ddot X=-\TT X,\qquad \TT^T=\TT.\label{eq:jacobi}
+\end{equation}
+Dots denote derivatives with respect to that single clock. This is the usual geodesic-deviation equation restricted to the observer's spatial normal bundle \cite[Eq. (3.4)]{cariglia2018}. In four-dimensional spacetime, $d=3$. If $t$ is measured in seconds, $\TT$ has units $\mathrm{s}^{-2}$; under the curvature convention used here,
+\begin{equation}
+ \TT^i{}_j=c^2R^{\hat i}{}_{\hat0\hat j\hat0}.
+ \label{eq:physicalunits}
+\end{equation}
+This electric tidal operator is not the full four-dimensional Riemann tensor.
+
+The distance record is
+\begin{equation}
+ G(t)=X(t)^TX(t).\label{eq:gram}
+\end{equation}
+For tangent-space separations $d_{ij}$, with marker $0$ denoting the reference observer, polarization gives
+\begin{equation}
+ G_{ij}=\tfrac12\bigl(d_{0i}^2+d_{0j}^2-d_{ij}^2\bigr).
+ \label{eq:polarization}
+\end{equation}
+The probe labels are fixed: permuting them at an unknown time changes the data model. For $d=3$, three reference-to-probe and three probe-to-probe distances specify the six entries of $G$ at an instant.
+
+Equation~\eqref{eq:polarization} is exact for the linearized tangent-space model. Raw finite radar ranges in a curved spacetime do not automatically satisfy it without synchronization, propagation and finite-separation corrections. Generalized deviation methods address precisely such additional structure \cite[Sections II--IV]{puetzfeld2016}. The results below assume that the declared $G(t)$ and its derivatives are available; they do not replace that measurement conversion.
+
+\subsection{Admitted class}
+Let $I$ be a real interval containing at least two points, $t_0\in I$, and
+\[
+ G\in C^2(I,\SSp(d)),\qquad d\geq1.
+\]
+Here $C^2$ means two continuous derivatives on the interior of $I$.
+At an included endpoint, derivative values are the corresponding continuous
+one-sided limits from within $I$. These conventions make the supplied
+derivative history definite even when an endpoint is included.
+Thus $G$ is positive definite throughout the interval. The analysis seeks $C^2$ invertible motions satisfying \eqref{eq:gram} and \eqref{eq:jacobi}, with continuous symmetric $\TT$. A fixed orthogonal left action, $X\mapsto OX$ with $O^TO=\Id$, is a change of spatial axes. A time-dependent action is not such a fixed gauge.
+
+For readability, write $H=\dot G$ and $K=\ddot G$ in formulas involving all three data matrices. Their units are respectively length squared, length squared per time and length squared per time squared. Neither $H$ nor $K$ denotes a cosmological parameter in this paper.
+
+\section{The complete shape-and-motion inverse}\label{sec:inverse}
+Define the material relative-motion record
+\begin{equation}
+ W=X^T\dot X-\dot X^TX,\qquad W^T=-W.
+ \label{eq:wronskian}
+\end{equation}
+It has units of length squared per time. It is a pairing of labelled connecting vectors and their velocities, not a constant angular velocity, intrinsic particle spin or a new spatial dimension.
+
+\begin{lemma}[Conserved relative-motion pairing]\label{lem:W}
+Every motion satisfying \eqref{eq:jacobi} has constant $W$.
+\end{lemma}
+\begin{proof}
+The velocity-square terms cancel upon differentiation, leaving
+\begin{equation}
+ \dot W=X^T\ddot X-\ddot X^TX
+       =-X^T\TT X+X^T\TT^TX=0.\label{eq:Wdot}
+\end{equation}
+\end{proof}
+This is the classical self-Wronskian identity. The $W$ is the negative of $W(J,J)$ in the convention of Eschenburg and O'Sullivan \cite[Eq. (2.6)]{eschenburg1980}; the sign is fixed by \eqref{eq:wronskian} throughout.
+
+\begin{theorem}[Complete inverse from shape and a constant skew record]\label{thm:inverse}
+Let $G\in C^2(I,\SSp(d))$ and let $W$ be any constant real skew-symmetric $d\times d$ matrix. Choose $X_0$ with $X_0^TX_0=G(t_0)$. Define
+\begin{equation}
+ A=\tfrac12G^{-1}(H+W).\label{eq:A}
+\end{equation}
+The first-order initial-value problem
+\begin{equation}
+ \dot X=XA,\qquad X(t_0)=X_0\label{eq:lift}
+\end{equation}
+has a unique solution on $I$. It stays invertible, satisfies $X^TX=G$, has the prescribed record \eqref{eq:wronskian}, and defines a continuous symmetric operator
+\begin{equation}
+ \TT=-\ddot X X^{-1}.\label{eq:inverseT}
+\end{equation}
+Conversely, every invertible motion satisfying \eqref{eq:jacobi} and \eqref{eq:gram} is obtained this way. For fixed $G$ and $W$, any two choices of $X_0$ differ through the entire interval by one constant orthogonal left factor.
+\end{theorem}
+\begin{proof}
+The organizing observation is that $H$ and $W$ are respectively the sum and difference of the same two position--velocity products. If a compatible $X$ exists, then
+\begin{equation}
+ X^T\dot X=\tfrac12(H+W),\label{eq:XV}
+\end{equation}
+and multiplication by $X^{-T}=XG^{-1}$ forces \eqref{eq:lift}. It remains to prove that this forced equation actually gives a compatible motion.
+
+The coefficient $A$ is $C^1$. Standard linear-ODE existence on compact subintervals, followed by continuation across $I$, gives a unique $C^2$ solution. Let $D=X^TX$. Then
+\[
+ \dot D=A^TD+DA.
+\]
+The prescribed $G$ satisfies that same linear equation because
+\[
+ GA=\tfrac12(H+W),\qquad A^TG=\tfrac12(H-W).
+\]
+The initial values agree, hence uniqueness gives $D=G$. Positive definiteness of $G$ now proves that $X$ is invertible everywhere. Moreover $X^T\dot X-\dot X^TX=GA-A^TG=W$.
+
+Constancy of $W$ implies $X^T\ddot X=\ddot X^TX$. Therefore $X^T\TT X=-X^T\ddot X$ is symmetric, and congruence by the invertible $X$ shows that $\TT$ itself is symmetric. Conversely, Lemma~\ref{lem:W} and \eqref{eq:XV} show that any compatible motion solves this very initial-value problem.
+
+Finally, if $Y_0^TY_0=X_0^TX_0$, then $O=Y_0X_0^{-1}$ is orthogonal. Both $Y$ and $OX$ solve \eqref{eq:lift} with the same initial value, so $Y=OX$ on $I$.
+\end{proof}
+
+\begin{corollary}[Exact remaining motion ambiguity]\label{cor:fibre}
+For fixed $G$, compatible motions modulo constant orthogonal axes are in bijection with the vector space of constant skew-symmetric matrices. The ambiguity therefore has dimension $d(d-1)/2$.
+\end{corollary}
+\begin{proof}
+Every such $W$ is realized by Theorem~\ref{thm:inverse}. The pairing \eqref{eq:wronskian} is invariant under constant orthogonal left multiplication, and the theorem gives uniqueness for each value of that pairing.
+\end{proof}
+In particular, three initial real values complete a three-dimensional motion record. This is not a universal lower bound on instruments or measurements. Additional restrictions on the source, preparation or target observable may reduce the data needed. Distinct $W$ can also produce the same tidal eigenvalues; the bijection is with motions modulo fixed axes, not with spectra.
+
+The complete history in this theorem is input, not a future prediction. A record supplied only on $[t_0,t_1]$ reconstructs the tide there. Predicting a later tide requires a source evolution law or additional data beyond $t_1$.
+
+\section{Tidal eigenvalues directly from the readings}\label{sec:pencil}
+Integrating \eqref{eq:lift} is needed to compare tensors in a single transported frame. It is unnecessary when only the instantaneous tidal eigenvalues or trace are wanted.
+
+\begin{proposition}[Material tidal form]\label{prop:pencil}
+For the data in Theorem~\ref{thm:inverse}, define
+\begin{equation}
+ \BB_W=\tfrac14(H-W)G^{-1}(H+W)-\tfrac12K.
+ \label{eq:B}
+\end{equation}
+Then $\BB_W=X^T\TT X$. Consequently the generalized eigenvalues of the symmetric pencil $(\BB_W,G)$ are precisely the eigenvalues of $\TT$.
+\end{proposition}
+\begin{proof}
+Equation~\eqref{eq:XV} gives
+\[
+ \dot X^T\dot X=\tfrac14(H-W)G^{-1}(H+W).
+\]
+Differentiating \eqref{eq:gram} twice and substituting \eqref{eq:jacobi} yields
+\[
+ K=2\dot X^T\dot X-2X^T\TT X.
+\]
+This proves the material form. Also
+\[
+ \BB_W-\lambda G=X^T(\TT-\lambda\Id)X,
+\]
+so the two characteristic equations have identical roots, including multiplicity.
+\end{proof}
+The symmetric matrix $C_W=G^{-1/2}\BB_WG^{-1/2}$ is orthogonally similar to $\TT$: the orthogonal factor is $XG^{-1/2}$. This gives a convenient numerical representation. Implementations can instead solve the symmetric generalized eigenproblem without explicitly forming an inverse square root.
+
+\begin{proposition}[Constant basis and scale covariance]\label{prop:covariance}
+A constant invertible material relabelling $X\mapsto XS$ transforms $G,H,K,W,\BB_W$ by $M\mapsto S^TMS$ and leaves the tidal eigenvalues unchanged. A common constant ruler factor $\ell>0$ multiplies those five matrices by $\ell^2$ and likewise leaves the eigenvalues unchanged. Under a clock-unit change $\tau=bt$, $b>0$, the tidal eigenvalues acquire the factor $b^{-2}$.
+\end{proposition}
+\begin{proof}
+The material transformation follows by substitution and constancy of $S$. The characteristic pencil is transformed by congruence, so its roots are unchanged. A common length factor is the case $S=\ell\Id$. Clock reparameterization multiplies $H,W$ by $b^{-1}$ and $K$ by $b^{-2}$; \eqref{eq:B} gives the stated tidal factor.
+\end{proof}
+A general $S$ is an algebraic change of connecting-vector basis, not necessarily a physically performed relabelling of the original probes. Its covariance is useful for checking that the recovered eigenvalues do not depend on the chosen spanning coordinates.
+
+\section{The sharp distance-only trace bound}\label{sec:trace}
+If the initial skew record has not been supplied, the same distance history admits a family of tidal interpretations. Its trace is nevertheless constrained.
+
+\begin{theorem}[Sharp trace minimum]\label{thm:trace}
+Let $\BB_0$ denote \eqref{eq:B} with $W=0$. Every compatible motion satisfies
+\begin{equation}
+ \tr\TT-\tr(G^{-1}\BB_0)
+ =\tfrac14\norm{G^{-1/2}WG^{-1/2}}_F^2\geq0.
+ \label{eq:trace}
+\end{equation}
+Equality holds exactly when $W=0$. Thus the same zero-skew motion attains the minimum at every point of the interval. For $d\geq2$, there is no finite pointwise upper bound over all constant $W$.
+\end{theorem}
+\begin{proof}
+Expand \eqref{eq:B} and take the trace after multiplying by $G^{-1}$. The two terms linear in $W$ cancel by cyclicity. The remaining difference is
+\[
+ -\tfrac14\tr(G^{-1}WG^{-1}W).
+\]
+The matrix $J=G^{-1/2}WG^{-1/2}$ is skew-symmetric, so $-\tr(J^2)=\norm{J}_F^2$. Invertibility of $G^{-1/2}$ gives the equality condition. Theorem~\ref{thm:inverse} realizes $W=0$ and every multiple of any fixed nonzero skew matrix. The latter scales the positive difference quadratically and proves the absence of an upper bound.
+\end{proof}
+The minimization is over the admitted local Jacobi family. A specified Einstein--matter system, energy condition or preparation bound may restrict that family; those constraints are not being assumed here.
+
+To relate \eqref{eq:trace} to congruence kinematics, put $L=\dot X X^{-1}$, $D=\sym L$ and $\Omega=\skw L$. Then
+\[
+ \dot L+L^2+\TT=0,\qquad
+ \tr\TT=-\tfrac{d}{dt}\tr L-\tr(D^2)+\norm{\Omega}_F^2.
+\]
+The first identity is the classical Riccati equation \cite[Eq. (2.2)]{eschenburg1980}. Shape data fix the first two terms, while $W=2X^T\Omega X$ supplies the rotation term. This is why the trace bound has a definite sign.
+
+\subsection{The bound is not a matrix ordering}
+For $G(t)=\diag((1+t)^2,1)$ near $t=0$, the zero-skew lift is ballistic and has zero tide. At $t=0$, choose
+\[
+ W=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+\]
+Equation~\eqref{eq:B} instead gives
+\begin{equation}
+ \BB_W=\begin{pmatrix}1/4&-1/2\\-1/2&1/4\end{pmatrix},
+ \qquad \operatorname{spec}(\TT)=\{-1/4,3/4\}.
+ \label{eq:nonloewner}
+\end{equation}
+Its trace has increased, but one tidal eigenvalue is negative. It is therefore incorrect to replace \eqref{eq:trace} by positive-semidefinite ordering or an assertion that every individual eigenvalue increases.
+
+\section{Identical distance histories with different tides}\label{sec:example}
+The following three-dimensional family makes the physical ambiguity explicit. In chosen length and time units, let
+\begin{equation}
+ s(t)=1+\alpha t>0,\qquad \theta(t)=\frac{\omega t}{1+\alpha t},
+ \qquad X(t)=s(t)R_z(\theta(t)),\label{eq:spherical}
+\end{equation}
+where $R_z$ is an ordinary rotation about a fixed axis. All values of $\omega$ give
+\begin{equation}
+ G=s^2I_3,\qquad H=2\alpha sI_3,\qquad K=2\alpha^2I_3.
+ \label{eq:sphericalG}
+\end{equation}
+Thus every pairwise separation in the represented configuration grows by the same factor, independently of $\omega$.
+
+\begin{proposition}[Equal shapes, distinct tidal focusing]\label{prop:example}
+The family \eqref{eq:spherical} solves \eqref{eq:jacobi} with
+\begin{equation}
+ W=2\begin{pmatrix}0&-\omega&0\\\omega&0&0\\0&0&0\end{pmatrix},
+ \qquad \TT=\frac{\diag(\omega^2,\omega^2,0)}{s^4}.
+ \label{eq:sphericalT}
+\end{equation}
+\end{proposition}
+\begin{proof}
+Since $\dot\theta=\omega/s^2$, the coefficient of the skew term in $\ddot X X^{-1}$ is $2\dot s\dot\theta/s+\ddot\theta=0$. The remaining rotation-square term is $-\diag(\omega^2,\omega^2,0)/s^4$, while $\ddot s=0$. Direct substitution in \eqref{eq:wronskian} gives the constant $W$.
+\end{proof}
+At $\omega=0$ this is ballistic expansion with zero tide. Nonzero $\omega$ adds initial directed relative motion and the corresponding tidal focusing without changing $G$. The rotation slows: no unexplained constant-rate torque has been inserted. Reversing $\omega$ changes $W$ and the motion but leaves the tidal spectrum unchanged, as anticipated after Corollary~\ref{cor:fibre}.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{figures/same_shape_tides.pdf}
+\caption{All three calculations have the identical distance record $G(t)=(1+0.2t)^2I_3$ and initial orientation $X(0)=I_3$. Changing the initial skew relative motion, with $\omega=0,0.2,0.5$, changes the tidal trace to $2\omega^2/(1+0.2t)^4$. Time and tide are in the displayed model units. These are exact-formula Jacobi examples, not measurements.}\label{fig:shape}
+\end{figure}
+
+\subsection{A genuine local Lorentzian realization}
+The example is not just the second derivative of a camera rotation. For any smooth symmetric $\TT(t)$, set $c=1$ and define near $\boldsymbol x=0$
+\begin{equation}
+ ds^2=-\bigl(1+\boldsymbol x^T\TT(t)\boldsymbol x\bigr)dt^2
+       +d\boldsymbol x^Td\boldsymbol x.\label{eq:metric}
+\end{equation}
+Restrict to a neighborhood where the coefficient in parentheses is positive. On every compact time interval such a neighborhood exists.
+
+\begin{proposition}[Local realization of the reconstructed operator]\label{prop:metric}
+The central line of \eqref{eq:metric} is a geodesic with proper time $t$, the spatial coordinate frame is parallel along it, and its tidal components are $R^i{}_{0j0}=\TT^i{}_j$.
+\end{proposition}
+\begin{proof}
+All first derivatives of the metric vanish at $\boldsymbol x=0$, so the Christoffel symbols vanish there. In the neighborhood,
+\[
+ \Gamma^i{}_{00}=\tfrac12\partial_i(1+\boldsymbol x^T\TT\boldsymbol x)
+               =(\TT\boldsymbol x)^i.
+\]
+On the central line, the connection-product terms and $\partial_0\Gamma^i{}_{j0}$ vanish. Hence $R^i{}_{0j0}=\partial_j\Gamma^i{}_{00}=\TT^i{}_j$ in the stated convention.
+\end{proof}
+The reconstructed $X$ is realized as an infinitesimal Jacobi field with its chosen initial data, not as an exact finite-separation coordinate trajectory in this metric. This construction supplies local geometry. It does not supply a global cosmology, a prescribed material stress tensor or an energy-condition theorem.
+
+\section{Frames, rulers and force attribution}\label{sec:frames}
+The inverse is relative to a physically specified nonrotating frame and a common clock. These conditions cannot be certified by checking a matrix identity alone.
+
+Suppose measured coordinates are $Y=O(t)X$, where $O(t)$ is orthogonal, and put $\Omega_c=\dot O O^T$. The actual transformed acceleration is
+\begin{equation}
+ O\ddot X=\ddot Y-2\Omega_c\dot Y+(\Omega_c^2-\dot\Omega_c)Y.
+ \label{eq:camera}
+\end{equation}
+For a static arrangement $X=I_3$ seen through $O(t)=R_z(\omega t)$, the naive expression $-\ddot Y Y^{-1}$ is $\diag(\omega^2,\omega^2,0)$ even though the physical tide is zero. Equation~\eqref{eq:camera} restores the zero acceleration. The naive skew record is itself constant in this example: constancy of an inferred $W$ alone does not prove that the camera is nonrotating.
+
+A time-dependent ruler has a different effect. If $Y=s(t)X$, then its skew record is $s(t)^2W$. If the true $X=I_d$ and $W=0$, a drifting ruler $s=e^{ht}$ still gives a constant zero skew record while producing an apparent tide $-h^2I_d$. Only a common \emph{constant} scale factor cancels in Proposition~\ref{prop:covariance}.
+
+A known nongravitational force must similarly be included before interpreting $-\ddot X X^{-1}$ as gravity. A symmetric force gradient can be indistinguishable from an altered tidal operator in these data. The free-fall condition is a physical premise, not something the inverse proves about an uncalibrated apparatus.
+
+\section{Perturbations of the complete input record}\label{sec:errors}
+The algebraic inverse is exact; its sensitivity is not automatically small. In this section $\norm{\cdot}$ denotes the spectral norm. Errors refer to estimates of the differentiable data, not to raw distances whose derivatives have yet to be inferred.
+
+\begin{proposition}[Two useful one-channel bounds]\label{prop:singleerrors}
+Fix $G,H,K,W$ and let $\mu=\lambda_{\min}(G)>0$. If only $W$ changes by a skew $E$, $\norm{E}\leq\epsilon$, each ordered tidal eigenvalue changes by at most
+\begin{equation}
+ \frac{2(\norm{H}+\norm{W})\epsilon+\epsilon^2}{4\mu^2}.
+ \label{eq:Wbound}
+\end{equation}
+If only $K$ changes by a symmetric $E$, the corresponding bound is
+\begin{equation}
+ \frac{\norm{E}}{2\mu}.\label{eq:Kbound}
+\end{equation}
+\end{proposition}
+\begin{proof}
+Write $M=H+W$ so that $\BB_W=M^TG^{-1}M/4-K/2$. Expand the change under $M\mapsto M+E$, bound its three terms by submultiplicativity, and conjugate by $G^{-1/2}$. Its norm is bounded by \eqref{eq:Wbound}. The $K$ perturbation is exactly $-G^{-1/2}EG^{-1/2}/2$, giving \eqref{eq:Kbound}. For symmetric matrices, each ordered eigenvalue changes by at most the operator norm of the perturbation, as follows directly from the min--max characterization.
+\end{proof}
+
+The next bound closes the case in which the shape matrix itself is uncertain, in addition to its derivatives and the carried record.
+
+\begin{theorem}[Simultaneous-data spectral bound]\label{thm:joint}
+Let $\widetilde G=G+E_0$, $\widetilde H=H+E_1$, $\widetilde K=K+E_2$ and $\widetilde W=W+E_W$, with the first three perturbations symmetric and the last skew-symmetric. Suppose
+\[
+ \norm{E_0}\leq\epsilon_0<\mu,\quad
+ \norm{E_1}\leq\epsilon_1,\quad
+ \norm{E_2}\leq\epsilon_2,\quad
+ \norm{E_W}\leq\epsilon_W.
+\]
+Set $\nu=\mu-\epsilon_0$, $a=\norm{H+W}$, $\eta=\epsilon_1+\epsilon_W$, $b=\norm{\BB_W}$, and define
+\begin{align}
+ d_B&=\tfrac14\left[\frac{2a\eta+\eta^2}{\nu}
+                 +\frac{a^2\epsilon_0}{\mu\nu}\right]+\frac{\epsilon_2}{2},
+                 \label{eq:db}\\
+ d_J&=\frac{\epsilon_0}{\sqrt\mu\sqrt\nu(\sqrt\mu+\sqrt\nu)}.
+                 \label{eq:dj}
+\end{align}
+Then $\widetilde G$ is positive definite and the two ordered generalized tidal spectra satisfy
+\begin{equation}
+ \max_i|\widetilde\lambda_i-\lambda_i|
+ \leq\frac{d_B}{\nu}
+    +b\,d_J\left(\frac1{\sqrt\mu}+\frac1{\sqrt\nu}\right).
+ \label{eq:jointbound}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Positive definiteness and $\norm{\widetilde G^{-1}}\leq\nu^{-1}$ follow from the quadratic-form bound. The resolvent identity gives
+\[
+ \norm{\widetilde G^{-1}-G^{-1}}\leq\frac{\epsilon_0}{\mu\nu}.
+\]
+Expand the material form first in $M=H+W$, then in the inverse metric. Since $\norm{\widetilde M-M}\leq\eta$, the expansion yields $\norm{\widetilde{\BB}-\BB_W}\leq d_B$.
+
+For the inverse square root, let $S=G^{1/2}$ and $\widetilde S=\widetilde G^{1/2}$. The difference $D=\widetilde S-S$ obeys
+\[
+ \widetilde S D+DS=E_0.
+\]
+The integral $D=\int_0^\infty e^{-u\widetilde S}E_0e^{-uS}\,du$ therefore implies $\norm{D}\leq\epsilon_0/(\sqrt\nu+\sqrt\mu)$. Multiplying $\widetilde S^{-1}-S^{-1}=-\widetilde S^{-1}DS^{-1}$ gives $\norm{\widetilde J-J}\leq d_J$, where $J=G^{-1/2}$.
+
+Finally expand the symmetric representatives as
+\begin{align*}
+ \widetilde J\widetilde{\BB}\widetilde J-J\BB_WJ
+ ={}&\widetilde J(\widetilde{\BB}-\BB_W)\widetilde J\\
+ &+(\widetilde J-J)\BB_W\widetilde J
+   +J\BB_W(\widetilde J-J).
+\end{align*}
+Its norm is bounded by the right side of \eqref{eq:jointbound}. The same symmetric eigenvalue perturbation inequality completes the proof.
+\end{proof}
+This is a deterministic mathematical bound. It is not a confidence interval, and its floating-point evaluation in the companion code is not interval arithmetic. The input error budgets must come from an independently justified measurement and differentiation model. The bound also depends on the chosen material-coordinate norm; the exact recovered spectrum remains basis invariant.
+
+\section{Caustics and finite sampling}\label{sec:sampling}
+\subsection{A singular cloud in flat spacetime}
+The ballistic family
+\[
+ X(t)=\diag(1-t,1,1),\qquad W=0
+\]
+has zero tide but loses rank at $t=1$. On the approach interval $0\leq t<1$, its Gram matrix has minimum eigenvalue $(1-t)^2$. If the second-derivative record is perturbed by $E=\epsilon\diag(1,0,0)$, the inferred tide changes by
+\begin{equation}
+ \Delta\TT=\diag\left(-\frac{\epsilon}{2(1-t)^2},0,0\right).
+ \label{eq:causticerror}
+\end{equation}
+This attains \eqref{eq:Kbound} exactly. The divergence is sensitivity of a rank-deficient probe arrangement, not a curvature singularity. At the caustic the full Jacobi state continues, but the chosen square Gram inverse is unavailable. A new independent probe family or a different data description is required.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{figures/caustic_sensitivity.pdf}
+\caption{An exactly flat ballistic cloud approaches a caustic. The horizontal coordinate is $\lambda_{\min}(G)=(1-t)^2$. Three fixed errors $\epsilon$ in one entry of $\ddot G$ give eigenvalue error $\epsilon/[2\lambda_{\min}(G)]$. Curves and markers are direct generalized-eigenvalue calculations; the analytic bound coincides with them. All quantities are in the stated model units; no instrument noise has been measured.}\label{fig:caustic}
+\end{figure}
+
+\subsection{Finite samples do not specify the differentiable history}
+\begin{proposition}[Finite-sample ambiguity and lack of distance-only stability]\label{prop:finite}
+Any finite set of distinct times admits two smooth, positive-definite Gram histories which agree there, including their first derivatives, have $W=0$, and have different tides at the sample times. Moreover the inverse from Gram histories in the uniform norm to tidal histories in the uniform norm is not continuous without additional derivative control.
+\end{proposition}
+\begin{proof}
+For sample times $t_i$, set $p(t)=\prod_i(t-t_i)^2$ and $s(t)=1+\epsilon p(t)$ with $\epsilon>0$. Compare $X_0=I_d$ with $X_1=sI_d$. Their Gram histories are $I_d$ and $s^2I_d$, both positive. At each $t_i$, $s=1$ and $\dot s=0$, but
+\[
+ \ddot s(t_i)=2\epsilon\prod_{j\ne i}(t_i-t_j)^2>0.
+\]
+Both motions have $W=0$, whereas their tides are $0$ and $-\ddot s\,I_d/s$.
+
+For the stability assertion, take $s_n(t)=1+(1-\cos nt)/n$ on a compact interval containing zero. Then $\norm{s_n^2I_d-I_d}_{\infty}\leq4/n+4/n^2\to0$, but $\TT_n(0)=-nI_d$. Each history is smooth and positive. Thus uniform closeness of distances alone cannot control the recovered tide.
+\end{proof}
+The statement does not rule out inference from a finite record with a justified dynamical or smoothness prior. It says that such a prior is additional information. Figure~\ref{fig:samples} gives a simple regular-grid example.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{figures/finite_samples.pdf}
+\caption{The scale factors $1$ and $1+0.04\sin^2(\pi t)$ agree at every displayed integer sample, with the same zero first derivative. Both have zero $W$. The second nevertheless has tidal trace $-6(0.04)\pi^2\cos(2\pi t)/[1+0.04\sin^2(\pi t)]$, including a nonzero value at the sample times. The continuous curves are specified models; the markers indicate the common sampled data.}\label{fig:samples}
+\end{figure}
+
+\section{Reproduction, contribution and endpoint}\label{sec:endpoint}
+The companion package contains a self-contained implementation of the matrix inverse and bounds, a dedicated thirty-method verification suite, and fourteen selected unchanged methods from the earlier geometry pass. Both normal and optimized executions of the dedicated suite passed. The inherited methods were run separately on disposable copies. Their overlap is explicit; they are not forty-four independent discoveries.
+
+The checks include 72 exact rational Jacobi states across dimensions one through four, 120 generalized-spectrum comparisons, 240 simultaneous-perturbation cases and a 301-time forward/inverse reconstruction with a noncommuting, externally specified tidal matrix. The forward and inverse solve different differential equations, but share a declared scientific runtime. They are implementation comparisons within the project, not external replication. The complete mathematical proofs, rather than finite test counts, establish the infinite families.
+
+The bounded literature comparison identifies the classical conserved record and Riccati structure \cite{eschenburg1980}, conserved-quantity integration of prescribed Jacobi systems \cite{cariglia2018}, and controlled curvature measurement \cite{puetzfeld2016}. The present formulation reverses the data flow: a complete positive Gram history and its retained initial skew pairing specify all compatible Jacobi motions and their instantaneous tides. No spacetime integrability, global matter solution, finite-noise observational guarantee or reconstruction of all curvature components is assumed to follow. A specialist comparison of the combined inverse statement remains appropriate before submission.
+
+\subsection{Reproducibility}
+Source editions, formal coverage and computational receipts are indexed in the accompanying proof package.
+
+\Needspace{11\baselineskip}
+\subsection{Conclusion}
+A distance history retains shape but omits carried orientation. In the nonsingular Jacobi model, the omitted motion is completely parameterized by one constant skew-symmetric record. Supplying that record determines a unique motion up to fixed axes and gives a direct tidal pencil. Without it, the distance data still give a sharp trace minimum. With uncertain data, the same formulas expose the derivative and conditioning requirements rather than hiding them. This is the precise sense in which retaining an initial relation completes the specified gravitational reconstruction.
+
+\printbibliography
+\end{document}

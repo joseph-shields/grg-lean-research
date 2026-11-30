@@ -1,0 +1,12 @@
+✔ [743/746] Built Continuance.NumberOcean.Division (806ms)
+✖ [744/746] Building Continuance.NumberOcean.QuadraticCarrier (797ms)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/NumberOcean/QuadraticCarrier.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/NumberOcean/QuadraticCarrier.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/NumberOcean/QuadraticCarrier.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/NumberOcean/QuadraticCarrier.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/NumberOcean/QuadraticCarrier.setup.json --json
+error: Continuance/NumberOcean/QuadraticCarrier.lean:19:3: unexpected token 'continue'; expected identifier
+error: Continuance/NumberOcean/QuadraticCarrier.lean:27:25: unexpected token 'continue'; expected ')', '↑', '↥', '⇑' or term
+error: Continuance/NumberOcean/QuadraticCarrier.lean:30:74: unexpected token 'continue'; expected term
+error: Continuance/NumberOcean/QuadraticCarrier.lean:40:30: unexpected token 'continue'; expected ')', '↑', '↥', '⇑' or term
+error: Continuance/NumberOcean/QuadraticCarrier.lean:54:5: unexpected token 'continue'; expected ')', '_', '↑', '↥', '⇑', identifier or term
+error: Continuance/NumberOcean/QuadraticCarrier.lean:84:30: unexpected token 'continue'; expected ')', '↑', '↥', '⇑' or term
+Some required targets logged failures:
+- Continuance.NumberOcean.QuadraticCarrier
+error: build failed

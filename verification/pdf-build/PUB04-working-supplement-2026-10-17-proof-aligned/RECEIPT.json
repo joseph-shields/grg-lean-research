@@ -1,0 +1,56 @@
+{
+  "edition": "PUB04 matched working supplement 0.1a to proof-aligned parent 0.1d, 17 October 2026",
+  "status": "rendered_with_resolved_bibliography_and_visually_checked; frozen_source_Proposition_2_1_remains_partial",
+  "working_sources": {
+    "sources/PUB04/source/paper.tex": "76cf2e9b909770ca9e7db516fd9c53a81557c32d0bbf17d5ba4f0983b28c3e7a",
+    "sources/PUB04/source/supplement.tex": "7df7124381da7e6e472b90a9f7b810c2fc64ff5ebc4dad3b23e9a441f60aa4ff",
+    "sources/PUB04/source/parent_identity.tex": "9a58a11cd37e4abe51c8d7cb24da0a0180d65ea4aa21f8380c024d18bbbc7330",
+    "sources/PUB04/source/references.bib": "08aeaa1e8f30736875fc25d9c8015de7e4d25114bb078620aebd538e87fb7cef"
+  },
+  "working_pdfs": {
+    "parent": {
+      "path": "docs/PUB04 - Working manuscript 2026-10-17.pdf",
+      "sha256": "059f7dac1f15456cc87592805ddbab77ac2d80581f598d2bb74f69bbcafe9734",
+      "pages": 13
+    },
+    "supplement": {
+      "path": "docs/PUB04 - Working supplement 2026-10-17.pdf",
+      "sha256": "60ea723da05bb4cd93a71817cf89e25bedc561ca064539e0d788552c1527f087",
+      "pages": 7,
+      "printed_parent_sha256": "059f7dac1f15456cc87592805ddbab77ac2d80581f598d2bb74f69bbcafe9734"
+    }
+  },
+  "preserved_supplied_pdfs": {
+    "sources/PUB04/Source_Pair_Filtering_v0.1.pdf": "4fc4b8015510ab867302d12709c0c6bb63c2d85c4d5faff351112965465aa140",
+    "sources/PUB04/Verification_Supplement_v0.1.pdf": "cc4e18bd422d9b829f639513ad4f3ffe4b2e9f399e6676e11ed5582f4427b7d0"
+  },
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17",
+    "biber_binary_sha256": "ff87e30fbc1958acf16a1772973d40eeb7635a9d5ea59f5162df549802c611df"
+  },
+  "build_workspace": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/workspace",
+  "build_command": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH tectonic -C --keep-logs --keep-intermediates -o .. supplement.tex",
+  "checks": {
+    "source_staging_exact": true,
+    "parent_pdf_hash_printed": true,
+    "bibliography_entries": 9,
+    "undefined_citations": false,
+    "undefined_references": false,
+    "empty_bibliography": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "all_7_pages_contact_sheet_reviewed": true,
+    "detail_pages_reviewed": [
+      1,
+      7
+    ]
+  },
+  "failed_attempts": [
+    "Initial working supplement render had one overfull provenance line. A breakable path reduced but did not remove it; shortening the sentence removed the overfull box. Intermediate logs were retained."
+  ],
+  "limitations": [
+    "The frozen author-review Proposition 2.1 states decay without an explicit competitor regularity class and remains partial. The working manuscript and supplement state the globally C² decaying difference class checked by Lean.",
+    "This PDF build does not rerun numerical computations or establish empirical realization, independent review or native Obsidian full-page QA."
+  ]
+}

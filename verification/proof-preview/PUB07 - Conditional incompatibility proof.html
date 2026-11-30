@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB07 - Conditional incompatibility proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB07 — conditional incompatibility of reciprocal radiation histories</h1>
+<p><strong>Source:</strong> Corollary 4.2 and the homogeneous reciprocal prescription in Sections 2–4 of the supplied PUB07 paper.</p>
+<p><strong>Status:</strong> Lean checked within the paper's exact homogeneous FLRW radiation coefficient model. This is a conditional mathematical result. It makes no claim about an observed crossover, a dust era, generic conformal geometry, or the physical validity of assigning pure radiation to an entire aeon.</p>
+<h2>The equations being compared</h2>
+<p>The source writes the conformal-time radiation equation as $(a&#x27;)^2=F_{m,k,\Lambda}(a)$, with</p>
+<p>$$
+F_{m,k,\Lambda}(a)=\frac m3-ka^2+\frac\Lambda3a^4.
+$$</p>
+<p>For positive old scale $a$ and bridge scale $b&gt;0$, the reciprocal magnitude is $a_+=b/a$. <code>reciprocal_scale_hasDerivAt</code> proves its derivative is $-b a&#x27;/a^2$. The exact polynomial identity <code>reciprocal_friedmann_potential_identity</code> then proves</p>
+<p>$$
+\left(\frac b{a^2}\right)^2F_{m_-,k,\Lambda_-}(a)
+=F_{b^2\Lambda_-,k,m_-/b^2}(b/a).
+$$</p>
+<p><code>reciprocal_friedmann_equation</code> combines the chain rule and this identity. Thus the reciprocal <em>coefficient</em> map is $m_+=b^2\Lambda_-$ and $\Lambda_+=m_-/b^2$. The theorem assigns no new time orientation or global physical domain; neither is needed for the obstruction.</p>
+<h2>Fixed point of the scalar-curvature prescription</h2>
+<p>The source's homogeneous bridge has scalar-curvature expression $R[g]=6k/b$, while its physical radiation metric has $R[\widehat g]=4\Lambda_-$. <code>equal_curvature_fixes_bridge_scale</code> proves that the stipulated equality, with positive $b$ and $\Lambda_-$, fixes</p>
+<p>$$
+ b=\frac{3k}{2\Lambda_-}.
+$$</p>
+<p>The further premise $\Lambda_+=\Lambda_-$ in the same normalization becomes $m_-/b^2=\Lambda_-$. <code>reciprocal_equal_lambda_forces_fixed_product</code> derives</p>
+<p>$$
+ m_-\Lambda_-=\frac94 k^2.
+$$</p>
+<p>This is equality at the Einstein-static double zero, not the strict parameter range of a full expanding history.</p>
+<h2>Why the required histories cannot coexist</h2>
+<p>The separate endpoint proof establishes the <strong>necessary</strong> direction of Proposition 4.1 directly from a global proper-time history. Continuity from a finite bang and unbounded future radius imply every positive radius is attained. The proper-time Friedmann equation and positive expansion then imply $F(a)&gt;0$ at every attained radius; $m&gt;0$ covers $a=0$. Lean concludes $m\Lambda&gt;9k^2/4$.</p>
+<p><code>reciprocal_equal_lambda_no_full_old_history</code> combines this strict inequality with the fixed equality above and rules out an old full-range expanding radiation history. <code>pub07_corollary_4_2</code> states the requested two-sided conclusion: no pair of old and reciprocal new expanding histories can satisfy all the stipulated equations. It proves the stronger fact that the old side already fails. The source's additional finite-future-conformal-duration condition only narrows the class of permitted histories, so the contradiction applies to it as well.</p>
+<p>The formal bridge uses the source's reduced homogeneous curvature expressions as explicit assumptions. It does not formalize a general spacetime scalar-curvature calculation from a metric tensor or the physical interpretation of conformal continuation. Proposition 4.1's converse, which constructs a full history above threshold, is Lean checked in the separate endpoint package; this corollary uses only the necessary direction.</p>
+<p>PUB07 package · Source paper.</p></body></html>

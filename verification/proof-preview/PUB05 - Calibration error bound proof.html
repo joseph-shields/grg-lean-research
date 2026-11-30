@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Calibration error bound proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 Theorem 7.1 — calibration error bound</h1>
+<p><strong>Status: Lean checked.</strong> The exact source schedule, physical-state radius, least singular value, raw trace-distance bound and calibrated noise-only bound are kernel checked. The numbered theorem is complete within the model stated below.</p>
+<h2>Source and model</h2>
+<p>The frozen manuscript is sources/PUB05/source/paper.tex, Theorem 7.1, lines 264–279. Its nominal map $M$ is the exact fifteen-by-fifteen matrix of Theorem 5.1. The perturbation $D$ and observation error $e$ are arbitrary real linear controls and vectors. Vector norms are Euclidean, and operator norms are induced Euclidean norms.</p>
+<p>Lean maps the exact rational source matrix and inverse into bounded linear operators $M$ and $K$ on $\mathbb R^{15}$. The rational inverse identity proves $KM=MK=I$, tying the analysis to the source schedule.</p>
+<h2>Coordinate and physical-state bounds</h2>
+<p>For $y=(M+D)v+e$, applying the nominal inverse gives</p>
+<p>$$
+Ky-v=K(Dv+e),\qquad
+\|Ky-v\|_2\leq\|K\|_2(\|D\|_2\|v\|_2+\|e\|_2).
+$$</p>
+<p>For a positive unit-trace two-spin state, the eigenvalues of its density matrix are nonnegative and sum to one, so $\operatorname{tr}(\rho^2)\leq1$. The complete Pauli-product basis gives</p>
+<p>$$
+\operatorname{tr}(\rho^2)=\frac{1+\sum_{i=1}^{15}v_i^2}{4}.
+$$</p>
+<p>The source's coordinate ordering is matched explicitly. Therefore $\|v\|_2\leq\sqrt3$ for every physical input.</p>
+<p>The least singular value is defined by $s_*=\inf_{\|x\|_2=1}\|Mx\|_2$. Compactness of the unit sphere lets the exact inverse $K$ attain its norm. Normalizing an extremizing inverse image proves $s_*=1/\|K\|_2$. Thus</p>
+<p>$$
+\|Ky-v\|_2\leq\frac{\|e\|_2+\sqrt3\|D\|_2}{s_*}.
+$$</p>
+<p>For every unit vector $x$, the triangle inequality gives $\|(M+D)x\|_2\geq\|Mx\|_2-\|D\|_2$, hence $s_{\min}(M+D)\geq s_*-\|D\|_2$. If $\|D\|_2&lt;s_*$, the perturbed map is injective and, in equal finite dimensions, bijective. A calibrated solution satisfying $(M+D)\widetilde v=(M+D)v+e$ obeys</p>
+<p>$$
+\|\widetilde v-v\|_2\leq
+\frac{\|e\|_2}{s_*-\|D\|_2}.
+$$</p>
+<h2>Trace-distance bridge</h2>
+<p>For a Hermitian four-by-four matrix $A$, the trace norm is the sum of the absolute values of its four real eigenvalues. Cauchy–Schwarz and the spectral theorem give</p>
+<p>$$
+\|A\|_1^2=\left(\sum_{j=1}^4|\lambda_j|\right)^2
+\leq4\sum_{j=1}^4\lambda_j^2
+=4\operatorname{tr}(A^2).
+$$</p>
+<p>The Pauli-product basis supplies the exact identity</p>
+<p>$$
+\operatorname{tr}\bigl((\rho(u)-\rho(v))^2\bigr)
+=\frac14\|u-v\|_2^2.
+$$</p>
+<p>Thus $\|\rho(u)-\rho(v)\|_1\leq\|u-v\|_2$. Dividing by two converts both coordinate bounds into the source's trace-distance bounds. Lean also proves that the source-coordinate reconstruction of the true positive unit-trace input equals that input exactly. The raw reconstruction is Hermitian and may be nonpositive; positivity is not used in this trace-norm step.</p>
+<h2>Evidence and scope</h2>
+<p>The main theorem is source_readout_control_error_theorem in Continuance/SpinReadout/CalibrationTraceDistance.lean. Its dependencies are CalibrationBound.lean, CalibrationPhysical.lean and CalibrationSingular.lean. It includes the physical-state identity, nominal trace-distance bound, calibrated bijectivity, perturbed singular-value floor and calibrated noise-only trace-distance bound. The source assumes arbitrary real $D$ and $e$; it does not claim a statistical confidence interval or a positive raw estimate.</p>
+<p>The separate tools/check_pub05_singular.py parses the frozen rational CSVs, checks both inverse products exactly, and evaluates $s_*$ numerically as approximately <strong>0.191389834398</strong>, agreeing with the printed decimal. Its receipt is verification/computations/PUB05-singular-value.json. The floating-point evaluation checks the decimal; the minimum-gain identity and error inequalities are Lean proofs. Independent specialist review and experimental validation remain open programme tasks.</p></body></html>

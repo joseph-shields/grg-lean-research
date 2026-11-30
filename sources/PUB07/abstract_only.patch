@@ -1,0 +1,20 @@
+--- v1.4.tex
++++ v1.4.1.tex
+@@ -3,7 +3,7 @@
+ \usepackage{scientificpaper}
+ \usepackage{relationalpaper}
+ \hypersetup{pdftitle={A global consistency test for reciprocal radiation cosmologies},pdfauthor={Joseph Shields},pdfsubject={Equal bridge curvature, a preserved cosmological constant, and the Einstein-static threshold},pdfkeywords={FLRW, conformal cyclic cosmology, scalar curvature, radiation, Einstein-static threshold, reciprocal matching}}
+-\renewcommand{\editionname}{Focused Research Paper 1.4}
++\renewcommand{\editionname}{Focused Research Paper 1.4.1}
+ \renewcommand{\editiondate}{5 October 2026}
+ \begin{document}
+ \raggedbottom
+@@ -13,7 +13,7 @@
+  {Equal bridge curvature, a preserved cosmological constant, and the Einstein-static threshold}
+  {Joseph Shields}
+ 
+-\paperabstract{Within a constant-inversion radiation-FLRW ansatz, equal bridge and physical scalar curvature cannot coexist with a preserved positive cosmological constant and full expanding Big-Bang-to-future-infinity histories. The matching conditions select $m\Lambda=9k^2/4$, while the required global branch exists only for $m\Lambda>9k^2/4$. At equality the Friedmann polynomial has an Einstein-static double root: the bang branch approaches a finite radius, and the future-unbounded branch has no bang. We derive the incompatibility directly, identify its normalization assumptions, and give explicit solutions. The fixed-point relation and radiation branch classification are established ingredients; the result is their conditional compatibility test, not a new static solution or a general prohibition on conformal cyclic cosmology. Tod's alternative normalization preserves the physical constants without equal bridge curvature and admits supercritical branches, demonstrating why that extra prescription is essential. A short matter-content calculation shows that reciprocal dust becomes a cubic Friedmann term rather than dust. The conclusions concern the stated homogeneous classical equations, not an observed crossover or generic field-matching theorem.}
++\paperabstract{Within a constant-inversion radiation-FLRW ansatz, equal bridge and physical scalar curvature cannot coexist with a preserved positive cosmological constant and full expanding Big-Bang-to-future-infinity histories. The matching conditions select $m\Lambda=9k^2/4$, while the required global branch exists only for $m\Lambda>9k^2/4$. At the Einstein-static double root, the local reciprocal map exactly exchanges two critical branches: one has a bang but no future infinity; the other has future infinity but no bang. We derive the incompatibility directly, identify its normalization assumptions, and give explicit solutions. The fixed-point relation and radiation branch classification are established ingredients; the result is their conditional compatibility test, not a new static solution or a general prohibition on conformal cyclic cosmology. Tod's alternative normalization preserves the physical constants without equal bridge curvature and admits supercritical branches, demonstrating why that extra prescription is essential. A short matter-content calculation shows that reciprocal dust becomes a cubic Friedmann term rather than dust. The conclusions concern the stated homogeneous classical equations, not an observed crossover or generic field-matching theorem.}
+ 
+ \begin{physicalsummary}[title={The physical result}]
+ A proposed cosmological history must reach the boundary at which its matching rule is applied. Returning the same parameters is not enough. Here one particular matching prescription selects a history that approaches a finite size instead of reaching future infinity. Changing the bridge prescription removes this obstruction without changing the physical cosmological constant.

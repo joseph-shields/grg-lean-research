@@ -1,0 +1,11 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{continuance-evidence}[2026/10/10 portable evidence semantics]
+% No fonts, geometry, bibliography engine or publisher-class patches.
+\providecommand{\claimref}[1]{Claim~\texttt{#1}}
+\providecommand{\runref}[1]{run~\texttt{#1}}
+\providecommand{\artifactref}[1]{artifact~\texttt{#1}}
+\providecommand{\scopecondition}[1]{\par\noindent\textit{Scope.} #1\par}
+\providecommand{\proofidea}[1]{\par\noindent\textit{Proof idea.} #1\par}
+\providecommand{\evidencenote}[1]{\par\noindent\textit{Evidence.} #1\par}
+\providecommand{\failurecase}[1]{\par\noindent\textit{Failure case.} #1\par}
+\providecommand{\unitmeaning}[3]{\ensuremath{#1}: #2 (units: #3)}

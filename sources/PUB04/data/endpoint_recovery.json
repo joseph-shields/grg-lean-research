@@ -1,0 +1,38 @@
+[
+  {
+    "level": 28,
+    "signal_at_0p2": 0.17446027071055772,
+    "signal_at_0p6": 0.04449767490945897,
+    "rate_recovered": 3.415650255319866,
+    "rate_reference": 3.415650255319866,
+    "balanced_total_trial_variance_coefficient": 2.2095141287897193,
+    "optimal_random_total_trial_variance_coefficient": 0.49058442547492404
+  },
+  {
+    "level": 48,
+    "signal_at_0p2": 0.10876081277832983,
+    "signal_at_0p6": 0.024196616135365882,
+    "rate_recovered": 3.7573457465108944,
+    "rate_reference": 3.7573457465108966,
+    "balanced_total_trial_variance_coefficient": 2.228121600449918,
+    "optimal_random_total_trial_variance_coefficient": 0.3085967863565707
+  },
+  {
+    "level": 58,
+    "signal_at_0p2": 0.09108330373476677,
+    "signal_at_0p6": 0.01947664131803084,
+    "rate_recovered": 3.8563966175427113,
+    "rate_reference": 3.8563966175427122,
+    "balanced_total_trial_variance_coefficient": 2.2316543466268817,
+    "optimal_random_total_trial_variance_coefficient": 0.03719046401429454
+  },
+  {
+    "level": 60,
+    "signal_at_0p2": 0.08818787992884677,
+    "signal_at_0p6": 0.01873280376977556,
+    "rate_recovered": 3.8729833462074152,
+    "rate_reference": 3.872983346207417,
+    "balanced_total_trial_variance_coefficient": 2.232173412679776,
+    "optimal_random_total_trial_variance_coefficient": 0.12916613314038733
+  }
+]

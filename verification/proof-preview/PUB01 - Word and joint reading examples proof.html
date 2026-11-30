@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Word and joint reading examples proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — word and joint reading examples</h1>
+<p><strong>Source:</strong> the unnumbered key result and worked witness immediately after Theorem 5, <code>PUB01/paper.tex</code>, lines 288–296. <strong>Status:</strong> their exact finite arithmetic and recovery claims are Lean checked.</p>
+<h2>Simultaneous readings modulo 12</h2>
+<p>For $r$ modulo 12, put $A(r)=3r$ and $B(r)=4r$. The first reading has four possible values and the second has three. Together they recover every state because</p>
+<p>$$B(r)-A(r)=(4-3)r=r\pmod{12}.$$</p>
+<p>The checked joint map $r\mapsto(A(r),B(r))$ is therefore injective. Composing the multipliers gives $3(4r)=12r=0\pmod{12}$ for every state. The paired readings both use the original $r$; their composition feeds one output into the next multiplier.</p>
+<h2>A present word can hide a future distinction</h2>
+<p>In base ten modulo 843, states 179 and 185 both print the present two-digit word 21. After the two-digit update, their next two-digit words are 23 and 94. Their present three-digit words are 212 and 219. Lean checks these four integer-quotient calculations and the combined witness: equal present two-digit words with unequal next two-digit words.</p>
+<p>This example shows why a projected current word alone can lose future-relevant state information. It is an existence witness for this modulus and these states, not a universal collision claim.</p>
+<h2>Exact Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Source step</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Four and three individual reading values</td>
+<td><code>modulo12_first_image_card</code>; <code>modulo12_second_image_card</code></td>
+</tr>
+<tr>
+<td>Recovery $r=B(r)-A(r)$ and injective pair</td>
+<td><code>modulo12_joint_recovery</code>; <code>modulo12_joint_injective</code></td>
+</tr>
+<tr>
+<td>Composed multiplication is zero</td>
+<td><code>modulo12_composed_zero</code></td>
+</tr>
+<tr>
+<td>Equal present two-digit word 21</td>
+<td><code>modulo843_same_two_digit_word</code></td>
+</tr>
+<tr>
+<td>Next words 23 and 94</td>
+<td><code>modulo843_next_two_digit_words</code></td>
+</tr>
+<tr>
+<td>Present three-digit words 212 and 219</td>
+<td><code>modulo843_three_digit_words</code></td>
+</tr>
+<tr>
+<td>Same present word, different future word</td>
+<td><code>modulo843_hidden_future_witness</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/WordExamples.lean</code>. The finite cardinalities and concrete quotient values are kernel-checked closed computations; the joint inverse is proved algebraically. Independent mathematical review remains open.</p>
+<p>PUB01 result map · Theorem 5 proof · All proof packages</p></body></html>

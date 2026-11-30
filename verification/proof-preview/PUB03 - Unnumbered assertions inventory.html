@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB03 - Unnumbered assertions inventory</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB03 — unnumbered assertions inventory</h1>
+<p><strong>Scope:</strong> current working <code>sources/PUB03/source/paper.tex</code>, SHA-256 <code>04b82961345ba742d5bf46e4bc903b5d6cac944851ea147abbeafee0298cf9b7</code>. Line numbers refer to that file. The eleven numbered results have their own proof pages. This map records the other mathematical sentences, examples, finite calculations and physical premises without treating a nearby theorem as automatic proof of each sentence.</p>
+<table>
+<thead>
+<tr>
+<th>Source lines</th>
+<th>Assertion or example</th>
+<th>Evidence and boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>20–30</td>
+<td>Distances omit orientation; symmetric tides conserve a three-number skew record in dimension three; comparison to classical machinery</td>
+<td>The complete inverse, motion fibre and Wronskian proof check the model mathematics. Literature/priority claims require independent review.</td>
+</tr>
+<tr>
+<td>32–42</td>
+<td>Geodesic deviation, clock/frame conventions and electric tidal components</td>
+<td>The Jacobi equation and parallel frame are <strong>physical model premises</strong>. The displayed operator concerns electric curvature only; finite instrument reconstruction and full four-dimensional curvature are not inferred.</td>
+</tr>
+<tr>
+<td>44–55</td>
+<td>Six labelled tangent-space distances determine the three-dimensional Gram matrix</td>
+<td><code>PUB03/DISTANCE-POLARIZATION</code> is <strong>Lean checked</strong>; the input-contract proof separates exact polarization from finite radar-range conversion.</td>
+</tr>
+<tr>
+<td>57–68</td>
+<td>Positive $C^2$ Gram history, interval endpoints, fixed orthogonal gauge and units</td>
+<td>Admitted-class definitions and unit conventions. The inverse proof checks its explicit within-interval hypotheses. Endpoint derivative conventions must accompany any cited theorem; a time-dependent camera is handled separately below.</td>
+</tr>
+<tr>
+<td>70–135</td>
+<td>Conserved $W$, unique lift, fibre dimension and “three values” consequence</td>
+<td>Lemma 3.1, Theorem 3.2 and Corollary 3.3 check the exact model. The future-prediction limitation is a scope statement: supplied $G$ ends at its supplied endpoint.</td>
+</tr>
+<tr>
+<td>137–171</td>
+<td>Material pencil, whitened tide, basis/length/clock covariance</td>
+<td>Proposition 4.1 and Proposition 4.2 are checked; <code>PUB03/WHITENED-TIDE</code> checks the unnumbered orthogonal similarity. A general basis transformation is algebraic, not an observed probe relabelling.</td>
+</tr>
+<tr>
+<td>173–199</td>
+<td>Sharp trace minimum, lack of upper bound and Riccati/rotation interpretation</td>
+<td>Theorem 5.1 is checked; <code>PUB03/RICCATI-TRACE</code> checks the unnumbered Riccati and trace equations in the supporting proof. Physical restrictions on the admitted Jacobi family remain external.</td>
+</tr>
+<tr>
+<td>201–212</td>
+<td>Explicit two-dimensional counterexample to matrix ordering</td>
+<td><code>PUB03/NON-LOEWNER-EXAMPLE</code> is <strong>Lean checked</strong> from the actual material formula, including its negative eigenvalue; read the calculation.</td>
+</tr>
+<tr>
+<td>214–243</td>
+<td>Equal-shape rotating family, opposite rotation directions, conditional angular-speed decrease and three plotted trace curves</td>
+<td>Proposition 6.1 checks the source family, its derivatives, $G,H,K,W,T$ and unequal focusing. The line-238 two exact clauses are separately Lean checked: <code>PUB03/REVERSED-ROTATION</code> gives distinct opposite nonzero skew records and identical tidal matrices; <code>PUB03/ANGULAR-SPEED-CONDITION</code> proves slowing only for an expanding positive scale with nonzero rotation. The 201-row saved-figure audit checks all selected traces and source hashes separately. They are model calculations, not observations.</td>
+</tr>
+<tr>
+<td>245–264</td>
+<td>Local Lorentzian metric for a smooth symmetric tide</td>
+<td>Proposition 6.2 checks the central geodesic, parallel frame and curvature. It is local geometry, with no inferred global cosmology or material stress tensor.</td>
+</tr>
+<tr>
+<td>266–278</td>
+<td>Rotating camera, drifting ruler and force-gradient ambiguity</td>
+<td><code>PUB03/ROTATING-CAMERA</code>, <code>PUB03/TIME-DEPENDENT-RULER</code> and <code>PUB03/FORCE-GRADIENT-AMBIGUITY</code> are <strong>Lean checked</strong> in the supporting map. Nonrotating frame, common clock, free fall and force calibration are physical premises.</td>
+</tr>
+<tr>
+<td>280–346</td>
+<td>One-channel and simultaneous-data spectral bounds</td>
+<td>Proposition 8.1 and Theorem 8.2 are checked under their matrix/norm and input-error hypotheses. Error budgets require a justified measurement/differentiation model; the displayed bounds are deterministic, not confidence intervals. Saved floating-point evaluations are not interval proofs.</td>
+</tr>
+<tr>
+<td>348–365</td>
+<td>Flat caustic and sharp $K$-error amplification</td>
+<td><code>PUB03/FLAT-CAUSTIC-SHARP-K-BOUND</code> is <strong>Lean checked</strong> on the approach interval; the 303-row calculated figure audit has a separate finite receipt. The divergent inverse sensitivity is not curvature divergence.</td>
+</tr>
+<tr>
+<td>366–384</td>
+<td>Two histories agreeing at finite samples, noncontinuity in the uniform norm, regular-grid illustration</td>
+<td>Proposition 9.1 and <code>PUB03/REGULAR-GRID-FINITE-SAMPLES</code> check the exact constructions; the 401-row saved figure audit is finite evidence. A specified dynamics or smoothness prior is additional input.</td>
+</tr>
+<tr>
+<td>386–398</td>
+<td>Dedicated and inherited tests, rational and floating-point counts, literature scope and conclusion</td>
+<td>Reproduction ledger and build page retain dated execution provenance. These tests are implementation checks in a declared runtime, not independent mathematical replication. Specialist literature review and real-data physical validation remain open.</td>
+</tr>
+</tbody>
+</table>
+<h2>Next source-bound work</h2>
+<p>The exact unnumbered equations and examples mapped above now have source-bound Lean or finite-calculation entries at their stated evidence level. The source's classical-literature comparisons, instrument conversion, frame and force calibration, numerical error budgets and real-world applicability remain external premises or review gates. Do not infer those from the 11 numbered results or from calculated figures.</p></body></html>

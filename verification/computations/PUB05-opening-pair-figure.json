@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "figure_id": "PUB05/FIG-1",
+  "rows": 241,
+  "data_sha256": "af7690eb11bb3955dea8986b27386e854049a24d1048c1798f7daf850032ee49",
+  "generator_sha256": "028714469959a7c263e76e790efdf08ba9a67f1558eb96fdd3c86d9e43a88a37",
+  "paper_sha256": "27052c1d1d5bdf0cbd61f8ce1df201f1ec7e7036d1070b46e18de8ab17927b24",
+  "lean_sha256": "e1fd9040a932baf495b7997695ad088dce6d90b60c0a3f7b6d97cf1eddbd5630",
+  "formula": "first three vector norms = 0; z signals = +/- sin(phase)/5",
+  "maximum_absolute_deviation": 8.881784197001252e-16,
+  "absolute_tolerance": 2e-15,
+  "scope": "Saved calculated floating-point samples checked against a Lean-proved analytic physical-history identity; no measurement claim."
+}

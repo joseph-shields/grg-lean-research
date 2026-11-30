@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB02 - Exact recovery control-flow audit</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB02 — <code>recover_exact</code> control-flow audit</h1>
+<p><strong>Evidence type:</strong> source-order inspection plus a bounded, independent source-code outcome check. Frozen paper: <code>sources/PUB02/source/paper.tex</code>, reference-algorithm paragraph at line 396. Supplied implementation: <code>sources/PUB02/code/recovery.py</code>, lines 22–44 and 106–128. The frozen files are unchanged.</p>
+<h2>Branches in source order</h2>
+<table>
+<thead>
+<tr>
+<th>Source step</th>
+<th>Input or condition</th>
+<th>Outcome and precedence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>parameters</code>, lines 37–39 and 109</td>
+<td>$q$ must be an <code>int</code> other than <code>bool</code> and at least 2; then $\kappa$ must be an <code>int</code> other than <code>bool</code> and at least 1</td>
+<td>The first invalid parameter raises <code>ValueError</code> before time inspection.</td>
+</tr>
+<tr>
+<td><code>validated_times</code>, lines 27–35 and 110</td>
+<td>Convert the time sequence to a tuple; require nonempty, nonnegative integer non-Boolean entries, then distinctness</td>
+<td>Empty, invalid time, or duplicate errors occur before value-count and reading checks.</td>
+</tr>
+<tr>
+<td>Length comparison, lines 111–112</td>
+<td>One value per time</td>
+<td>A mismatch raises <code>ValueError</code> before checking any reading type.</td>
+</tr>
+<tr>
+<td><code>residue</code>, lines 41–44 and 113</td>
+<td>Each reading must be an integer other than <code>bool</code></td>
+<td><code>ValueError</code> on the first bad reading; valid negative or large integers are reduced modulo $q$.</td>
+</tr>
+<tr>
+<td>Pair sorting and lag construction, lines 114–120</td>
+<td>Sort complete $(t,y)$ pairs, then compute modular lag rows and residuals</td>
+<td>These operations run only after the above validation.</td>
+</tr>
+<tr>
+<td>Bézout gcd branch, lines 121–123</td>
+<td>$g=\gcd(q,A_{h_1},\ldots)$</td>
+<td>If $g\ne1$, <code>AmbiguousRecord</code> is raised <strong>before</strong> consistency is decided, including for an unattainable word.</td>
+</tr>
+<tr>
+<td>Candidate and full replay, lines 124–128</td>
+<td>Recover the earliest second coordinate, shift backward, and encode all original-order readings</td>
+<td>Equality returns the canonical state; inequality raises <code>InconsistentRecord</code>.</td>
+</tr>
+</tbody>
+</table>
+<p><code>AmbiguousRecord</code> and <code>InconsistentRecord</code> are <code>RecoveryError</code> subclasses, and <code>RecoveryError</code> is a <code>ValueError</code> subclass. The source's ambiguity message explicitly says consistency was not decided. The Lean wrapper proof covers the mathematical gcd-one reconstruction and replay split after validation; the labelled proof covers sort and caller-order equivalence. Neither is a formal Python interpreter or a proof of the exact source exception order above.</p>
+<h2>Independent bounded check</h2>
+<p>Run <code>python3 tools/check_pub02_recover_exact.py</code>. The checker imports only the supplied <code>recover_exact</code> as the code under test. Its oracle directly iterates $(a,f)\mapsto(f,a+\kappa f)\bmod q$, enumerates <strong>all $q^2$ states</strong> for each setting, groups complete reading words into fibres, and compares the returned state or exact exception class. It does not call the supplied <code>encode</code>, <code>row</code>, <code>sequence_pair</code>, <code>fibre_count</code>, <code>bezout</code> or <code>backward</code> to compute expectations.</p>
+<p>The declared domain is $q=2,\ldots,9$, $\kappa\in\{1,2,3\}$ and ten nonempty distinct schedules, including unsorted and one-reading schedules: <strong>240 schedule settings</strong>. Across their sampled attained words, unattained words and residue-shifted inputs, <strong>2,140 outcomes passed</strong>: 1,272 unique returns, 601 ambiguity exceptions and 267 inconsistency exceptions. <strong>Eleven</strong> fixed controls checked parameter, time, length and reading validation order and exact message text. The receipt is <code>verification/computations/PUB02-recover-exact-outcomes.json</code>, with frozen-source, implementation, Lean and checker hashes.</p>
+<p>This is finite evidence for the stated domain. It does not establish behavior for arbitrary Python objects or unbounded integers, schedules and word lengths. The next formal software gate is an explicit input and branch contract covering source validation and exception order; independent software review and native Obsidian visual inspection remain open.</p>
+<p>PUB02 package · Evidence map · Mathematical wrapper</p></body></html>

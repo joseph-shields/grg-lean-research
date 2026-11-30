@@ -1,0 +1,34 @@
+{
+  "paper.tex": {
+    "source": "/home/joe/Work/continuance-proof-packages/sources/PUB03/source/paper.tex",
+    "sha256": "a89a7d3abdca25ff82759c11913768ef7db76eec1bc0c7b31ba2c05c3b4bc964"
+  },
+  "supplement.tex": {
+    "source": "/home/joe/Work/continuance-proof-packages/sources/PUB03/source/supplement.tex",
+    "sha256": "37e9f9411aac3971eef1e1c47d679c6f7201d70e9e190b7abe68d54780df6ae2"
+  },
+  "parent_identity.tex": {
+    "source": "/home/joe/Work/continuance-proof-packages/sources/PUB03/source/parent_identity.tex",
+    "sha256": "6dbc85b5712f3541e3b48a0dd232a4a3b683f631ba59df93d0795cfb8fc39c3d"
+  },
+  "paper.md": {
+    "source": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB03 - Tidal Reconstruction from Distance Histories.md",
+    "sha256": "90ffc25db4ba4aab77b76c5e68cdc7697fe6a05a2050f48c39e3ad417ffbb540"
+  },
+  "supplement.md": {
+    "source": "/home/joe/Work/Continuance_Papers_Obsidian/Supplements/PUB03 - Verification Supplement.md",
+    "sha256": "7e22250754282e5262741dc646a0c80bb0f4d4114f0ec18685f1b1fc964085cf"
+  },
+  "index.md": {
+    "source": "/home/joe/Work/Continuance_Papers_Obsidian/00 - Papers Index.md",
+    "sha256": "3ff8a2e95e671b1b0bd7376f70e97dcfb167b0db4db1b62d8dbb2a99c2930b37"
+  },
+  "paper.pdf": {
+    "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working manuscript 2026-10-20-0.1q.pdf",
+    "sha256": "065694d290efb3c00e33c13d6750b8bb67038848325b64a6925b2c61dc81f6ec"
+  },
+  "supplement.pdf": {
+    "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working supplement 2026-10-20-0.1q.pdf",
+    "sha256": "90234ab5fa320230e5fed2e1e8276d654ba5d8895a2b44129167c6dc29b8b2be"
+  }
+}

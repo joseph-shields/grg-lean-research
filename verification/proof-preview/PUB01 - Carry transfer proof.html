@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Carry transfer proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — carry transfer proof</h1>
+<p><strong>Manuscript result:</strong> Theorem 8, <em>Carry-to-digit transfer</em>.</p>
+<h2>Definitions and assumptions</h2>
+<p>Let $q$ be a positive modulus and $\beta$ the base. The remainder sequence
+$r_n$ and emitted digit sequence $d_n$ satisfy</p>
+<p>$$qd_n=\beta r_n-r_{n+1}.$$</p>
+<p>For integer coefficients $c_0,\ldots,c_{D-1}$, define the signed carry</p>
+<p>$$C_n=\frac{\sum_{j=0}^{D-1}c_jr_{n+j}-r_{n+D}}{q}.$$</p>
+<p>The theorem requires this carry to be integral at both $n$ and $n+1$.
+In Lean, integrality is expressed by divisibility of the numerator by $q$.
+Exact integer division then proves the state balance</p>
+<p>$$r_{n+D}=\sum_{j=0}^{D-1}c_jr_{n+j}-qC_n.$$</p>
+<h2>Proof of the digit identity</h2>
+<p>Multiply the desired digit residual by $q$ and substitute the digit balance:</p>
+<p>$$
+q\left(d_{n+D}-\sum_{j=0}^{D-1}c_jd_{n+j}\right)
+=\beta\left(r_{n+D}-\sum_{j=0}^{D-1}c_jr_{n+j}\right)
+-\left(r_{n+D+1}-\sum_{j=0}^{D-1}c_jr_{n+j+1}\right).
+$$</p>
+<p>The first bracket is $-qC_n$. The second is $-qC_{n+1}$. Thus</p>
+<p>$$
+q\left(d_{n+D}-\sum_{j=0}^{D-1}c_jd_{n+j}\right)
+=q(C_{n+1}-\beta C_n).
+$$</p>
+<p>Since $q\ne0$, cancellation gives the stated identity. Keeping the carries
+is essential: a modular recurrence alone discards these integer multiples.</p>
+<h2>Nonzero-carry example</h2>
+<p>In base ten modulo $89$, the states at positions $4,5,6,7$ are
+$32,53,85,49$. For the recurrence with coefficients $(1,1)$,</p>
+<p>$$C_4=(32+53-85)/89=0,\qquad C_5=(53+85-49)/89=1.$$</p>
+<p>The digits at positions $4,5,6$ are $3,5,9$. Therefore</p>
+<p>$$9-5-3=1=C_5-10C_4.$$</p>
+<p>This illustrates why the visible digits need not satisfy the recurrence
+without a carry correction.</p>
+<h2>Formal correspondence</h2>
+<p>File: <code>Continuance/NumberOcean/Carry.lean</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Proof step</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Carry numerator and exact integer quotient</td>
+<td><code>carryNumerator</code>, <code>signedWrapCarry</code></td>
+</tr>
+<tr>
+<td>Integral carry gives the state balance</td>
+<td><code>state_carry_balance</code></td>
+</tr>
+<tr>
+<td>Two state balances give the digit residual</td>
+<td><code>carry_to_digit_transfer</code></td>
+</tr>
+<tr>
+<td>Both integrality assumptions give the manuscript identity</td>
+<td><code>integral_carries_to_digits</code></td>
+</tr>
+</tbody>
+</table>
+<p>The formal proof allows any nonzero integer modulus. The manuscript's
+positive modulus is a special case. Finite sums include exactly the
+indices $0,\ldots,D-1$.</p>
+<p>Return to PUB01 · Proof and evidence labels</p></body></html>

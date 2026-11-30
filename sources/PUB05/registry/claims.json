@@ -1,0 +1,237 @@
+[
+  {
+    "id": "PUB05/FREE",
+    "manuscript_locator": "3.1",
+    "statement": "Free histories determine nine state combinations and omit exactly the symmetric correlation part",
+    "ancestor": "P06/FREE-READOUT",
+    "classification": "inherited exact classification",
+    "endpoint": "exact within stated model and task",
+    "proof_file": "source/paper.tex",
+    "test_methods": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      30,
+      31
+    ],
+    "depends_on": [],
+    "empirical_status": "no new measurements",
+    "formal_status": "not proof-assistant certified",
+    "author_approval": "pending",
+    "priority_claim": false
+  },
+  {
+    "id": "PUB05/ANGLE",
+    "manuscript_locator": "4.1",
+    "statement": "Angle-resolved norm and hidden-direction classification for a symmetric correlation change",
+    "ancestor": null,
+    "classification": "manuscript-level exact derivation",
+    "endpoint": "exact within stated model and task",
+    "proof_file": "source/paper.tex",
+    "test_methods": [
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "depends_on": [],
+    "empirical_status": "no new measurements",
+    "formal_status": "not proof-assistant certified",
+    "author_approval": "pending",
+    "priority_claim": false
+  },
+  {
+    "id": "PUB05/MINIMUM",
+    "manuscript_locator": "4.2",
+    "statement": "Any three allowed fixed local pre-rotations leave a positive-state ambiguity; four suitable rotations suffice",
+    "ancestor": "P06/PREPARATION-MINIMUM",
+    "classification": "inherited result with expanded proof",
+    "endpoint": "exact within stated model and task",
+    "proof_file": "source/paper.tex",
+    "test_methods": [
+      7,
+      8,
+      9
+    ],
+    "depends_on": [
+      "PUB05/FREE",
+      "PUB05/ANGLE"
+    ],
+    "empirical_status": "no new measurements",
+    "formal_status": "not proof-assistant certified",
+    "author_approval": "pending",
+    "priority_claim": false
+  },
+  {
+    "id": "PUB05/INVERSE",
+    "manuscript_locator": "5.1",
+    "statement": "Explicit fifteen-scalar-mean inverse and exact measurement matrix",
+    "ancestor": "P06/STATE-INVERSE",
+    "classification": "inherited inverse with exact manuscript matrix",
+    "endpoint": "exact within stated model and task",
+    "proof_file": "source/paper.tex",
+    "test_methods": [
+      10,
+      11,
+      12,
+      13,
+      30
+    ],
+    "depends_on": [
+      "PUB05/FREE",
+      "PUB05/MINIMUM"
+    ],
+    "empirical_status": "no new measurements",
+    "formal_status": "not proof-assistant certified",
+    "author_approval": "pending",
+    "priority_claim": false
+  },
+  {
+    "id": "PUB05/ANGLE-SPECTRUM",
+    "manuscript_locator": "6.1",
+    "statement": "Complete six-direction singular spectrum at three orthogonal axes with common rotation angle",
+    "ancestor": null,
+    "classification": "manuscript-level exact derivation",
+    "endpoint": "exact within stated model and task",
+    "proof_file": "source/paper.tex",
+    "test_methods": [
+      14,
+      15,
+      16,
+      18
+    ],
+    "depends_on": [
+      "PUB05/ANGLE"
+    ],
+    "empirical_status": "no new measurements",
+    "formal_status": "not proof-assistant certified",
+    "author_approval": "pending",
+    "priority_claim": false
+  },
+  {
+    "id": "PUB05/ANGLE-OPTIMUM",
+    "manuscript_locator": "6.2",
+    "statement": "Smallest squared singular value at most 1/4 for three orthogonal axes even with different angles; quarter-turns attain",
+    "ancestor": null,
+    "classification": "restricted exact design optimum",
+    "endpoint": "exact within stated model and task",
+    "proof_file": "source/paper.tex",
+    "test_methods": [
+      16,
+      17,
+      18
+    ],
+    "depends_on": [
+      "PUB05/ANGLE",
+      "PUB05/ANGLE-SPECTRUM"
+    ],
+    "empirical_status": "no new measurements",
+    "formal_status": "not proof-assistant certified",
+    "author_approval": "pending",
+    "priority_claim": false
+  },
+  {
+    "id": "PUB05/ERROR",
+    "manuscript_locator": "7.1",
+    "statement": "Deterministic reconstruction bound for simultaneous readout and measurement-matrix error",
+    "ancestor": "P06/STATE-INVERSE",
+    "classification": "extended deterministic bound",
+    "endpoint": "exact within stated model and task",
+    "proof_file": "source/paper.tex",
+    "test_methods": [
+      21,
+      22,
+      24
+    ],
+    "depends_on": [
+      "PUB05/INVERSE"
+    ],
+    "empirical_status": "no new measurements",
+    "formal_status": "not proof-assistant certified",
+    "author_approval": "pending",
+    "priority_claim": false
+  },
+  {
+    "id": "PUB05/PROJECTION",
+    "manuscript_locator": "7.2",
+    "statement": "Frobenius-nearest density-matrix projection preserves the proved Frobenius guarantee",
+    "ancestor": null,
+    "classification": "classical convex projection specialization",
+    "endpoint": "exact within stated model and task",
+    "proof_file": "source/paper.tex",
+    "test_methods": [
+      23,
+      24
+    ],
+    "depends_on": [
+      "PUB05/ERROR"
+    ],
+    "empirical_status": "no new measurements",
+    "formal_status": "not proof-assistant certified",
+    "author_approval": "pending",
+    "priority_claim": false
+  },
+  {
+    "id": "PUB05/ALLOCATION",
+    "manuscript_locator": "7.3",
+    "statement": "Continuous minimax shot allocation for fixed raw linear inverse and squared Frobenius error",
+    "ancestor": null,
+    "classification": "classical variance-allocation specialization",
+    "endpoint": "exact within stated model and task",
+    "proof_file": "source/paper.tex",
+    "test_methods": [
+      19,
+      20
+    ],
+    "depends_on": [
+      "PUB05/INVERSE"
+    ],
+    "empirical_status": "no new measurements",
+    "formal_status": "not proof-assistant certified",
+    "author_approval": "pending",
+    "priority_claim": false
+  },
+  {
+    "id": "PUB05/CONSISTENCY",
+    "manuscript_locator": "8.1",
+    "statement": "Three extra scalar means give complete linear column-space consistency relations",
+    "ancestor": null,
+    "classification": "explicit redundant-readout construction",
+    "endpoint": "exact within stated model and task",
+    "proof_file": "source/paper.tex",
+    "test_methods": [
+      25,
+      26,
+      27,
+      32
+    ],
+    "depends_on": [
+      "PUB05/INVERSE"
+    ],
+    "empirical_status": "no new measurements",
+    "formal_status": "not proof-assistant certified",
+    "author_approval": "pending",
+    "priority_claim": false
+  },
+  {
+    "id": "PUB05/SINGLET-EXAMPLE",
+    "manuscript_locator": "Section 9",
+    "statement": "A chosen local z rotation gives singlet weight 2ur sin^2(theta/2)",
+    "ancestor": "P06/GOLDEN-PREPARATION",
+    "classification": "inherited illustrative exact identity",
+    "endpoint": "exact within stated model and task",
+    "proof_file": "source/paper.tex",
+    "test_methods": [
+      28
+    ],
+    "depends_on": [],
+    "empirical_status": "no new measurements",
+    "formal_status": "not proof-assistant certified",
+    "author_approval": "pending",
+    "priority_claim": false
+  }
+]

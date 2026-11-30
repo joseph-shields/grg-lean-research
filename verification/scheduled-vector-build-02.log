@@ -1,0 +1,13 @@
+✖ [1900/1903] Building Continuance.ScheduledRecovery.Fibres (1.5s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Fibres.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Fibres.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Fibres.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Fibres.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Fibres.setup.json --json
+error: Continuance/ScheduledRecovery/Fibres.lean:461:4: Application type mismatch: The argument
+  ((scheduleRecord coefficient firstTime lags) state).2
+has type
+  Fin lags.length → ZMod modulus
+but is expected to have type
+  (i : Fin lags.length) → ?m.20 i.succ
+in the application
+  Fin.cons ?m.25 ((scheduleRecord coefficient firstTime lags) state).2
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Fibres
+error: build failed

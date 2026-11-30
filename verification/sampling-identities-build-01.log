@@ -1,0 +1,115 @@
+✔ [1895/1901] Built Continuance.NumberOcean.QuadraticCarrier (956ms)
+✔ [1896/1901] Built Continuance.NumberOcean.DualModular (1.3s)
+✖ [1897/1901] Building Continuance.ScheduledRecovery.Identities (1.3s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Identities.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Identities.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Identities.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Identities.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Identities.setup.json --json
+info: Continuance/ScheduledRecovery/Identities.lean:55:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+error: Continuance/ScheduledRecovery/Identities.lean:51:32: unsolved goals
+case succ
+R : Type u_1
+inst✝ : CommSemiring R
+coefficient : R
+n m : ℕ
+induction_hypothesis :
+  recurrenceCoefficient coefficient (m + (n + 1) + 1) =
+    recurrenceCoefficient coefficient (m + 1) * recurrenceCoefficient coefficient n +
+      recurrenceCoefficient coefficient (m + 1 + 1) * recurrenceCoefficient coefficient (n + 1)
+⊢ coefficient * recurrenceCoefficient coefficient (1 + m + n) + recurrenceCoefficient coefficient (m + n) =
+    coefficient * recurrenceCoefficient coefficient (1 + n) * recurrenceCoefficient coefficient (1 + m) +
+        recurrenceCoefficient coefficient m * recurrenceCoefficient coefficient (1 + n) +
+      recurrenceCoefficient coefficient (1 + m) * recurrenceCoefficient coefficient n
+warning: Continuance/ScheduledRecovery/Identities.lean:54:17: This simp argument is unused:
+  Nat.succ_eq_add_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Nat.add_assoc, coefficient_step, induction_hypothesis]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/ScheduledRecovery/Identities.lean:54:73: This simp argument is unused:
+  induction_hypothesis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.succ_eq_add_one, ← Nat.add_assoc, coefficient_step]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/ScheduledRecovery/Identities.lean:64:17: This simp argument is unused:
+  Nat.succ_eq_add_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Nat.add_assoc, coefficient_step, Nat.Coprime, Nat.gcd_mul_right_add_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/ScheduledRecovery/Identities.lean:64:38: This simp argument is unused:
+  ← Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.succ_eq_add_one, coefficient_step, Nat.Coprime, Nat.gcd_mul_right_add_right]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/ScheduledRecovery/Identities.lean:82:14: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+error: Continuance/ScheduledRecovery/Identities.lean:110:6: Tactic `assumption` failed
+
+case H1
+coefficient m n : ℕ
+a✝ : 0 < m
+induction_hypothesis :
+  recurrenceCoefficient coefficient (m.gcd n) =
+    (recurrenceCoefficient coefficient (n % m)).gcd (recurrenceCoefficient coefficient m)
+⊢ recurrenceCoefficient coefficient (n.gcd m) =
+    (recurrenceCoefficient coefficient m).gcd (recurrenceCoefficient coefficient (n % m))
+error: Continuance/ScheduledRecovery/Identities.lean:124:10: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  Nat.succ ?n
+in the target expression
+  updateMatrix coefficient ^ (n + 1 + 1) =
+    !![recurrenceCoefficient coefficient (n + 1), recurrenceCoefficient coefficient (n + 1 + 1);
+      recurrenceCoefficient coefficient (n + 1 + 1), recurrenceCoefficient coefficient (n + 1 + 2)]
+
+case succ
+R : Type u_1
+inst✝ : CommRing R
+coefficient : R
+n : ℕ
+induction_hypothesis :
+  updateMatrix coefficient ^ (n + 1) =
+    !![recurrenceCoefficient coefficient n, recurrenceCoefficient coefficient (n + 1);
+      recurrenceCoefficient coefficient (n + 1), recurrenceCoefficient coefficient (n + 2)]
+⊢ updateMatrix coefficient ^ (n + 1 + 1) =
+    !![recurrenceCoefficient coefficient (n + 1), recurrenceCoefficient coefficient (n + 1 + 1);
+      recurrenceCoefficient coefficient (n + 1 + 1), recurrenceCoefficient coefficient (n + 1 + 2)]
+warning: Continuance/ScheduledRecovery/Identities.lean:138:24: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [updateMatrix, coefficient_step]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/ScheduledRecovery/Identities.lean:138:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/ScheduledRecovery/Identities.lean:153:69: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [samplingRows, pow_add, Matrix.mul_apply, Fin.sum_univ_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/ScheduledRecovery/Identities.lean:160:66: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [samplingRows, update_matrix_power, Matrix.det_fin_two_of]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [1898/1901] Built Continuance.NumberOcean.QuadraticQuotient (1.5s)
+✔ [1899/1901] Built Continuance.NumberOcean.DualExamples (967ms)
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Identities
+error: build failed

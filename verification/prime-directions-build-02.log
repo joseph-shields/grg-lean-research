@@ -1,0 +1,9 @@
+⚠ [1907/1909] Built Continuance.ScheduledRecovery.PrimeDirections (1.2s)
+warning: Continuance/ScheduledRecovery/PrimeDirections.lean:27:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/ScheduledRecovery/PrimeDirections.lean:28:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [1908/1909] Built Continuance (1.0s)
+Build completed successfully (1909 jobs).

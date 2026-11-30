@@ -1,0 +1,77 @@
+{
+  "successful": true,
+  "jobs": [
+    {
+      "job": "normal",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "code/test_recovery.py",
+        "--report",
+        "audit/tests_normal.json"
+      ],
+      "started_utc": "2026-10-10T13:06:28.110861+00:00",
+      "finished_utc": "2026-10-10T13:06:29.690640+00:00",
+      "seconds": 1.579785172000129,
+      "exit_code": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e1eec96a32063bb50ffd8e27307d7c82c2d9c392a0bcf1b45953993b55aa4e5f"
+    },
+    {
+      "job": "optimized",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-O",
+        "code/test_recovery.py",
+        "--report",
+        "audit/tests_optimized.json"
+      ],
+      "started_utc": "2026-10-10T13:06:29.690691+00:00",
+      "finished_utc": "2026-10-10T13:06:31.355951+00:00",
+      "seconds": 1.6652785149999545,
+      "exit_code": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "1276db1409f2d994af2eac6b7dc343e0fe4cb617827be118ca1489d5b9acd9e9"
+    },
+    {
+      "job": "inherited",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "code/replay_inherited.py"
+      ],
+      "started_utc": "2026-10-10T13:06:31.356002+00:00",
+      "finished_utc": "2026-10-10T13:06:32.869152+00:00",
+      "seconds": 1.5131676659998448,
+      "exit_code": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "5a5eebe2d2580550e6f75afb45b47fd581c53254a27f33772e4e003fc314195d"
+    },
+    {
+      "job": "data",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "code/generate_data.py"
+      ],
+      "started_utc": "2026-10-10T13:06:32.869200+00:00",
+      "finished_utc": "2026-10-10T13:06:33.823155+00:00",
+      "seconds": 0.9539735529999689,
+      "exit_code": 0,
+      "stdout_sha256": "44562634b5d84525490c434e45c9ac36d6687870124dc1f720c785d90ec1a10a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "code_sha256": {
+    "code/test_recovery.py": "b9b9e2d52234accde851205c35a96a3903a3820424a44b43270e65dde7bd08a4",
+    "code/recovery.py": "7b5cfc60ab08fd3501055bdde02421dbb115adf9fc84cf8497b63d16f7b0fb7b",
+    "code/build_papers.py": "c17c60f6a5cca442f6a08b32b1e6d433c65e70231c1f06155a5947d40019d37c",
+    "code/replay_inherited.py": "4e2adbb000ee0cf5ef9f46e2bae88ef79fc535ac40ca9960cf14ef5b01a7ff0b",
+    "code/run_checks.py": "fc80218a4c2ce1964ced0850d934f31ba82b45be94cc4f2300e9e3e20b9f311e",
+    "code/make_figures.py": "56216c9f8643dde020500da91c6204956e444280ed0063aa25a6af4618d2289b",
+    "code/generate_data.py": "15bd288dacd13a045e511d36ecda1c60edf79fd7f401e699ce79552d613e1f8b",
+    "provenance/pass08/arithmetic.py": "66fc2759ca2f9b2436e9957098b247d129df12a431e2bde451700693c99c1678",
+    "provenance/pass08/test_arithmetic.py": "6e5bfadf49532229a252b2954ca3c3b80a48ac1e597f08bb6885cef4cb7d3cbc"
+  },
+  "code_unchanged": true,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "scope": "26 dedicated methods in two modes; 19 selected unchanged ancestor methods once; exact data generation."
+}

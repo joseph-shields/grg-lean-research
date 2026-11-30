@@ -1,0 +1,84 @@
+✖ [1909/1911] Building Continuance.ScheduledRecovery.Separation (1.2s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Separation.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Separation.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Separation.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Separation.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Separation.setup.json --json
+warning: Continuance/ScheduledRecovery/Separation.lean:169:12: This simp argument is unused:
+  zeroOutputCount
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [acquisitionBucket, scheduled_output_zero_iff_class coefficient times state nonzero base base_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/ScheduledRecovery/Separation.lean:169:29: This simp argument is unused:
+  acquisitionBucket
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [zeroOutputCount, scheduled_output_zero_iff_class coefficient times state nonzero base base_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: Continuance/ScheduledRecovery/Separation.lean:202:8: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (fun residue => acquisitionBucket coefficient times ↑residue) residue
+in the target expression
+  0 < acquisitionBucket coefficient times ↑residue
+
+K : Type u_1
+inst✝⁴ : Field K
+inst✝³ : DecidableEq K
+Index : Type u_2
+inst✝² : Fintype Index
+inst✝¹ : Nonempty Index
+inst✝ : Finite K
+coefficient : K
+times : Index → ℕ
+this : NeZero (samplingRank coefficient) := { out := Nat.ne_of_gt (sampling_rank_positive coefficient) }
+residue : Fin (samplingRank coefficient)
+left✝ : residue ∈ ↑Finset.univ
+largest :
+  (fun residue => acquisitionBucket coefficient times ↑residue) residue =
+    Finset.univ.sup fun residue => acquisitionBucket coefficient times ↑residue
+⊢ 0 < acquisitionBucket coefficient times ↑residue
+warning: Continuance/ScheduledRecovery/Separation.lean:248:0: automatically included section variable(s) unused in theorem `Continuance.ScheduledRecovery.scheduled_matrix_pair_output`:
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+error: Continuance/ScheduledRecovery/Separation.lean:271:6: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (state 0, state 1).1
+in the target expression
+  ![state 0, state 1] = 0
+
+R : Type u_2
+inst✝ : Zero R
+state : Fin 2 → R
+nonzero : state ≠ 0
+zero_pair : (state 0, state 1) = 0
+first : (state 0, state 1).1 = 0.1
+second : (state 0, state 1).2 = 0.2
+⊢ ![state 0, state 1] = 0
+error: Continuance/ScheduledRecovery/Separation.lean:290:39: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  scheduledSamplingMatrix ?coefficient ?times *ᵥ ![?state.1, ?state.2]
+in the target expression
+  Fintype.card Index - largestAcquisitionBucket coefficient times ≤
+    supportWeight (scheduledSamplingMatrix coefficient times *ᵥ ![state 0, state 1])
+
+case lower_bound
+Index : Type u_2
+inst✝² : Fintype Index
+inst✝¹ : Nonempty Index
+prime : ℕ
+inst✝ : Fact (Nat.Prime prime)
+coefficient : ZMod prime
+times : Index → ℕ
+base : Index
+nonzero : perpendicular (samplingRow coefficient (times base)) ≠ 0
+attaining :
+  supportWeight (scheduledRowOutput coefficient times (perpendicular (samplingRow coefficient (times base)))) =
+    Fintype.card Index - largestAcquisitionBucket coefficient times
+witness : ZMod prime × ZMod prime := perpendicular (samplingRow coefficient (times base))
+vector_nonzero : ![witness.1, witness.2] ≠ 0
+state : Fin 2 → ZMod prime
+state_nonzero : state ≠ 0
+⊢ Fintype.card Index - largestAcquisitionBucket coefficient times ≤
+    supportWeight (scheduledSamplingMatrix coefficient times *ᵥ ![state 0, state 1])
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Separation
+error: build failed

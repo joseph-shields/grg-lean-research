@@ -1,0 +1,16 @@
+{
+  "manuscript_id": "PUB05",
+  "version": "0.1",
+  "status": "author_review_draft",
+  "drafting_authorized": true,
+  "final_author_approval": false,
+  "external_peer_review": false,
+  "local_PC_reproduction": false,
+  "public_rights_review": false,
+  "published": false,
+  "submitted": false,
+  "github_push": false,
+  "zenodo_deposition": false,
+  "doi": null,
+  "background_job_scheduled": false
+}

@@ -1,0 +1,49 @@
+{
+  "success": true,
+  "scope": "T4 reflection intertwining only; one changed-module target plus six new public declaration axiom checks. No fresh full build/audit or numerical run.",
+  "finished_utc": "2026-11-30T02:50:54.200847+00:00",
+  "new_axiom_audits": {
+    "Continuance.GRG.rationalDot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.rational_dot_self_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.rationalReflection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.code_pair_sub_scaled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.code_pair_reflection_coefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.code_pair_reflection_intertwines": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "previous_definitions_preserved": true,
+  "hypothesis": "nonzero rational normal; arbitrary rational vector",
+  "input_sha256": {
+    "Continuance/GRG/RootCarrier.lean": "ca20e66905d73f4db0dfda8aaf73a576702a5128da9cfbcb894cbc3116a7fcf8",
+    "AxiomAudit.lean": "f565d74fc97d087f5058cf8f090c2dbe65913c9c4fd81d35c901de70376b8ef7",
+    "project-records/grg-v015-migration.json": "f618c722de40df5ff3ceba568a115675e8355093adf06d66c1d37419c8b99fc0",
+    "docs/GRG v0.15 - Definition migration.md": "340f3f7321421d9a647a2a23cc9384d4d9605ad2ce4e5a8902b909838053c54a",
+    "verification/GRG-v0.15/T4-reflections/NewAxioms.lean": "d1f298e5e2a07985fc821f3c221b4810a8a85825ce1b675bf2e11992887acc5c",
+    "verification/GRG-v0.15/T4-reflections/module-build.log": "f18964d985993cfbce39eb835994ac75032853484a370e64e536d4d1ef2cfa53",
+    "verification/GRG-v0.15/T4-reflections/axioms.log": "4c7bd32103f1f017f3b16668a0b74cad77b3a541512813d54fca6e27685da6b4",
+    "verification/GRG-v0.15/T4-reflections/baseline.json": "476ce14dc79e1dfa4eb3e6b8289bf235368a4c0bc6a66c5fa2a0628985f4060b"
+  }
+}

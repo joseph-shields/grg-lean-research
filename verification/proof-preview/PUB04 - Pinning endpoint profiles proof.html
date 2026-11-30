@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB04 - Pinning endpoint profiles proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB04 — pinning endpoint profiles</h1>
+<p><strong>Source:</strong> current working PUB04 paper, line 306. <strong>Status:</strong> both profile limits and the fixed-kernel screened-response consequence are Lean checked as <code>PUB04/PINNING-UNIFORM-LIMIT</code> and <code>PUB04/PINNING-VERTEX-LIMIT</code>.</p>
+<p>Numbered results · Finite positive depth · Source-line map</p>
+<h2>What converges</h2>
+<p>For the actual 240-root graph, let $G_a=(L+aI)^{-1}$ at depth $a&gt;0$. Its pinning profile is the entrywise square of $G_a$, divided by the common diagonal of $G_a^2$. Lean proves both <strong>entrywise</strong> limits:</p>
+<p>$$
+\lim_{a\to0^+}Q_a(i,j)=\frac1{240},
+\qquad
+\lim_{a\to\infty}Q_a(i,j)=\delta_{ij}
+\quad (i,j\in\{1,\ldots,240\}).
+$$</p>
+<p>Thus the shallow-depth profile approaches the uniform preparation, while the deep-depth profile approaches the vertex preparation. The limits describe mathematical source profiles. Physical preparation at arbitrarily small or large depth is not asserted.</p>
+<h2>Why the normalization matters</h2>
+<p>The unscaled resolvent diverges as $a\to0^+$ because the graph has a zero mode. Instead, Lean takes the finite limit of $aG_a$. The zero-mode projector has every entry $1/240$, while every positive-eigenvalue term vanishes. At large depth, $aG_a$ approaches the identity because the five projectors sum to the identity.</p>
+<p>The shared diagonal normalization scales in the same way:</p>
+<p>$$
+a^2 d_a=\sum_k(aG_a(i,k))^2
+\longrightarrow
+\begin{cases}1/240,&amp;a\to0^+,\\1,&amp;a\to\infty.\end{cases}
+$$</p>
+<p>For positive $a$, $Q_a(i,j)=(aG_a(i,j))^2/(a^2d_a)$. Both denominators have nonzero limits, giving the stated profiles. <code>Continuance/SourcePairFiltering/PinningLimits.lean</code> checks these steps against the actual root spectral table and existing resolvent and stochastic-profile definitions.</p>
+<h2>Screened response at shallow depth</h2>
+<p>The paper's screened-response conclusion needs a second step beyond profile convergence. Lean uses the exact five-class inverse to prove that each positive graph sector's pinning factor tends to zero. For any <strong>fixed</strong> five-sector linear response, the checked two-sided filter has that sector's trace coefficient equal to</p>
+<p>$$
+q_l(a)\,F_l\,q_l(a)\longrightarrow 0\qquad(l\ne0).
+$$</p>
+<p>This is the mathematical screened-response limit in the source's fixed-response model. It does not assert a maintained physical source at an endpoint. At every finite positive depth, the four factors remain nonzero by the checked spectral theorem.</p></body></html>

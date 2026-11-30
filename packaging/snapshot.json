@@ -1,0 +1,412 @@
+{
+  "created_utc": "2026-11-30T04:14:15.472898+00:00",
+  "source_workspace": "/home/joe/Work/continuance-proof-packages",
+  "destination": "joseph-shields/grg-lean-research",
+  "visibility": "private",
+  "snapshot_scope": "All project-owned source, manuscript/source history, related reading copies and saved verification artifacts; no dependency caches.",
+  "files_before_manifest": 5438,
+  "payload_bytes": 355962102,
+  "project_lean_files": 911,
+  "archive_sha256": "a4acac0436929fca24ad83c27e1a2b57a6c9f112ab9dab6c5eaecd593372948b",
+  "source_core_receipt_sha256": "f81a251fa5ae2724395652d36350bbdc0e9c0ae49f8f4c605281b2132c968157",
+  "core_input_hashes_checked": 23,
+  "preserved_readme_exception": [
+    "README.md"
+  ],
+  "internal_symlinks_rewritten": [
+    "verification/pdf-build/PUB04-working-2026-10-17-lean-claim/workspace/tex",
+    "verification/pdf-build/PUB04-working-2026-10-17-lean-claim/workspace/source",
+    "verification/pdf-build/PUB04-working-2026-10-17-lean-claim/workspace/figures",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/manuscript/workspace/tex",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/manuscript/workspace/source",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/manuscript/workspace/figures",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/supplement/workspace/tex",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/supplement/workspace/source",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/supplement/workspace/figures",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/workspace/tex",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/workspace/source",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/workspace/figures",
+    "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/workspace/tex",
+    "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/workspace/source",
+    "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/workspace/figures",
+    "verification/pdf-build/PUB04-working-2026-10-18-l1-class/workspace/tex",
+    "verification/pdf-build/PUB04-working-2026-10-18-l1-class/workspace/source",
+    "verification/pdf-build/PUB04-working-2026-10-18-l1-class/workspace/figures",
+    "verification/pdf-build/PUB04-working-2026-10-18-continuous-class/workspace/source",
+    "verification/pdf-build/PUB04-working-2026-10-18-continuous-class/workspace/tex",
+    "verification/pdf-build/PUB04-working-2026-10-18-continuous-class/workspace/figures",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-18-continuous-class/workspace/source",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-18-continuous-class/workspace/tex",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-18-continuous-class/workspace/figures",
+    "verification/working-pdfs/PUB04-2026-10-17-admissible-claim/build/tex",
+    "verification/working-pdfs/PUB04-2026-10-17-admissible-claim/build/source",
+    "verification/working-pdfs/PUB04-2026-10-17-admissible-claim/build/figures"
+  ],
+  "external_links_omitted": [
+    {
+      "path": "verification/pdf-build/PUB03-working-2026-10-12/bin/biber",
+      "original_target": "/home/joe/.cache/continuance-pdf-tools/biber-2.17/biber",
+      "reason": "External cached executable; install the documented tool separately."
+    }
+  ],
+  "secret_pattern_findings": [],
+  "broken_symlinks": [],
+  "fresh_lean_build_during_packaging": false,
+  "broader_pub05_numerical_gate": "Unresolved, unchanged; no numerical rerun.",
+  "internal_symlinks_preserved": [
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/3830d5c3ddfd5cd38a049b759396e72e-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/3830d5c3ddfd5cd38a049b759396e72e-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/3830d5c3ddfd5cd38a049b759396e72e-le64.cache-11",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/4b31aef11cb0687b6d280d34cbe23592-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/4b31aef11cb0687b6d280d34cbe23592-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/4b31aef11cb0687b6d280d34cbe23592-le64.cache-11",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/f349e9996a5320f6dd491cedd2b1f964-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/f349e9996a5320f6dd491cedd2b1f964-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/f349e9996a5320f6dd491cedd2b1f964-le64.cache-11",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/f6b893a7224233d96cb72fd88691c0b4-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/f6b893a7224233d96cb72fd88691c0b4-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/f6b893a7224233d96cb72fd88691c0b4-le64.cache-11",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/a1c95d6dfc9a7b34f44445cf81166004-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/a1c95d6dfc9a7b34f44445cf81166004-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/a1c95d6dfc9a7b34f44445cf81166004-le64.cache-11",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/0da5a7cbb9b99ef39a9c062987b5c5bc-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/0da5a7cbb9b99ef39a9c062987b5c5bc-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/0da5a7cbb9b99ef39a9c062987b5c5bc-le64.cache-11",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/491f45a0a771fef1c10b9b647a97fb82-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/491f45a0a771fef1c10b9b647a97fb82-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/491f45a0a771fef1c10b9b647a97fb82-le64.cache-11",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/b67b32625a2bb51b023d3814a918f351-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/b67b32625a2bb51b023d3814a918f351-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/b67b32625a2bb51b023d3814a918f351-le64.cache-11",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/8d4af663993b81a124ee82e610bb31f9-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/8d4af663993b81a124ee82e610bb31f9-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/8d4af663993b81a124ee82e610bb31f9-le64.cache-11",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/923e285e415b1073c8df160bee08820f-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/923e285e415b1073c8df160bee08820f-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/923e285e415b1073c8df160bee08820f-le64.cache-11",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/7ef2298fde41cc6eeb7af42e48b7d293-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/7ef2298fde41cc6eeb7af42e48b7d293-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/7ef2298fde41cc6eeb7af42e48b7d293-le64.cache-11",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/7d660be5d4eca970fa91d6ca176f5ce2-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/7d660be5d4eca970fa91d6ca176f5ce2-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/7d660be5d4eca970fa91d6ca176f5ce2-le64.cache-11",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/e552019f4ed2e530c25d313cf4ffa813-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/e552019f4ed2e530c25d313cf4ffa813-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/e552019f4ed2e530c25d313cf4ffa813-le64.cache-11",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/787b69f04c7448ed6c581b040220c91f-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/787b69f04c7448ed6c581b040220c91f-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/787b69f04c7448ed6c581b040220c91f-le64.cache-11",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/5ca8086aeacc9c68e81a71e7ef846b3b-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/5ca8086aeacc9c68e81a71e7ef846b3b-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/5ca8086aeacc9c68e81a71e7ef846b3b-le64.cache-11",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/6d41288fd70b0be22e8c3a91e032eec0-le64.cache-9",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/6d41288fd70b0be22e8c3a91e032eec0-le64.cache-10",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/6d41288fd70b0be22e8c3a91e032eec0-le64.cache-11"
+  ],
+  "symlink_manifest": [
+    {
+      "path": "reading/Proof Packages",
+      "target": "../docs"
+    },
+    {
+      "path": "verification/pdf-build/PUB04-working-2026-10-17-lean-claim/workspace/figures",
+      "target": "../../../../sources/PUB04/figures"
+    },
+    {
+      "path": "verification/pdf-build/PUB04-working-2026-10-17-lean-claim/workspace/source",
+      "target": "../../../../sources/PUB04/source"
+    },
+    {
+      "path": "verification/pdf-build/PUB04-working-2026-10-17-lean-claim/workspace/tex",
+      "target": "../../../../sources/PUB04/tex"
+    },
+    {
+      "path": "verification/pdf-build/PUB04-working-2026-10-18-continuous-class/workspace/figures",
+      "target": "../../../../sources/PUB04/figures"
+    },
+    {
+      "path": "verification/pdf-build/PUB04-working-2026-10-18-continuous-class/workspace/source",
+      "target": "../../../../sources/PUB04/source"
+    },
+    {
+      "path": "verification/pdf-build/PUB04-working-2026-10-18-continuous-class/workspace/tex",
+      "target": "../../../../sources/PUB04/tex"
+    },
+    {
+      "path": "verification/pdf-build/PUB04-working-2026-10-18-l1-class/workspace/figures",
+      "target": "../../../../sources/PUB04/figures"
+    },
+    {
+      "path": "verification/pdf-build/PUB04-working-2026-10-18-l1-class/workspace/source",
+      "target": "../../../../sources/PUB04/source"
+    },
+    {
+      "path": "verification/pdf-build/PUB04-working-2026-10-18-l1-class/workspace/tex",
+      "target": "../../../../sources/PUB04/tex"
+    },
+    {
+      "path": "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/workspace/figures",
+      "target": "../../../../sources/PUB04/figures"
+    },
+    {
+      "path": "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/workspace/source",
+      "target": "../../../../sources/PUB04/source"
+    },
+    {
+      "path": "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/workspace/tex",
+      "target": "../../../../sources/PUB04/tex"
+    },
+    {
+      "path": "verification/pdf-build/PUB04-working-supplement-2026-10-18-continuous-class/workspace/figures",
+      "target": "../../../../sources/PUB04/figures"
+    },
+    {
+      "path": "verification/pdf-build/PUB04-working-supplement-2026-10-18-continuous-class/workspace/source",
+      "target": "../../../../sources/PUB04/source"
+    },
+    {
+      "path": "verification/pdf-build/PUB04-working-supplement-2026-10-18-continuous-class/workspace/tex",
+      "target": "../../../../sources/PUB04/tex"
+    },
+    {
+      "path": "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/workspace/figures",
+      "target": "../../../../sources/PUB05/figures"
+    },
+    {
+      "path": "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/workspace/source",
+      "target": "../../../../sources/PUB05/source"
+    },
+    {
+      "path": "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/workspace/tex",
+      "target": "../../../../sources/PUB05/tex"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/0da5a7cbb9b99ef39a9c062987b5c5bc-le64.cache-10",
+      "target": "0da5a7cbb9b99ef39a9c062987b5c5bc-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/0da5a7cbb9b99ef39a9c062987b5c5bc-le64.cache-11",
+      "target": "0da5a7cbb9b99ef39a9c062987b5c5bc-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/0da5a7cbb9b99ef39a9c062987b5c5bc-le64.cache-9",
+      "target": "0da5a7cbb9b99ef39a9c062987b5c5bc-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/3830d5c3ddfd5cd38a049b759396e72e-le64.cache-10",
+      "target": "3830d5c3ddfd5cd38a049b759396e72e-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/3830d5c3ddfd5cd38a049b759396e72e-le64.cache-11",
+      "target": "3830d5c3ddfd5cd38a049b759396e72e-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/3830d5c3ddfd5cd38a049b759396e72e-le64.cache-9",
+      "target": "3830d5c3ddfd5cd38a049b759396e72e-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/491f45a0a771fef1c10b9b647a97fb82-le64.cache-10",
+      "target": "491f45a0a771fef1c10b9b647a97fb82-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/491f45a0a771fef1c10b9b647a97fb82-le64.cache-11",
+      "target": "491f45a0a771fef1c10b9b647a97fb82-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/491f45a0a771fef1c10b9b647a97fb82-le64.cache-9",
+      "target": "491f45a0a771fef1c10b9b647a97fb82-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/4b31aef11cb0687b6d280d34cbe23592-le64.cache-10",
+      "target": "4b31aef11cb0687b6d280d34cbe23592-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/4b31aef11cb0687b6d280d34cbe23592-le64.cache-11",
+      "target": "4b31aef11cb0687b6d280d34cbe23592-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/4b31aef11cb0687b6d280d34cbe23592-le64.cache-9",
+      "target": "4b31aef11cb0687b6d280d34cbe23592-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/5ca8086aeacc9c68e81a71e7ef846b3b-le64.cache-10",
+      "target": "5ca8086aeacc9c68e81a71e7ef846b3b-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/5ca8086aeacc9c68e81a71e7ef846b3b-le64.cache-11",
+      "target": "5ca8086aeacc9c68e81a71e7ef846b3b-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/5ca8086aeacc9c68e81a71e7ef846b3b-le64.cache-9",
+      "target": "5ca8086aeacc9c68e81a71e7ef846b3b-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/6d41288fd70b0be22e8c3a91e032eec0-le64.cache-10",
+      "target": "6d41288fd70b0be22e8c3a91e032eec0-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/6d41288fd70b0be22e8c3a91e032eec0-le64.cache-11",
+      "target": "6d41288fd70b0be22e8c3a91e032eec0-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/6d41288fd70b0be22e8c3a91e032eec0-le64.cache-9",
+      "target": "6d41288fd70b0be22e8c3a91e032eec0-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/787b69f04c7448ed6c581b040220c91f-le64.cache-10",
+      "target": "787b69f04c7448ed6c581b040220c91f-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/787b69f04c7448ed6c581b040220c91f-le64.cache-11",
+      "target": "787b69f04c7448ed6c581b040220c91f-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/787b69f04c7448ed6c581b040220c91f-le64.cache-9",
+      "target": "787b69f04c7448ed6c581b040220c91f-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/7d660be5d4eca970fa91d6ca176f5ce2-le64.cache-10",
+      "target": "7d660be5d4eca970fa91d6ca176f5ce2-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/7d660be5d4eca970fa91d6ca176f5ce2-le64.cache-11",
+      "target": "7d660be5d4eca970fa91d6ca176f5ce2-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/7d660be5d4eca970fa91d6ca176f5ce2-le64.cache-9",
+      "target": "7d660be5d4eca970fa91d6ca176f5ce2-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/7ef2298fde41cc6eeb7af42e48b7d293-le64.cache-10",
+      "target": "7ef2298fde41cc6eeb7af42e48b7d293-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/7ef2298fde41cc6eeb7af42e48b7d293-le64.cache-11",
+      "target": "7ef2298fde41cc6eeb7af42e48b7d293-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/7ef2298fde41cc6eeb7af42e48b7d293-le64.cache-9",
+      "target": "7ef2298fde41cc6eeb7af42e48b7d293-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/8d4af663993b81a124ee82e610bb31f9-le64.cache-10",
+      "target": "8d4af663993b81a124ee82e610bb31f9-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/8d4af663993b81a124ee82e610bb31f9-le64.cache-11",
+      "target": "8d4af663993b81a124ee82e610bb31f9-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/8d4af663993b81a124ee82e610bb31f9-le64.cache-9",
+      "target": "8d4af663993b81a124ee82e610bb31f9-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/923e285e415b1073c8df160bee08820f-le64.cache-10",
+      "target": "923e285e415b1073c8df160bee08820f-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/923e285e415b1073c8df160bee08820f-le64.cache-11",
+      "target": "923e285e415b1073c8df160bee08820f-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/923e285e415b1073c8df160bee08820f-le64.cache-9",
+      "target": "923e285e415b1073c8df160bee08820f-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/a1c95d6dfc9a7b34f44445cf81166004-le64.cache-10",
+      "target": "a1c95d6dfc9a7b34f44445cf81166004-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/a1c95d6dfc9a7b34f44445cf81166004-le64.cache-11",
+      "target": "a1c95d6dfc9a7b34f44445cf81166004-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/a1c95d6dfc9a7b34f44445cf81166004-le64.cache-9",
+      "target": "a1c95d6dfc9a7b34f44445cf81166004-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/b67b32625a2bb51b023d3814a918f351-le64.cache-10",
+      "target": "b67b32625a2bb51b023d3814a918f351-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/b67b32625a2bb51b023d3814a918f351-le64.cache-11",
+      "target": "b67b32625a2bb51b023d3814a918f351-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/b67b32625a2bb51b023d3814a918f351-le64.cache-9",
+      "target": "b67b32625a2bb51b023d3814a918f351-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/e552019f4ed2e530c25d313cf4ffa813-le64.cache-10",
+      "target": "e552019f4ed2e530c25d313cf4ffa813-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/e552019f4ed2e530c25d313cf4ffa813-le64.cache-11",
+      "target": "e552019f4ed2e530c25d313cf4ffa813-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/e552019f4ed2e530c25d313cf4ffa813-le64.cache-9",
+      "target": "e552019f4ed2e530c25d313cf4ffa813-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/f349e9996a5320f6dd491cedd2b1f964-le64.cache-10",
+      "target": "f349e9996a5320f6dd491cedd2b1f964-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/f349e9996a5320f6dd491cedd2b1f964-le64.cache-11",
+      "target": "f349e9996a5320f6dd491cedd2b1f964-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/f349e9996a5320f6dd491cedd2b1f964-le64.cache-9",
+      "target": "f349e9996a5320f6dd491cedd2b1f964-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/f6b893a7224233d96cb72fd88691c0b4-le64.cache-10",
+      "target": "f6b893a7224233d96cb72fd88691c0b4-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/f6b893a7224233d96cb72fd88691c0b4-le64.cache-11",
+      "target": "f6b893a7224233d96cb72fd88691c0b4-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/font-cache/f6b893a7224233d96cb72fd88691c0b4-le64.cache-9",
+      "target": "f6b893a7224233d96cb72fd88691c0b4-le64.cache-12"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/manuscript/workspace/figures",
+      "target": "../../../../../sources/PUB06/figures"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/manuscript/workspace/source",
+      "target": "../../../../../sources/PUB06/source"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/manuscript/workspace/tex",
+      "target": "../../../../../sources/PUB06/tex"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/supplement/workspace/figures",
+      "target": "../../../../../sources/PUB06/figures"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/supplement/workspace/source",
+      "target": "../../../../../sources/PUB06/source"
+    },
+    {
+      "path": "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/supplement/workspace/tex",
+      "target": "../../../../../sources/PUB06/tex"
+    },
+    {
+      "path": "verification/working-pdfs/PUB04-2026-10-17-admissible-claim/build/figures",
+      "target": "../../../../sources/PUB04/figures"
+    },
+    {
+      "path": "verification/working-pdfs/PUB04-2026-10-17-admissible-claim/build/source",
+      "target": "../../../../sources/PUB04/source"
+    },
+    {
+      "path": "verification/working-pdfs/PUB04-2026-10-17-admissible-claim/build/tex",
+      "target": "../../../../sources/PUB04/tex"
+    }
+  ]
+}

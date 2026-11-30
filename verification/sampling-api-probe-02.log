@@ -1,0 +1,4 @@
+Fin.cons.{u} {n : ℕ} {α : Fin (n + 1) → Sort u} (x : α 0) (p : (i : Fin n) → α i.succ) (i : Fin (n + 1)) : α i
+Fin.cons_zero.{u} {n : ℕ} {α : Fin (n + 1) → Sort u} (x : α 0) (p : (i : Fin n) → α i.succ) : Fin.cons x p 0 = x
+Fin.cons_succ.{u} {n : ℕ} {α : Fin (n + 1) → Sort u} (x : α 0) (p : (i : Fin n) → α i.succ) (i : Fin n) :
+  Fin.cons x p i.succ = p i

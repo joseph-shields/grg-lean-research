@@ -1,0 +1,123 @@
+{
+  "successful": true,
+  "jobs": [
+    {
+      "document": "paper",
+      "step": 1,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/orbital-build-h8h3wqpm/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-11T02:47:07.729585+00:00",
+      "finished_utc": "2026-10-11T02:47:10.362987+00:00",
+      "exit_code": 0,
+      "log_sha256": "38f6c281e7a6f5eea3f97732d72528d4d7c99e11803ac3b784ee843ad703be94"
+    },
+    {
+      "document": "paper",
+      "step": 2,
+      "command": [
+        "biber",
+        "--input-directory=/tmp/orbital-build-h8h3wqpm/paper",
+        "--output-directory=/tmp/orbital-build-h8h3wqpm/paper",
+        "paper"
+      ],
+      "started_utc": "2026-10-11T02:47:10.363244+00:00",
+      "finished_utc": "2026-10-11T02:47:10.976753+00:00",
+      "exit_code": 0,
+      "log_sha256": "9f7966eeaa06f59f9071ff5c759d174fb37d1ac833e06cefd69a5404af14b26d"
+    },
+    {
+      "document": "paper",
+      "step": 3,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/orbital-build-h8h3wqpm/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-11T02:47:10.976817+00:00",
+      "finished_utc": "2026-10-11T02:47:13.735223+00:00",
+      "exit_code": 0,
+      "log_sha256": "35f6ab057bd9f2fbf7e9f386e54fd1f0376300339a240b6682479ca50914d57c"
+    },
+    {
+      "document": "paper",
+      "step": 4,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/orbital-build-h8h3wqpm/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-11T02:47:13.735296+00:00",
+      "finished_utc": "2026-10-11T02:47:16.501398+00:00",
+      "exit_code": 0,
+      "log_sha256": "1233656964f425ac45e8b75c25bf77aeed2bc847991ba8944158dd98ceed6fc4"
+    },
+    {
+      "document": "supplement",
+      "step": 1,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/orbital-build-h8h3wqpm/supplement",
+        "source/supplement.tex"
+      ],
+      "started_utc": "2026-10-11T02:47:16.502693+00:00",
+      "finished_utc": "2026-10-11T02:47:19.102013+00:00",
+      "exit_code": 0,
+      "log_sha256": "2ac7f4c06e12b4ab17f83bfcba8a77bc81d6d82f610377b4935c0b4e9de4206e"
+    },
+    {
+      "document": "supplement",
+      "step": 2,
+      "command": [
+        "biber",
+        "--input-directory=/tmp/orbital-build-h8h3wqpm/supplement",
+        "--output-directory=/tmp/orbital-build-h8h3wqpm/supplement",
+        "supplement"
+      ],
+      "started_utc": "2026-10-11T02:47:19.102089+00:00",
+      "finished_utc": "2026-10-11T02:47:19.657931+00:00",
+      "exit_code": 0,
+      "log_sha256": "392d32cd43165985e08cd4d12f43d77360524d375fa22f67e733db6cc5fb2c26"
+    },
+    {
+      "document": "supplement",
+      "step": 3,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/orbital-build-h8h3wqpm/supplement",
+        "source/supplement.tex"
+      ],
+      "started_utc": "2026-10-11T02:47:19.658026+00:00",
+      "finished_utc": "2026-10-11T02:47:22.288522+00:00",
+      "exit_code": 0,
+      "log_sha256": "0309a3a6020c8fda9e816cf57b1ba9989c04ee42fb9ce52df7f4412b594ce9f4"
+    },
+    {
+      "document": "supplement",
+      "step": 4,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/orbital-build-h8h3wqpm/supplement",
+        "source/supplement.tex"
+      ],
+      "started_utc": "2026-10-11T02:47:22.288592+00:00",
+      "finished_utc": "2026-10-11T02:47:24.936788+00:00",
+      "exit_code": 0,
+      "log_sha256": "210e44c2ce24ddbdb353410bf2414702bf07f2f613fe4146fc9eb60bbb1a24ab"
+    }
+  ]
+}

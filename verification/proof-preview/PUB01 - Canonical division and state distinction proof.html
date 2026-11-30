@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Canonical division and state distinction proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — canonical division and state distinction</h1>
+<p><strong>Source:</strong> frozen PUB01 paper.tex, lines 45–55, 70 and 74–78. <strong>Status:</strong> the mathematical clauses are Lean checked in the source domain $q,\beta\ge2$.</p>
+<h2>The canonical state and digit</h2>
+<p>The paper represents the residue class modulo $q$ by one integer $0\le r&lt;q$. The checked definitions are</p>
+<p>$$T_a(r)=(ar)\bmod q,\qquad D_a(r)=\left\lfloor\frac{ar}{q}\right\rfloor.$$</p>
+<p>For natural integers, Lean's division and remainder are the floor quotient and canonical remainder. The existing quotient_remainder_balance proves $ar=qD_a(r)+T_a(r)$; successor_is_valid proves $0\le T_a(r)&lt;q$. The new digit_lt_base proves $D_\beta(r)&lt;\beta$ whenever $r&lt;q$, so the emitted value is one base-$\beta$ digit. The word bound word_value_fits_width similarly proves $W_k(r)&lt;\beta^k$, so it fits the declared width after leading zero padding. Padding is a stated presentation convention, not an extra arithmetic assumption.</p>
+<p>The update of a state is exactly the paper's multiplication in $\mathbb Z/q\mathbb Z$. The existing word_successor_is_iterate checks that repeated one-digit updates equal multiplication by $\beta^k$. The new input_residue_state and integer_input_residue_state check that the initial residue of a natural or signed integer numerator $p$ is $p\bmod q$ as a modular state. Removing the integer part of $p/q$ changes no residue.</p>
+<h2>Additivity belongs to the state map</h2>
+<p>The already checked successor_addition proves</p>
+<p>$$T_\beta((r+s)\bmod q)
+=\bigl(T_\beta(r)+T_\beta(s)\bigr)\bmod q.$$</p>
+<p>This is additivity of the residue-valued state map. The integer quotient uses canonical representatives and cannot satisfy the same law: quotient_not_additive proves a counterexample <strong>for every</strong> $q,\beta\ge2$. Take $r=q-1$ and $s=1$. Their sum is zero modulo $q$, so its emitted quotient is zero; meanwhile $D_\beta(q-1)&gt;0$. The source's later carry formula accounts for this mismatch.</p>
+<h2>Why the quotient and remainder are unique</h2>
+<p>Suppose $x=qd+r=qd&#x27;+r&#x27;$ with $q&gt;0$ and both $r,r&#x27;$ in $[0,q)$. Mathlib's division identities give</p>
+<p>$$d=x/q=d&#x27;,\qquad r=x\bmod q=r&#x27;.$$</p>
+<p>The new canonical_division_unique proves both equalities from exactly these premises. Thus the definitions at lines 74–78 and the uniqueness step used in Proposition 1 share the same canonical contract.</p>
+<table>
+<thead>
+<tr>
+<th>Printed clause</th>
+<th>Checked Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Floor quotient, remainder and balance</td>
+<td>emittedQuotient; successor; quotient_remainder_balance</td>
+</tr>
+<tr>
+<td>Canonical range and one-digit bound</td>
+<td>successor_is_valid; digit_lt_base</td>
+</tr>
+<tr>
+<td>Input residue, iterated update, padded-width representability</td>
+<td>input_residue_state; integer_input_residue_state; word_successor_is_iterate; word_value_fits_width</td>
+</tr>
+<tr>
+<td>State additivity and quotient nonadditivity</td>
+<td>successor_addition; quotient_not_additive</td>
+</tr>
+<tr>
+<td>Uniqueness of the pair</td>
+<td>canonical_division_unique</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> Continuance/NumberOcean/DivisionClauses.lean, with reused Division.lean, WordArithmetic.lean and WordRecovery.lean declarations. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Proposition 1 proof · Supporting inventory · PUB01 result map</p></body></html>

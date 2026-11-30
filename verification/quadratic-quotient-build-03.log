@@ -1,0 +1,9 @@
+⚠ [1896/1898] Built Continuance.NumberOcean.QuadraticQuotient (1.3s)
+warning: Continuance/NumberOcean/QuadraticQuotient.lean:57:48: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Continuance/NumberOcean/QuadraticQuotient.lean:57:48: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+✔ [1897/1898] Built Continuance (1.1s)
+Build completed successfully (1898 jobs).

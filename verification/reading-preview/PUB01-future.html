@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Future equivalence proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:1040px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — future equivalence proof</h1>
+<p><strong>Manuscript result:</strong> Theorem 6, <em>Coarsest future-sufficient state</em>.</p>
+<h2>Model</h2>
+<p>A state belongs to a set $X$. Each admitted action $a$ has a total,
+deterministic update $U_a:X\to X$. Each observer $j$ has a specified
+readout $O_j$. A finite action list is executed from left to right.
+The empty list leaves the state unchanged.</p>
+<p>Two states are <strong>future equivalent</strong> when every specified observer gives the
+same reading after every admitted finite action list:</p>
+<p>$$x\sim y\quad\Longleftrightarrow\quad
+O_j(U_wx)=O_j(U_wy)\quad\text{for every }j,w.$$</p>
+<p>Agreement of present readings alone is insufficient.</p>
+<h2>Why equivalence classes form an exact state description</h2>
+<ol>
+<li><strong>Equivalence relation.</strong> Equality of readings is reflexive, symmetric and
+   transitive. Requiring those equalities for every $j,w$ preserves all three properties.</li>
+<li><strong>Readouts descend.</strong> The empty action list is included. Equivalent states
+   therefore have the same present readouts.</li>
+<li><strong>Updates descend.</strong> Suppose $x\sim y$. Any future list after action $a$
+   is the list consisting of $a$ followed by that future list. Its readouts
+   agree by the original equivalence. Hence $U_ax\sim U_ay$.</li>
+</ol>
+<p>The class update $[x]\mapsto[U_ax]$ and class readout $[x]\mapsto O_j(x)$
+therefore do not depend on the representative chosen. Repeated application
+shows that the quotient preserves every finite future reading.</p>
+<h2>Why this partition is the coarsest exact one</h2>
+<p>Let another encoding $E:X\to Y$ preserve the same updates and readouts.
+Preservation means that encoded updates commute with $E$, and that each
+original reading can be recovered from the encoded state.</p>
+<p>Induction on the action list shows that $E$ commutes with every finite future.
+If $E(x)=E(y)$, the encoded future readings agree. The original future
+readings must then agree too, so $x\sim y$.</p>
+<p>Thus any exact encoding can identify only states already identified by this
+quotient. This is the stated coarseness property.</p>
+<h2>Formal correspondence</h2>
+<p>File: <code>Continuance/NumberOcean/FutureState.lean</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Proof step</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ordered finite action lists</td>
+<td><code>run</code></td>
+</tr>
+<tr>
+<td>Definition of future equivalence</td>
+<td><code>FutureEquivalent</code></td>
+</tr>
+<tr>
+<td>Equivalence relation</td>
+<td><code>futureSetoid</code></td>
+</tr>
+<tr>
+<td>Stability under one action</td>
+<td><code>future_equivalence_preserved_by_update</code></td>
+</tr>
+<tr>
+<td>Well-defined class update and readout</td>
+<td><code>quotientUpdate</code>, <code>quotientRead</code></td>
+</tr>
+<tr>
+<td>Encoding preserves update and readout</td>
+<td><code>quotient_preserves_update</code>, <code>quotient_preserves_readout</code></td>
+</tr>
+<tr>
+<td>Class equality is exactly future equivalence</td>
+<td><code>quotient_equality_iff_future_equivalence</code></td>
+</tr>
+<tr>
+<td>Exact encodings preserve action lists</td>
+<td><code>encoding_preserves_sequences</code></td>
+</tr>
+<tr>
+<td>Coarseness</td>
+<td><code>exact_encoding_implies_future_equivalence</code></td>
+</tr>
+</tbody>
+</table>
+<p>The types of states, actions, observers and readings are arbitrary. No
+finiteness assumption is needed for this theorem. The finite refinement
+algorithm discussed after the theorem requires separate formal coverage.</p>
+<p>Return to PUB01 · Proof and evidence labels</p></body></html>

@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Physical residual blind spot proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 — physical disturbances invisible to the residual</h1>
+<p><strong>Status: Lean checked.</strong> Distinct physical states can produce different measurement means and identical consistency residuals. This holds in a proved neighborhood of the maximally mixed state and locally around every interior physical state.</p>
+<p>Paper index · Residual construction · Supporting evidence map.</p>
+<h2>Source statement and definitions</h2>
+<p>The supporting statement appears at <code>sources/PUB05/source/paper.tex</code>, line 352, and supplement line 66. The original source files remain unchanged.</p>
+<p>Write $v\in\mathbb R^{15}$ for the source Bloch coordinates. The decoder $\rho(v)$ is Hermitian and has trace one for every real $v$. Its physical coordinate set is</p>
+<p>$$
+K=\{v:\rho(v)\succeq0\}.
+$$</p>
+<p>The source eighteen-mean matrix is $\widetilde M$. Its three-row residual matrix $C$ satisfies $C\widetilde M=0$. The checked physical readout equals $\widetilde Mv$ for every $v\in K$.</p>
+<h2>An explicit physical neighborhood</h2>
+<p>The previously checked Pauli construction proves positivity whenever $|15v_j|\leq1$ for all fifteen coordinates. Since</p>
+<p>$$
+|v_j|\leq\|v\|_2,
+$$</p>
+<p>the Euclidean ball</p>
+<p>$$
+B(0,1/15)\subseteq K
+$$</p>
+<p>is physical. The zero coordinate state is the maximally mixed matrix $I/4$. Thus it is an interior point of $K$. The radius is a sufficient bound; optimality of that radius is not claimed.</p>
+<p>Lean proves the ball inclusion from the positivity theorem and the Euclidean coordinate norm bound. No perturbation-positivity assumption is used at this point.</p>
+<h2>Every interior state admits small perturbations</h2>
+<p>For any $v\in\operatorname{int}K$, the definition of interior in a metric space gives an $\epsilon&gt;0$ with $B(v,\epsilon)\subseteq K$. Consequently,</p>
+<p>$$
+\|d\|_2&lt;\epsilon\quad\Longrightarrow\quad v+d\in K.
+$$</p>
+<p>Both decoded matrices then have trace one and are positive. If $d\ne0$, they are distinct because the Pauli decoder is injective. This is a neighborhood in all fifteen coordinate directions.</p>
+<h2>Different data, identical residual</h2>
+<p>The actual physical mean vectors satisfy</p>
+<p>$$
+z(v+d)=z(v)+\widetilde M d.
+$$</p>
+<p>The extended measurement map is injective, so these mean vectors differ when $d\ne0$. Nevertheless,</p>
+<p>$$
+Cz(v+d)=Cz(v)+C\widetilde M d=Cz(v).
+$$</p>
+<p>The assembled theorem proves positivity, trace one, distinct matrices, distinct physical mean vectors, the exact mean shift and equality of residuals together. At $v=0$, every nonzero $d$ with $\|d\|_2&lt;1/15$ gives such a pair.</p>
+<h2>Diagnostic scope</h2>
+<p>The three residuals detect departure from the specified measurement column space. They cannot identify every error that changes data within that space. The eighteen measured means still distinguish the two physical states in the theorem.</p>
+<p>This is an exact statement within the source ideal measurement model. Effective operators for finite pulses or residual coupling require their own calibrated or computed model; this theorem does not supply that physical validation.</p>
+<h2>Formal evidence</h2>
+<p>The proof is <code>Continuance/SpinReadout/PhysicalResidualBlindSpot.lean</code>. Its main declaration is <code>source_physical_residual_interior_theorem</code>. The explicit origin neighborhood is <code>source_physical_coordinate_ball</code>, and <code>source_physical_invisible_perturbation</code> binds the coordinate argument to actual physical measurements.</p>
+<p><code>claim-registry.json</code> records the source correspondence as <code>PUB05/PHYSICAL-RESIDUAL-BLIND-SPOT</code>. The standard full verifier audits all public declarations and their transitive axiom dependencies.</p></body></html>

@@ -1,0 +1,44 @@
+[
+  {
+    "path": "provenance/PUB06_brief.md",
+    "sha256": "f0c61e6a979c21be736303e084e067d5b548457ba80119e6ba9e3b515c6832ef",
+    "role": "unchanged_project_input",
+    "status": "preserved; not external validation"
+  },
+  {
+    "path": "provenance/pass07/GRAVITY_RESULTS.md",
+    "sha256": "753bc5d82b29b49ee86606de94c8002cfcd79f03be4fdd1ed2c809d57c9af29f",
+    "role": "unchanged_project_input",
+    "status": "preserved; not external validation"
+  },
+  {
+    "path": "provenance/pass07/src/gravity_readout.py",
+    "sha256": "eb93842024f699f9e567dd257af582dc17e59139bfcfa773ff2cbc308e325055",
+    "role": "unchanged_project_input",
+    "status": "preserved; not external validation"
+  },
+  {
+    "path": "provenance/pass07/src/verify.py",
+    "sha256": "e1dbb4bf8079375fade7cbb1b4133ed334b04d8c9bd4a829c6c0a3f4797fe4c7",
+    "role": "unchanged_project_input",
+    "status": "preserved; not external validation"
+  },
+  {
+    "path": "provenance/previous_manuscript_board.md",
+    "sha256": "07de68ff52dedc578be1ba94e4acd9083e99bf6a541ae33d067b7c13eeb51efe",
+    "role": "unchanged_project_input",
+    "status": "preserved; not external validation"
+  },
+  {
+    "path": "tex/continuance-evidence.sty",
+    "sha256": "1b69b520c7b8c60bc629ab7030988dd1f2b6969d2fd557fded8ec7597961e694",
+    "role": "unchanged_project_input",
+    "status": "preserved; not external validation"
+  },
+  {
+    "path": "tex/continuancepaper.sty",
+    "sha256": "983a926dbe2a74cfa0fdd84409a3d6d36c47547576906c491f4f40b8312c3de5",
+    "role": "unchanged_project_input",
+    "status": "preserved; not external validation"
+  }
+]

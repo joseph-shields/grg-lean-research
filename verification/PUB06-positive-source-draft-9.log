@@ -1,0 +1,17 @@
+Continuance/OrbitalQuadrupole/PositiveSource.lean:112:2: error: Tactic `apply` failed: could not unify the conclusion of `@Finset.sum_eq_zero`
+  ∑ x ∈ ?s, ?f x = 0
+with the goal
+  ∑ k, (finiteSphereWeights A M K k / 2) • R • finiteSphereDirections k +
+      (finiteSphereWeights A M K k / 2) • R • -finiteSphereDirections k =
+    0
+
+Note: The full type of `@Finset.sum_eq_zero` is
+  ∀ {ι : Type ?u.44} {M : Type ?u.43} {s : Finset ι} [inst : AddCommMonoid M] {f : ι → M},
+    (∀ x ∈ s, f x = 0) → ∑ x ∈ s, f x = 0
+
+k : Fin 9
+A : Tensor3
+M K R : ℝ
+⊢ ∑ k, (finiteSphereWeights A M K k / 2) • R • finiteSphereDirections k +
+      (finiteSphereWeights A M K k / 2) • R • -finiteSphereDirections k =
+    0

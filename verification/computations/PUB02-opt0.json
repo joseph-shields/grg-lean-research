@@ -1,0 +1,186 @@
+{
+  "paper": "PUB02",
+  "started_utc": "2026-10-11T15:18:00.118068+00:00",
+  "finished_utc": "2026-10-11T15:18:01.104825+00:00",
+  "python": "3.14.7",
+  "optimization": 0,
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sympy": "1.14.0"
+  },
+  "source_sha256": {
+    "sources/PUB02/code/build_papers.py": "c17c60f6a5cca442f6a08b32b1e6d433c65e70231c1f06155a5947d40019d37c",
+    "sources/PUB02/code/generate_data.py": "15bd288dacd13a045e511d36ecda1c60edf79fd7f401e699ce79552d613e1f8b",
+    "sources/PUB02/code/make_figures.py": "56216c9f8643dde020500da91c6204956e444280ed0063aa25a6af4618d2289b",
+    "sources/PUB02/code/recovery.py": "7b5cfc60ab08fd3501055bdde02421dbb115adf9fc84cf8497b63d16f7b0fb7b",
+    "sources/PUB02/code/replay_inherited.py": "4e2adbb000ee0cf5ef9f46e2bae88ef79fc535ac40ca9960cf14ef5b01a7ff0b",
+    "sources/PUB02/code/run_checks.py": "fc80218a4c2ce1964ced0850d934f31ba82b45be94cc4f2300e9e3e20b9f311e",
+    "sources/PUB02/code/test_recovery.py": "b9b9e2d52234accde851205c35a96a3903a3820424a44b43270e65dde7bd08a4"
+  },
+  "method_count": 26,
+  "success": true,
+  "methods": [
+    {
+      "method": "supplied_checks.Checks.test_01_rows_against_iteration",
+      "passed": true,
+      "elapsed_seconds": 0.027657292999720084
+    },
+    {
+      "method": "supplied_checks.Checks.test_02_integer_determinants",
+      "passed": true,
+      "elapsed_seconds": 0.0010897029997067875
+    },
+    {
+      "method": "supplied_checks.Checks.test_03_strong_divisibility",
+      "passed": true,
+      "elapsed_seconds": 0.014065552999454667
+    },
+    {
+      "method": "supplied_checks.Checks.test_04_fibres_by_enumeration",
+      "passed": true,
+      "elapsed_seconds": 0.07658758999968995
+    },
+    {
+      "method": "supplied_checks.Checks.test_05_general_irregular_inverse",
+      "passed": true,
+      "elapsed_seconds": 0.09335202799957187
+    },
+    {
+      "method": "supplied_checks.Checks.test_06_triple_all_states",
+      "passed": true,
+      "elapsed_seconds": 0.01004521799950453
+    },
+    {
+      "method": "supplied_checks.Checks.test_07_pairwise_ambiguity",
+      "passed": true,
+      "elapsed_seconds": 4.709800032287603e-05
+    },
+    {
+      "method": "supplied_checks.Checks.test_08_strobe_and_repair",
+      "passed": true,
+      "elapsed_seconds": 0.0010688040001696208
+    },
+    {
+      "method": "supplied_checks.Checks.test_09_sensor_criterion",
+      "passed": true,
+      "elapsed_seconds": 0.022336737999467005
+    },
+    {
+      "method": "supplied_checks.Checks.test_10_sensor_conjugacy",
+      "passed": true,
+      "elapsed_seconds": 0.00795606100018631
+    },
+    {
+      "method": "supplied_checks.Checks.test_11_prime_projective_periods",
+      "passed": true,
+      "elapsed_seconds": 0.1400180780001392
+    },
+    {
+      "method": "supplied_checks.Checks.test_12_distance_by_enumeration",
+      "passed": true,
+      "elapsed_seconds": 0.06681789100002788
+    },
+    {
+      "method": "supplied_checks.Checks.test_13_distance_attainers",
+      "passed": true,
+      "elapsed_seconds": 0.030905303000508866
+    },
+    {
+      "method": "supplied_checks.Checks.test_14_optimality_all_schedules",
+      "passed": true,
+      "elapsed_seconds": 0.03894513199975336
+    },
+    {
+      "method": "supplied_checks.Checks.test_15_radical_invariance",
+      "passed": true,
+      "elapsed_seconds": 0.004526198999883491
+    },
+    {
+      "method": "supplied_checks.Checks.test_16_prime_power_fibres",
+      "passed": true,
+      "elapsed_seconds": 5.535400032385951e-05
+    },
+    {
+      "method": "supplied_checks.Checks.test_17_all_five_erasure_positions",
+      "passed": true,
+      "elapsed_seconds": 0.10542470599921216
+    },
+    {
+      "method": "supplied_checks.Checks.test_18_two_errors",
+      "passed": true,
+      "elapsed_seconds": 0.059505834000447067
+    },
+    {
+      "method": "supplied_checks.Checks.test_19_mixed_damage",
+      "passed": true,
+      "elapsed_seconds": 0.04991830800008756
+    },
+    {
+      "method": "supplied_checks.Checks.test_20_sharp_ambiguity",
+      "passed": true,
+      "elapsed_seconds": 0.00012394300028972793
+    },
+    {
+      "method": "supplied_checks.Checks.test_21_inconsistent_record",
+      "passed": true,
+      "elapsed_seconds": 0.00024238700007117586
+    },
+    {
+      "method": "supplied_checks.Checks.test_22_work_limit",
+      "passed": true,
+      "elapsed_seconds": 4.848199932894204e-05
+    },
+    {
+      "method": "supplied_checks.Checks.test_23_eigen_sensor",
+      "passed": true,
+      "elapsed_seconds": 0.0002388299999438459
+    },
+    {
+      "method": "supplied_checks.Checks.test_24_reject_invalid_requests",
+      "passed": true,
+      "elapsed_seconds": 6.694599960610503e-05
+    },
+    {
+      "method": "supplied_checks.Checks.test_25_published_prime_period_examples",
+      "passed": true,
+      "elapsed_seconds": 0.0018765349996101577
+    },
+    {
+      "method": "supplied_checks.Checks.test_26_consecutive_syndrome",
+      "passed": true,
+      "elapsed_seconds": 0.004611739999745623
+    }
+  ],
+  "scopes": {
+    "row comparisons": 5270,
+    "integer determinant comparisons": 975,
+    "strong divisibility comparisons": 26244,
+    "fibre systems": 621,
+    "states enumerated for fibres": 132273,
+    "irregular injective reconstructions": 2224,
+    "complete triple reconstructions": 900,
+    "pairwise ambiguity examples": 3,
+    "strobe and repair cases": 120,
+    "sensor systems": 1947,
+    "unit-sensor conjugacy checks": 538,
+    "prime zero-index comparisons": 30984,
+    "distance systems": 621,
+    "nonzero differences in distance checks": 131652,
+    "distance attaining witnesses": 1500,
+    "candidate schedules for optimality": 7425,
+    "radical invariance comparisons": 534,
+    "prime-power contrast": 2,
+    "five-erasure decodings": 504,
+    "two-error decodings": 180,
+    "mixed-damage decodings": 180,
+    "sharp ambiguous records": 2,
+    "inconsistent record controls": 2,
+    "work and ambiguity controls": 2,
+    "permanently blind readings": 80,
+    "invalid request controls": 10,
+    "published complete-period weight comparisons": 3,
+    "syndrome word checks": 9350
+  },
+  "limitation": "Supplied bounded exact/symbolic/numerical checks; no universal formal-proof or empirical validation claim."
+}

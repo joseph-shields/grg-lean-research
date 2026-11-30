@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - First-valid-step proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — first-valid-step proof</h1>
+<p><strong>Result:</strong> Theorem 3, “First-valid-step criterion”. <strong>Status:</strong> Lean checked.</p>
+<h2>Claim in plain language</h2>
+<p>Start with a state $r$ modulo $q$ and update it by multiplying by $\beta$. A polynomial comparison $P(T)=0$ might fail at $r$ and become true later. Define</p>
+<p>$$M=\frac{q}{\gcd(q,P(\beta)r)}.$$</p>
+<p>The comparison is true after $n$ steps exactly when $M$ divides $\beta^n$. Thus an onset exists exactly when every prime dividing $M$ also divides $\beta$. When it exists, its first step is</p>
+<p>$$n_*=\max_{p\mid M}\left\lceil\frac{v_p(M)}{v_p(\beta)}\right\rceil.$$</p>
+<p>If $M=1$, there are no primes in the maximum and $n_*=0$. Every later step also satisfies the comparison.</p>
+<h2>Model and proof</h2>
+<p>The source assumes $q,\beta\ge2$. The Lean proof works for $q&gt;0$ and $\beta&gt;0$. States are canonical residues <code>ZMod q</code>; $P$ is an integer polynomial, so its evaluation may be negative. <code>sourceOnsetDivisor</code> uses the source's integer gcd of $q$ and $P(\beta)r$, with $r$ represented by <code>state.val</code>.</p>
+<ol>
+<li><strong>Cancel the gcd.</strong> For positive $q$, Lean proves $q\mid ab$ if and only if $q/\gcd(q,a)\mid b$. It writes $q=gq_1$ and $a=ga_1$ and uses $\gcd(q_1,a_1)=1$; no cancellation of a nonunit residue is assumed.</li>
+<li><strong>Connect the trajectory.</strong> The preceding polynomial theorem supplies $P(T)(T^nr)=P(\beta)\beta^nr$. A separate lemma checks that the gcd calculated with the canonical residue of $P(\beta)$ equals the gcd of the actual integer product $P(\beta)r$. This yields the exact source test $M\mid\beta^n$.</li>
+<li><strong>Decide whether onset exists.</strong> Mathlib's factorization theorem proves that some power of positive $\beta$ is divisible by positive $M$ exactly when the prime factors of $M$ are a subset of those of $\beta$. This is the paper's “every prime dividing $M$ divides $\beta$” condition.</li>
+<li><strong>Find the first step.</strong> <code>firstDividingExponent</code> takes the finite maximum of the natural ceiling divisions $v_p(M)\mathbin{\lceil/\rceil}v_p(\beta)$ over primes of $M$. Under the prime-support condition every denominator is positive. Lean proves $M\mid\beta^n$ if and only if that maximum is at most $n$, using the pointwise prime factorization divisibility criterion. This proves both validity at $n_*$ and failure at every earlier step.</li>
+<li><strong>Persistence and empty case.</strong> Divisibility of $\beta^n$ persists under multiplication by later powers. Lean transports this to the polynomial comparison and proves the empty maximum is zero when $M=1$.</li>
+</ol>
+<h2>Exact Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Source component</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gcd cancellation</td>
+<td><code>divisibility_after_gcd</code></td>
+</tr>
+<tr>
+<td>The original integer gcd used in $M$</td>
+<td><code>onset_source_gcd</code>; <code>sourceOnsetDivisor</code>; <code>source_onset_divisor_pos</code></td>
+</tr>
+<tr>
+<td>$P(T)(T^nr)=0\iff M\mid\beta^n$</td>
+<td><code>polynomial_onset_source_divisibility</code></td>
+</tr>
+<tr>
+<td>Existence exactly under the prime-support condition</td>
+<td><code>onset_prime_support</code>; <code>polynomial_first_valid_step_exists</code></td>
+</tr>
+<tr>
+<td>Primewise ceiling maximum is the first valid step</td>
+<td><code>firstDividingExponent</code>; <code>first_dividing_exponent_criterion</code>; <code>polynomial_first_valid_step_threshold</code></td>
+</tr>
+<tr>
+<td>Empty maximum is zero</td>
+<td><code>first_dividing_exponent_one</code></td>
+</tr>
+<tr>
+<td>All later steps remain valid</td>
+<td><code>onset_persists</code>; <code>polynomial_onset_persists</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/Onset.lean</code>, using <code>Continuance/NumberOcean/PolynomialStateLaw.lean</code> for the polynomial action.</p>
+<p><strong>Source:</strong> supplied original review snapshot <code>PUB01/paper.tex</code>, Theorem 3 and proof, lines 162–179. The theorem is formalized in a stronger positive-modulus, positive-base domain. Independent mathematical review and the manuscript's later trajectory examples are separate supporting work.</p>
+<p>PUB01 result map · All proof packages</p></body></html>

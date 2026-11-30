@@ -1,0 +1,80 @@
+{
+  "created_local": "2026-10-16T12:25:31.407433+11:00",
+  "scope": "Seven live Obsidian Papers notes and seven Supplements/Source Notes notes; token-boundary first/second-person pronoun scan only, not a complete prose-quality or attribution review.",
+  "pattern": "\\b(?:we|our|my|mine|you|your|yours)\\b",
+  "files": [
+    {
+      "path": "Papers/PUB01 - Number Ocean.md",
+      "sha256": "d2220b5419a54419cedcbd34af3cb254457885c1b8bcb88c068079c64686d6c8"
+    },
+    {
+      "path": "Papers/PUB02 - Scheduled Scalar Recovery and Error Correction for Modular Recurrences.md",
+      "sha256": "a0572f90b4d8accb2326ef7dd378d270659206cf4c5799bed1d411dd9818d20b"
+    },
+    {
+      "path": "Papers/PUB03 - Tidal Reconstruction from Distance Histories.md",
+      "sha256": "fc82cd13b395d10a22ab1dad2e27b2fd6fa81682bfb6b4b9e98009d31daf07d7"
+    },
+    {
+      "path": "Papers/PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md",
+      "sha256": "b09713f9c95adca135542a11f89c47c4b1174b9a761d7b3d6179f35dd7cc4466"
+    },
+    {
+      "path": "Papers/PUB05 - Two-Spin State Reconstruction from One-Spin Readout.md",
+      "sha256": "1c464bba8028fb5174919142ce19b3784ecabca897ecc2145b738a6e3020c3c8"
+    },
+    {
+      "path": "Papers/PUB06 - Quadrupole Recovery from Orbital Precession.md",
+      "sha256": "ccd1533ced1a767612fb802252f1f97332ff3aa746f2d71e073721511c73aa7d"
+    },
+    {
+      "path": "Papers/PUB07 - A Global Consistency Test for Reciprocal Radiation Cosmologies.md",
+      "sha256": "016b44e90bb771f4ff3d439ab3d85ed83a9a0ed597481281727b32ae6e217dd1"
+    },
+    {
+      "path": "Supplements/PUB01 - Verification Supplement.md",
+      "sha256": "03a480b4457bbe645f765afe48eaec08a02d57b04789b209b31504c686a12673"
+    },
+    {
+      "path": "Supplements/PUB02 - Verification Supplement.md",
+      "sha256": "2bc35acd696249b6540336c03c78ee88471328ec6a8ac9dac800b2f4b86490d7"
+    },
+    {
+      "path": "Supplements/PUB03 - Verification Supplement.md",
+      "sha256": "a7345e1533c74a095d5147ad01bb80222f85684cd91d022f6be16231aa0d3e61"
+    },
+    {
+      "path": "Supplements/PUB04 - Verification Supplement.md",
+      "sha256": "fba9c133751576f2f5c4ec6976f9f0a6e028d88f463f7ac2cfa02cc79645ce14"
+    },
+    {
+      "path": "Supplements/PUB05 - Verification Supplement.md",
+      "sha256": "7462fbc153047fc9df9f9ba48fd3f550507658d835cf463251d7390299f75a4e"
+    },
+    {
+      "path": "Supplements/PUB06 - Verification Supplement.md",
+      "sha256": "757d0e59e2ab91794696f453f1b559a1f57a96a9c13bf4f6892053065e624dc7"
+    },
+    {
+      "path": "Supplements/PUB07 - Source Notes.md",
+      "sha256": "e7f9ce2ddafeb892690342d947e58f51a0688353e77817260baa92d14f4ba346"
+    }
+  ],
+  "hits": [],
+  "preserved_source_tex_hits": [
+    {
+      "path": "sources/PUB02/source/supplement.tex",
+      "line": 87,
+      "source_sha256": "ea056f3b6313fe42fb652dd7568490f2184a5c9ac33ae3754a38726afb59fdc0",
+      "classification": "preserved imported source; not the live Obsidian reading edition"
+    },
+    {
+      "path": "sources/PUB06/source/supplement.tex",
+      "line": 144,
+      "source_sha256": "fab0e3f33095acbb53ec017a91c27e6ddb24b3fd0f60e86d109b205c27c5f1b7",
+      "classification": "preserved imported source; not the live Obsidian reading edition"
+    }
+  ],
+  "pub02_matched_working_supplement_pdf_sha256": "b92e634b99254d890153d2e0b3764baddaebe8184c178af2810312508d0986ab",
+  "pub02_matched_working_pdf_text_check": "pdftotext contains \"The complete-period modulo-11 generator\"; no \"Our complete-period\" match. Historical working PDF manifest separately passed 19 hashes and identities."
+}

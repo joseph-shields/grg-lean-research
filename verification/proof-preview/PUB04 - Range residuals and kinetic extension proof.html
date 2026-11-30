@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB04 - Range residuals and kinetic extension proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB04 — range residuals and kinetic extension</h1>
+<p><strong>Result:</strong> Proposition 9.1.
+<strong>Formal status:</strong> Lean checked for the exact assigned levels and the manuscript's linear and quadratic kinetic laws. This is a conditional model test, not a unique diagnosis of a kinetic extension.</p>
+<h2>Two exact residuals</h2>
+<p>In the assigned order $l=(28,48,58,60)$, define $x_l=\kappa_l^{-2}$ and</p>
+<p>$$\mathcal R_1=7x_{28}-36x_{48}+29x_{58},\qquad
+\mathcal R_2=4x_{48}-29x_{58}+25x_{60}.$$</p>
+<p><code>assignedRangeLevel</code>, <code>firstRangeResidual</code> and <code>secondRangeResidual</code> encode those exact integers. <code>range_residuals_constant</code> checks both rows sum to zero. <code>range_residuals_reciprocal</code> checks that both rows also annihilate $(1/28,1/48,1/58,1/60)$. Hence the manuscript's common law $x_l=\eta/\mu^2+1/(\mu^2l)$ has both residuals zero; <code>original_range_law_residuals</code> checks that result directly.</p>
+<h2>The specified quadratic extension</h2>
+<p>For $Z=I+\eta L+\zeta L^2$, the positive-sector rate squared is $\kappa_l^2=\mu^2l/(1+\eta l+\zeta l^2)$. <code>quadratic_kinetic_inverse_squared_range</code> proves its inverse is</p>
+<p>$$x_l=\frac{\eta+l^{-1}+\zeta l}{\mu^2}$$</p>
+<p>for nonzero level and $\mu^2$. <code>range_residuals_level</code> checks that the two rows acting on $(28,48,58,60)$ give exactly $(150,10)$. <code>range_residuals_and_quadratic_extension</code> combines the three pieces to prove</p>
+<p>$$(\mathcal R_1,\mathcal R_2)=\frac{\zeta}{\mu^2}(150,10).$$</p>
+<p>The algebraic identities require $\mu^2\ne0$ and the assigned nonzero levels. Positive kinetic eigenvalues are an additional source-model condition for interpreting these expressions as real screened inverse ranges. A residual in this direction can also arise from drift or another model error; the proposition does not identify the cause from residuals alone.</p>
+<p>PUB04 package · Evidence labels</p></body></html>

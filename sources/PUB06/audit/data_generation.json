@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-10-11T02:28:51.929706+00:00",
+  "evidence_type": "theoretical_exact_formulas_evaluated_numerically",
+  "measured_data": false,
+  "source_sha256": "e6a36e3a0bd8b5beffbc5231770f058217415533b4acd63c2dac065822fc1e7c",
+  "data_hashes": {
+    "demo_reconstruction.json": "35794e394b3de775a370938af40c1f752fcd32c53baf10523375921a5ca83ac4",
+    "erasure_spectra.csv": "5c6b4549cac455c2012bfb82bfbdd7bdfd12a9ea9da79f42188ed8cc214a6a73",
+    "information_spectra.csv": "5cafa09e762e7006c2e07d9e6910b3d118c4c72e946c3d7732f851262954ff05",
+    "reversed_pair_control.csv": "2f37ee7c2648976d28ce72fa090c8ac67646894445299d647f38cca269de5393",
+    "two_full_angle.csv": "c855ba878c0b7a32e8f2c1479ca6e02971da34a4fc426a572a190a1b43edf658"
+  }
+}

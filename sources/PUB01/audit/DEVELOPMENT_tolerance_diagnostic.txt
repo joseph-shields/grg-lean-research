@@ -1,0 +1,23 @@
+test_01_division_composition_and_complements (__main__.PaperChecks.test_01_division_composition_and_complements) ... ok
+test_02_polynomial_counts_and_onset (__main__.PaperChecks.test_02_polynomial_counts_and_onset) ... ok
+test_03_word_language_and_recovery (__main__.PaperChecks.test_03_word_language_and_recovery) ... ok
+test_04_carry_to_digit (__main__.PaperChecks.test_04_carry_to_digit) ... ok
+test_05_spectral_transfer_and_inverse (__main__.PaperChecks.test_05_spectral_transfer_and_inverse) ... FAIL
+test_06_dual_roots_discriminant_and_triangular_repair (__main__.PaperChecks.test_06_dual_roots_discriminant_and_triangular_repair) ... ok
+test_07_generating_functions_and_finite_words (__main__.PaperChecks.test_07_generating_functions_and_finite_words) ... ok
+test_08_future_partition_and_joint_views (__main__.PaperChecks.test_08_future_partition_and_joint_views) ... ok
+test_09_recurrence_powers_and_fraction_orientation (__main__.PaperChecks.test_09_recurrence_powers_and_fraction_orientation) ... ok
+
+======================================================================
+FAIL: test_05_spectral_transfer_and_inverse (__main__.PaperChecks.test_05_spectral_transfer_and_inverse)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/Number_Ocean_Independent_Paper_v1_0/code/test_paper.py", line 92, in test_05_spectral_transfer_and_inverse
+    self.assertGreaterEqual(np.min(np.abs(factor))+1e-14,(B-1)/q)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: np.float64(476.1428571428571) not greater than or equal to 476.14285714285717
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.548s
+
+FAILED (failures=1)

@@ -1,0 +1,34 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1059:6: error: `simp` made no progress
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1062:6: error: `simp` made no progress
+case add
+ι : Type u_1
+ell : ι → Vector3
+Q : Tensor3
+hsym : Qᵀ = Q
+hzero : ∀ (j : ι), planeReadout Q (ell j) = 0
+v : EuclideanSpace ℝ (Fin 3)
+hv : v ∈ (planeSampledEuclideanSpan ell)ᗮ
+horth : ∀ (j : ι), planeVectorEuclideanEquiv.symm v ⬝ᵥ ell j = 0
+hnormal : ∀ (j : ι), ⟪planeVectorEuclideanEquiv (ell j), (planeTensorEuclideanAction Q) v⟫_ℝ = 0
+u x y : EuclideanSpace ℝ (Fin 3)
+hx : x ∈ Submodule.span ℝ (Set.range fun i => planeVectorEuclideanEquiv (ell i))
+hy : y ∈ Submodule.span ℝ (Set.range fun i => planeVectorEuclideanEquiv (ell i))
+hxp : ⟪x, (planeTensorEuclideanAction Q) v⟫_ℝ = 0
+hyp : ⟪y, (planeTensorEuclideanAction Q) v⟫_ℝ = 0
+⊢ ⟪x + y, (planeTensorEuclideanAction Q) v⟫_ℝ = 0
+case smul
+ι : Type u_1
+ell : ι → Vector3
+Q : Tensor3
+hsym : Qᵀ = Q
+hzero : ∀ (j : ι), planeReadout Q (ell j) = 0
+v : EuclideanSpace ℝ (Fin 3)
+hv : v ∈ (planeSampledEuclideanSpan ell)ᗮ
+horth : ∀ (j : ι), planeVectorEuclideanEquiv.symm v ⬝ᵥ ell j = 0
+hnormal : ∀ (j : ι), ⟪planeVectorEuclideanEquiv (ell j), (planeTensorEuclideanAction Q) v⟫_ℝ = 0
+u : EuclideanSpace ℝ (Fin 3)
+a : ℝ
+x : EuclideanSpace ℝ (Fin 3)
+hx : x ∈ Submodule.span ℝ (Set.range fun i => planeVectorEuclideanEquiv (ell i))
+hxp : ⟪x, (planeTensorEuclideanAction Q) v⟫_ℝ = 0
+⊢ ⟪a • x, (planeTensorEuclideanAction Q) v⟫_ℝ = 0

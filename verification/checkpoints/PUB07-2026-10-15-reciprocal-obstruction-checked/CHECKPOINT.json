@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-10-15T18:18:37.799653+11:00",
+  "scope": "PUB07 Corollary 4.2 Lean checked in exact homogeneous radiation coefficient model; Proposition 4.1 remains partial with necessary global-history direction checked and strict-threshold sufficiency/endpoints open. Plain non-Git tree.",
+  "files_sha256": {
+    "Continuance.lean": "9ae0a0ee22978b78e19a4aaf378f2c2d9993e9d1f50001081efac9bc300dde3b",
+    "AxiomAudit.lean": "793878deb4dfa9d814c3df73b754c359b9cb55197d201bb0160c71cc369a69bd",
+    "claim-registry.json": "64f1f2a2a8a3c76939514d6e8fd3459366072e5c1ae743e148f008efc3a5a3c6",
+    "Continuance/ReciprocalRadiation/EndpointAlgebra.lean": "71f7ee0edd0440a0c14ae7e9ebd687023b857b66d2385130fe38bb728fa5b5c5",
+    "Continuance/ReciprocalRadiation/EndpointNecessity.lean": "d403d225576f419a2f48fe27ecdb913608a74a1d6bb47e044a78d7509c905975",
+    "Continuance/ReciprocalRadiation/ReciprocalObstruction.lean": "02d834c0046be78b03a638ef1715c3210d74bfb09f51a2819d32ce13e2ff1371",
+    "docs/PUB07 - Endpoint criterion proof.md": "ae39f93ee4d590cb698489eb55c9d87c7eabbe081099799d71a820f9be612bac",
+    "docs/PUB07 - Conditional incompatibility proof.md": "c180bed30a4b72166782bd9d55157863c41eb9b1be931609298bdcc1a9144517",
+    "docs/PUB07 - Proof Package.md": "250078cdf233b8fd2aa53d2a5ed3f8c2a3b03a302a2817c09baed408f9cccb12",
+    "docs/00 - Proof Packages.md": "2051387cea5506df312b3985dc735f8b0f6c1bbc7c7cdaef2f64b35e405827fe",
+    "tools/render_indexes.py": "b8483df3fca5191e736e97ed1cb0da616316659fda160f6b066f61fa325226fb",
+    "verification/current-proof-receipt.json": "9ab6d75574164512e22fc31e63913c591daefacd7c3732bfd33279f8db1bca74",
+    "verification/current-build.log": "cfb73959e5faed2df485ef33e95f69adc6384bc1abd469e2f2f1c2ecb704558f",
+    "verification/current-axioms.log": "c7dbc7fb592afbd926518278b3f8a9b3ccd5e67957e961fc66467630839344bc",
+    "verification/proof-preview/render-receipt.json": "ead97af6c2c49c45a2e85e7a60940689dd92cff2ebc6ee4701e17215789a3a7a",
+    "verification/computations/PUB07/verification_results.json": "1e81da3b99cb6b3b2c5c579eb8aa98a2c48ac18d41f91c95ac5f8039642932df"
+  },
+  "source_snapshot_sha256": "2710ad9b68070470d29ee615a537e4d8cba23d82eb4e9c6230326b1177f30d97"
+}

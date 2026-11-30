@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB03 - Local Lorentzian realization proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB03 — local Lorentzian realization</h1>
+<p><strong>Result:</strong> Proposition 6.2.
+<strong>Formal status:</strong> Lean checked for the metric, central geodesic, proper time, parallel spatial frame and tidal component in the manuscript's curvature convention.</p>
+<h2>What is being realized</h2>
+<p>Let $T(t)$ be a smooth, symmetric $d\times d$ matrix. With time coordinate $t$ and spatial coordinate $x$, the manuscript uses</p>
+<p>$$g=-N(t,x)\,dt^2+\sum_i (dx^i)^2,\qquad N(t,x)=1+x^T T(t)x.$$</p>
+<p>This is a <strong>local spacetime metric</strong> wherever $N&gt;0$. Lean proves $N(t,0)=1$ and, from continuity of $T$ at a chosen time, a neighborhood of $(t,0)$ on which $N&gt;0$. Its explicit quadratic-form identity is $-N v_0^2+\sum_i v_i^2$, so the displayed matrix has one timelike and $d$ spatial coordinate directions there. The inverse matrix is checked by multiplication for every point with $N\ne0$.</p>
+<h2>Why the central line is freely falling</h2>
+<p>On $x=0$, every first coordinate derivative of $g$ is zero. The Christoffel symbols computed from the metric and its inverse therefore vanish there. The central curve $t\mapsto(t,0)$ has velocity $(1,0,\ldots,0)$ and zero acceleration, so Lean checks its coordinate geodesic equation directly.</p>
+<p>The metric applied twice to this velocity is $-1$. With increasing $t$ as the future direction, this gives proper time $t$, up to the usual additive origin. Each spatial coordinate basis vector is constant, and its connection term vanishes on the line; Lean checks the parallel-transport equation component by component.</p>
+<h2>Why its tidal operator is exactly $T$</h2>
+<p>Spatial differentiation of the <strong>actual quadratic lapse</strong> gives</p>
+<p>$$\partial_i N=\sum_j(T_{ij}+T_{ji})x^j
+              =2\sum_jT_{ij}x^j.$$</p>
+<p>The second equality uses symmetry. Substituting into the coordinate Christoffel formula derived from $g^{-1}$ yields $\Gamma^i{}_{00}=\tfrac12\partial_iN=(Tx)^i$ throughout the positive-lapse region. The mixed coefficient $\Gamma^i{}_{j0}$ vanishes identically.</p>
+<p>Lean defines the paper's curvature sign explicitly:</p>
+<p>$$R^a{}_{bcd}
+=\partial_c\Gamma^a{}_{db}-\partial_d\Gamma^a{}_{cb}
+ +\Gamma^a{}_{ce}\Gamma^e{}_{db}
+ -\Gamma^a{}_{de}\Gamma^e{}_{cb}.$$</p>
+<p>At $x=0$, the connection products vanish. Spatial differentiation of $\Gamma^i{}_{00}=\sum_kT_{ik}x^k$ gives $T_{ij}$; the time derivative of $\Gamma^i{}_{j0}=0$ is zero. Hence $R^i{}_{0j0}=T_{ij}$, with the stated sign.</p>
+<h2>Source-to-Lean map</h2>
+<table>
+<thead>
+<tr>
+<th>Manuscript clause</th>
+<th>Checked Lean declarations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Metric, positive lapse and inverse</td>
+<td>`localMetric`, `local_metric_diagonal_quadratic`, `local_metric_lapse_positive_near_central`, `local_metric_inverse_mul`</td>
+</tr>
+<tr>
+<td>First derivatives and connection</td>
+<td>`local_metric_partial_central_zero`, `local_christoffel_central_zero`, `local_christoffel_spatial_time_time_eq_tidal_action`</td>
+</tr>
+<tr>
+<td>Central geodesic and proper time</td>
+<td>`central_line_geodesic_equation`, `central_line_unit_timelike`</td>
+</tr>
+<tr>
+<td>Parallel spatial frame</td>
+<td>`central_spatial_frame_parallel_equation`</td>
+</tr>
+<tr>
+<td>Curvature sign and tidal equality</td>
+<td>`localRiemann`, `local_riemann_tidal_central`</td>
+</tr>
+</tbody>
+</table>
+<p>All definitions and proofs are in `Continuance/TidalReconstruction/LocalMetric.lean`; the current full build and transitive axiom audit are recorded in `verification/current-proof-receipt.json`.</p>
+<p>The positivity proof gives a neighborhood at every central point. Their union is a neighborhood of the central line over any compact time interval; the Lean statement does not assert a single uniform spatial radius. This proposition does not prescribe Einstein field equations, matter content or a physical observation. Independent mathematical review, physical validation and full-page Obsidian viewing remain open.</p>
+<p>PUB03 package · Working PDFs · Evidence labels</p></body></html>

@@ -1,0 +1,163 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB02 - Recurrence and sampling proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB02 — recurrence and sampling proof</h1>
+<p><strong>Result:</strong> Lemma 2.1, “Recurrence and sampling identities”.</p>
+<p><strong>Scope:</strong> the manuscript has integer $\kappa\ge1$ and modulus $q\ge2$.
+The matrix identities hold in any commutative ring. The gcd proof holds for
+all nonnegative integer coefficients, so it includes every admitted $\kappa$.</p>
+<h2>Claim in plain language</h2>
+<p>The same recurrence coefficients describe every repeated update and every
+pair of sampling directions. The greatest common divisor of two recurrence
+terms is determined by the greatest common divisor of their indices.</p>
+<h2>Definitions</h2>
+<table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$U$</td>
+<td>Update matrix $\begin{pmatrix}0&amp;1\\1&amp;\kappa\end{pmatrix}$</td>
+</tr>
+<tr>
+<td>$A_n$</td>
+<td>Integer sequence with $A_0=0$, $A_1=1$, $A_{n+2}=\kappa A_{n+1}+A_n$</td>
+</tr>
+<tr>
+<td>$I$</td>
+<td>Identity matrix</td>
+</tr>
+<tr>
+<td>$e$</td>
+<td>Sensor row $(1,0)$; $eU^n$ is the first row of $U^n$</td>
+</tr>
+<tr>
+<td>$i,j$</td>
+<td>Acquisition indices, with $0\le i&lt;j$</td>
+</tr>
+<tr>
+<td>$\gcd$</td>
+<td>Nonnegative greatest common divisor</td>
+</tr>
+</tbody>
+</table>
+<p>An acquisition index counts updates. It does not assign a physical duration
+to an update.</p>
+<h2>Step 1 — calculate the matrix powers</h2>
+<p>Induction gives, for $n\ge1$,</p>
+<p>$$U^n=\begin{pmatrix}A_{n-1}&amp;A_n\\A_n&amp;A_{n+1}\end{pmatrix}
+=A_nU+A_{n-1}I.$$</p>
+<p>The base case is $U^1=U$. Multiplying the displayed matrix by $U$ advances
+both rows by the defining recurrence, giving the induction step.</p>
+<p>Lean writes the positive exponent as $m+1$ and proves both equalities as
+matrix equalities. The statement is stronger than equality at a selected state.</p>
+<h2>Step 2 — factor the two sampling rows</h2>
+<p>Let $h=j-i&gt;0$. Both rows share the initial power:</p>
+<p>$$\begin{pmatrix}eU^i\\eU^j\end{pmatrix}
+=\begin{pmatrix}e\\eU^h\end{pmatrix}U^i.$$</p>
+<p>The first matrix on the right has determinant $A_h$.
+Since $\det U=-1$, determinant multiplication gives</p>
+<p>$$\det\begin{pmatrix}eU^i\\eU^j\end{pmatrix}=(-1)^iA_{j-i}.$$</p>
+<p>The proof includes $i=0$ and every positive lag, with the actual matrix
+determinant checked in Lean.</p>
+<p>For two readings, multiplication by $(-1)^i$ does not affect whether the
+determinant is a unit. A residue $A_{j-i}$ is a unit modulo $q$ exactly when
+$\gcd(q,A_{j-i})=1$. The scheduled two-reading record is injective under
+exactly that gcd condition, so its determinant is a unit exactly when the
+two readings recover the initial state. This holds with any first acquisition
+time and for composite moduli. Lean's direct bridge is
+<code>two_reading_determinant_unit_iff_gcd</code> together with
+<code>two_reading_recovery_iff_determinant_unit</code> in <code>LagReduction.lean</code>.</p>
+<h2>Step 3 — prove adjacent terms are coprime</h2>
+<p>The recurrence permits one Euclidean reduction:</p>
+<p>$$\gcd(A_{n+1},A_{n+2})
+=\gcd(A_{n+1},\kappa A_{n+1}+A_n)
+=\gcd(A_{n+1},A_n).$$</p>
+<p>Repeating reaches $\gcd(A_0,A_1)=\gcd(0,1)=1$.
+Thus every adjacent pair is coprime.</p>
+<h2>Step 4 — reduce gcds by their indices</h2>
+<p>Induction also establishes the addition identity</p>
+<p>$$A_{m+n+1}=A_mA_n+A_{m+1}A_{n+1}.$$</p>
+<p>For $n&gt;0$, reindexing gives</p>
+<p>$$A_{m+n}=A_{n-1}A_m+A_nA_{m+1}.$$</p>
+<p>Taking the gcd with $A_m$ removes the first term. Since $A_{m+1}$ is
+coprime to $A_m$, its factor can then be removed. This proves</p>
+<p>$$\gcd(A_m,A_{n+m})=\gcd(A_m,A_n).$$</p>
+<p>It also holds for $n=0$. Repeating the reduction removes any multiple of $m$
+from the second index. The Euclidean algorithm on the indices therefore proves</p>
+<p>$$\gcd(A_m,A_n)=A_{\gcd(m,n)}.$$</p>
+<p>When one index is zero, this is $\gcd(0,A_n)=A_n$.
+When both are zero, both sides are zero. These cases are included in the proof.</p>
+<h2>Step 5 — connect the number domains</h2>
+<p>Lean first proves the gcd identity for natural-number terms.
+A ring homomorphism preserves every recurrence term, so casting the natural
+sequence into $\mathbb Z$ gives exactly the manuscript's integer sequence.
+A nonnegative integer coefficient equals the cast of its natural value.
+The integer-gcd version is also proved explicitly, with the nonnegative gcd
+cast back into $\mathbb Z$.</p>
+<h2>Exact Lean correspondence</h2>
+<p>All names below belong to <code>Continuance.ScheduledRecovery</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Claim or proof step</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Matrix entries after any positive power</td>
+<td><code>update_matrix_power</code></td>
+</tr>
+<tr>
+<td>Matrix operator-power identity</td>
+<td><code>update_matrix_operator_power</code></td>
+</tr>
+<tr>
+<td>Actual sampling-row factorisation</td>
+<td><code>sampling_rows_factor</code></td>
+</tr>
+<tr>
+<td>Initial-lag determinant</td>
+<td><code>initial_sampling_determinant</code></td>
+</tr>
+<tr>
+<td>Arbitrary increasing-index determinant</td>
+<td><code>sampling_determinant</code></td>
+</tr>
+<tr>
+<td>Two-reading determinant unit and exact recovery</td>
+<td><code>two_reading_determinant_unit_iff_gcd</code>, <code>two_reading_recovery_iff_determinant_unit</code></td>
+</tr>
+<tr>
+<td>Addition identity</td>
+<td><code>coefficient_addition</code></td>
+</tr>
+<tr>
+<td>Adjacent coprimality</td>
+<td><code>coefficient_adjacent_coprime</code></td>
+</tr>
+<tr>
+<td>Euclidean reduction of terms</td>
+<td><code>coefficient_gcd_add</code>, <code>coefficient_gcd_add_multiple</code></td>
+</tr>
+<tr>
+<td>Strong divisibility, including zero indices</td>
+<td><code>coefficient_strong_divisibility</code></td>
+</tr>
+<tr>
+<td>Preservation under a change of ring</td>
+<td><code>coefficient_map</code>, <code>coefficient_natCast</code></td>
+</tr>
+<tr>
+<td>Integer-coefficient gcd statement</td>
+<td><code>coefficient_integer_strong_divisibility</code></td>
+</tr>
+</tbody>
+</table>
+<p>Formal file: <code>Continuance/ScheduledRecovery/Identities.lean</code>.
+The shared sequence is defined in <code>Continuance/NumberOcean/QuadraticCarrier.lean</code>.
+Current acceptance is recorded in the registry and verification receipt.
+Independent mathematical review remains open.</p>
+<p>Scheduled recovery · One-lag reduction · PUB02 index</p></body></html>

@@ -1,0 +1,208 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{scientificpaper}[2026/08/03 Scientific research paper house style v3]
+\makeatletter
+
+% Typography
+\RequirePackage{iftex}
+\RequirePackage{amssymb}
+\RequirePackage[osf,p]{libertinus}
+\RequirePackage{microtype}
+\microtypesetup{protrusion=true,expansion=false,final}
+
+\ifXeTeX
+  \newcommand{\smls}[2][6]{{\addfontfeature{LetterSpace=#1}#2}}
+\else
+  \newcommand{\smls}[2][6]{\textls[\numexpr#1*10\relax]{#2}}
+\fi
+
+% Page: 7 x 10 inch trim with a readable scientific-paper measure.
+\RequirePackage{geometry}
+\geometry{
+  paperwidth=7in, paperheight=10in,
+  inner=0.95in, outer=1.20in,
+  top=0.95in, bottom=1.05in,
+  headsep=14pt, footskip=26pt
+}
+\linespread{1.06}
+
+% Restrained, greyscale-safe palette.
+\RequirePackage{xcolor}
+\definecolor{SMInk}{HTML}{1A1A1A}
+\definecolor{SMSoft}{HTML}{4A4A4A}
+\definecolor{SMRule}{HTML}{9A958C}
+\definecolor{SMAccent}{HTML}{1F3B57}
+\definecolor{SMTint}{HTML}{F4F2ED}
+
+% Scientific document stack.
+\RequirePackage{graphicx}
+\RequirePackage{booktabs}
+\RequirePackage{float}
+\RequirePackage{tabularx}
+\RequirePackage{longtable}
+\RequirePackage{array}
+\RequirePackage{ragged2e}
+\RequirePackage{enumitem}
+\RequirePackage{mathtools}
+\RequirePackage{amsthm}
+\RequirePackage{siunitx}
+\RequirePackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,shapes.geometric,fit,backgrounds}
+\RequirePackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\RequirePackage[most]{tcolorbox}
+\RequirePackage{caption}
+\RequirePackage{subcaption}
+\RequirePackage[automark]{scrlayer-scrpage}
+\RequirePackage[authoryear,round]{natbib}
+\RequirePackage{hyperref}
+\RequirePackage[nameinlink,noabbrev]{cleveref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=SMInk,
+  citecolor=SMAccent,
+  urlcolor=SMAccent
+}
+
+\pdfstringdefDisableCommands{%
+  \def\times{x}\def\cong{=}\def\to{->}\def\wedge{^}\def\otimes{(x)}%
+  \def\varphi{phi}\def\Lambda{Lambda}\def\alpha{alpha}\def\nu{nu}%
+  \def\mathfrak#1{#1}\def\mathrm#1{#1}\def\mathcal#1{#1}\def\mathbb#1{#1}%
+  \def\left{}\def\right{}%
+}
+
+% Paper paragraphs and compact scientific lists.
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2.5em}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+\setlist{itemsep=2pt,parsep=0pt,topsep=5pt,leftmargin=1.8em}
+\setlist[description]{font=\normalfont\itshape\color{SMInk},style=nextline}
+\captionsetup{
+  font=small,
+  labelsep=period,
+  labelfont={sc,color=SMInk},
+  textfont={color=SMSoft},
+  skip=7pt
+}
+\sisetup{detect-all,group-separator={,},group-minimum-digits=4}
+
+\newcommand{\smlabel}[1]{{\normalfont\scshape\smls[4]{#1}}}
+\newcommand{\term}[1]{\textit{#1}}
+\providecommand{\dd}{\mathop{}\!\mathrm d}
+
+% Scientific-paper heading hierarchy. No part pages and no chapter openings.
+\addtokomafont{disposition}{\normalfont\color{SMInk}}
+\setkomafont{section}{\normalfont\color{SMInk}\fontsize{16}{19}\selectfont}
+\setkomafont{subsection}{\normalfont\bfseries\color{SMInk}\fontsize{12.5}{15}\selectfont}
+\setkomafont{subsubsection}{\normalfont\bfseries\color{SMInk}\normalsize}
+\setkomafont{paragraph}{\normalfont\itshape\color{SMInk}\normalsize}
+\setkomafont{descriptionlabel}{\normalfont\itshape\color{SMInk}}
+\RedeclareSectionCommand[beforeskip=1.8\baselineskip,afterskip=0.65\baselineskip]{section}
+\RedeclareSectionCommand[beforeskip=1.45\baselineskip,afterskip=0.45\baselineskip]{subsection}
+\RedeclareSectionCommand[beforeskip=1.05\baselineskip,afterskip=0.3\baselineskip]{subsubsection}
+\renewcommand*{\sectionformat}{%
+  {\normalfont\scshape\small\color{SMSoft}\smls[6]{\thesection\autodot}}\enskip}
+\renewcommand*{\subsectionformat}{\thesubsection\autodot\enskip}
+\renewcommand*{\subsubsectionformat}{\thesubsubsection\autodot\enskip}
+
+% Running heads, using KOMA-Script's native page-style layer.
+\clearpairofpagestyles
+\lehead{\normalfont\scshape\small\color{SMSoft}\leftmark}
+\rohead{\normalfont\scshape\small\color{SMSoft}\rightmark}
+\rehead{\normalfont\small\color{SMSoft}\pagemark}
+\lohead{\normalfont\small\color{SMSoft}\pagemark}
+\cfoot[\normalfont\small\color{SMSoft}\pagemark]{}
+\renewcommand*{\sectionmark}[1]{\markboth{#1}{}}
+\renewcommand*{\subsectionmark}[1]{\markright{#1}}
+\KOMAoptions{headsepline=false}
+\pagestyle{scrheadings}
+
+% Claim and reading blocks.
+\tcbset{
+  smblock/.style={
+    enhanced,breakable,sharp corners,
+    colback=white,colbacktitle=white,coltitle=SMInk,colframe=SMRule,
+    boxrule=0pt,leftrule=0pt,rightrule=0pt,
+    toprule=0.5pt,bottomrule=0.5pt,titlerule=0pt,
+    boxsep=0pt,left=0pt,right=0pt,top=5pt,bottom=6pt,
+    fonttitle=\normalfont\scshape\small\color{SMInk},
+    attach title to upper={\par\vspace{3pt}},
+    before skip=11pt,after skip=11pt
+  },
+  smtinted/.style={
+    smblock,colback=SMTint,colbacktitle=SMTint,
+    left=8pt,right=8pt,top=6pt,bottom=7pt,
+    toprule=0.6pt,bottomrule=0.6pt
+  }
+}
+
+\newtcolorbox{established}[1][]{smblock,#1}
+\newtcolorbox{resultbox}[1][]{smblock,#1}
+\newtcolorbox{conditional}[1][]{smblock,#1}
+\newtcolorbox{conjecture}[1][]{smblock,#1}
+\newtcolorbox{definitionbox}[1][]{smblock,#1}
+\newtcolorbox{notebox}[1][]{smtinted,#1}
+\newtcolorbox{readingguide}[1][]{smtinted,fontupper=\small\itshape,#1}
+
+% Narrow abstract.
+\newenvironment{abstractbox}{%
+  \par\vspace{0.6\baselineskip}%
+  \begin{center}\smlabel{Abstract}\end{center}%
+  \vspace{0.2\baselineskip}%
+  \begingroup\small\itshape
+  \leftskip=0.09\textwidth
+  \rightskip=0.09\textwidth
+  \noindent\ignorespaces
+}{%
+  \par\endgroup\vspace{0.7\baselineskip}%
+  \noindent\hspace*{0.09\textwidth}%
+  {\color{SMRule}\rule{0.82\textwidth}{0.4pt}}\par
+  \vspace{0.6\baselineskip}%
+}
+\newcommand{\paperabstract}[1]{\begin{abstractbox}#1\end{abstractbox}}
+
+% Neutral edition metadata. Override in the main source.
+\newcommand{\editionname}{Scientific Paper Edition}
+\newcommand{\editiondate}{\today}
+
+% Title page: series line, title, subtitle, author, descriptor, edition.
+\newcommand{\makeresearchpapertitle}[4]{%
+  \begingroup
+  \@twosidefalse
+  \begin{titlepage}
+  \thispagestyle{empty}
+  \centering
+  \vspace*{1.15in}
+  {\color{SMRule}\rule{\textwidth}{0.4pt}}\par
+  \vspace{10pt}
+  {\normalfont\scshape\smls[22]{\MakeLowercase{#1}}\par}
+  \vspace{10pt}
+  {\color{SMRule}\rule{\textwidth}{0.4pt}}\par
+  \vspace{0.85in}
+  {\normalfont\fontsize{30}{34}\selectfont #2\par}
+  \vspace{20pt}
+  {\normalfont\itshape\fontsize{15}{19}\selectfont\color{SMSoft} #3\par}
+  \vfill
+  {\normalfont\fontsize{13}{16}\selectfont #4\par}
+  \vspace{16pt}
+  {\color{SMRule}\rule{0.34\textwidth}{0.4pt}}\par
+  \vspace{12pt}
+  {\normalfont\scshape\small\color{SMSoft}\smls[5]{\MakeLowercase{research paper}}\par}
+  \vspace{5pt}
+  {\normalfont\small\color{SMSoft}%
+    \editionname\enspace\textperiodcentered\enspace\editiondate\par}
+  \vspace{0.5in}
+  \end{titlepage}
+  \endgroup
+}
+
+% Compact contents for a research paper.
+\RequirePackage{tocbasic}
+\addtokomafont{sectionentry}{\normalfont\scshape}
+\renewcommand{\@pnumwidth}{2.4em}
+
+\AtBeginDocument{\color{SMInk}}
+
+\makeatother

@@ -1,0 +1,27 @@
+✖ [1899/1901] Building Continuance.ScheduledRecovery.Identities (1.2s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Identities.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Identities.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Identities.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Identities.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Identities.setup.json --json
+error: Continuance/ScheduledRecovery/Identities.lean:118:2: Type mismatch
+  coefficient_map (Nat.castRingHom R) coefficient n
+has type
+  (Nat.castRingHom R) (recurrenceCoefficient coefficient n) = recurrenceCoefficient ((Nat.castRingHom R) coefficient) n
+but is expected to have type
+  recurrenceCoefficient (↑coefficient) n = recurrenceCoefficient (↑coefficient) n
+error: Continuance/ScheduledRecovery/Identities.lean:130:24: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (↑?a).gcd ↑?b
+in the target expression
+  ↑((recurrenceCoefficient (↑coefficient.toNat) m).gcd (recurrenceCoefficient (↑coefficient.toNat) n)) =
+    recurrenceCoefficient coefficient (m.gcd n)
+
+coefficient : ℤ
+nonnegative : 0 ≤ coefficient
+m n : ℕ
+cast : ↑coefficient.toNat = coefficient
+terms : ∀ (index : ℕ), recurrenceCoefficient coefficient index = recurrenceCoefficient (↑coefficient.toNat) index
+⊢ ↑((recurrenceCoefficient (↑coefficient.toNat) m).gcd (recurrenceCoefficient (↑coefficient.toNat) n)) =
+    recurrenceCoefficient coefficient (m.gcd n)
+error: Continuance/ScheduledRecovery/Identities.lean:159:44: No goals to be solved
+error: Continuance/ScheduledRecovery/Identities.lean:159:44: No goals to be solved
+error: Continuance/ScheduledRecovery/Identities.lean:159:44: No goals to be solved
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Identities
+error: build failed

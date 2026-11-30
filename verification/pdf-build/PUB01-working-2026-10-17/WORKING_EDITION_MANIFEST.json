@@ -1,0 +1,48 @@
+{
+  "edition": "PUB01 working paper/supplement 1.0a / 17 October 2026",
+  "inputs_sha256": {
+    "sources/PUB01/source/paper.tex": "0d37003a7483eda93ddd74829d055ccc6975c2f5acdc8bab3e20e1a4537c45c0",
+    "sources/PUB01/source/supplement.tex": "828293e848a620834cb6d6a67de353706472002ed4373587338908c7c855d57c",
+    "sources/PUB01/source/preamble.tex": "5300a27d4470d49de653ba43b761b303a3c8829439e0103dc90ccafa7d865bfd",
+    "sources/PUB01/source/references.tex": "5447680cdb4e22b81719d460235fc9989df778fc16d536f8fe189d9f23c9ef3d",
+    "sources/PUB01/data/carry_89.csv": "4f2c2047d858f9da3d865b66828dc9552e23d151423aabfd5517a70aaec14ca2",
+    "sources/PUB01/data/language_1553.csv": "2372e4ffee962ebd28f5655a21471323e3e5f6cf8ae565d718c0fb6ffe9d6542",
+    "sources/PUB01/data/spectrum_65.csv": "013b0182b07e1f0368a7f60c10b82a5c5090764bd2b8575b4cfb088dbd797322",
+    "verification/pdf-build/PUB01-working-2026-10-17/workspace/paper.tex": "0d37003a7483eda93ddd74829d055ccc6975c2f5acdc8bab3e20e1a4537c45c0",
+    "verification/pdf-build/PUB01-working-2026-10-17/workspace/supplement.tex": "828293e848a620834cb6d6a67de353706472002ed4373587338908c7c855d57c",
+    "verification/pdf-build/PUB01-working-2026-10-17/workspace/preamble.tex": "5300a27d4470d49de653ba43b761b303a3c8829439e0103dc90ccafa7d865bfd",
+    "verification/pdf-build/PUB01-working-2026-10-17/workspace/references.tex": "5447680cdb4e22b81719d460235fc9989df778fc16d536f8fe189d9f23c9ef3d",
+    "verification/pdf-build/PUB01-working-2026-10-17/data/carry_89.csv": "4f2c2047d858f9da3d865b66828dc9552e23d151423aabfd5517a70aaec14ca2",
+    "verification/pdf-build/PUB01-working-2026-10-17/data/language_1553.csv": "2372e4ffee962ebd28f5655a21471323e3e5f6cf8ae565d718c0fb6ffe9d6542",
+    "verification/pdf-build/PUB01-working-2026-10-17/data/spectrum_65.csv": "013b0182b07e1f0368a7f60c10b82a5c5090764bd2b8575b4cfb088dbd797322"
+  },
+  "outputs_sha256": {
+    "docs/PUB01 - Working manuscript 2026-10-17.pdf": "45e7f3c40533127ce9703101442f35384a3dc56a57bc3581df203cb706e246a8",
+    "docs/PUB01 - Working supplement 2026-10-17.pdf": "cf8b33956b88e9e729c2dbee2985906a6b8d67a401fdd9a6cc7060b6a1c51bfb",
+    "docs/PUB01 - Working PDF and build evidence.md": "aa669c7b670595578ed5bf97dea9dbf512149b41ad50087594e370c23122f658",
+    "verification/pdf-build/PUB01-working-2026-10-17/paper.pdf": "45e7f3c40533127ce9703101442f35384a3dc56a57bc3581df203cb706e246a8",
+    "verification/pdf-build/PUB01-working-2026-10-17/supplement.pdf": "cf8b33956b88e9e729c2dbee2985906a6b8d67a401fdd9a6cc7060b6a1c51bfb"
+  },
+  "receipts_and_patches_sha256": {
+    "verification/pdf-build/PUB01-working-2026-10-17/RECEIPT.json": "91aa9d11c1077938edddd845b289b0a0077905309c50d929417a5bb9d7685532",
+    "verification/pdf-build/PUB01-working-2026-10-17/paper.log": "618d94f31e6aabe715f131c176a9b40c1e98d3a3a61f2300ad1d7a996db2f80b",
+    "verification/pdf-build/PUB01-working-2026-10-17/supplement.log": "17b98304eb478ebeee7d282997ae3199f33c009c874ec0b0d40fcf89bbcd26a5",
+    "verification/pdf-build/PUB01-working-2026-10-17/paper-build-output.log": "78a680d266a95c25da91eb8f58f006d5debf560dd1238fd08f6fd86cab9934fc",
+    "verification/pdf-build/PUB01-working-2026-10-17/supplement-build-output.log": "aaf61bea952f92e8408230f10c3918fbcdf9f14144b0b3940dd702df4eb14b27",
+    "verification/pdf-build/PUB01-working-2026-10-17/paper-contact-sheet.png": "4d18c032fba80c510708c2f4b03d88ea1d57170820a7863adcf24613097a3814",
+    "verification/pdf-build/PUB01-working-2026-10-17/supplement-contact-sheet.png": "ef9e92367e14efc40259492b6fcb22a5312b2c740885a511738eb80eeeeccb3a",
+    "verification/pdf-build/PUB01-working-2026-10-17/paper-page-01.png": "000618eb67ff3615f45add161d97a6fd75214f630261857e6840198d352838c4",
+    "verification/pdf-build/PUB01-working-2026-10-17/paper-page-17.png": "edccb40ccade8762a0823130ae515ee48d4623da03a6bdd5023c394e9810a9ac",
+    "verification/pdf-build/PUB01-working-2026-10-17/paper-page-19.png": "8f5481afde19644cf0f89bd5d9b2fbe7fa26ce71bbe632eb11cde264f7bf5bc5",
+    "verification/pdf-build/PUB01-working-2026-10-17/supplement-page-1.png": "6a841abbab0d9bddecbabcdc6deb0bbd6ecaa4f43ba46e5506c2211f059ddb82",
+    "verification/pdf-build/PUB01-working-2026-10-17/supplement-page-7.png": "106950ff1b3694cd2b7efef37550b110b638156b850fb67642c827a639dabddc"
+  },
+  "preserved_originals_sha256": {
+    "sources/PUB01/Number_Ocean_Independent_Paper_v1_0.pdf": "19a2366c6a98f22a0df69f3e7414fc295cc8bbbc380f0d07ba5344267a86f8b0",
+    "sources/PUB01/Number_Ocean_Verification_Supplement_v1_0.pdf": "8b3591456713cd64f1f83be20e675adb070092e255f7dd781eac1f3b60e37cd2"
+  },
+  "parent_pdf": "docs/PUB01 - Working manuscript 2026-10-17.pdf",
+  "parent_pdf_sha256": "45e7f3c40533127ce9703101442f35384a3dc56a57bc3581df203cb706e246a8",
+  "supplement_pdf": "docs/PUB01 - Working supplement 2026-10-17.pdf",
+  "supplement_pdf_sha256": "cf8b33956b88e9e729c2dbee2985906a6b8d67a401fdd9a6cc7060b6a1c51bfb"
+}

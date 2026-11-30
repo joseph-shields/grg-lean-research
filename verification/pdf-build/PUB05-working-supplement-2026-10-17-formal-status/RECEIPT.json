@@ -1,0 +1,57 @@
+{
+  "edition": "PUB05 proof-aligned working supplement 0.1d, 17 October 2026, matched to unchanged working manuscript 0.1c",
+  "status": "rendered_with_resolved_bibliography_and_visually_checked; source_scope_corrected_without_numbered_result_change",
+  "working_sources": {
+    "sources/PUB05/source/paper.tex": "27052c1d1d5bdf0cbd61f8ce1df201f1ec7e7036d1070b46e18de8ab17927b24",
+    "sources/PUB05/source/supplement.tex": "e8aeacce83bab4beb74c17fe3251a7df6a62d94c44be4d45b20655f188932317",
+    "sources/PUB05/source/parent_identity.tex": "85ac6143a513c10b8a77a1edb26b20f69403fe82777fd559e4979296f6e3974a",
+    "sources/PUB05/source/references.bib": "c71f1859db3d1070619ff5fd8236e4327357ce9603522ccb724ea7de3f0d144b"
+  },
+  "working_pdfs": {
+    "parent": {
+      "path": "docs/PUB05 - Working manuscript 2026-10-14-certified.pdf",
+      "sha256": "b30fe0d03c0b6f2efc1ce3ebd83585a05a27453bcb98c8140ef91846a2384df8",
+      "pages": 12
+    },
+    "supplement": {
+      "path": "docs/PUB05 - Working supplement 2026-10-17-lean-status.pdf",
+      "sha256": "2d01ef4923062d877185ca13c00f62c9b5bc099d800385da3d5f1102caa3bd92",
+      "pages": 8,
+      "printed_parent_sha256": "b30fe0d03c0b6f2efc1ce3ebd83585a05a27453bcb98c8140ef91846a2384df8"
+    }
+  },
+  "preserved_pdfs": {
+    "sources/PUB05/Controlled_Two_Spin_Reconstruction_v0.1.pdf": "3004365269b72dfd504c98626acba19a11daa62e8e814519786ea9bd746d1c35",
+    "sources/PUB05/Verification_Supplement_v0.1.pdf": "d711b8b08164a632d91883c2485257357b1bb7f0461cabb0b33b880b3c8d4d2f",
+    "docs/PUB05 - Working supplement 2026-10-14-certified.pdf": "7364e384b26d914203852cd486310584840402cb444016d1bb770237d3585247"
+  },
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17",
+    "biber_binary_sha256": "ff87e30fbc1958acf16a1772973d40eeb7635a9d5ea59f5162df549802c611df"
+  },
+  "build_workspace": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/workspace",
+  "build_command": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH tectonic -C --keep-logs --keep-intermediates -o .. supplement.tex",
+  "checks": {
+    "source_staging_exact": true,
+    "parent_pdf_hash_printed": true,
+    "bibliography_entries": 11,
+    "undefined_citations": false,
+    "undefined_references": false,
+    "empty_bibliography": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "all_8_pages_contact_sheet_reviewed": true,
+    "detail_pages_reviewed": [
+      1,
+      7,
+      8
+    ]
+  },
+  "formal_scope": "Ten numbered results and eight currently registered supporting results Lean checked within declared models/certificate assumptions; supporting inventory may expand; no empirical or independent peer review claimed.",
+  "limitations": [
+    "This PDF build did not rerun numerical or physical experiments.",
+    "The original supplied PDFs and previous working 0.1c supplement remain preserved.",
+    "Native full-page Obsidian viewing and independent review remain open."
+  ]
+}

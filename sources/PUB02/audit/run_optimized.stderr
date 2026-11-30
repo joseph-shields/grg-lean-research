@@ -1,0 +1,31 @@
+test_01_rows_against_iteration (__main__.Checks.test_01_rows_against_iteration) ... ok
+test_02_integer_determinants (__main__.Checks.test_02_integer_determinants) ... ok
+test_03_strong_divisibility (__main__.Checks.test_03_strong_divisibility) ... ok
+test_04_fibres_by_enumeration (__main__.Checks.test_04_fibres_by_enumeration) ... ok
+test_05_general_irregular_inverse (__main__.Checks.test_05_general_irregular_inverse) ... ok
+test_06_triple_all_states (__main__.Checks.test_06_triple_all_states) ... ok
+test_07_pairwise_ambiguity (__main__.Checks.test_07_pairwise_ambiguity) ... ok
+test_08_strobe_and_repair (__main__.Checks.test_08_strobe_and_repair) ... ok
+test_09_sensor_criterion (__main__.Checks.test_09_sensor_criterion) ... ok
+test_10_sensor_conjugacy (__main__.Checks.test_10_sensor_conjugacy) ... ok
+test_11_prime_projective_periods (__main__.Checks.test_11_prime_projective_periods) ... ok
+test_12_distance_by_enumeration (__main__.Checks.test_12_distance_by_enumeration) ... ok
+test_13_distance_attainers (__main__.Checks.test_13_distance_attainers) ... ok
+test_14_optimality_all_schedules (__main__.Checks.test_14_optimality_all_schedules) ... ok
+test_15_radical_invariance (__main__.Checks.test_15_radical_invariance) ... ok
+test_16_prime_power_fibres (__main__.Checks.test_16_prime_power_fibres) ... ok
+test_17_all_five_erasure_positions (__main__.Checks.test_17_all_five_erasure_positions) ... ok
+test_18_two_errors (__main__.Checks.test_18_two_errors) ... ok
+test_19_mixed_damage (__main__.Checks.test_19_mixed_damage) ... ok
+test_20_sharp_ambiguity (__main__.Checks.test_20_sharp_ambiguity) ... ok
+test_21_inconsistent_record (__main__.Checks.test_21_inconsistent_record) ... ok
+test_22_work_limit (__main__.Checks.test_22_work_limit) ... ok
+test_23_eigen_sensor (__main__.Checks.test_23_eigen_sensor) ... ok
+test_24_reject_invalid_requests (__main__.Checks.test_24_reject_invalid_requests) ... ok
+test_25_published_prime_period_examples (__main__.Checks.test_25_published_prime_period_examples) ... ok
+test_26_consecutive_syndrome (__main__.Checks.test_26_consecutive_syndrome) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.899s
+
+OK

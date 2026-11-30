@@ -1,0 +1,39 @@
+{
+  "document": "PUB03 working verification supplement",
+  "status": "rendered_and_structurally_checked; theorem 3.2 remains partial",
+  "preserved_source": "/home/joe/Work/continuance-proof-packages/sources/PUB03/source/supplement.tex",
+  "preserved_source_sha256": "d80d1994c8ccaf9df2936c77c3abf032cce677cfe769d5e58afe22efe505ffd6",
+  "derived_source": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-12/workspace/supplement.tex",
+  "derived_source_sha256": "95205e660f1dcec1640cf1bcd47d7ed3de0d88c6df17e42f536bb5b22c91d882",
+  "derived_source_patch": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-12/working-supplement.patch",
+  "parent_pdf": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working manuscript 2026-10-12.pdf",
+  "parent_pdf_sha256": "ec8cec6aac57a1a765da7b96e422f91e4fbaf43a60cbc6985b641457e8d006d2",
+  "supplement_pdf": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working supplement 2026-10-12.pdf",
+  "supplement_pdf_sha256": "74ab270a5970272abc2dfe677be13df4402bb00b5fa9f4b6907d94bc03bd3a0a",
+  "preserved_delivered_supplement": "/home/joe/Work/continuance-proof-packages/sources/PUB03/Verification_Supplement_v0.1.pdf",
+  "preserved_delivered_supplement_sha256": "f688ec2a345fe240191dfed76ae3c05b6f4be51be0b4b989fe4c416736bf86e7",
+  "parent_identity_tex_sha256": "54b71a65bc421dd3d50054c9d090ce8244ebd3c884b7818d74605064e26ee1ce",
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17"
+  },
+  "build_command": "PATH=<isolated Biber 2.17 bin>:$PATH tectonic -C --keep-logs --keep-intermediates -o .. supplement.tex",
+  "checks": {
+    "six_pages": true,
+    "working_status_notice": true,
+    "parent_hash_in_pdf": true,
+    "bibliography_present": true,
+    "undefined_references": false,
+    "undefined_citations": false,
+    "empty_bibliography": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "all_six_pages_contact_sheet_reviewed": true
+  },
+  "limitations": [
+    "Derived working supplement source is in verification/pdf-build, not the delivered source package.",
+    "Supplied supplement and delivered paper remain unchanged and mutually bound.",
+    "PDF rendering does not establish the unproved Lean obligations or independent mathematical review.",
+    "Actual full-page Obsidian viewing remains open."
+  ]
+}

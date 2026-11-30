@@ -1,0 +1,332 @@
+[
+  {
+    "id": "PUB04/GREEN",
+    "label": "prop:green",
+    "section": "2",
+    "statement": "Static Green sectors from the adopted quadratic action",
+    "origin": "inherited_reexpression",
+    "upstream_audit_ids": [
+      "P04/F04-GRAPH"
+    ],
+    "kind": "theorem_or_model_consequence",
+    "endpoint": "exact_within_stated_domain",
+    "assumptions": [
+      "Static conserved-source model",
+      "mu>0 and eta>=0",
+      "Decay at spatial infinity"
+    ],
+    "proof_source": "source/paper.tex",
+    "proof_label": "prop:green",
+    "dedicated_method_suffixes": [
+      2,
+      20,
+      21,
+      30
+    ],
+    "reproduction": "dedicated_checks_replayed_normal_and_optimized",
+    "formal_verification": "not_formalized_or_accepted_by_a_proof_assistant",
+    "empirical_status": "no_new_measurement",
+    "historical_priority": "not_claimed",
+    "external_peer_review": "not_obtained",
+    "author_final_approval": "pending"
+  },
+  {
+    "id": "PUB04/BALANCED",
+    "label": "thm:balanced",
+    "section": "3",
+    "statement": "Balanced nonnegative uniform-marginal sector preparation",
+    "origin": "reproved_inherited",
+    "upstream_audit_ids": [
+      "P04/F04-N1"
+    ],
+    "kind": "theorem_or_model_consequence",
+    "endpoint": "exact_within_stated_domain",
+    "assumptions": [
+      "Real symmetric orthogonal projectors",
+      "Zero row sums for nonconstant sector",
+      "Constant diagonal for balanced normalization"
+    ],
+    "proof_source": "source/paper.tex",
+    "proof_label": "thm:balanced",
+    "dedicated_method_suffixes": [
+      5,
+      6,
+      7
+    ],
+    "reproduction": "dedicated_checks_replayed_normal_and_optimized",
+    "formal_verification": "not_formalized_or_accepted_by_a_proof_assistant",
+    "empirical_status": "no_new_measurement",
+    "historical_priority": "not_claimed",
+    "external_peer_review": "not_obtained",
+    "author_final_approval": "pending"
+  },
+  {
+    "id": "PUB04/CLASS-INVERSE",
+    "label": "prop:classinverse",
+    "section": "4",
+    "statement": "Class-probability lift and weighted orthogonal inverse",
+    "origin": "reproved_inherited",
+    "upstream_audit_ids": [
+      "P04/F04-N2"
+    ],
+    "kind": "theorem_or_model_consequence",
+    "endpoint": "exact_within_stated_domain",
+    "assumptions": [
+      "Five-class response table",
+      "Uniform relation valencies",
+      "Linear class means"
+    ],
+    "proof_source": "source/paper.tex",
+    "proof_label": "prop:classinverse",
+    "dedicated_method_suffixes": [
+      1,
+      2,
+      3,
+      4,
+      15,
+      16
+    ],
+    "reproduction": "dedicated_checks_replayed_normal_and_optimized",
+    "formal_verification": "not_formalized_or_accepted_by_a_proof_assistant",
+    "empirical_status": "no_new_measurement",
+    "historical_priority": "not_claimed",
+    "external_peer_review": "not_obtained",
+    "author_final_approval": "pending"
+  },
+  {
+    "id": "PUB04/PURE-INTERVAL",
+    "label": "prop:pure",
+    "section": "4",
+    "statement": "Exact nonnegative interval for individually pure class ensembles",
+    "origin": "draft_addition_no_priority_claim",
+    "upstream_audit_ids": [],
+    "kind": "theorem_or_model_consequence",
+    "endpoint": "exact_within_stated_domain",
+    "assumptions": [
+      "Same square response table",
+      "Individual mean required to be F0+gamma*Fl"
+    ],
+    "proof_source": "source/paper.tex",
+    "proof_label": "prop:pure",
+    "dedicated_method_suffixes": [
+      13
+    ],
+    "reproduction": "dedicated_checks_replayed_normal_and_optimized",
+    "formal_verification": "not_formalized_or_accepted_by_a_proof_assistant",
+    "empirical_status": "no_new_measurement",
+    "historical_priority": "not_claimed",
+    "external_peer_review": "not_obtained",
+    "author_final_approval": "pending"
+  },
+  {
+    "id": "PUB04/SHARP-CONTRAST",
+    "label": "thm:optimal",
+    "section": "5",
+    "statement": "Sharp cancelling contrast and class-wise extremizers",
+    "origin": "draft_addition_no_priority_claim",
+    "upstream_audit_ids": [
+      "P04/F04-N2"
+    ],
+    "kind": "theorem_or_model_consequence",
+    "endpoint": "exact_within_stated_domain",
+    "assumptions": [
+      "Every coefficient vector must satisfy cancellation",
+      "Two normalized nonnegative preparations",
+      "Fixed finite invertible response table"
+    ],
+    "proof_source": "source/paper.tex",
+    "proof_label": "thm:optimal",
+    "dedicated_method_suffixes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "reproduction": "dedicated_checks_replayed_normal_and_optimized",
+    "formal_verification": "not_formalized_or_accepted_by_a_proof_assistant",
+    "empirical_status": "no_new_measurement",
+    "historical_priority": "not_claimed",
+    "external_peer_review": "not_obtained",
+    "author_final_approval": "pending"
+  },
+  {
+    "id": "PUB04/PINNING",
+    "label": "prop:pinning",
+    "section": "6",
+    "statement": "Finite resolvent-squared source profiles preserve sectors",
+    "origin": "reproved_inherited",
+    "upstream_audit_ids": [
+      "P04/F04-N3"
+    ],
+    "kind": "theorem_or_model_consequence",
+    "endpoint": "exact_within_stated_domain",
+    "assumptions": [
+      "Connected specified graph",
+      "Finite positive fixed defect depth",
+      "Same profile family at all labels"
+    ],
+    "proof_source": "source/paper.tex",
+    "proof_label": "prop:pinning",
+    "dedicated_method_suffixes": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "reproduction": "dedicated_checks_replayed_normal_and_optimized",
+    "formal_verification": "not_formalized_or_accepted_by_a_proof_assistant",
+    "empirical_status": "no_new_measurement",
+    "historical_priority": "not_claimed",
+    "external_peer_review": "not_obtained",
+    "author_final_approval": "pending"
+  },
+  {
+    "id": "PUB04/FINITE-SOURCE",
+    "label": "thm:range",
+    "section": "6",
+    "statement": "Exterior finite-source factors change amplitude but not rate",
+    "origin": "reproved_inherited",
+    "upstream_audit_ids": [
+      "P04/F04-SIZE"
+    ],
+    "kind": "theorem_or_model_consequence",
+    "endpoint": "exact_within_stated_domain",
+    "assumptions": [
+      "Fixed compact spherical normalized densities",
+      "Non-overlapping supports",
+      "Internal-spatial factorization",
+      "Finite fixed pinning"
+    ],
+    "proof_source": "source/paper.tex",
+    "proof_label": "thm:range",
+    "dedicated_method_suffixes": [
+      21,
+      22,
+      23
+    ],
+    "reproduction": "dedicated_checks_replayed_normal_and_optimized",
+    "formal_verification": "not_formalized_or_accepted_by_a_proof_assistant",
+    "empirical_status": "no_new_measurement",
+    "historical_priority": "not_claimed",
+    "external_peer_review": "not_obtained",
+    "author_final_approval": "pending"
+  },
+  {
+    "id": "PUB04/RATE-ERROR",
+    "label": "cor:rateerror",
+    "section": "6",
+    "statement": "Sharp endpoint two-distance relative-error bound",
+    "origin": "draft_addition_no_priority_claim",
+    "upstream_audit_ids": [],
+    "kind": "theorem_or_model_consequence",
+    "endpoint": "exact_within_stated_domain",
+    "assumptions": [
+      "Positive signals",
+      "Relative errors strictly below one",
+      "Exact ordered separation values"
+    ],
+    "proof_source": "source/paper.tex",
+    "proof_label": "cor:rateerror",
+    "dedicated_method_suffixes": [
+      24
+    ],
+    "reproduction": "dedicated_checks_replayed_normal_and_optimized",
+    "formal_verification": "not_formalized_or_accepted_by_a_proof_assistant",
+    "empirical_status": "no_new_measurement",
+    "historical_priority": "not_claimed",
+    "external_peer_review": "not_obtained",
+    "author_final_approval": "pending"
+  },
+  {
+    "id": "PUB04/ALLOCATION",
+    "label": "thm:allocation",
+    "section": "7",
+    "statement": "Known-variance allocation and population covariance",
+    "origin": "classical_allocation_specialized_plus_inherited_covariance",
+    "upstream_audit_ids": [
+      "P04/F04-NOISE"
+    ],
+    "kind": "theorem_or_model_consequence",
+    "endpoint": "exact_within_stated_domain",
+    "assumptions": [
+      "Independent linear class means",
+      "Known positive single-trial variances",
+      "Continuous allocation relaxation",
+      "Equal variances for population diagonal covariance"
+    ],
+    "proof_source": "source/paper.tex",
+    "proof_label": "thm:allocation",
+    "dedicated_method_suffixes": [
+      27,
+      28,
+      29
+    ],
+    "reproduction": "dedicated_checks_replayed_normal_and_optimized",
+    "formal_verification": "not_formalized_or_accepted_by_a_proof_assistant",
+    "empirical_status": "no_new_measurement",
+    "historical_priority": "not_claimed",
+    "external_peer_review": "not_obtained",
+    "author_final_approval": "pending"
+  },
+  {
+    "id": "PUB04/LEAKAGE",
+    "label": "prop:leakage",
+    "section": "8",
+    "statement": "Total-variation bound on normalized preparation bias",
+    "origin": "draft_addition_no_priority_claim",
+    "upstream_audit_ids": [
+      "P04/F04-NOISE"
+    ],
+    "kind": "theorem_or_model_consequence",
+    "endpoint": "exact_within_stated_domain",
+    "assumptions": [
+      "Actual and target class probabilities valid",
+      "Fixed linear class response at one separation",
+      "Known response range"
+    ],
+    "proof_source": "source/paper.tex",
+    "proof_label": "prop:leakage",
+    "dedicated_method_suffixes": [
+      25,
+      26,
+      31,
+      32
+    ],
+    "reproduction": "dedicated_checks_replayed_normal_and_optimized",
+    "formal_verification": "not_formalized_or_accepted_by_a_proof_assistant",
+    "empirical_status": "no_new_measurement",
+    "historical_priority": "not_claimed",
+    "external_peer_review": "not_obtained",
+    "author_final_approval": "pending"
+  },
+  {
+    "id": "PUB04/RANGE-NULLS",
+    "label": "prop:nulls",
+    "section": "9",
+    "statement": "Common-law residuals and the specified quadratic kinetic extension",
+    "origin": "reproved_inherited",
+    "upstream_audit_ids": [
+      "P04/F04-RANGE"
+    ],
+    "kind": "theorem_or_model_consequence",
+    "endpoint": "exact_within_stated_domain",
+    "assumptions": [
+      "Assigned distinct graph levels",
+      "Same mu eta for all readouts",
+      "Positive extended kinetic eigenvalues"
+    ],
+    "proof_source": "source/paper.tex",
+    "proof_label": "prop:nulls",
+    "dedicated_method_suffixes": [
+      30
+    ],
+    "reproduction": "dedicated_checks_replayed_normal_and_optimized",
+    "formal_verification": "not_formalized_or_accepted_by_a_proof_assistant",
+    "empirical_status": "no_new_measurement",
+    "historical_priority": "not_claimed",
+    "external_peer_review": "not_obtained",
+    "author_final_approval": "pending"
+  }
+]

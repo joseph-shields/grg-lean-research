@@ -1,0 +1,38 @@
+{
+  "edition": "PUB02 working supplement 0.1a matched to unchanged 12 October parent / 17 October 2026",
+  "inputs_sha256": {
+    "sources/PUB02/source/paper.tex": "57671c97be4761220bb30d70df86806a7e7677e51bf1ca0f72240b4ed788fbff",
+    "sources/PUB02/source/supplement.tex": "0efddc9a5a529469ee89a55eeb57bc1bc0642fb0303d507a8baa192472551579",
+    "sources/PUB02/source/parent_identity.tex": "59d535e4532a4cfbf796a487dad28cc2a3f3c7518d5eb82ae55bdc3c79617717",
+    "sources/PUB02/source/references.bib": "e85ed93e595c650758b571eb044ecf6fe7ca9a5760a4f27e0e9e11456653da7b",
+    "sources/PUB02/tex/continuancepaper.sty": "983a926dbe2a74cfa0fdd84409a3d6d36c47547576906c491f4f40b8312c3de5",
+    "sources/PUB02/tex/continuance-evidence.sty": "1b69b520c7b8c60bc629ab7030988dd1f2b6969d2fd557fded8ec7597961e694",
+    "verification/pdf-build/PUB02-working-supplement-2026-10-17-source-aligned/workspace/supplement.tex": "0efddc9a5a529469ee89a55eeb57bc1bc0642fb0303d507a8baa192472551579",
+    "verification/pdf-build/PUB02-working-supplement-2026-10-17-source-aligned/workspace/source/parent_identity.tex": "59d535e4532a4cfbf796a487dad28cc2a3f3c7518d5eb82ae55bdc3c79617717"
+  },
+  "outputs_sha256": {
+    "docs/PUB02 - Working manuscript 2026-10-12.pdf": "077df29fc6c2f0653d19a268700669f2ded7bbacb6cd4a7e079a6e058545af88",
+    "docs/PUB02 - Working supplement 2026-10-17-source-aligned.pdf": "7d0cc3e93b5dd2d9bd79d0d8f183439e952f04cac1295f952517fdd0ce24eec3",
+    "docs/PUB02 - Working PDF and build evidence.md": "e284bb511e9d0217714bbf54f5532026e46905fc633cb7defbba5611d1fad55a",
+    "verification/pdf-build/PUB02-working-supplement-2026-10-17-source-aligned/supplement.pdf": "7d0cc3e93b5dd2d9bd79d0d8f183439e952f04cac1295f952517fdd0ce24eec3"
+  },
+  "receipts_and_patches_sha256": {
+    "verification/pdf-build/PUB02-working-supplement-2026-10-17-source-aligned/RECEIPT.json": "f16ccd5d059ef4cc150259895f7d93ad87fb28fb3afa6621be13866520a28b0e",
+    "verification/pdf-build/PUB02-working-supplement-2026-10-17-source-aligned/supplement.log": "168d2d60163f3bfee516afbd86b2bd4bdbb78195200d3e27a6591db818703396",
+    "verification/pdf-build/PUB02-working-supplement-2026-10-17-source-aligned/supplement.blg": "c66fdfbc322bd7ba6f269af21a8ed7e28580377e9c524ac67dacfdd3309c4c4d",
+    "verification/pdf-build/PUB02-working-supplement-2026-10-17-source-aligned/supplement.bbl": "0450058682526cc935cced5c8009c064c578fc0e2c983a6772e39e0a416d27d8",
+    "verification/pdf-build/PUB02-working-supplement-2026-10-17-source-aligned/qa-contact-sheet.png": "be719d4e4953c60b6320302700acfff29f3f481d18cfc1ec7c12bd55a5ff8581",
+    "verification/pdf-build/PUB02-working-supplement-2026-10-17-source-aligned/qa-page-1.png": "3ebf2500c6a4f8b8271e6f6d378281923aa1c852bddf9caa60bbc9b6bc408055",
+    "verification/pdf-build/PUB02-working-supplement-2026-10-17-source-aligned/qa-page-5.png": "982051c5a62b37ba9617b2972a0675f4da1f7b0d9f16f2fee37fa0baa6865f25",
+    "verification/pdf-build/PUB02-working-supplement-2026-10-17-source-aligned/qa-page-6.png": "5b5f4285fac12b5bdc98acb59842594cb1d67ec44185c5adc80c5a8739883440"
+  },
+  "preserved_originals_sha256": {
+    "docs/PUB02 - Working supplement 2026-10-16.pdf": "669ade9c7b2c03fe2c43bb8685bde74f92fed70692c5959154a9d7a8c54c08ce",
+    "docs/PUB02 - Working supplement 2026-10-12.pdf": "b92e634b99254d890153d2e0b3764baddaebe8184c178af2810312508d0986ab",
+    "sources/PUB02/Verification_Supplement_v0.1.pdf": "6bf0fcf0180efd3be5dc96f531e488a0a378d36d38285813cc003b663bd41640"
+  },
+  "parent_pdf": "docs/PUB02 - Working manuscript 2026-10-12.pdf",
+  "parent_pdf_sha256": "077df29fc6c2f0653d19a268700669f2ded7bbacb6cd4a7e079a6e058545af88",
+  "supplement_pdf": "docs/PUB02 - Working supplement 2026-10-17-source-aligned.pdf",
+  "supplement_pdf_sha256": "7d0cc3e93b5dd2d9bd79d0d8f183439e952f04cac1295f952517fdd0ce24eec3"
+}

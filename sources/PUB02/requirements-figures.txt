@@ -1,0 +1,4 @@
+# Exact mathematical tests use only the Python standard library.
+# Optional figure generation; tested environment:
+matplotlib==3.10.8
+numpy==2.3.5

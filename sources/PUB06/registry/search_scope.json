@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-11",
+  "purpose": "Bounded closest-predecessor review for PUB06",
+  "queries": [
+    "quadrupole tensor reconstruction orbital nodal apsidal precession two orbits",
+    "spherical design quadrupole gradient measurements icosahedron optimal design",
+    "fusion frames erasures tight subspaces icosahedral reconstruction",
+    "counter orbit inclinations quadrupole Lense Thirring cancellation",
+    "weighted least squares nuisance projection E optimal design"
+  ],
+  "primary_sources": "registry/external_sources.json",
+  "finding": "Several central ingredients have clear prior literature; exact task and explicit spectra carry the candidate contribution. No first-priority assertion.",
+  "not_done": "Exhaustive historical survey, independent referee review, or new empirical analysis"
+}

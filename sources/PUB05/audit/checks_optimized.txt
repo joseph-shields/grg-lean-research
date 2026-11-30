@@ -1,0 +1,37 @@
+test_01_pauli_exchange (test_two_spin.TwoSpinChecks.test_01_pauli_exchange) ... ok
+test_02_unitary_and_rotation (test_two_spin.TwoSpinChecks.test_02_unitary_and_rotation) ... ok
+test_03_independent_schrodinger_response (test_two_spin.TwoSpinChecks.test_03_independent_schrodinger_response) ... ok
+test_04_same_marginals_opposite_futures (test_two_spin.TwoSpinChecks.test_04_same_marginals_opposite_futures) ... ok
+test_05_physical_symmetric_null_directions (test_two_spin.TwoSpinChecks.test_05_physical_symmetric_null_directions) ... ok
+test_06_exact_rank_ladder (test_two_spin.TwoSpinChecks.test_06_exact_rank_ladder) ... ok
+test_07_arbitrary_three_settings_obstruction (test_two_spin.TwoSpinChecks.test_07_arbitrary_three_settings_obstruction) ... ok
+test_08_four_generic_settings (test_two_spin.TwoSpinChecks.test_08_four_generic_settings) ... ok
+test_09_half_turns_do_not_suffice (test_two_spin.TwoSpinChecks.test_09_half_turns_do_not_suffice) ... ok
+test_10_exact_fifteen_matrix (test_two_spin.TwoSpinChecks.test_10_exact_fifteen_matrix) ... ok
+test_11_full_state_reconstruction (test_two_spin.TwoSpinChecks.test_11_full_state_reconstruction) ... ok
+test_12_every_scalar_deletion (test_two_spin.TwoSpinChecks.test_12_every_scalar_deletion) ... ok
+test_13_minimal_mean_null_witnesses (test_two_spin.TwoSpinChecks.test_13_minimal_mean_null_witnesses) ... ok
+test_14_angular_identity (test_two_spin.TwoSpinChecks.test_14_angular_identity) ... ok
+test_15_exact_angular_identity (test_two_spin.TwoSpinChecks.test_15_exact_angular_identity) ... ok
+test_16_complete_equal_angle_spectrum (test_two_spin.TwoSpinChecks.test_16_complete_equal_angle_spectrum) ... ok
+test_17_independent_angles_bound (test_two_spin.TwoSpinChecks.test_17_independent_angles_bound) ... ok
+test_18_common_axis_rotation_invariance (test_two_spin.TwoSpinChecks.test_18_common_axis_rotation_invariance) ... ok
+test_19_statistical_covariance (test_two_spin.TwoSpinChecks.test_19_statistical_covariance) ... ok
+test_20_minimax_allocation (test_two_spin.TwoSpinChecks.test_20_minimax_allocation) ... ok
+test_21_bounded_error (test_two_spin.TwoSpinChecks.test_21_bounded_error) ... ok
+test_22_calibration_bound_and_repair (test_two_spin.TwoSpinChecks.test_22_calibration_bound_and_repair) ... ok
+test_23_physical_projection (test_two_spin.TwoSpinChecks.test_23_physical_projection) ... ok
+test_24_confidence_expression (test_two_spin.TwoSpinChecks.test_24_confidence_expression) ... ok
+test_25_redundant_readout_identity (test_two_spin.TwoSpinChecks.test_25_redundant_readout_identity) ... ok
+test_26_calibration_residual (test_two_spin.TwoSpinChecks.test_26_calibration_residual) ... ok
+test_27_undetectable_state_like_error (test_two_spin.TwoSpinChecks.test_27_undetectable_state_like_error) ... ok
+test_28_local_singlet_preparation (test_two_spin.TwoSpinChecks.test_28_local_singlet_preparation) ... ok
+test_29_input_validation (test_two_spin.TwoSpinChecks.test_29_input_validation) ... ok
+test_30_measurement_operator_replay_independence (test_two_spin.TwoSpinChecks.test_30_measurement_operator_replay_independence) ... ok
+test_31_opposite_phase_marginal_cancellation (test_two_spin.TwoSpinChecks.test_31_opposite_phase_marginal_cancellation) ... ok
+test_32_residual_covariance (test_two_spin.TwoSpinChecks.test_32_residual_covariance) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 9.354s
+
+OK

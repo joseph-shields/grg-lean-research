@@ -1,0 +1,69 @@
+Continuance.TidalReconstruction.right_linear_ode_growth_forward {dimension : Nat} (initial final : Real)
+  (coefficient motion : Real → Matrix (Fin dimension) (Fin dimension) Real) (bound : NNReal)
+  (coefficient_bounded :
+    ∀ (time : Real),
+      @Membership.mem Real (Set Real) (@Set.instMembership Real) (@Set.Ico Real Real.instPreorder initial final) time →
+        @LE.le NNReal (@Preorder.toLE NNReal (@PartialOrder.toPreorder NNReal NNReal.instPartialOrder))
+          (@nnnorm (Matrix (Fin dimension) (Fin dimension) Real)
+            (@SeminormedAddGroup.toNNNorm (Matrix (Fin dimension) (Fin dimension) Real)
+              (@SeminormedAddCommGroup.toSeminormedAddGroup (Matrix (Fin dimension) (Fin dimension) Real)
+                (@Matrix.linftyOpSeminormedAddCommGroup (Fin dimension) (Fin dimension) Real (Fin.fintype dimension)
+                  (Fin.fintype dimension)
+                  (@NonUnitalSeminormedRing.toSeminormedAddCommGroup Real
+                    (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing Real
+                      (@SeminormedCommRing.toNonUnitalSeminormedCommRing Real
+                        (@NormedCommRing.toSeminormedCommRing Real Real.normedCommRing)))))))
+            (coefficient time))
+          bound)
+  (motion_continuous :
+    @ContinuousOn Real (Matrix (Fin dimension) (Fin dimension) Real)
+      (@UniformSpace.toTopologicalSpace Real (@PseudoMetricSpace.toUniformSpace Real Real.pseudoMetricSpace))
+      (@instTopologicalSpaceMatrix (Fin dimension) (Fin dimension) Real
+        (@UniformSpace.toTopologicalSpace Real (@PseudoMetricSpace.toUniformSpace Real Real.pseudoMetricSpace)))
+      motion (@Set.Icc Real Real.instPreorder initial final))
+  (motion_equation :
+    ∀ (time : Real),
+      @Membership.mem Real (Set Real) (@Set.instMembership Real) (@Set.Ico Real Real.instPreorder initial final) time →
+        @HasDerivWithinAt Real (@DenselyNormedField.toNontriviallyNormedField Real Real.denselyNormedField)
+          (Matrix (Fin dimension) (Fin dimension) Real)
+          (@Matrix.addCommGroup (Fin dimension) (Fin dimension) Real Real.instAddCommGroup)
+          (@Matrix.module (Fin dimension) (Fin dimension) Real Real
+            (@CommSemiring.toSemiring Real
+              (@Semifield.toCommSemiring Real
+                (@Field.toSemifield Real
+                  (@NormedField.toField Real
+                    (@NontriviallyNormedField.toNormedField Real
+                      (@DenselyNormedField.toNontriviallyNormedField Real Real.denselyNormedField))))))
+            Real.instAddCommMonoid
+            (@Semiring.toModule Real
+              (@CommSemiring.toSemiring Real
+                (@Semifield.toCommSemiring Real
+                  (@Field.toSemifield Real
+                    (@NormedField.toField Real
+                      (@NontriviallyNormedField.toNormedField Real
+                        (@DenselyNormedField.toNontriviallyNormedField Real Real.denselyNormedField))))))))
+          (@instTopologicalSpaceMatrix (Fin dimension) (Fin dimension) Real
+            (@UniformSpace.toTopologicalSpace Real (@PseudoMetricSpace.toUniformSpace Real Real.pseudoMetricSpace)))
+          ⋯ motion
+          (@HMul.hMul (Matrix (Fin dimension) (Fin dimension) Real) (Matrix (Fin dimension) (Fin dimension) Real)
+            (Matrix (Fin dimension) (Fin dimension) Real)
+            (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (Fin dimension) (Fin dimension) (Fin dimension) Real
+              (Fin.fintype dimension) Real.instMul Real.instAddCommMonoid)
+            (motion time) (coefficient time))
+          (@Set.Ici Real Real.instPreorder time) time)
+  (time : Real) :
+  @Membership.mem Real (Set Real) (@Set.instMembership Real) (@Set.Icc Real Real.instPreorder initial final) time →
+    @LE.le Real Real.instLE
+      (@norm (Matrix (Fin dimension) (Fin dimension) Real)
+        (@NormedRing.toNorm (Matrix (Fin dimension) (Fin dimension) Real)
+          (@Matrix.linftyOpNormedRing (Fin dimension) Real (Fin.fintype dimension)
+            (@NormedCommRing.toNormedRing Real Real.normedCommRing) (instDecidableEqFin dimension)))
+        (motion time))
+      (gronwallBound
+        (@norm (Matrix (Fin dimension) (Fin dimension) Real)
+          (@NormedRing.toNorm (Matrix (Fin dimension) (Fin dimension) Real)
+            (@Matrix.linftyOpNormedRing (Fin dimension) Real (Fin.fintype dimension)
+              (@NormedCommRing.toNormedRing Real Real.normedCommRing) (instDecidableEqFin dimension)))
+          (motion initial))
+        (↑bound) (@OfNat.ofNat Real (nat_lit 0) (@Zero.toOfNat0 Real Real.instZero))
+        (@HSub.hSub Real Real Real (@instHSub Real Real.instSub) time initial))

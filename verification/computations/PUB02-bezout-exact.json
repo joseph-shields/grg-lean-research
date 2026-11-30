@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "source_tex_sha256": "ff17714066daab4dcb7da941c19698a95deac071faf3b43d0daabcb054be4f59",
+  "implementation_source_sha256": "7b5cfc60ab08fd3501055bdde02421dbb115adf9fc84cf8497b63d16f7b0fb7b",
+  "lean_source_sha256": "e776da292a89978bf7aa02029dd28f52f67c9fe313aaf78ff0d23f57518e4641",
+  "method": "Independent math.gcd plus exact dot product and coefficient-length checks of the supplied Python function",
+  "exhaustive_nonnegative_lists": 7380,
+  "small_value_range": [
+    0,
+    8
+  ],
+  "small_length_range": [
+    1,
+    4
+  ],
+  "large_cases": 4,
+  "scope": "Bounded source-code cross-check on nonnegative nonempty lists. Lean proves the source-aligned loop in that domain; negative standalone inputs and Python runtime semantics remain separate."
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "source_archive": "Continuance_1.10_Expansion_Source_and_Verification.zip",
+    "member": "Continuance_1_10_Expansion/audit/expansion_checks_opt0.json",
+    "copied_path": "inputs/Continuance_1_10_Expansion/audit/expansion_checks_opt0.json",
+    "sha256": "c4c09b11f0d111a7217257e9ff729699d5e9a97829936ae80f4b1b8c2dbe200b",
+    "bytes": 1471
+  },
+  {
+    "source_archive": "Continuance_1.10_Expansion_Source_and_Verification.zip",
+    "member": "Continuance_1_10_Expansion/code/test_expansion.py",
+    "copied_path": "inputs/Continuance_1_10_Expansion/code/test_expansion.py",
+    "sha256": "d883a71f8bec95055f056a0f14908ec61685a61191a8e5b9fb7b73588599cbc7",
+    "bytes": 13912
+  },
+  {
+    "source_archive": "Continuance_1.10_Expansion_Source_and_Verification.zip",
+    "member": "Continuance_1_10_Expansion/source/Continuance_1.10_New_Foundations_and_Bridges.md",
+    "copied_path": "inputs/Continuance_1_10_Expansion/source/Continuance_1.10_New_Foundations_and_Bridges.md",
+    "sha256": "a5ee2569b76e0b4dac46d3c01bd0b4f6ebb4c52005bc51678c4fca74f5e3e7b9",
+    "bytes": 88068
+  },
+  {
+    "source_archive": "Number_Ocean_Integrated_Structure_v0_5_Research.zip",
+    "member": "Number_Ocean_Integrated_Audit_v0_5/NUMBER_OCEAN_INTEGRATED_STRUCTURE_v0_5.md",
+    "copied_path": "inputs/Number_Ocean_Integrated_Audit_v0_5/NUMBER_OCEAN_INTEGRATED_STRUCTURE_v0_5.md",
+    "sha256": "d7cbbd53a59d174fcad9bf77e12ef8ef21345e66c4bed5288fa1589e98a33822",
+    "bytes": 31357
+  },
+  {
+    "source_archive": "Number_Ocean_Integrated_Structure_v0_5_Research.zip",
+    "member": "Number_Ocean_Integrated_Audit_v0_5/audit/source_research_zip/Number_Ocean_Lawbook_v0_4/NUMBER_OCEAN_LAWBOOK_v0_4.md",
+    "copied_path": "inputs/Number_Ocean_Integrated_Audit_v0_5/audit/source_research_zip/Number_Ocean_Lawbook_v0_4/NUMBER_OCEAN_LAWBOOK_v0_4.md",
+    "sha256": "61a5094b5535e7f43bc9e199c0a570038fb22610c790229d06f4da5083fd3715",
+    "bytes": 34869
+  },
+  {
+    "source_archive": "Number_Ocean_Integrated_Structure_v0_5_Research.zip",
+    "member": "Number_Ocean_Integrated_Audit_v0_5/audit/source_research_zip/Number_Ocean_Lawbook_v0_4/data/base_modulus_phase_atlas.csv",
+    "copied_path": "inputs/Number_Ocean_Integrated_Audit_v0_5/audit/source_research_zip/Number_Ocean_Lawbook_v0_4/data/base_modulus_phase_atlas.csv",
+    "sha256": "1b67aae33c59de12c52bf3cb5601bdb7aed7128217f053a6142cb89729b83ea0",
+    "bytes": 130455
+  },
+  {
+    "source_archive": "Number_Ocean_Integrated_Structure_v0_5_Research.zip",
+    "member": "Number_Ocean_Integrated_Audit_v0_5/audit/source_research_zip/Number_Ocean_Lawbook_v0_4/data/orbit_recoverability_atlas.csv",
+    "copied_path": "inputs/Number_Ocean_Integrated_Audit_v0_5/audit/source_research_zip/Number_Ocean_Lawbook_v0_4/data/orbit_recoverability_atlas.csv",
+    "sha256": "e26b60874153a3b2e91d5053726deaa42759df24b93291e0c1f35f52a0235c3c",
+    "bytes": 56668
+  },
+  {
+    "source_archive": "Number_Ocean_Integrated_Structure_v0_5_Research.zip",
+    "member": "Number_Ocean_Integrated_Audit_v0_5/audit/source_research_zip/Number_Ocean_Lawbook_v0_4/data/polynomial_resonance_atlas.csv",
+    "copied_path": "inputs/Number_Ocean_Integrated_Audit_v0_5/audit/source_research_zip/Number_Ocean_Lawbook_v0_4/data/polynomial_resonance_atlas.csv",
+    "sha256": "5cd12065feb89628c46b1a4f4bbbfd40b7645c1eedf9702c23724450bf5e116d",
+    "bytes": 57407
+  },
+  {
+    "source_archive": "Number_Ocean_Integrated_Structure_v0_5_Research.zip",
+    "member": "Number_Ocean_Integrated_Audit_v0_5/audit/source_research_zip/Number_Ocean_Lawbook_v0_4/number_ocean_laws.py",
+    "copied_path": "inputs/Number_Ocean_Integrated_Audit_v0_5/audit/source_research_zip/Number_Ocean_Lawbook_v0_4/number_ocean_laws.py",
+    "sha256": "2bcebf3277718a76989171beba3689165e1554a090e7a2a88cb81158d99a0c36",
+    "bytes": 22895
+  },
+  {
+    "source_archive": "Number_Ocean_Integrated_Structure_v0_5_Research.zip",
+    "member": "Number_Ocean_Integrated_Audit_v0_5/audit/source_research_zip/Number_Ocean_Lawbook_v0_4/test_number_ocean_laws.py",
+    "copied_path": "inputs/Number_Ocean_Integrated_Audit_v0_5/audit/source_research_zip/Number_Ocean_Lawbook_v0_4/test_number_ocean_laws.py",
+    "sha256": "a2c2a47406a27d30507b75f74f286697fe704195e56eaf0fb45a45a4c11704f1",
+    "bytes": 10631
+  },
+  {
+    "source_archive": "Number_Ocean_Integrated_Structure_v0_5_Research.zip",
+    "member": "Number_Ocean_Integrated_Audit_v0_5/code/build_evidence.py",
+    "copied_path": "inputs/Number_Ocean_Integrated_Audit_v0_5/code/build_evidence.py",
+    "sha256": "29fe968271410b193b5823f6c692f58a04d4781dc81c97aab86f309ef63fb589",
+    "bytes": 5035
+  },
+  {
+    "source_archive": "Number_Ocean_Integrated_Structure_v0_5_Research.zip",
+    "member": "Number_Ocean_Integrated_Audit_v0_5/code/integrated_ocean.py",
+    "copied_path": "inputs/Number_Ocean_Integrated_Audit_v0_5/code/integrated_ocean.py",
+    "sha256": "a41f48325905f6c275a2d5751c6bcf61d3b7d4f213777f9da6a23d512ba75dc1",
+    "bytes": 8147
+  },
+  {
+    "source_archive": "Number_Ocean_Integrated_Structure_v0_5_Research.zip",
+    "member": "Number_Ocean_Integrated_Audit_v0_5/code/make_figures.py",
+    "copied_path": "inputs/Number_Ocean_Integrated_Audit_v0_5/code/make_figures.py",
+    "sha256": "9e646f694a8bbedafec1c9a090ceded7408dc25aa714e33d2ea431da1b78a107",
+    "bytes": 1841
+  },
+  {
+    "source_archive": "Number_Ocean_Integrated_Structure_v0_5_Research.zip",
+    "member": "Number_Ocean_Integrated_Audit_v0_5/code/test_integrated_ocean.py",
+    "copied_path": "inputs/Number_Ocean_Integrated_Audit_v0_5/code/test_integrated_ocean.py",
+    "sha256": "279b9958c357fb14f9b1617f28aedd6b153817ca2460806fa1aeb9ce5f707f18",
+    "bytes": 11572
+  },
+  {
+    "source_archive": "Number_Ocean_Integrated_Structure_v0_5_Research.zip",
+    "member": "Number_Ocean_Integrated_Audit_v0_5/data/integrated_test_results.json",
+    "copied_path": "inputs/Number_Ocean_Integrated_Audit_v0_5/data/integrated_test_results.json",
+    "sha256": "5b81a2ae4f9523a17ed653ad2b0c904efe3700c3eb9e4e26da06bbe30b0abcad",
+    "bytes": 2071
+  },
+  {
+    "source_archive": "Number_Ocean_Integrated_Structure_v0_5_Research.zip",
+    "member": "Number_Ocean_Integrated_Audit_v0_5/audit/source_complete_zip/Number_Ocean_Lawbook_v0_4/NUMBER_OCEAN_LAWBOOK_v0_4.md",
+    "copied_path": "inputs/Number_Ocean_v0_4_22_Law_Branch.md",
+    "sha256": "51666eea3bee15adf1ecc0e53fc3c552af9636f86d1edc57f989b7857856d2f2",
+    "bytes": 29357
+  }
+]

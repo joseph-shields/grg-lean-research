@@ -1,0 +1,9 @@
+⚠ [1908/1910] Built Continuance.ScheduledRecovery.PrimeSupport (1.6s)
+warning: Continuance/ScheduledRecovery/PrimeSupport.lean:258:0: automatically included section variable(s) unused in theorem `Continuance.ScheduledRecovery.composite_support_weights_nonempty`:
+  [NeZero modulus]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero modulus] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [1909/1910] Built Continuance (1.0s)
+Build completed successfully (1910 jobs).

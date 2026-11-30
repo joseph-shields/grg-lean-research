@@ -1,0 +1,14 @@
+INFO - This is Biber 2.20
+INFO - Logfile is '/tmp/tidal-reconstruction-build-yw1jffh5/paper/paper.blg'
+INFO - Reading '/tmp/tidal-reconstruction-build-yw1jffh5/paper/paper.bcf'
+INFO - Found 5 citekeys in bib section 0
+INFO - Processing section 0
+INFO - Looking for bibtex file 'source/references.bib' for section 0
+INFO - LaTeX decoding ...
+INFO - Found BibTeX data source 'source/references.bib'
+INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'en-US'
+INFO - No sort tailoring available for locale 'en-US'
+INFO - Writing '/tmp/tidal-reconstruction-build-yw1jffh5/paper/paper.bbl' with encoding 'UTF-8'
+INFO - Output to /tmp/tidal-reconstruction-build-yw1jffh5/paper/paper.bbl

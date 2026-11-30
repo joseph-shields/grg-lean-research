@@ -1,0 +1,20 @@
+{
+  "successful": false,
+  "jobs": [
+    {
+      "document": "paper",
+      "step": 1,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/tidal-reconstruction-build-ii6ixx11/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-10T14:58:10.662057+00:00",
+      "finished_utc": "2026-10-10T14:58:13.717236+00:00",
+      "exit_code": 1,
+      "log_sha256": "23dc1339f4bc767f90c50dd9ee6a78d6dcb527a23288a09364f89590a2dc66fe"
+    }
+  ]
+}

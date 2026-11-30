@@ -1,0 +1,46 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:159:23: error: unsolved goals
+h8 : Real.sin (Real.pi * 8) = 0
+⊢ Real.pi * (1 / 4) + Real.sin (Real.pi * 8) * (-1 / 32) = Real.pi * (1 / 4)
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:163:12: warning: This simp argument is unused:
+  h8
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:168:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:173:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:178:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:183:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:188:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:193:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:198:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:203:80: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:208:79: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:213:79: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`

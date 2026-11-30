@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Word bins and balance proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — full-space word bins and balance</h1>
+<p><strong>Source:</strong> the unnumbered word-bin equation and following sentence after Theorem 5, <code>PUB01/paper.tex</code>, lines 283–287. <strong>Status:</strong> Lean checked for all positive moduli and bases, all widths, and valid words $0\le w&lt;\beta^k$.</p>
+<h2>Claim in plain language</h2>
+<p>Let $q&gt;0$, $\beta&gt;0$, and $M=\beta^k$. A canonical state is an integer $0\le r&lt;q$. It prints word $w$ when $\lfloor Mr/q\rfloor=w$. For every valid word $0\le w&lt;M$, the number of states printing it is</p>
+<p>$$C_k(w)=\left\lceil\frac{(w+1)q}{M}\right\rceil-\left\lceil\frac{wq}{M}\right\rceil.$$</p>
+<p>Each count is either $\lfloor q/M\rfloor$ or $\lfloor q/M\rfloor+1$. Thus any two full-space word counts differ by at most one. The claim includes empty bins when $M&gt;q$.</p>
+<h2>Why the formula holds</h2>
+<p>The quotient equals $w$ exactly when $wq\le Mr&lt;(w+1)q$. Since $M&gt;0$, the integer states are precisely</p>
+<p>$$\left\lceil\frac{wq}{M}\right\rceil\le r&lt;\left\lceil\frac{(w+1)q}{M}\right\rceil.$$</p>
+<p>The valid-word condition puts the upper endpoint at or below $q$, so this interval already lies in the canonical state space. Counting its integers gives the ceiling difference. Write $q=aM+s$ with $0\le s&lt;M$. Then the count is $a$ plus the change between $\lceil ws/M\rceil$ and $\lceil(w+1)s/M\rceil$. That change is either zero or one because the numerator grows by $s&lt;M$.</p>
+<h2>Exact Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Source step</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Full canonical-state bin</td>
+<td><code>wordBinStates</code></td>
+</tr>
+<tr>
+<td>Half-open integer interval</td>
+<td><code>word_bin_states_eq_interval</code></td>
+</tr>
+<tr>
+<td>Printed ceiling-difference equation</td>
+<td><code>word_bin_count_formula</code></td>
+</tr>
+<tr>
+<td>Count is floor or ceiling of the average</td>
+<td><code>word_bin_count_floor_or_ceil</code></td>
+</tr>
+<tr>
+<td>Pairwise counts differ by at most one</td>
+<td><code>word_bin_counts_differ_at_most_one</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/WordBinCount.lean</code>. This counts all $q$ canonical states. Counts along a chosen orbit require intersecting each bin with that orbit; no orbit-balance claim follows from this proof. The source's $q,\beta\ge2$ assumptions imply the positive assumptions used in Lean. Independent mathematical review remains open.</p>
+<p>PUB01 result map · Theorem 5 proof · All proof packages</p></body></html>

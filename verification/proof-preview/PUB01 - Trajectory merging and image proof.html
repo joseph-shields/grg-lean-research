@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Trajectory merging and image proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — trajectory merging and finite images</h1>
+<p><strong>Source:</strong> frozen <code>PUB01/paper.tex</code>, lines 207–210 in the cycle and transient section. <strong>Status:</strong> the two displayed trajectory formulas are Lean checked. The preceding prime power split and the following shell cycle inventory remain under audit.</p>
+<h2>When two trajectories merge</h2>
+<p>The update is multiplication by $\beta$ modulo $q$. After $n$ updates, states $r$ and $s$ therefore agree exactly when their difference is killed by $\beta^n$:</p>
+<p>$$T^n(r)=T^n(s)\quad\Longleftrightarrow\quad q\mid\beta^n(r-s).$$</p>
+<p>Lean proves this for any positive modulus, natural base and step count, and any two canonical residues. In the integer expression, $r$ and $s$ are their canonical representatives. The test also covers $n=0$; at that step it reduces to equality of states.</p>
+<h2>How many states remain after $n$ updates</h2>
+<p>Multiplication by $\beta^n$ maps the $q$ residues onto exactly</p>
+<p>$$|\operatorname{im}T^n|=\frac{q}{\gcd(q,\beta^n)}$$</p>
+<p>residues. The proof identifies the iterated update with the already checked additive scalar map. Its image cardinality is the quotient by the gcd of the modulus and the scalar. The polynomial residue lemma shows that reducing $\beta^n$ modulo $q$ leaves this gcd unchanged.</p>
+<p>These formulas describe a <strong>finite step</strong>. The source's maximum transient entry time, eventual image size and shell cycle counts require additional claims about prime power factors and multiplicative orders. They have not been marked checked by this page.</p>
+<h2>A conditional bridge to the eventual image</h2>
+<p>Suppose a supplied factorization $q=q_{\rm tr}q_{\rm cyc}$ satisfies $\gcd(q_{\rm cyc},\beta)=1$ and $q_{\rm tr}\mid\beta^h$. Lean proves three consequences for every $n\ge h$:</p>
+<ol>
+<li>Every state on the $q_{\rm tr}$ component has reached zero.</li>
+<li>Multiplication by $\beta$ permutes the $q_{\rm cyc}$ component.</li>
+<li>The full image has exactly $q_{\rm cyc}$ states.</li>
+</ol>
+<p>These are <em>conditional</em> results: the module does not yet construct the source's complete prime power factors, prove that its displayed valuation maximum gives the least uniform $h$, or identify the Chinese remainder coordinates. The third result follows from the finite-step image formula because the gcd is exactly $q_{\rm tr}$ once that factor divides $\beta^h$.</p>
+<h2>Exact Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Source formula</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T^n(r)=T^n(s)\iff q\mid\beta^n(r-s)$</td>
+<td><code>trajectories_merge_iff_dvd</code></td>
+</tr>
+<tr>
+<td>$\lvert\operatorname{im}T^n\rvert=q/\gcd(q,\beta^n)$</td>
+<td><code>trajectory_image_card</code></td>
+</tr>
+<tr>
+<td>Eventual image size, given an explicit split and divisibility bound</td>
+<td><code>eventual_image_card_of_split</code></td>
+</tr>
+<tr>
+<td>Cyclic-component permutation and transient-component zero</td>
+<td><code>cyclic_component_bijective</code>; <code>transient_component_zero</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/CycleTransient.lean</code>. The proof uses <code>modular_successor_iterate</code>, <code>scalar_reading_image_card</code> and <code>polynomial_residue_gcd</code>; the last two were already checked in the numbered Theorem 2 package. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Supporting inventory · Theorem 2 · PUB01 result map</p></body></html>

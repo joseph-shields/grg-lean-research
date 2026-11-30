@@ -1,0 +1,72 @@
+Continuance/OrbitalQuadrupole/KeplerClock.lean:27:43: error: linarith failed to find a contradiction
+e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hscont : Continuous fun f => Real.sin (f / 2)
+hncont : Continuous fun f => eccentricStretch e * Real.cos (f / 2)
+hs0 : Tendsto (fun f => Real.sin (f / 2)) (𝓝[>] 0) (𝓝 0)
+f : ℝ
+hf0 : f ∈ Ioi 0
+hf1 : f < 2 * Real.pi
+a✝ : f / 2 ≤ 0
+⊢ False
+failed
+Continuance/OrbitalQuadrupole/KeplerClock.lean:56:57: error: linarith failed to find a contradiction
+e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hscont : Continuous fun f => Real.sin (f / 2)
+hncont : Continuous fun f => eccentricStretch e * Real.cos (f / 2)
+hs0 : Tendsto (fun f => Real.sin (f / 2)) (𝓝[<] (2 * Real.pi)) (𝓝 0)
+f : ℝ
+hf1 : f ∈ Iio (2 * Real.pi)
+hf0 : 0 < f
+a✝ : Real.pi ≤ f / 2
+⊢ False
+failed
+Continuance/OrbitalQuadrupole/KeplerClock.lean:83:2: error: Type mismatch: After simplification, term
+  h
+ has type
+  @Tendsto ℝ ℝ (fun f => √(a ^ 3 / mu) * (eccentricAnomalyInterior e f - e * Real.sin (eccentricAnomalyInterior e f)))
+    (𝓝[>] 0) (𝓝 0)
+but is expected to have type
+  @Tendsto ℝ ℝ (keplerClockInterior mu a e) (𝓝[>] 0) (𝓝 0)
+Continuance/OrbitalQuadrupole/KeplerClock.lean:133:36: error: Application type mismatch: The argument
+  hy0
+has type
+  y ∈ Ioi 0
+but is expected to have type
+  ?m.128 < ?m.127
+in the application
+  not_le.mpr hy0
+Continuance/OrbitalQuadrupole/KeplerClock.lean:129:81: error: unsolved goals
+mu a e : ℝ
+hmu : 0 < mu
+ha : 0 < a
+he0 : 0 ≤ e
+he1 : e < 1
+hf : 0 ∈ Icc 0 (2 * Real.pi)
+y : ℝ
+hy0 : y ∈ Ioi 0
+hy1 : y < 2 * Real.pi
+⊢ y ≤ 0 → 0 = keplerClockInterior mu a e y
+Continuance/OrbitalQuadrupole/KeplerClock.lean:145:52: error: Application type mismatch: The argument
+  hy1
+has type
+  y ∈ Iio (2 * Real.pi)
+but is expected to have type
+  ?m.294 < ?m.293
+in the application
+  not_le.mpr hy1
+Continuance/OrbitalQuadrupole/KeplerClock.lean:141:87: error: unsolved goals
+mu a e : ℝ
+hmu : 0 < mu
+ha : 0 < a
+he0 : 0 ≤ e
+he1 : e < 1
+hf : 2 * Real.pi ∈ Icc 0 (2 * Real.pi)
+hstart : ¬2 * Real.pi = 0
+y : ℝ
+hy1 : y ∈ Iio (2 * Real.pi)
+hy0 : 0 < y
+⊢ 2 * Real.pi ≤ y → orbitPeriod mu a = keplerClockInterior mu a e y

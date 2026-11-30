@@ -1,0 +1,20 @@
+test_01_saved_regime_atlas_independently (__main__.IntegratedAudit.test_01_saved_regime_atlas_independently) ... ok
+test_02_all_resonance_rows_reproduced (__main__.IntegratedAudit.test_02_all_resonance_rows_reproduced) ... ok
+test_03_polynomial_normal_form_and_action (__main__.IntegratedAudit.test_03_polynomial_normal_form_and_action) ... ok
+test_04_polynomial_kernel_image (__main__.IntegratedAudit.test_04_polynomial_kernel_image) ... ok
+test_05_joint_readout_recovery (__main__.IntegratedAudit.test_05_joint_readout_recovery) ... ok
+test_06_CRT_synchronized_mirrors (__main__.IntegratedAudit.test_06_CRT_synchronized_mirrors) ... ok
+test_07_recurrence_carries_and_digit_transport (__main__.IntegratedAudit.test_07_recurrence_carries_and_digit_transport) ... ok
+test_08_exact_word_spectral_source_identity (__main__.IntegratedAudit.test_08_exact_word_spectral_source_identity) ... ok
+test_09_Fourier_transfer_numerical_confirmation (__main__.IntegratedAudit.test_09_Fourier_transfer_numerical_confirmation) ... ok
+test_10_graph_determinism_iff_injective_on_invariant_sets (__main__.IntegratedAudit.test_10_graph_determinism_iff_injective_on_invariant_sets) ... ok
+test_11_1553_language_and_forbidden_paths (__main__.IntegratedAudit.test_11_1553_language_and_forbidden_paths) ... ok
+test_12_full_dynamical_symmetry_count (__main__.IntegratedAudit.test_12_full_dynamical_symmetry_count) ... ok
+test_13_additive_maps_across_moduli (__main__.IntegratedAudit.test_13_additive_maps_across_moduli) ... ok
+test_14_fraction_normalization (__main__.IntegratedAudit.test_14_fraction_normalization) ... ok
+test_15_exact_onset_of_polynomial_rules (__main__.IntegratedAudit.test_15_exact_onset_of_polynomial_rules) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.433s
+
+OK

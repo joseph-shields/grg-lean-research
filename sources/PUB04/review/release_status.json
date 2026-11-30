@@ -1,0 +1,17 @@
+{
+  "manuscript_id": "PUB04",
+  "version": "0.1",
+  "drafting_authorized": true,
+  "publication_authorized": false,
+  "submitted": false,
+  "published": false,
+  "doi": null,
+  "venue": null,
+  "author_final_content_review": "pending",
+  "external_specialist_review": "pending",
+  "local_pc_reproduction": "not_run",
+  "public_evidence_and_rights": "pending",
+  "licence_choice": "pending",
+  "style": "Research main / Evidence supplement",
+  "scope": "Author-review scientific manuscript and supporting code; no empirical apparatus or new field law"
+}

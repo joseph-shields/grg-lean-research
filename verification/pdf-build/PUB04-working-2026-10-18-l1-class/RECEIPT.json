@@ -1,0 +1,55 @@
+{
+  "document": "PUB04 proof-aligned working manuscript 0.1e, 18 October 2026",
+  "status": "rendered_with_resolved_bibliography_and_visually_checked; frozen_source_Proposition_2_1_remains_partial",
+  "working_source": "/home/joe/Work/continuance-proof-packages/sources/PUB04/source/paper.tex",
+  "working_source_sha256": "bf85a2dc45a359cbc506ee93b56383164b2f1388ca08dfc82cc5733b0996558b",
+  "working_markdown": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md",
+  "working_markdown_sha256": "736897e0813f3e4990b43fd19e3944e1c11173996834f5e896e3dab65243f415",
+  "bibliography_source": "/home/joe/Work/continuance-proof-packages/sources/PUB04/source/references.bib",
+  "bibliography_source_sha256": "08aeaa1e8f30736875fc25d9c8015de7e4d25114bb078620aebd538e87fb7cef",
+  "working_pdf": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Working manuscript 2026-10-18.pdf",
+  "working_pdf_sha256": "1bf8a19bf8df7d0e58b7409d4131631d59a034421c52602eddeebb9d2ce1cb51",
+  "frozen_source": "/home/joe/Work/Continuance_Seven_Paper_Review_Set_v0.1/review/source_snapshots/PUB04/paper.tex",
+  "frozen_source_sha256": "043299530531dc912957b3788390484330d307867b8e1c40bd7c494c3a7e1081",
+  "preserved_0_1d_source": "/home/joe/Work/continuance-proof-packages/verification/working-editions/PUB04-0.1d/paper.tex",
+  "preserved_0_1d_source_sha256": "76cf2e9b909770ca9e7db516fd9c53a81557c32d0bbf17d5ba4f0983b28c3e7a",
+  "build_workspace": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB04-working-2026-10-18-l1-class/workspace",
+  "build_command": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH tectonic -C --keep-logs --keep-intermediates -o .. paper.tex",
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17",
+    "biber_binary_sha256": "ff87e30fbc1958acf16a1772973d40eeb7635a9d5ea59f5162df549802c611df"
+  },
+  "build_logs": [
+    "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB04-working-2026-10-18-l1-class/tectonic-biber217.stdout",
+    "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB04-working-2026-10-18-l1-class/tectonic-biber217.stderr",
+    "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB04-working-2026-10-18-l1-class/paper.log",
+    "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB04-working-2026-10-18-l1-class/paper.blg"
+  ],
+  "checks": {
+    "pages": 13,
+    "working_source_copy_exact": true,
+    "published_pdf_copy_exact": true,
+    "references_entries": 10,
+    "undefined_citations": false,
+    "undefined_references": false,
+    "empty_bibliography": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "all_pages_contact_sheet_reviewed": true,
+    "detail_pages_reviewed": [
+      3,
+      13
+    ],
+    "contact_sheet": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB04-working-2026-10-18-l1-class/qa-contact-sheet.png",
+    "contact_sheet_sha256": "1c94746bc5a38660bc0a25da72daf756ad85edeb3df99c8e8ea12a56650b9a12",
+    "proposition_page": 3,
+    "references_page": 13
+  },
+  "limitations": [
+    "The 0.1e working edition adds a separately scoped global L1 almost-everywhere result; the frozen author-review Proposition 2.1 retains unspecified competitor and equality wording and remains partial.",
+    "The preserved 0.1a working supplement is bound to the prior 0.1d manuscript PDF hash, not this 0.1e PDF.",
+    "Rendered and visually reviewed pages do not establish independent mathematical or physical review.",
+    "Native full-page viewing inside Obsidian remains open."
+  ]
+}

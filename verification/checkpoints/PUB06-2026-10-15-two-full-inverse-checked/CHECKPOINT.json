@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-10-15T12:32:23.006389+11:00",
+  "scope": "PUB06 Theorem 4.1 checked for exact two full-vector readings at nonparallel unit normals: one-reading kernel dimension two; two-reading injectivity and exact compatibility iff existence; source Gram-Schmidt frame, s>0, printed E M E\u1d40 inverse and both substitutions. Plain non-Git tree; full verifier receipt has dependency identities.",
+  "files_sha256": {
+    "claim-registry.json": "41fbc8656718e00342d1b44aaaa248ba6811c6c37f8c58824995ddf359f6ce90",
+    "Continuance.lean": "591d0a29b505f1beded5fae1e212bb0c2140a1d5e9b328617ef9fd57c24ad7e8",
+    "AxiomAudit.lean": "05ba3e74062d599a9de0fcfcb51716e8a0a4f8ff0eb415073fd1b6841f2a61d5",
+    "Continuance/OrbitalQuadrupole/TwoFullReadings.lean": "e788eb0e845c6371141ca0d50f508f70b4be87f46566c06ab133cff42b60a9a6",
+    "Continuance/OrbitalQuadrupole/TwoFullCoordinateInverse.lean": "58c8db88f8adbd742011eaadcbdffbbc233b113678ec6e35c2c16ad21849afd3",
+    "Continuance/OrbitalQuadrupole/TwoFullRotatedInverse.lean": "9d671474c16ff3faff3ce9bd2780bbc40717f1e228392a16c5732250aa299f6e",
+    "Continuance/OrbitalQuadrupole/TwoFullFrame.lean": "97e8a041e61da26d47cae65754d2ac8ba836435c28765b5628a564a3e3b263c5",
+    "Continuance/OrbitalQuadrupole/OneFullRank.lean": "8485ec11285d3659994dbcdeb0c6b41849cc5ec983c860799a1ac08efbb67868",
+    "Continuance/OrbitalQuadrupole/PlaneKernel.lean": "ecb9882cdf1da670114b03659fd2971e3c8fb4e9d4141ab314a79ca10bd4d8a8",
+    "Continuance/OrbitalQuadrupole/Readout.lean": "1c164141b031153f32864ee09cee1595f0fc54c41c8fdfe62347169848edda58",
+    "docs/PUB06 - Two full orbital readings proof.md": "f009a1945abe997db32cf4d4c34cce8c567b90543f9c917123ac86a9a6b1cc61",
+    "docs/PUB06 - Proof Package.md": "ab2eb7bf5a87d6b255177fa7031b7ca6fcb3a4983850cbe741ab7401c24fc8f8",
+    "docs/00 - Proof Packages.md": "29ddd6e28866e410961a8e9434e06d7c865731c2b9e6740415f4f6ad57a3bade",
+    "tools/render_indexes.py": "ac2d122d819a03f177734d7100e9a4ff4749ddf078171cfc74d657777529e8eb",
+    "verification/current-proof-receipt.json": "eba2ca4b8e39c8147da9f05813cd8efa2c36d5a318dace83131032a70befec4f",
+    "verification/current-build.log": "503602bd6df06ef4a2543dd236699e655760f08e1f7fb46ffe551fb2af91c566",
+    "verification/current-axioms.log": "cf36fc30b3746e44b6461ec2c505a2db01269dcd2de2522c047d5a9d6616562a",
+    "verification/proof-preview/render-receipt.json": "229e99c2595fb975ec08a98efd70cc5e827323a68f8a7224f0df16231783d96f"
+  }
+}

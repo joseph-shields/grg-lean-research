@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-10-16T12:21:54.473098+11:00",
+  "scope": "PUB04 Proposition 2.1 partial: exact finite abstract orthogonal-projector Green matrix, entrywise radial derivatives, R>0 full matrix equation and zero-sector split. Distributional identity, uniqueness and concrete root-graph spectrum remain open. Plain non-Git tree.",
+  "files_sha256": {
+    "Continuance.lean": "56e648ffff768af6f59390116741f9a7fbea836aa78f54626de2a16982771c07",
+    "Continuance/SourcePairFiltering/GreenFunction.lean": "23e6a073c78464e87491bc8d6ad24dc6a42058181db7249848c77c8de6649772",
+    "Continuance/SourcePairFiltering/GreenAssembly.lean": "05fce4abd27bd428547965bb510c17151f10f4c24584de3a6d1cc7ca5ef72660",
+    "docs/PUB04 - Spectral Green function proof.md": "36a79fab03cfc12f79917f7dada5eacf24471cad9bc921c8f838f46f0b6c4564",
+    "claim-registry.json": "dbd3a40ced56df79d433309b108094d3dcd792f53a29cf68d1fea67714107bc3",
+    "AxiomAudit.lean": "206979e28df7c4e58129f3f0da7b79a8a0f69d8d034409168ca9717179d82c2b",
+    "verification/current-proof-receipt.json": "c96a9d17a9e481e6697b76bf71159ae6457708d506d0c5d5c2e149089eb4d370",
+    "verification/current-build.log": "b2813d09c237c10e8735e013d9f8367f4d148d4d7b84c33ecd6a2a4429d8d0c7",
+    "verification/current-axioms.log": "2988587af47503923cd0dc4908fffef6b6a34c42abebcd594361c332b3460424",
+    "verification/proof-preview/render-receipt.json": "a863b1ec8b83a01b43fe30d31739272ed4045525935e72378c9d6206885c4283"
+  },
+  "source_snapshot_sha256": "043299530531dc912957b3788390484330d307867b8e1c40bd7c494c3a7e1081"
+}

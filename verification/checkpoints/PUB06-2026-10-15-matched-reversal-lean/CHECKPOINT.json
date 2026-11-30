@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-10-15T16:13:07.317506+11:00",
+  "scope": "PUB06 Proposition 6.1 matched orientation Lean checked for exact normalized paired records and centered equal-isotropic tangent-noise moments; odd/even recovery and both printed covariance factors. Plain non-Git proof tree; no physical matching or observational validation.",
+  "files_sha256": {
+    "claim-registry.json": "1121e6e045a33008e70217502dc3c1c39b7d9480a5315776aff4578eaa0d1ad4",
+    "Continuance.lean": "4aa61b3661b5a4af7dd0d901c30e1612a670c0fb2d2aaabaa76b624a2b85ede5",
+    "AxiomAudit.lean": "23cba761ffdd4eaad645eee6a27609571f224c4e9135e05b36c061e374d66c58",
+    "Continuance/OrbitalQuadrupole/MatchedReversal.lean": "c645249304df7bade8f0f8c9169b3889f717a81a8bb41fa3b2fa1224cce6fb86",
+    "docs/PUB06 - Matched orientation separation proof.md": "c0e100583d4838c5abf94cb0f0a32fb41f3e5b9e75d49df0d3d8c15782bf86aa",
+    "docs/PUB06 - Proof Package.md": "917b1a7e2c4c2f82cb7073d56dec02fcefca26687071124696938271260db678",
+    "docs/00 - Proof Packages.md": "56555dd5028fb20773c4079fb0fc209486e694101f13afed25deb23523753eb7",
+    "tools/render_indexes.py": "9cca05535e7c4f211b26ca8f56dc029554af9d98e9d3e6552b42f5052b0fa76e",
+    "verification/current-proof-receipt.json": "adff1730ddffc78da92fef7ee0dc70158fc9f5e003777ee6790466f1542c8219",
+    "verification/current-build.log": "ada1fec887a71171da597088cd7f2d727dda2dce8205cb0ab90a5dd1839cdbdb",
+    "verification/current-axioms.log": "30926bf97a3d6c9636dc0301d9d47f74944092c68c63d19b8010dacb0943836b",
+    "verification/proof-preview/render-receipt.json": "a54a95ca9ad5b11bc255692d6ec067577e8d7bf8816b19de5ac608fd7744eab0",
+    "verification/statement-bindings.json": "d170ae544cc5baa224229f96b267c93c60c21b8b2c5346c25877d8213a728259"
+  },
+  "source_sha256": "c351d93a6c3a1db1aef506b4ca9dc64b6666cd8e73f419a58e319592f8443ecd"
+}

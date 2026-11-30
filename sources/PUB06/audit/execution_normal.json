@@ -1,0 +1,164 @@
+{
+  "manuscript": "PUB06",
+  "version": "0.1",
+  "started_utc": "2026-10-11T02:43:21.765062+00:00",
+  "finished_utc": "2026-10-11T02:43:27.980041+00:00",
+  "duration_s": 6.214976763000095,
+  "command": [
+    "code/run_checks.py"
+  ],
+  "optimized": false,
+  "success": true,
+  "methods": [
+    "test_orbital.Checks.test_01_basis_and_coordinates",
+    "test_orbital.Checks.test_02_quadrupole_force_gradient",
+    "test_orbital.Checks.test_03_kepler_average",
+    "test_orbital.Checks.test_04_force_to_secular_readout",
+    "test_orbital.Checks.test_05_positive_sources",
+    "test_orbital.Checks.test_06_complete_exact_kernel_inventory",
+    "test_orbital.Checks.test_07_perpendicular_blind_witness",
+    "test_orbital.Checks.test_08_two_full_inverse",
+    "test_orbital.Checks.test_09_two_full_invalid_and_consistency",
+    "test_orbital.Checks.test_10_two_full_spectrum",
+    "test_orbital.Checks.test_11_two_full_exact_spectrum_block",
+    "test_orbital.Checks.test_12_balanced_moments",
+    "test_orbital.Checks.test_13_balanced_symbolic_information",
+    "test_orbital.Checks.test_14_balanced_inverse",
+    "test_orbital.Checks.test_15_trace_bound",
+    "test_orbital.Checks.test_16_single_orbit_singular_values",
+    "test_orbital.Checks.test_17_all_erasure_ranks_and_bounds",
+    "test_orbital.Checks.test_18_three_orbit_exact_characteristics",
+    "test_orbital.Checks.test_19_two_erasure_eigenvalues",
+    "test_orbital.Checks.test_20_subspace_overlap",
+    "test_orbital.Checks.test_21_reconstruction_after_erasure",
+    "test_orbital.Checks.test_22_normal_and_gain_error_bound",
+    "test_orbital.Checks.test_23_pseudoinverse_error_bound",
+    "test_orbital.Checks.test_24_weighted_noise",
+    "test_orbital.Checks.test_25_nuisance_profile",
+    "test_orbital.Checks.test_26_nuisance_degeneracy_rejected",
+    "test_orbital.Checks.test_27_residual_blind_and_visible_errors",
+    "test_orbital.Checks.test_28_gaussian_covariance_and_residual",
+    "test_orbital.Checks.test_29_reversal_separation",
+    "test_orbital.Checks.test_30_reversal_raw_rate_signs",
+    "test_orbital.Checks.test_31_pair_covariance",
+    "test_orbital.Checks.test_32_mismatched_reversal_is_not_cancelled",
+    "test_orbital.Checks.test_33_rotation_covariance",
+    "test_orbital.Checks.test_34_input_guards_and_circular_limit"
+  ],
+  "count": 34,
+  "failures": [],
+  "errors": [],
+  "scopes": {
+    "coordinate_roundtrips": {
+      "cases": 40
+    },
+    "kepler_average": {
+      "eccentricities": 6,
+      "max_error": 1.3597399555105182e-16
+    },
+    "independent_force_averages": {
+      "cases": 12,
+      "max_error": 3.5223018078622825e-17
+    },
+    "positive_source_shells": {
+      "cases": 48,
+      "nodes": 200
+    },
+    "exact_direction_subsets": {
+      "count": 127
+    },
+    "two_full_inverse": {
+      "attempted": 180,
+      "completed": 178,
+      "skipped": 2,
+      "max_error": 3.344066863084261e-14
+    },
+    "full_pair_angles": {
+      "count": 201
+    },
+    "fourth_moment_entries": {
+      "count": 81
+    },
+    "balanced_inverses": {
+      "count": 240,
+      "max_error": 1.2591368194996016e-15
+    },
+    "alternative_six_designs": {
+      "count": 160
+    },
+    "orbit_erasure_subsets": {
+      "count": 63,
+      "minimum_eigenvalues": {
+        "1": -5.366145979990945e-17,
+        "2": -8.598525694871413e-17,
+        "3": 0.15278640450004197,
+        "4": 0.39999999999999986,
+        "5": 0.6999999999999998,
+        "6": 1.1999999999999995
+      },
+      "ranks": {
+        "1": [
+          2
+        ],
+        "2": [
+          4
+        ],
+        "3": [
+          5
+        ],
+        "4": [
+          5
+        ],
+        "5": [
+          5
+        ],
+        "6": [
+          5
+        ]
+      }
+    },
+    "exact_triple_classes": {
+      "classes": 2
+    },
+    "erasure_reconstructions": {
+      "count": 42,
+      "max_error": 4.750421701741238e-15
+    },
+    "calibration_bounds": {
+      "count": 200,
+      "max_ratio": 0.5951999411642339
+    },
+    "gaussian_batches": {
+      "count": 16000,
+      "covariance_relative_error": 0.016902773654022256,
+      "residual_mean": 7.033188164649632,
+      "residual_variance": 14.125285749589658
+    },
+    "reversed_pairs": {
+      "cases": 120,
+      "max_Q_error": 1.0235750533041806e-15
+    },
+    "coordinate_rotations": {
+      "cases": 80
+    }
+  },
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "source_hashes": {
+    "code/build_papers.py": "5005b3e470adb44f3e14321fc82afb1d3a0ee331704f94ac0c337ee6cc729212",
+    "code/check_package.py": "83f07ec1c5844486c9f133b51e96a7ad8beffb0dc55f765d0caf20ad8dd649dd",
+    "code/demo.py": "c113ff581115507d29c8a4a1dcefcbdcaf971e1badbc0e54e36c77dae4b8c69b",
+    "code/freeze_records.py": "89dd5ae9943a9834a1cdc84081dd76c3cdc11564bcf69258b182710a67e87621",
+    "code/generate_data.py": "e6a36e3a0bd8b5beffbc5231770f058217415533b4acd63c2dac065822fc1e7c",
+    "code/make_figures.py": "a12a5c7272ea44191cbf7b60cbdafb1a3f96d10eaed1ef7c899cc84317c11595",
+    "code/orbital.py": "7eb8769c3caef12e8a1b45d19a7db15b1844bc5a7b09891d72ea381b21d1c708",
+    "code/replay_inherited.py": "2577360a017a899f805cf2eb0aca8a9a2e638debd686f50fef4bc3d07d5498da",
+    "code/run_checks.py": "22b3398a22be0c1613aaeb96f0d80eeae4290444a3f3f303783f2113c312157b",
+    "code/test_orbital.py": "bcecbcab9fc3dd7876978ffc53189f2642cccbd5c84e5dff6f4a1910fe04b789"
+  }
+}

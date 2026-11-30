@@ -1,0 +1,123 @@
+{
+  "successful": true,
+  "jobs": [
+    {
+      "document": "paper",
+      "step": 1,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/scheduled-recovery-build-qdgtb0dq/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-10T13:02:01.689875+00:00",
+      "finished_utc": "2026-10-10T13:02:04.750669+00:00",
+      "exit_code": 0,
+      "log_sha256": "f0b1e8bdfd210875a502339298cd8a673ea26959a1135bcf3eecd97583b5898e"
+    },
+    {
+      "document": "paper",
+      "step": 2,
+      "command": [
+        "biber",
+        "--input-directory=/tmp/scheduled-recovery-build-qdgtb0dq/paper",
+        "--output-directory=/tmp/scheduled-recovery-build-qdgtb0dq/paper",
+        "paper"
+      ],
+      "started_utc": "2026-10-10T13:02:04.750776+00:00",
+      "finished_utc": "2026-10-10T13:02:05.418858+00:00",
+      "exit_code": 0,
+      "log_sha256": "a2f67fb89bdf0ddcf55833220c4d48f78cf3e9e5bc48ca04d0d3aafc7ba190ef"
+    },
+    {
+      "document": "paper",
+      "step": 3,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/scheduled-recovery-build-qdgtb0dq/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-10T13:02:05.418945+00:00",
+      "finished_utc": "2026-10-10T13:02:08.611333+00:00",
+      "exit_code": 0,
+      "log_sha256": "fc2dbef93283b98e779eec0afc5f1d1c82b4a6e115b4eba1fb7de67b12ef6588"
+    },
+    {
+      "document": "paper",
+      "step": 4,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/scheduled-recovery-build-qdgtb0dq/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-10T13:02:08.611407+00:00",
+      "finished_utc": "2026-10-10T13:02:12.053627+00:00",
+      "exit_code": 0,
+      "log_sha256": "59f8857974feceb03e56cacac37957c8986ba0f69fbc2a3315af4410e2b3d710"
+    },
+    {
+      "document": "supplement",
+      "step": 1,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/scheduled-recovery-build-qdgtb0dq/supplement",
+        "source/supplement.tex"
+      ],
+      "started_utc": "2026-10-10T13:02:12.055376+00:00",
+      "finished_utc": "2026-10-10T13:02:15.084044+00:00",
+      "exit_code": 0,
+      "log_sha256": "3bd79628b4e468d64dbecb362b39f932d845f6b2de5f8d311c17d84636eab199"
+    },
+    {
+      "document": "supplement",
+      "step": 2,
+      "command": [
+        "biber",
+        "--input-directory=/tmp/scheduled-recovery-build-qdgtb0dq/supplement",
+        "--output-directory=/tmp/scheduled-recovery-build-qdgtb0dq/supplement",
+        "supplement"
+      ],
+      "started_utc": "2026-10-10T13:02:15.084119+00:00",
+      "finished_utc": "2026-10-10T13:02:15.823200+00:00",
+      "exit_code": 0,
+      "log_sha256": "c9737c7b33181e2b0e052d499a31239fef2027938b342151f901c506d7a71d4b"
+    },
+    {
+      "document": "supplement",
+      "step": 3,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/scheduled-recovery-build-qdgtb0dq/supplement",
+        "source/supplement.tex"
+      ],
+      "started_utc": "2026-10-10T13:02:15.823403+00:00",
+      "finished_utc": "2026-10-10T13:02:18.803622+00:00",
+      "exit_code": 0,
+      "log_sha256": "c0c61d1bfe728571ef623c38d753083f4a5a3e41e17710a07f38f089417ebc1a"
+    },
+    {
+      "document": "supplement",
+      "step": 4,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/scheduled-recovery-build-qdgtb0dq/supplement",
+        "source/supplement.tex"
+      ],
+      "started_utc": "2026-10-10T13:02:18.803695+00:00",
+      "finished_utc": "2026-10-10T13:02:21.627865+00:00",
+      "exit_code": 0,
+      "log_sha256": "c474e1ebad91c86da8f7dfeae3ef9dc8697a5c5d970155ae54c7a1e3d0294329"
+    }
+  ]
+}

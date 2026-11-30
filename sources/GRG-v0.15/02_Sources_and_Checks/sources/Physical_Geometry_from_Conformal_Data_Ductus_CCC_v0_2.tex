@@ -1,0 +1,791 @@
+\documentclass[10pt,twoside]{scrartcl}
+\usepackage{scientificpaper}
+\usepackage{ductuspaper}
+
+\hypersetup{
+  pdftitle={From Conformal Class to Physical Geometry},
+  pdfauthor={Joseph Shields},
+  pdfsubject={Ductus reconstruction of scale, traversal, and aeon selection in conformal cyclic cosmology},
+  pdfkeywords={conformal cyclic cosmology, Ductus, conformal geometry, physical metric, scale recovery, causal structure, aeon, cosmology}
+}
+
+\renewcommand{\editionname}{Ductus Research Paper 0.2}
+\renewcommand{\editiondate}{5 October 2026}
+
+\newcommand{\ghat}{\widehat g}
+\newcommand{\gcheck}{\check g}
+\newcommand{\Ohat}{\widehat\Omega}
+\newcommand{\Ocheck}{\check\Omega}
+\newcommand{\SigC}{\Sigma_{\!C}}
+\newcommand{\scrI}{\mathscr I}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\GG}{\mathcal G}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\UU}{\mathcal U}
+
+\begin{document}
+
+\makeresearchpapertitle
+  {Conformal geometry and physical reconstruction}
+  {From Conformal Class to Physical Geometry}
+  {A Ductus reconstruction of scale, traversal, and aeon selection in conformal cyclic cosmology}
+  {Joseph Shields}
+
+\paperabstract{Conformal cyclic cosmology (CCC) identifies the remote future of one cosmological spacetime with the conformally stretched beginning of another. The conformal description preserves null structure while leaving a local metric scale undetermined, and the physical selection of the conformal factor remains a recognized problem. This paper asks a narrower question: what physical information is actually required to reconstruct one metric geometry from a conformal description, and which additional statement is required before the reconstructed region can be called an aeon? The analysis uses a Ductus reconstruction protocol: begin from a physical scene and permitted move, tag every input by provenance, retain the smallest future-sufficient state, compare competing geometries against the same readouts, and reject a description at the earliest failure of physical admissibility, sufficiency, native recovery, or empirical agreement. Established results are then organized into a reconstruction ladder. Causal/null data determine conformal structure; freely falling timelike trajectories add projective information; a declared connection/metricity gate separates that information from a metric interpretation; a genuine scale-bearing calibrator selects a metric representative within the admitted geometry class; curvature response tests the recovered connection and field equations; and global completion, not the local conformal map, is what can select an aeon. A general scale-recovery relation is derived for weighted observables. Cosmic expansion supplies a physically transparent intra-aeon reciprocal-scale flow, and adiabatic radiation, temperature and entropy-density scalings provide linked consistency checks rather than independent crossover rulers. For a positive cosmological constant, the future conformal boundary carries a natural normal curvature scale even though its tangential metric remains conformally ambiguous. The result is not a new cosmology: it is a physically explicit audit of what CCC's conformal machinery determines, what it does not, and what measurements or boundary conditions would be required to close the remaining geometry.}
+
+\onepapersentence{A conformal crossover becomes a physical geometry only after every surviving conformal ambiguity is confronted with an independent physical readout; the word \emph{aeon} enters one step later, through global completion rather than through the local conformal map itself.}
+
+\begin{ductusscene}
+The physical scene is this universe as an evolving spacetime: light propagates, massive bodies follow timelike histories, radiation redshifts, local clocks tick, large-scale distances expand, and gravitational structure produces curvature. CCC proposes that the remote future admits a conformal completion and can be matched to another physical metric. The paper does not begin by assuming that the local matching operation already knows that its domain is an entire universe.
+\end{ductusscene}
+
+\begin{ductusquestion}
+Given the same physical scene, which measurements distinguish conformally related descriptions, what is the smallest geometry forced by those measurements, and what extra condition promotes that reconstructed geometry from a local region to an aeon?
+\end{ductusquestion}
+
+\begin{ductusprovenance}
+Established conformal and causal results, the CCC reciprocal construction, the Friedmann expansion laws, and the light/free-fall reconstruction programme are inherited from the cited literature. The Ductus equivalence rule, failure hierarchy, reconstruction ordering, and candidate aeon selector are methodological constructions of this paper. Planck parameters are used only for one numerical illustration and are not fitted here.
+\end{ductusprovenance}
+
+\clearpage
+\tableofcontents
+
+\section{Introduction}
+
+Conformal cyclic cosmology (CCC) proposes that the remote future of an expanding universe can be joined conformally to the Big Bang side of a succeeding cosmology, each complete cosmic history being called an aeon \citep{Penrose2010,MeissnerPenrose2025}. In the standard construction two physical metrics are represented through a common conformal bridge. Near crossover, the disappearance or physical irrelevance of rest-mass scales motivates a description in which null cones and angles remain meaningful while an absolute metric scale is not fixed. This is an intended feature of the proposal, but it creates a technical and physical question: which conformal representative should be identified with the physical metric? Markwell and Stevens call the unique choice of conformal factor a major open problem and compare several proposed prescriptions \citep{MarkwellStevens2023}. Tod's conformal formulations make the same freedom explicit in concrete cosmological models \citep{Tod2015,Tod2024}.
+
+There is a second, logically separate question. A local conformal field equation or crossover relation need not by itself identify the largest spacetime in which that relation is embedded. Calling the globally completed input an \emph{aeon} may be physically appropriate in CCC, but the word is not carried by the local tensor equation. A local geometry, a boundary condition, and a global cosmological completion are different levels of information. Conflating them makes it difficult to see which part of the theory is a geometric identity, which part is a physical matching rule, and which part is the cosmological interpretation.
+
+This paper develops an explicit reconstruction audit. The organising rule is simple: every description faces the same physical experiment. A mathematical difference that cannot change any admitted readout remains an equivalence, not yet a physical distinction. New structure is added only when a new observation requires it. This is closely aligned with established relational reconstruction programmes. Causal order determines conformal structure under suitable causality conditions \citep{HawkingKingMcCarthy1976,Malament1977}; light rays and freely falling trajectories determine conformal and projective structures in the Ehlers--Pirani--Schild (EPS) programme and its later refinements \citep{EhlersPiraniSchild2012,MatveevTrautman2014,MatveevScholz2020}. Recent work also emphasizes that the result depends on the assumed class of connections and parametrizations, so the reconstruction claims must remain typed by their hypotheses \citep{Wheeler2025}.
+
+The contribution here is therefore not the claim that causal structure, free fall, or conformal weighting are new. It is the construction of one physically explicit dependency chain for the CCC problem, with a task-relative equivalence rule, a scale-recovery operator, an expansion-based calibration route, a boundary-scale analysis, and a global aeon selector. Every step is assigned a failure gate. This structure allows the reader to see exactly where established geometry ends and additional physical interpretation begins.
+
+\begin{mechanismsummary}[title={PHYSICAL SWEEP}]
+\centering
+\begin{tikzpicture}[node distance=5mm and 4mm, every node/.style={font=\scriptsize,align=center}]
+\node[draw=SMRule,rounded corners=2pt,inner sep=4pt,fill=DuctusCool] (scene) {physical scene};
+\node[draw=SMRule,rounded corners=2pt,inner sep=4pt,right=of scene] (null) {null / causal\\readouts};
+\node[draw=SMRule,rounded corners=2pt,inner sep=4pt,right=of null] (class) {conformal class $[g]$};
+\node[draw=SMRule,rounded corners=2pt,inner sep=4pt,below=of class] (free) {free fall /\\projective data};
+\node[draw=SMRule,rounded corners=2pt,inner sep=4pt,left=of free] (conn) {connection /\\metricity gate};
+\node[draw=SMRule,rounded corners=2pt,inner sep=4pt,left=of conn] (scale) {independent\\scale readout};
+\node[draw=SMRule,rounded corners=2pt,inner sep=4pt,below=of scale,fill=DuctusGreen] (metric) {physical metric\\$g_{\mathrm{phys}}$};
+\node[draw=SMRule,rounded corners=2pt,inner sep=4pt,right=of metric] (curv) {curvature\\response};
+\node[draw=SMRule,rounded corners=2pt,inner sep=4pt,right=of curv] (mghd) {MGHD};
+\node[draw=SMRule,rounded corners=2pt,inner sep=4pt,below=of mghd] (boundary) {conformal\\completion};
+\node[draw=SMRule,rounded corners=2pt,inner sep=4pt,left=of boundary,fill=DuctusWarm] (aeon) {candidate aeon};
+\draw[-{Latex[length=2mm]},thick] (scene)--(null);
+\draw[-{Latex[length=2mm]},thick] (null)--(class);
+\draw[-{Latex[length=2mm]},thick] (class)--(free);
+\draw[-{Latex[length=2mm]},thick] (free)--(conn);
+\draw[-{Latex[length=2mm]},thick] (conn)--(scale);
+\draw[-{Latex[length=2mm]},thick] (scale)--(metric);
+\draw[-{Latex[length=2mm]},thick] (metric)--(curv);
+\draw[-{Latex[length=2mm]},thick] (curv)--(mghd);
+\draw[-{Latex[length=2mm]},thick] (mghd)--(boundary);
+\draw[-{Latex[length=2mm]},thick] (boundary)--(aeon);
+\end{tikzpicture}
+\end{mechanismsummary}
+
+\section{The reconstruction rule}
+
+\subsection{Physical equivalence is readout-relative}
+
+Let a candidate geometric description be denoted by $G$ and let
+\begin{equation}
+\OO=\{O_1,O_2,\ldots,O_n\}
+\label{eq:observable-set}
+\end{equation}
+be the declared set of physical readouts for the task. These may include causal order, null directions, free-fall trajectories, proper-time ratios, volume, frequency, lensing shear, redshift, curvature response, or boundary data.
+
+\begin{definitionbox}[title={Definition 1 / Exact Ductus physical equivalence}]
+Two descriptions $G_1$ and $G_2$ are physically equivalent for the declared task if their theoretical admitted readouts agree exactly:
+\begin{equation}
+G_1\equiv_{\OO}G_2
+\quad\Longleftrightarrow\quad
+O_i(G_1)=O_i(G_2)
+\quad\text{for every }O_i\in\OO.
+\label{eq:physical-equivalence}
+\end{equation}
+This exact relation is the one used when a quotient or equivalence class is formed.
+\end{definitionbox}
+
+Finite experiments require a separate notion. For declared tolerances $\epsilon_i>0$, write
+\begin{equation}
+G_1\approx_{\OO,\epsilon}G_2
+\quad\Longleftrightarrow\quad
+|O_i(G_1)-O_i(G_2)|\leq\epsilon_i
+\quad\text{for every }O_i\in\OO.
+\label{eq:operational-indistinguishability}
+\end{equation}
+This is operational indistinguishability at the stated resolution; it is not assumed to be transitive and is therefore not used as a mathematical quotient relation.
+
+The exact equivalence is deliberately task-relative. It does not assert that the two geometries are mathematically identical or observationally indistinguishable under every possible experiment. It says only that a distinction which cannot affect the admitted readouts has not yet earned physical work in the present problem.
+
+\begin{ductuscarry}
+The carried state is therefore not ``the simplest equation.'' It is the smallest object that preserves every admitted future readout. If a later experiment needs a distinction that has been compressed away, the state must be reopened.
+\end{ductuscarry}
+
+\subsection{The failure hierarchy}
+
+The usual language of falsification is most natural when a theory predicts a new numerical outcome. A reconstruction language also needs earlier rejection tests. A representation can fail before it reaches a new prediction.
+
+\begin{failuregate}
+A construction is rejected at the first applicable level:
+\begin{enumerate}
+\item \textit{Physical-admissibility failure:} an object, relation or move violates the declared dynamics, causal structure, constraints, constitutive laws or other physical conditions required by the claim.
+\item \textit{Insufficiency:} the carried state lacks a distinction required by the next admitted readout.
+\item \textit{Non-recovery:} reopening the compressed description does not reproduce the native mathematics within the claimed domain and precision.
+\item \textit{Empirical failure:} a genuinely new physical prediction disagrees with independent measurement.
+\end{enumerate}
+A successful redescription need not manufacture a new constant merely to be falsifiable. If it claims only faithful compression, recovery is the decisive test. If it claims new physics, independent measurement becomes mandatory.
+\end{failuregate}
+
+\section{Results}
+
+\subsection{Null structure reaches only a conformal class}
+
+\begin{ductusscene}
+Send light through the same region and record only causal order, light-cone directions and unparameterized null trajectories. Ask which geometry is forced by those records.
+\end{ductusscene}
+
+For a positive conformal rescaling
+\begin{equation}
+\widetilde g_{ab}=e^{2\sigma(x)}g_{ab},
+\label{eq:conformal-rescale}
+\end{equation}
+null vectors remain null and the unparameterized null geodesics are preserved. Under suitable causality assumptions, causal structure determines the metric only up to such a conformal factor \citep{HawkingKingMcCarthy1976,Malament1977}. Therefore a light-only experiment naturally closes on a conformal equivalence class
+\begin{equation}
+[g]=\{e^{2\sigma}g\mid\sigma\in C^{\infty}(M)\}.
+\label{eq:conformal-class}
+\end{equation}
+
+\begin{ductusreadout}
+Null geometry preserves which events can be connected by light and the angular/causal skeleton of the spacetime. It does not by itself determine the numerical proper duration, proper length, frequency normalization or volume associated with one representative.
+\end{ductusreadout}
+
+This is the precise form of the \emph{rate--scale degeneracy}. Along a null path the orientation and path can survive while the affine calibration changes. A statement such as ``the light still goes forward'' is therefore weaker than ``the same physical clock assigns the same rate.''
+
+\begin{ductusresult}{ESTABLISHED CONSEQUENCE + OPERATIONAL INTERPRETATION}
+Null/causal readouts select $[g]$, not a unique $g$. Consequently, a purely null crossover test cannot distinguish conformally related metric representatives by construction. The missing information is not direction but scale-bearing calibration.
+\end{ductusresult}
+
+\subsection{Timelike traversal adds a different geometric role}
+
+\begin{ductusmove}
+Add freely falling massive probes. Their worldlines are timelike and, unlike null geodesics, are not generally preserved as geodesics by an arbitrary conformal rescaling. Record the unparameterized free-fall paths without yet assuming a universal clock calibration.
+\end{ductusmove}
+
+The collection of unparameterized freely falling trajectories defines a projective structure under the standard torsion-free affine assumptions of the EPS programme. Light propagation provides conformal structure; free fall provides projective structure; compatibility sharply reduces the allowed geometry \citep{EhlersPiraniSchild2012,MatveevTrautman2014,MatveevScholz2020}. The precise conclusion depends on the admitted connection class, as emphasized in recent extensions \citep{Wheeler2025}. This paper therefore uses the conservative statement: timelike/free-fall data carry information that a null-only conformal class discards.
+
+\begin{battleroyale}
+\begin{center}
+\begin{tikzpicture}[node distance=5mm, every node/.style={font=\small,align=center}]
+\node[draw=SMRule,rounded corners=2pt,inner sep=5pt,fill=DuctusCool] (c) {causal order / null rays};
+\node[draw=SMRule,rounded corners=2pt,inner sep=5pt,below=of c] (cf) {conformal class $[g]$};
+\node[draw=SMRule,rounded corners=2pt,inner sep=5pt,below=of cf] (p) {free-fall paths / projective data};
+\node[draw=SMRule,rounded corners=2pt,inner sep=5pt,below=of p] (w) {compatible connection class};
+\node[draw=SMRule,rounded corners=2pt,inner sep=5pt,below=of w] (s) {independent scale readout};
+\node[draw=SMRule,rounded corners=2pt,inner sep=5pt,below=of s,fill=DuctusGreen] (g) {candidate physical metric $g_{\mathrm{phys}}$};
+\draw[-{Latex[length=2.2mm]},thick] (c)--(cf);
+\draw[-{Latex[length=2.2mm]},thick] (cf)--(p);
+\draw[-{Latex[length=2.2mm]},thick] (p)--(w);
+\draw[-{Latex[length=2.2mm]},thick] (w)--(s);
+\draw[-{Latex[length=2.2mm]},thick] (s)--(g);
+\end{tikzpicture}
+\end{center}
+The battle royale does not pick a favourite notation. Each new physical readout removes only the ambiguity it can actually see.
+\end{battleroyale}
+
+\subsection{A metricity gate separates free fall from a metric}
+
+Projective/free-fall data constrain an affine connection class, but a metric interpretation additionally requires the connection assumptions to be stated. In the standard torsion-free metric setting, the Levi-Civita connection of a candidate metric satisfies
+\begin{equation}
+\nabla_a g_{bc}=0,
+\qquad
+T^{a}{}_{bc}=0.
+\label{eq:metricity-gate}
+\end{equation}
+Broader connection classes can retain nonmetricity or torsion and therefore preserve more freedom than the restricted EPS reconstruction \citep{Wheeler2025}. Ductus treats this as a gate rather than an invisible convention: free-fall data do not become ``the metric'' until the admitted connection class and its compatibility conditions are fixed or independently tested.
+
+\begin{failuregate}[title={METRICITY / CONNECTION GATE}]
+If the inferred free-fall connection cannot be represented by the Levi-Civita connection of the proposed metric on the claimed domain, the metric reconstruction fails in that form. A broader geometric model may remain admissible, but it must carry the extra connection structure explicitly.
+\end{failuregate}
+
+\subsection{One scale-bearing observable can select a representative}
+
+Choose an arbitrary representative $\bar g_{ab}$ from a conformal class and write a candidate physical metric as
+\begin{equation}
+g_{ab}^{\mathrm{phys}}=e^{2\sigma(x)}\bar g_{ab}.
+\label{eq:physical-split}
+\end{equation}
+Suppose a positive observable $Q$ has known nonzero homogeneous conformal weight $w$,
+\begin{equation}
+Q[e^{2\sigma}\bar g]=e^{-w\sigma}Q[\bar g],
+\label{eq:weighted-Q}
+\end{equation}
+and suppose its physical normalization $Q_{\mathrm{phys}}(x)$ is fixed independently of the representative being selected. Then
+\begin{equation}
+\boxed{
+\sigma(x)=\frac{1}{w}
+\ln\!\left(\frac{Q[\bar g](x)}{Q_{\mathrm{phys}}(x)}\right)
+}
+\label{eq:sigma-recovery}
+\end{equation}
+selects a candidate representative.
+
+\begin{ductusburden}
+The physical burden is carried by the independent normalization. A quantity computed only after a metric representative has already been selected cannot then be reused as independent evidence for that same representative. That would return an input scale rather than recover one.
+\end{ductusburden}
+
+For multiple calibrators $Q_i$ with weights $w_i$, define
+\begin{equation}
+\sigma_i(x)=\frac{1}{w_i}
+\ln\!\left(\frac{Q_i[\bar g](x)}{Q_{i,\mathrm{phys}}(x)}\right).
+\label{eq:sigma-i}
+\end{equation}
+A one-scale realization requires
+\begin{equation}
+\sigma_i(x)=\sigma_j(x)
+\label{eq:calibrator-consistency}
+\end{equation}
+within uncertainties for every independent pair. Disagreement is not an inconvenience to be averaged away automatically; it rejects the one-factor model or exposes an invalid calibrator.
+
+\begin{ductusresult}{EXACT ALGEBRAIC RECOVERY}
+Given a conformal class and one genuinely independent positive calibrator with known nonzero conformal weight, Eq.~\eqref{eq:sigma-recovery} fixes a local metric representative. With several independent calibrators, Eq.~\eqref{eq:calibrator-consistency} is a falsifiable consistency condition.
+\end{ductusresult}
+
+\subsection{Curvature response tests the recovered geometry}
+
+A recovered metric should reproduce more than lengths and clock rates. Let $u^a$ be the four-velocity of a freely falling reference worldline and $\xi^a$ the small separation to a neighbouring freely falling probe. Their relative acceleration obeys geodesic deviation,
+\begin{equation}
+\frac{D^2\xi^a}{D\tau^2}
+=-R^{a}{}_{bcd}\,u^b\xi^c u^d.
+\label{eq:geodesic-deviation}
+\end{equation}
+Thus an array of nearby probes supplies a direct curvature-response test of the candidate geometry. Repeating the experiment with independent directions samples the tidal operator rather than merely one scalar invariant. Interpreting the recovered curvature as a particular matter source is a further step: it requires the adopted field equations and independently specified stress-energy, not geodesic deviation alone \citep{Wald1984}.
+
+\begin{ductusreadout}
+Scale selection answers ``how large is the metric representative?'' Curvature response asks whether that representative produces the observed relative accelerations. The two jobs are deliberately kept distinct.
+\end{ductusreadout}
+
+\subsection{Expansion turns reciprocal scale into a physical rate}
+
+The preceding result is local and abstract. Cosmology provides a concrete evolving scale relation. Let $a(t)$ be an FLRW scale factor and define
+\begin{equation}
+N(t)=\ln a(t),
+\qquad
+H(t)=\dot N=\frac{\dot a}{a}.
+\label{eq:H-expansion}
+\end{equation}
+Define the FLRW reciprocal scale variable
+\begin{equation}
+\chi_a(t)=a(t)^{-1}.
+\label{eq:chi-a}
+\end{equation}
+Then
+\begin{equation}
+\boxed{\dot\chi_a=-H\chi_a.}
+\label{eq:chi-flow}
+\end{equation}
+This is an intra-aeon rate law: the reciprocal FLRW scale is continuously driven toward zero by expansion. It is not, by notation or logic alone, the CCC conformal factor $\widehat\Omega$ or $\check\Omega$. Any identification between $\chi_a$ and an aeonic conformal factor is model-dependent and must be derived from the chosen CCC realization.
+
+For an adiabatically expanding equilibrium radiation component,
+\begin{equation}
+T\propto a^{-1},
+\qquad
+\rho_r\propto a^{-4},
+\qquad
+s\propto a^{-3},
+\label{eq:radiation-scalings}
+\end{equation}
+so
+\begin{equation}
+\boxed{
+H=-\frac{\dot T}{T}
+=-\frac14\frac{\dot\rho_r}{\rho_r}
+=-\frac13\frac{\dot s}{s}.
+}
+\label{eq:H-readouts}
+\end{equation}
+The comoving entropy density combination $a^3s$ and radiation combination $a^4\rho_r$ are constant under the stated adiabatic assumptions.
+
+\begin{statusbox}
+Equation~\eqref{eq:H-readouts} is standard FLRW thermodynamics, not a new law. Its role here is representational: it turns the conformal scale flow into quantities with explicit physical meaning. The three radiation-sector quantities are linked by the same adiabatic model and are therefore consistency checks, not three statistically independent rulers.
+\end{statusbox}
+
+A truly independent scale-selection programme should combine linked cosmological readouts with at least one quantity whose normalization is not inherited from the same scale convention: for example a stable proper-time standard, an independently calibrated physical volume, a curvature condition with well-posed boundary data, or another dynamical scale-bearing observable.
+
+\begin{mechanismsummary}[title={EXPANSION AS THE SCALE ENGINE}]
+\centering
+\begin{tikzpicture}[node distance=6mm and 6mm,every node/.style={font=\small,align=center}]
+\node[draw=SMRule,rounded corners=2pt,inner sep=5pt,fill=DuctusCool] (H) {$H=\dot a/a$\\expansion rate};
+\node[draw=SMRule,rounded corners=2pt,inner sep=5pt,right=of H] (O) {$\dot\chi_a=-H\chi_a$\\reciprocal-scale flow};
+\node[draw=SMRule,rounded corners=2pt,inner sep=5pt,below right=4mm and -3mm of O] (T) {$T\propto\chi_a$};
+\node[draw=SMRule,rounded corners=2pt,inner sep=5pt,below=of O] (s) {$s\propto\chi_a^3$};
+\node[draw=SMRule,rounded corners=2pt,inner sep=5pt,below left=4mm and -3mm of O] (r) {$\rho_r\propto\chi_a^4$};
+\draw[-{Latex[length=2.2mm]},thick] (H)--(O);
+\draw[-{Latex[length=2.2mm]}] (O)--(T);
+\draw[-{Latex[length=2.2mm]}] (O)--(s);
+\draw[-{Latex[length=2.2mm]}] (O)--(r);
+\end{tikzpicture}
+\end{mechanismsummary}
+
+\subsection{The CCC map separates null skeleton from physical calibration}
+
+CCC introduces a common bridging metric $g_{ab}$ and physical metrics
+\begin{equation}
+\ghat_{ab}=\Ohat^2 g_{ab},
+\qquad
+\gcheck_{ab}=\Ocheck^2 g_{ab},
+\label{eq:ccc-three-metrics}
+\end{equation}
+with reciprocal matching
+\begin{equation}
+\Ohat\Ocheck=-1
+\label{eq:reciprocal}
+\end{equation}
+under the standard convention, giving
+\begin{equation}
+\gcheck_{ab}=\Ohat^{-4}\ghat_{ab}.
+\label{eq:ccc-map}
+\end{equation}
+These relations preserve null structure but not physical metric calibration \citep{Tod2015,MarkwellStevens2023}. The FLRW variable $\chi_a=1/a$ introduced above is therefore kept distinct from $\Ohat$ and $\Ocheck$. In a particular homogeneous CCC solution they may be related by the model's conformal-factor choice, but the expansion identity $\dot\chi_a=-H\chi_a$ does not itself solve the CCC conformal-factor selection problem. The same local null skeleton can therefore carry reciprocal physical rate assignments in the two representatives.
+
+\begin{center}
+\begin{tikzpicture}[node distance=6mm and 11mm,every node/.style={font=\small,align=center}]
+\node[draw=SMRule,rounded corners=2pt,inner sep=6pt] (old) {previous physical metric\\$\ghat$};
+\node[draw=SMRule,rounded corners=2pt,inner sep=6pt,right=of old,fill=DuctusCool] (bridge) {common null skeleton\\$g$};
+\node[draw=SMRule,rounded corners=2pt,inner sep=6pt,right=of bridge] (new) {next physical metric\\$\gcheck$};
+\draw[-{Latex[length=2.2mm]},thick] (bridge)--node[above,font=\scriptsize] {$\Ohat^2$} (old);
+\draw[-{Latex[length=2.2mm]},thick] (bridge)--node[above,font=\scriptsize] {$\Ocheck^2$} (new);
+\node[below=5mm of bridge,font=\scriptsize\itshape,color=SMSoft,text width=.85\linewidth] {The bridge carries the conformal causal structure. The factors carry the physical scale assignment.};
+\end{tikzpicture}
+\end{center}
+
+This makes the physical question sharper. A conformal quotient does not prove that scale is nonexistent; it proves only that the admitted null readouts do not distinguish the representatives. If a later physical response remains scale-sensitive, the quotient was a representation with suppressed scale, not an erasure theorem.
+
+\subsection{A timelike probe is a distinction gate}
+
+Let $u^a$ be the unit tangent of a timelike observer and let $k_a=\nabla_a\theta$ be a null phase covector. The measured frequency is
+\begin{equation}
+\nu\propto -u^ak_a.
+\label{eq:frequency}
+\end{equation}
+Under $g_{ab}\mapsto e^{2\sigma}g_{ab}$, unit normalization gives $u^a\mapsto e^{-\sigma}u^a$ while the phase covector may be held fixed, so the measured frequency carries a conformal weight. Ratios constructed only from null directions can cancel this common factor; comparison to an independently calibrated timelike clock does not. Timelike geodesics are also not generally conformally invariant. Thus a massive clock or another timelike standard is exactly the kind of readout capable of splitting a conformal equivalence class.
+
+\begin{distinctiongate}
+Null orientation can survive while rate calibration remains ambiguous. The first decisive question is not whether a signal still travels forward; it is whether any surviving physical object supplies an independently normalized timelike or volumetric scale against which that traversal can be measured.
+\end{distinctiongate}
+
+This restates a central physical motivation of CCC: if asymptotically no usable rest-mass scale remains, the physical ability to distinguish representatives may disappear even though causal orientation persists. Conversely, one stable scale carrier would obstruct the strongest scale-free reading.
+
+\subsection{The conformal boundary can carry a normal scale}
+
+For positive cosmological constant, future conformal infinity is spacelike in the standard asymptotically de Sitter construction \citep{Tod2024}. Let $\Omega=0$ define the boundary $\SigC$ with $d\Omega\neq0$. In the normalized de Sitter limit the conformal Einstein equations give
+\begin{equation}
+\left.g^{ab}\nabla_a\Omega\nabla_b\Omega\right|_{\SigC}
+=-\frac{\Lambda}{3}.
+\label{eq:boundary-normal}
+\end{equation}
+This supplies a natural normal curvature length
+\begin{equation}
+\boxed{L_{\SigC}=\sqrt{\frac{3}{\Lambda}}.}
+\label{eq:boundary-scale}
+\end{equation}
+The induced metric along the boundary remains conformally rescalable, but the normal magnitude in Eq.~\eqref{eq:boundary-normal} is unchanged by a simultaneous positive redefinition of the defining function and bridge representative on the boundary. The boundary therefore need not be interpreted as physically featureless: it can be scale-free tangentially while carrying a curvature scale normally.
+
+For a numerical illustration only, use the Planck base-$\Lambda$CDM values $H_0=67.4\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ and $\Omega_m=0.315$ \citep{Planck2020}. Taking $\Omega_\Lambda\simeq0.685$ gives
+\begin{equation}
+\Lambda\simeq1.09\times10^{-52}\;\mathrm{m^{-2}},
+\qquad
+L_{\SigC}\simeq1.66\times10^{26}\;\mathrm m
+\simeq17.5\;\mathrm{Gly}.
+\label{eq:boundary-numbers}
+\end{equation}
+These are model-conditioned background numbers, not a new fit.
+
+\subsection{The boundary ``wake'' is richer than one conserved scalar}
+
+Meissner and Penrose construct a cross-crossover mass-energy conservation law associated with gravitational structure near Hawking points \citep{MeissnerPenrose2025}. A conserved charge can be physically valuable, but one scalar cannot generally identify an entire source geometry. Distinct configurations can share the same total mass or charge.
+
+The reconstruction programme therefore distinguishes a \emph{boundary charge} from a \emph{boundary state}. In the vacuum asymptotically de Sitter initial-value problem, conformal methods permit free boundary data, up to conformal rescaling, consisting of a Riemannian boundary metric together with a symmetric trace-free tensor obeying a divergence constraint \citep{Friedrich1986}. Guided by that established structure, write schematically
+\begin{equation}
+\BB_{\SigC}
+=\left\{[q_{ij}],\;D^{\mathrm{TT}}_{ij},\;Q_1,Q_2,\ldots,\;\text{matched matter/field data}\right\},
+\label{eq:boundary-state}
+\end{equation}
+where $[q_{ij}]$ is the intrinsic boundary conformal class and $D^{\mathrm{TT}}_{ij}$ denotes the corresponding constrained asymptotic gravitational data class. The notation does not assert that this vacuum data pair is already the complete CCC matching law with matter or Hawking points; it replaces an unspecified ``radiative wake'' by a known type of conformal-boundary datum and makes the remaining matching problem explicit.
+
+\begin{ductusreadout}
+The ``wake of the universe'' is therefore not a mystical history object. It is the set of finite relational data that remain after divergent expansion scale has been quotiented out and after the admissible matching rules have been specified.
+\end{ductusreadout}
+
+\subsection{Expansion and entropy provide a candidate crossover gate}
+
+A physically explicit crossover should be stated as simultaneous conditions on evolving observables, not solely as an endpoint identification. Define
+\begin{equation}
+\epsilon_H=-\frac{\dot H}{H^2}.
+\label{eq:epsilonH}
+\end{equation}
+An asymptotically de Sitter background satisfies, schematically,
+\begin{equation}
+H\to H_\Lambda,
+\qquad
+\epsilon_H\to0,
+\qquad
+\chi_a\to0.
+\label{eq:deSitter-gate}
+\end{equation}
+For adiabatic radiation, $a^3s$ remains finite even though $s\to0$. Thus vanishing local entropy density is not equivalent to vanishing total/comoving entropy record. Under additional assumptions, generalized entropy approaching a finite maximum can imply asymptotic de Sitter equilibration \citep{CarrollChatwinDavies2017}. This motivates, but does not prove as a CCC requirement, an entropy condition of the form
+\begin{equation}
+S_{\mathrm{gen}}\to S_{\mathrm{dS}},
+\qquad
+\dot S_{\mathrm{gen}}\to0.
+\label{eq:entropy-gate}
+\end{equation}
+
+\begin{conditional}[title={Conditional physical crossover gate}]
+A candidate physically resolved crossover may be tested by the conjunction
+\begin{equation}
+\left\{
+\begin{aligned}
+H&\to H_\Lambda, & \epsilon_H&\to0, & \chi_a&\to0,\\
+\text{stable massive scale carriers}&\to\varnothing,
+& \BB_{\SigC}&\text{ finite and well posed.}
+\end{aligned}
+\right.
+\label{eq:crossover-gate}
+\end{equation}
+with an entropy-equilibration condition added only in models where its hypotheses are satisfied. The absence of stable mass scales is an additional physical premise of the strong CCC reading; expansion alone does not make an electron's rest mass vanish.
+\end{conditional}
+
+\subsection{Local conformal machinery does not itself select an aeon}
+
+The CCC equations describe local and semi-global relations among metrics, fields and the conformal factor. The label \emph{aeon} is global. A local readout cannot distinguish two globally different spacetimes that contain physically identical copies of the measured region. This is not special to CCC; it is the ordinary limitation of local data.
+
+\begin{definitionbox}[title={Definition 2 / Candidate Ductus aeon selector}]
+Let
+\begin{equation}
+\mathcal I_0=(\Sigma,h_{ij},K_{ij},\text{matter data})
+\label{eq:cauchy-data}
+\end{equation}
+be constraint-satisfying cosmological Cauchy data for the adopted Einstein--matter system, and let $\operatorname{MGHD}(\mathcal I_0)$ denote its maximal globally hyperbolic development, unique up to initial-data-preserving isometry in the standard Cauchy theory \citep{ChoquetBruhatGeroch1969}. A candidate aeon $\mathfrak A(\mathcal I_0)$ is that development when it additionally admits, on the claimed regular domain,
+\begin{enumerate}
+\item a complete spacelike future conformal boundary $\SigC$ defined by a conformal factor $\Omega$ with $\Omega>0$ in the physical interior, $\Omega=0$ on $\SigC$, and $d\Omega\neq0$ there;
+\item boundary data and regularity sufficient for the adopted conformal field equations;
+\item the further CCC matching conditions required to construct the proposed next physical metric.
+\end{enumerate}
+The MGHD supplies the standard global ``maximal development'' layer; the conformal completion and CCC matching are additional requirements. This is a selector architecture, not a theorem that arbitrary cosmological data satisfy them.
+\end{definitionbox}
+
+The definition makes explicit what the local map cannot supply. The word \emph{aeon} is earned only after a standard global development is shown to possess the required conformal completion and CCC continuation. A finite laboratory region can obey a conformal field equation without thereby becoming a universe.
+
+\begin{ductusresult}{MAIN RECONSTRUCTION RESULT}
+The reconstruction chain is
+\begin{equation}
+\boxed{
+\begin{gathered}
+\text{causal/null data}\Rightarrow[g]
+\Rightarrow\text{free-fall/connection constraints}\\
+\Rightarrow\text{metricity/connection gate}
+\Rightarrow\text{scale-bearing readout}
+\Rightarrow g_{\mathrm{phys}}\\
+\Rightarrow\text{curvature-response validation}\\
+\Rightarrow\operatorname{MGHD}(\mathcal I_0)
+\Rightarrow\text{conformal completion}\\
+\Rightarrow\text{candidate aeon}
+\end{gathered}}
+\label{eq:reconstruction-chain}
+\end{equation}
+Each arrow requires a physically typed carrier. The local conformal map and the global aeon identification are distinct claims. CCC's unresolved conformal-factor problem sits at the scale-selection/matching arrows, while the aeon interpretation requires the global-development and conformal-completion arrows.
+\end{ductusresult}
+
+\section{Geometry battle royale}
+
+\subsection{One experiment, several geometries}
+
+The reconstruction result can be summarized by forcing each candidate description to face the same declared readouts. Table~\ref{tab:battle} is deliberately not a ranking of mathematical sophistication; it is a statement of what each layer can and cannot determine from the same experiment.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Task-relative geometry battle royale. A check mark means the layer naturally carries the listed information under its stated assumptions; it does not imply a complete physical theory.}
+\label{tab:battle}
+\begin{tabularx}{\textwidth}{>{\RaggedRight\arraybackslash}p{2.2cm}*{4}{>{\centering\arraybackslash}X}}
+\toprule
+Description & Null/causal & Free fall & Metric scale & Global identity \\
+\midrule
+Conformal class $[g]$ & $\checkmark$ & partial & -- & -- \\
+Projective structure & -- & $\checkmark$ & -- & -- \\
+EPS-type + metricity gate & $\checkmark$ & $\checkmark$ & residual & -- \\
+Metric representative $g$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & -- \\
+Cosmological solution & $\checkmark$ & $\checkmark$ & $\checkmark$ & model-dependent \\
+CCC aeon & $\checkmark$ & conditional & conformal-factor rule required & global completion postulate/model \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{distinctiongate}
+If two rows are exactly equivalent on the declared theoretical readouts, or operationally indistinguishable at the stated experimental precision, the current experiment has not selected between them. Add only the next measurement that can see the missing distinction: proper time, independently calibrated volume, curvature response, field matching, or global completion data.
+\end{distinctiongate}
+
+\subsection{Minimal sufficient physical geometry}
+
+The battle royale suggests an operational definition of the geometry required by a task.
+
+\begin{definitionbox}[title={Definition 3 / Minimal sufficient physical geometry}]
+For an admitted observable/update set $\OO$, first quotient candidate descriptions by the exact relation $\equiv_{\OO}$. On the resulting representation classes define $A\preceq_{\OO}B$ when every admitted update and readout recoverable from $A$ is recoverable from $B$ through a declared map. A \emph{minimal sufficient physical geometry} is a sufficient class for which no strictly smaller sufficient class exists under $\preceq_{\OO}$. Existence or uniqueness of such a minimal class is not assumed in advance; when several incomparable minimal classes survive, the battle royale remains open. A new physical question reopens the representation whenever it depends on a distinction previously discarded.
+\end{definitionbox}
+
+This is the precise content of the slogan
+\begin{equation}
+\boxed{\begin{gathered}\text{geometry is the minimum structure that survives}\\\text{every physically actionable distinction}\end{gathered}}
+\label{eq:slogan}
+\end{equation}
+Equation~\eqref{eq:slogan} is a methodological principle, not a substitute for differential geometry or a claim that spacetime is literally built from a finite list of measurements.
+
+\section{Route audits}
+
+The research path matters because several initially plausible stories fail to identify the CCC mechanism. Ductus retains those failures rather than silently deleting them.
+
+\begin{routesdiscarded}[title={Route audit 1 / ``A gravitational wave passes through mass''}]
+Gravitational waves can propagate through matter and gravitational fields, and measured waveforms can encode source information. But mere passage is too weak a question: it is analogous to asking whether sound passes through a wall. The useful object is a transfer law mapping an input waveform to an output waveform. This route therefore does not explain the CCC conformal map by itself. It teaches only that a carrier must be compared before and after a physically specified interaction. The LIGO observation of GW150914 is a concrete example of waveform data constraining a source model, not evidence that generic passage reconstructs a conformal scale \citep{Abbott2016}.
+\end{routesdiscarded}
+
+\begin{routesdiscarded}[title={Route audit 2 / Two spheres colliding}]
+A two-body collision makes energy transfer and relational weighting visible, but the CCC crossover is not fundamentally a collision map $A+B\to C$. The collision toy is therefore a useful counterexample to an over-literal mechanical analogy. It also exposes that one conserved total charge can coexist with radically changing interior relations; conservation alone does not identify the internal geometry.
+\end{routesdiscarded}
+
+\begin{routesdiscarded}[title={Route audit 3 / One conserved mass-like charge}]
+A Gauss-type conserved quantity can survive surface deformation and may remain meaningful across a conformal construction. But one scalar charge is a compressed readout, not generally a future-sufficient dynamical state. Recovering source geometry requires enough independent relational data to distinguish configurations sharing the same charge.
+\end{routesdiscarded}
+
+\begin{routesdiscarded}[title={Route audit 4 / ``The old history becomes the future''}]
+An identification of two conformal boundaries is a matching prescription, not yet a physical mechanism. A physical account must state which fields or relational data survive, how their scale weights transform, what rate drives the approach to the boundary, and what dynamical or boundary law selects the outgoing physical metric.
+\end{routesdiscarded}
+
+\section{Discussion}
+
+\subsection{What has been established}
+
+The reconstruction chain in Eq.~\eqref{eq:reconstruction-chain} organizes established geometry and standard cosmology without claiming that those ingredients are novel. Causal/null structure leaves conformal freedom; timelike/free-fall data add information of a different type; an independently normalized scale observable can select a conformal representative algebraically when its weight is known; and cosmic expansion supplies an explicit intra-aeon rate equation for the reciprocal FLRW scale variable $\chi_a$. Positive $\Lambda$ supplies a boundary normal scale under the asymptotically de Sitter normalization.
+
+The paper also establishes an exact logical separation. A local conformal relation does not imply a unique global embedding. Therefore the statement ``this is an aeon'' cannot be obtained from a local scale transformation alone. It requires a global completion condition.
+
+\subsection{What remains conditional}
+
+Three important steps remain model-dependent. First, CCC requires a physically satisfactory rule fixing the conformal factor; the present paper supplies a general scale-recovery test but not a completed cross-crossover field calculation. Second, Eq.~\eqref{eq:boundary-state} now uses an established asymptotically de Sitter boundary-data type, but its extension to the full CCC matter/Hawking-point matching problem remains to be calculated. Third, the MGHD-based aeon selector is an architecture for a global proof, not that proof.
+
+The entropy gate is likewise conditional. The relation $s\propto a^{-3}$ is standard for adiabatic expansion, but generalized entropy approaching de Sitter entropy follows only under specific assumptions. It is therefore retained as a candidate physical endpoint criterion, not promoted to a universal CCC law.
+
+\subsection{Why the distinction matters for CCC}
+
+A common verbal description of CCC is that rulers and clocks disappear so only conformal geometry remains. The reconstruction analysis refines that statement. The conformal class is what remains \emph{undistinguished by the admitted readouts}. If every possible future physical response factors through the conformal quotient, then the lost scale has no operational role. If a scale-sensitive response survives, the quotient is incomplete for that task.
+
+This reframing also clarifies the role of the conformal boundary. The tangential metric can remain conformally ambiguous while the normal curvature scale is fixed by $\Lambda$. The boundary can therefore carry scale-sensitive and history-sensitive data without restoring an ordinary metre ruler along the boundary itself.
+
+\subsection{Falsifiability without forced novelty}
+
+The reconstruction method is intentionally bare. Its first scientific burden is not to predict a new number; it is to describe the object and its permitted move correctly. That does not weaken falsifiability. It moves rejection earlier. If the object violates its declared physical admissibility conditions, the construction fails. If the carried state is insufficient, it fails. If the short form does not recover the native theory, it fails. Only after those gates does a new physical extension owe an empirical prediction.
+
+For the present CCC application, the strongest empirical version would arise if a proposed set of independent crossover calibrators selected a unique $\Omega(x)$ and thereby predicted a boundary or next-aeon observable not fitted in the construction. No such completed prediction is claimed here.
+
+\begin{failuregate}
+The strong physical reading of this paper fails if any of the following occurs: (i) the proposed scale calibrator is not independently normalized; (ii) multiple independent calibrators demand incompatible conformal factors; (iii) the recovered metric fails native field equations or curvature/readout tests; (iv) a local conformal solution cannot be extended to the claimed global completion; or (v) a future empirical prediction from the completed reconstruction disagrees with observation. Narrower algebraic and methodological results may survive a later physical failure.
+\end{failuregate}
+
+\begin{ductusclose}
+The smallest faithful object retained by this paper is
+\begin{equation}
+\boxed{
+\GG_D=
+\{[g],\;\mathcal P,\;\mathcal S,\;\mathcal R,\;\mathcal E\},
+}
+\label{eq:ductus-geometry}
+\end{equation}
+where $[g]$ is causal/conformal structure, $\mathcal P$ denotes free-fall/projective information together with the declared connection/metricity gate, $\mathcal S$ the independent scale-selection data, $\mathcal R$ curvature/response validation, and $\mathcal E$ the MGHD plus global conformal embedding/completion. The object deliberately discards no distinction required by the present question. It must be reopened if a later question depends on microscopic crossover dynamics, quantum anomaly selection, detailed perturbation transfer, or a string-dynamical realization.
+\end{ductusclose}
+
+\section{Methods}
+
+\subsection{Ductus research protocol}
+
+The paper used the following ordered protocol.
+
+\begin{enumerate}
+\item \textbf{SEE:} identify the complete small physical scene before notation.
+\item \textbf{QUESTION:} state one operational distinction.
+\item \textbf{PROVENANCE:} tag inputs as measured, inferred, model-supplied, derived or assumed.
+\item \textbf{CARRY:} retain the smallest state sufficient for every admitted future readout.
+\item \textbf{RELATIONAL BURDEN:} require every physical arrow to name the relation carrying the change.
+\item \textbf{MOVE:} state the permitted physical evolution and its conditions before invoking the native law.
+\item \textbf{READ:} state the physical readout.
+\item \textbf{BATTLE ROYALE:} apply competing descriptions to the same experiment and quotient by the exact relation in Eq.~\eqref{eq:physical-equivalence}; finite-precision comparisons use Eq.~\eqref{eq:operational-indistinguishability} without forming a quotient.
+\item \textbf{RECOVER:} open the short description back into the native mathematics.
+\item \textbf{DISTINCTION GATE:} name the next readout capable of splitting surviving descriptions.
+\item \textbf{FAILURE GATE:} reject physically inadmissible, insufficient, non-recovering or empirically false constructions at the earliest stage.
+\item \textbf{CLOSE:} state the smallest faithful reusable object and what would force it to reopen.
+\end{enumerate}
+
+This protocol is a research-format discipline, not a replacement for the cited mathematical formalisms.
+
+\subsection{Scale-recovery derivation}
+
+Equation~\eqref{eq:sigma-recovery} follows immediately from Eq.~\eqref{eq:weighted-Q}. Taking the logarithm gives
+\begin{equation}
+\ln Q_{\mathrm{phys}}=\ln Q[\bar g]-w\sigma,
+\end{equation}
+which yields Eq.~\eqref{eq:sigma-recovery}. If the observable transforms non-homogeneously, a differential scale-recovery equation is required instead. For example, scalar curvature transforms with derivatives of $\sigma$, so prescribing a physical curvature becomes a differential boundary-value problem rather than an algebraic ratio \citep{Wald1984}.
+
+\subsection{Expansion-linked readouts}
+
+For an FLRW metric, stress-energy conservation gives $\rho_r\propto a^{-4}$ for radiation and $\rho_m\propto a^{-3}$ for pressureless matter. Equilibrium radiation temperature scales as $T\propto a^{-1}$, while adiabatic entropy density scales as $s\propto a^{-3}$. Differentiating their logarithms gives Eq.~\eqref{eq:H-readouts}. The linked nature of these scalings is explicitly retained: agreement among them is a model-consistency test, not independent evidence for the scale factor.
+
+\subsection{Illustrative ``this universe'' normalization}
+
+The numerical illustration adopts the Planck 2018 base-$\Lambda$CDM value $H_0=67.4\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ and $\Omega_m=0.315$ \citep{Planck2020}. Radiation is negligible for the displayed late-time boundary scale, so $\Omega_\Lambda\simeq0.685$. Then
+\begin{equation}
+\Lambda=\frac{3H_0^2\Omega_\Lambda}{c^2}
+\end{equation}
+produces Eq.~\eqref{eq:boundary-numbers}. The characteristic time $L_{\SigC}/c$ is approximately $17.5$~Gyr. These values are illustrative background parameters, not a determination of the actual future conformal completion.
+
+\subsection{Claim ledger}
+
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{2.1cm}>{\RaggedRight\arraybackslash}p{3.1cm}>{\RaggedRight\arraybackslash}p{2.2cm}}
+\caption{Central claim ledger.}\label{tab:claims}\\
+\toprule
+Claim & Status and dependency & Failure condition \\
+\midrule
+\endfirsthead
+\toprule
+Claim & Status and dependency & Failure condition \\
+\midrule
+\endhead
+Null data determine only a conformal class & Established under causal hypotheses; HKMM/Malament & causal hypotheses fail or admitted readout includes scale \\
+Free fall adds projective information & Established programme under stated connection assumptions & broader connection class invalidates the restricted conclusion \\
+One weighted independent calibrator selects local scale & Exact algebraic deduction & calibrator not independent, finite, positive or correctly weighted \\
+FLRW reciprocal scale obeys $\dot\chi_a=-H\chi_a$ & Exact definition for $\chi_a=1/a$; not a CCC-factor determination & chosen $a(t)$ does not describe the physical model \\
+$T,s,\rho_r$ give linked scale checks & Standard adiabatic FLRW result & non-adiabaticity or non-equilibrium invalidates scaling \\
+Boundary normal scale $\sqrt{3/\Lambda}$ & Established asymptotic de Sitter normalization & asymptotic conditions or normalization not realized \\
+Boundary state $\BB_{\SigC}$ & Established vacuum de-Sitter data type + conditional CCC extension & data cannot be extended/matched consistently in the claimed model \\
+Candidate aeon selector & MGHD theorem + conditional conformal completion/CCC matching & required completion or matching does not exist for the initial data \\
+Minimal sufficient geometry principle & Methodological preorder/definition & no claimed minimal representation preserves the admitted updates/readouts \\
+\bottomrule
+\end{longtable}
+
+\subsection{Data and code availability}
+
+No new empirical dataset was generated. The only numerical illustration uses published Planck background parameters. All equations required to reproduce the displayed numerical boundary scale are contained in the paper. No custom numerical code is required for the central results.
+
+\section{Conclusion}
+
+CCC is naturally expressed in conformal language because its crossover is designed to preserve null structure while ordinary mass-based calibration becomes unavailable. That fact does not by itself turn the conformal class into a unique physical metric, nor does the local crossover map by itself identify an entire aeon. A physical reconstruction must proceed in layers.
+
+The Ductus audit makes those layers explicit. Null and causal relations carry one role; timelike/free-fall trajectories carry another; independently normalized scale readouts carry the missing metric calibration; curvature response validates the recovered geometry; and global completion carries the burden of the aeon label. Cosmic expansion supplies a particularly clear intra-aeon reciprocal-scale flow through $\dot\chi_a=-H\chi_a$, while radiation, temperature and entropy-density scalings expose how several familiar cosmological quantities ride that same flow without by themselves determining the CCC conformal factor. The future conformal boundary can remain tangentially conformal while carrying a normal curvature scale set by $\Lambda$ and a richer asymptotic boundary-data record of the preceding evolution.
+
+The resulting picture is intentionally modest. It does not claim that CCC has been completed, that an aeon has been derived from local equations, or that the next universe has been predicted. It identifies the machine that a completed derivation would have to expose. A conformal description becomes a physical geometry only when every remaining ambiguity is confronted with a physical distinction. An aeon becomes more than a label only when constraint-satisfying cosmological data generate the relevant maximal globally hyperbolic development and that development is shown to possess the required complete conformal boundary and CCC continuation.
+
+\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}
+
+\bibitem[Abbott et~al.(2016)]{Abbott2016}
+B. P. Abbott et al. (LIGO Scientific Collaboration and Virgo Collaboration),
+``Observation of Gravitational Waves from a Binary Black Hole Merger,''
+\emph{Physical Review Letters} \textbf{116}, 061102 (2016),
+doi:10.1103/PhysRevLett.116.061102.
+
+\bibitem[Carroll and Chatwin-Davies(2017)]{CarrollChatwinDavies2017}
+S. M. Carroll and A. Chatwin-Davies,
+``Cosmic Equilibration: A Holographic No-Hair Theorem from the Generalized Second Law,''
+preprint (2017), arXiv:1703.09241.
+
+\bibitem[Ehlers et~al.(2012)]{EhlersPiraniSchild2012}
+J. Ehlers, F. A. E. Pirani, and A. Schild,
+``The geometry of free fall and light propagation,''
+\emph{General Relativity and Gravitation} \textbf{44}, 1587--1609 (2012 reprint of the 1972 contribution),
+doi:10.1007/s10714-012-1353-4.
+
+\bibitem[Hawking et~al.(1976)]{HawkingKingMcCarthy1976}
+S. W. Hawking, A. R. King, and P. J. McCarthy,
+``A new topology for curved space-time which incorporates the causal, differential, and conformal structures,''
+\emph{Journal of Mathematical Physics} \textbf{17}, 174--181 (1976).
+
+\bibitem[Malament(1977)]{Malament1977}
+D. B. Malament,
+``The class of continuous timelike curves determines the topology of spacetime,''
+\emph{Journal of Mathematical Physics} \textbf{18}, 1399--1404 (1977),
+doi:10.1063/1.523436.
+
+\bibitem[Markwell and Stevens(2023)]{MarkwellStevens2023}
+O. Markwell and C. Stevens,
+``Toward fixing a framework for conformal cyclic cosmology,''
+\emph{General Relativity and Gravitation} \textbf{55}, 93 (2023),
+doi:10.1007/s10714-023-03142-3.
+
+\bibitem[Matveev and Scholz(2020)]{MatveevScholz2020}
+V. S. Matveev and E. Scholz,
+``Light cone and Weyl compatibility of conformal and projective structures,''
+\emph{General Relativity and Gravitation} \textbf{52}, 66 (2020),
+doi:10.1007/s10714-020-02716-9.
+
+\bibitem[Matveev and Trautman(2014)]{MatveevTrautman2014}
+V. S. Matveev and A. Trautman,
+``A criterion for compatibility of conformal and projective structures,''
+\emph{Communications in Mathematical Physics} \textbf{329}, 821--825 (2014),
+doi:10.1007/s00220-013-1850-7.
+
+\bibitem[Meissner and Penrose(2025)]{MeissnerPenrose2025}
+K. A. Meissner and R. Penrose,
+``The Physics of Conformal Cyclic Cosmology,''
+preprint (2025), arXiv:2503.24263.
+
+\bibitem[Penrose(2010)]{Penrose2010}
+R. Penrose,
+\emph{Cycles of Time: An Extraordinary New View of the Universe},
+Bodley Head, London (2010).
+
+\bibitem[Planck Collaboration(2020)]{Planck2020}
+Planck Collaboration,
+``Planck 2018 results. VI. Cosmological parameters,''
+\emph{Astronomy \& Astrophysics} \textbf{641}, A6 (2020),
+doi:10.1051/0004-6361/201833910.
+
+\bibitem[Choquet-Bruhat and Geroch(1969)]{ChoquetBruhatGeroch1969}
+Y. Choquet-Bruhat and R. Geroch,
+``Global aspects of the Cauchy problem in general relativity,''
+\emph{Communications in Mathematical Physics} \textbf{14}, 329--335 (1969),
+doi:10.1007/BF01645389.
+
+\bibitem[Friedrich(1986)]{Friedrich1986}
+H. Friedrich,
+``Existence and structure of past asymptotically simple solutions of Einstein's field equations with positive cosmological constant,''
+\emph{Journal of Geometry and Physics} \textbf{3}, 101--117 (1986),
+doi:10.1016/0393-0440(86)90004-5.
+
+\bibitem[Tod(2015)]{Tod2015}
+P. Tod,
+``The equations of Conformal Cyclic Cosmology,''
+\emph{General Relativity and Gravitation} \textbf{47}, 17 (2015),
+doi:10.1007/s10714-015-1859-7.
+
+\bibitem[Tod(2024)]{Tod2024}
+P. Tod,
+``Conformal methods in mathematical cosmology,''
+\emph{Philosophical Transactions of the Royal Society A} \textbf{382}, 20230043 (2024),
+arXiv:2309.08367.
+
+\bibitem[Wald(1984)]{Wald1984}
+R. M. Wald,
+\emph{General Relativity},
+University of Chicago Press, Chicago (1984).
+
+\bibitem[Wheeler(2025)]{Wheeler2025}
+J. T. Wheeler,
+``Geometry from geodesics: fine-tuning Ehlers, Pirani, and Schild,''
+\emph{General Relativity and Gravitation} \textbf{57}, 31 (2025),
+doi:10.1007/s10714-025-03355-8.
+
+\end{thebibliography}
+
+\end{document}

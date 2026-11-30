@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB04 - Green admissibility and equality contracts</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB04 — Green admissibility and equality</h1>
+<p><strong>Purpose:</strong> State the checked contracts for current authoritative Proposition 2.1 and the separate integrable-kernel result. The displayed Green formula and source equation use the actual 240-root graph, $\mu&gt;0$, and $\eta\geq0$.</p>
+<p>Green proof · Sector proof · Decay proof map · PUB04 package</p>
+<h2>Current Proposition 2.1</h2>
+<p>Working edition 0.1g, <code>sources/PUB04/source/paper.tex</code> lines 70–79, is authoritative. Its TeX SHA-256 is <code>242338804c9928e2dd15d3d1d888f992042ae2791b030bccc105820ed1293e48</code>. It asserts the displayed distributional point Green matrix and its decay, then pointwise uniqueness only when a competing same-source kernel differs by a globally continuous real matrix field tending to zero at infinity. <code>root_green_matrix_spatial_distributional_source</code> checks the point-source identity; <code>root_continuous_decaying_admissible_point_source_unique</code> checks pointwise zero of the difference. The following paragraph states a <strong>separate</strong> global $L^1$ same-source theorem and concludes equality almost everywhere; <code>root_l1_admissible_point_source_unique_ae</code> checks it.</p>
+<p>A matrix field altered at one non-source point has the same distributional source and decay but differs there. Lean checks this representative counterexample through <code>point_spike_matrix_ae_zero</code>, <code>point_spike_matrix_weak_zero</code> and <code>point_spike_matrix_nonzero_at</code>. Thus the continuity premise is needed for the stated pointwise conclusion. Arbitrary distributional competitors are outside current Proposition 2.1.</p>
+<h2>Statements with different scope</h2>
+<table>
+<thead>
+<tr>
+<th>Edition or class</th>
+<th>Competing kernel</th>
+<th>Equality proved</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Preserved working 0.1e proposition, global $C^2$ class</td>
+<td>$H=G+D$ has the same distributional point source; $D$ extends to a globally $C^2$ real $240\times240$ matrix field and tends to zero at infinity.</td>
+<td>$D(x)=0$ at <strong>every</strong> spatial point. Thus the chosen kernels agree pointwise away from the source.</td>
+<td><code>root_admissible_point_source_unique</code> in <code>GreenPointSourceCompetitor.lean</code>; preserved 0.1e TeX, Markdown and PDF.</td>
+</tr>
+<tr>
+<td>Current working 0.1g proposition, continuous decaying difference</td>
+<td>$H=G+D$ has the same point-source identity on every real smooth compact test; $D$ is globally continuous and tends to zero at infinity. No $C^2$ or global $L^1$ condition is imposed.</td>
+<td>$D(x)=0$ at <strong>every</strong> spatial point.</td>
+<td><code>root_continuous_decaying_admissible_point_source_unique</code> in <code>GreenContinuousDecayUniqueness.lean</code>; current TeX, Obsidian Markdown and PDF; PUB04 - Weak harmonic decay proof map.</td>
+</tr>
+<tr>
+<td>Additional global $L^1$ class</td>
+<td>$H=G+D$ has the same point-source identity on every real smooth compactly supported test; every complexified real entry $D_{ij}$ is integrable on $\mathbb R^3$. No smoothness is required.</td>
+<td>$D=0$ <strong>almost everywhere</strong> as a matrix, equivalently $H=G$ as distributions and almost everywhere as locally integrable kernels.</td>
+<td><code>root_l1_admissible_point_source_unique_ae</code> in <code>GreenL1HarmonicLiouville.lean</code>.</td>
+</tr>
+<tr>
+<td>Continuous global $L^1$ representative</td>
+<td>The preceding global $L^1$ same-source hypotheses hold, and the matrix difference $D$ is continuous on all of $\mathbb R^3$.</td>
+<td>$D(x)=0$ at <strong>every</strong> point. This uses continuity and almost-everywhere uniqueness; it does not require two spatial derivatives.</td>
+<td><code>root_l1_continuous_same_source_matrix_zero</code> and <code>root_l1_continuous_admissible_point_source_unique</code> in <code>GreenL1HarmonicLiouville.lean</code>.</td>
+</tr>
+<tr>
+<td>Continuous away from the source</td>
+<td>The global $L^1$ same-source hypotheses hold, and $D$ is continuous on $\mathbb R^3\setminus\{0\}$.</td>
+<td>$D(x)=0$ for every $x\ne0$. Its value at the source is unrestricted by this contract.</td>
+<td><code>root_l1_off_source_continuous_unique</code> in <code>GreenL1HarmonicLiouville.lean</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>The current continuous-decay theorem strengthens the preserved 0.1e $C^2$ pointwise theorem under the same global decay and same-source premises. The $L^1$ theorem is a separate sufficient contract with an almost-everywhere conclusion. Continuity upgrades that $L^1$ conclusion to pointwise equality on the region where continuity holds. In particular, continuity away from the point source fixes the physically sampled kernel at every non-source point. Decay to zero does not state global $L^1$ integrability, and global $L^1$ alone does not select a pointwise representative or guarantee a pointwise limit at infinity.</p>
+<h2>Why the equality word matters</h2>
+<p>A field can be changed at one spatial point without changing its distribution. For any nonzero real matrix $A$ and point $x_0$, set $D(x)=A$ when $x=x_0$ and $D(x)=0$ otherwise. Then $D$ is zero almost everywhere, every Schwartz pairing of $D$ is zero, and $D(x_0)\ne0$. Lean checks these three facts in <code>point_spike_matrix_ae_zero</code>, <code>point_spike_matrix_weak_zero</code>, and <code>point_spike_matrix_nonzero_at</code>. A distributional point-source equation therefore determines an $L^1$ difference only up to almost-everywhere equality. A pointwise assertion needs a representative condition such as the current working proposition's global continuity hypothesis.</p>
+<h2>Checked route for the $L^1$ class</h2>
+<ol>
+<li><code>root_same_source_weak_difference_zero</code> subtracts the concrete Green identity from the competitor identity on real compact tests.</li>
+<li><code>root_l1_same_source_weak_matrix_zero</code> makes that identity the homogeneous weak equation of the actual tempered $240\times240$ difference.</li>
+<li><code>root_l1_same_source_positive_projected_zero</code> eliminates the four positive graph sectors.</li>
+<li><code>root_l1_same_source_zero_projected_zero</code> eliminates the massless sector. The projected $L^1$ field has a continuous classical Fourier transform; the squared-frequency equation makes its product with $\lVert\xi\rVert^2$ zero as a distribution, then everywhere by the fundamental lemma and continuity. The origin is a null singleton, so continuity and Fourier inversion finish the step.</li>
+<li>Projector completeness gives the zero tempered matrix. Injectivity of the $L^1$ embedding yields <code>root_l1_same_source_matrix_ae_zero</code> and the competing-kernel conclusion.</li>
+</ol>
+<p>No simulation is used as a substitute for any of these analytic steps. The finite computational checks elsewhere in PUB04 address the discrete graph and preparation model.</p>
+<h2>What local integrability already gives</h2>
+<p>The point-source identity tests the kernel only against smooth functions with compact spatial support. Lean now proves in <code>pointWeakIntegrand_locally_integrable</code> that each such weak integrand is integrable when every real matrix entry of $D$ is merely <strong>locally integrable</strong>. The finite matrix coefficients preserve local integrability, while the test function and its Laplacian confine each product to a compact set. <code>root_local_same_source_weak_difference_zero</code> then subtracts the concrete point-source identity and obtains the exact homogeneous weak equation without global $L^1$, continuity, or differentiability assumptions.</p>
+<p>Local integrability alone does <strong>not</strong> prove uniqueness for the larger class. Decay alone does not imply global $L^1$: $f(x)=1/(1+\lVert x\rVert)$ tends to zero on $\mathbb R^3$, while its polar integral $4\pi\int_0^\infty r^2/(1+r)\,dr$ diverges. The continuous-decay subclass has since been discharged by the checked mollifier and maximum-principle proof below. Merely locally integrable competitors remain outside that theorem.</p>
+<p>For the broader <strong>entrywise $L^\infty$ class</strong>, <code>GreenBoundedTemperedBridge.lean</code> constructs the actual $240\times240$ tempered matrix and identifies every Schwartz, real compact-test, and Laplacian-test action with the original spatial integral. Its local integrability is derived from $L^\infty$ membership. The same-source weak identity then eliminates all four <strong>positive</strong> graph sectors and proves that the <strong>zero</strong> sector is a harmonic tempered distribution whose squared-frequency Fourier multiplier vanishes. Global continuity and decay imply this entrywise $L^\infty$ premise. For that continuous-decay subclass, the weak-to-classical proof smooths the actual zero-projected entry, transfers its weak harmonic identity to every exact normalized convolution, preserves spatial decay, and applies the maximum principle. Continuity then upgrades the four positive-sector distributional zeros to pointwise zeros. Projector completeness yields the full pointwise theorem <code>root_continuous_decaying_admissible_point_source_unique</code>. This proof does not assert pointwise equality for an arbitrary merely $L^\infty$ representative.</p>
+<h2>Source correspondence</h2>
+<p>The current 0.1g Proposition 2.1 is the active source statement in <code>claim-registry.json</code> and <code>verification/statement-bindings.json</code>; its continuous-decay pointwise theorem is Lean checked. The separate global $L^1$ almost-everywhere paragraph is also checked. These are the two conclusions used by this proof package.</p>
+<p>Green proof · PUB04 package · Evidence labels</p></body></html>

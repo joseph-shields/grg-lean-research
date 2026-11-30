@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-10-15T17:16:40.942322+11:00",
+  "scope": "PUB06 Theorem 7.2 complete within its stated Cartesian plane-readout and full-column-rank inverse model. All ten PUB06 numbered results Lean checked; supporting claims and independent review remain open. Plain non-Git tree.",
+  "files_sha256": {
+    "claim-registry.json": "0d42656fb6a8d5d09f6415be34fc25a7fa8b9a5a825139fb460c474b3bc401b5",
+    "Continuance.lean": "250355ee07b7a84ca94f6bd7971dc9bb904ca2e299a48d2b4878c326c264a85b",
+    "AxiomAudit.lean": "10c804ec510c820c9ad47f32eb21cfaa06965811355077a71bfa1f8c806bc1c5",
+    "Continuance/OrbitalQuadrupole/CalibrationBounds.lean": "89e4d48042be7c0fd029cf6c08a476987c91aabbcee429ec0130928491785afc",
+    "Continuance/OrbitalQuadrupole/CalibrationGeometry.lean": "82a54ff39a8bb59c79de520fc5e5c07c4d66a73efe6081519000b3a5149e6d13",
+    "Continuance/OrbitalQuadrupole/NuisanceLeastSquares.lean": "4840d1b9e50ec924c3a528f51ba15c7fb9a897851e3e194d09bf144a1df0e215",
+    "docs/PUB06 - Calibration and reconstruction error proof.md": "2ccbcad539a6dc9003d3de8235aa64a9c10f72352aaf79d0bf29a7e205a6e5eb",
+    "docs/PUB06 - Proof Package.md": "e36b86b3329e6107a05d1403d4eb792407177315ad5694dfc95a9679d201cd12",
+    "docs/00 - Proof Packages.md": "43058cd5811fbb64f380ecb6c940e96e691730b76c31a442850a6df3e595a0a5",
+    "verification/current-proof-receipt.json": "0a00733d00666b7888f2ffc3f83ca2482a649715758efe2ea47c61f4f5b3e6f0",
+    "verification/current-build.log": "31d9a90a7193ff781c94316d41421a6b5e59656d93476c30a1b6ce221e24dda8",
+    "verification/current-axioms.log": "c9834ebc76b4db273f3b645efd984a6918724ce4def209818fc5e114b7b84af5",
+    "verification/proof-preview/render-receipt.json": "ef3716a6f19b102cc0e23500642d8db2fae6798641752399175f56aaca7a79ed",
+    "verification/statement-bindings.json": "d170ae544cc5baa224229f96b267c93c60c21b8b2c5346c25877d8213a728259"
+  },
+  "source_sha256": "7ad30050dafa3b1ab672cb2970e3691dee5075dfecdaec26fae334a4e1a1027c"
+}

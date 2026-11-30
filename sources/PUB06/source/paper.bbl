@@ -1,0 +1,280 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{will2008}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=56c0c82b9280e8a5970d790381c76805}{%
+           family={Will},
+           familyi={W\bibinitperiod},
+           given={Clifford\bibnamedelima M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{56c0c82b9280e8a5970d790381c76805}
+      \strng{fullhash}{56c0c82b9280e8a5970d790381c76805}
+      \strng{fullhashraw}{56c0c82b9280e8a5970d790381c76805}
+      \strng{bibnamehash}{56c0c82b9280e8a5970d790381c76805}
+      \strng{authorbibnamehash}{56c0c82b9280e8a5970d790381c76805}
+      \strng{authornamehash}{56c0c82b9280e8a5970d790381c76805}
+      \strng{authorfullhash}{56c0c82b9280e8a5970d790381c76805}
+      \strng{authorfullhashraw}{56c0c82b9280e8a5970d790381c76805}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{The Astrophysical Journal Letters}
+      \field{title}{Testing the General Relativistic ``No-Hair'' Theorems Using the Galactic Center Black Hole {Sgr A*}}
+      \field{volume}{674}
+      \field{year}{2008}
+      \field{pages}{L25\bibrangedash L28}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1086/528847
+      \endverb
+      \verb{eprint}
+      \verb 0711.1677
+      \endverb
+    \endentry
+    \entry{delsarte1977}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=0beb1dd2ed421235b4823306c3e60eb1}{%
+           family={Delsarte},
+           familyi={D\bibinitperiod},
+           given={Philippe},
+           giveni={P\bibinitperiod}}}%
+        {{hash=4412f5a6824b329f992e071e090efb36}{%
+           family={Goethals},
+           familyi={G\bibinitperiod},
+           given={Jean-Marie},
+           giveni={J\bibinithyphendelim M\bibinitperiod}}}%
+        {{hash=35e7946886fa814306244fa20b9dd25c}{%
+           family={Seidel},
+           familyi={S\bibinitperiod},
+           given={Johan\bibnamedelima Jacob},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{4c2bcf9b3b226a908336096ee53d892c}
+      \strng{fullhash}{4c2bcf9b3b226a908336096ee53d892c}
+      \strng{fullhashraw}{4c2bcf9b3b226a908336096ee53d892c}
+      \strng{bibnamehash}{4c2bcf9b3b226a908336096ee53d892c}
+      \strng{authorbibnamehash}{4c2bcf9b3b226a908336096ee53d892c}
+      \strng{authornamehash}{4c2bcf9b3b226a908336096ee53d892c}
+      \strng{authorfullhash}{4c2bcf9b3b226a908336096ee53d892c}
+      \strng{authorfullhashraw}{4c2bcf9b3b226a908336096ee53d892c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geometriae Dedicata}
+      \field{number}{3}
+      \field{title}{Spherical codes and designs}
+      \field{volume}{6}
+      \field{year}{1977}
+      \field{pages}{363\bibrangedash 388}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1007/BF03187604
+      \endverb
+    \endentry
+    \entry{haines2025}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=425847dc664f241ec65258892c9718d9}{%
+           family={Haines},
+           familyi={H\bibinitperiod},
+           given={Linda\bibnamedelima M.},
+           giveni={L\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{425847dc664f241ec65258892c9718d9}
+      \strng{fullhash}{425847dc664f241ec65258892c9718d9}
+      \strng{fullhashraw}{425847dc664f241ec65258892c9718d9}
+      \strng{bibnamehash}{425847dc664f241ec65258892c9718d9}
+      \strng{authorbibnamehash}{425847dc664f241ec65258892c9718d9}
+      \strng{authornamehash}{425847dc664f241ec65258892c9718d9}
+      \strng{authorfullhash}{425847dc664f241ec65258892c9718d9}
+      \strng{authorfullhashraw}{425847dc664f241ec65258892c9718d9}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{11}
+      \field{journaltitle}{Statistical Papers}
+      \field{title}{Optimal designs for spherical harmonic regression}
+      \field{volume}{66}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.1007/s00362-024-01630-5
+      \endverb
+    \endentry
+    \entry{kutyniok2009}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=2e7b05c7e0c405468d37834ab05737b3}{%
+           family={Kutyniok},
+           familyi={K\bibinitperiod},
+           given={Gitta},
+           giveni={G\bibinitperiod}}}%
+        {{hash=12c521d53b86a42d75aeb5f587236211}{%
+           family={Pezeshki},
+           familyi={P\bibinitperiod},
+           given={Ali},
+           giveni={A\bibinitperiod}}}%
+        {{hash=a5628e881e6f39a03a6864deb4884834}{%
+           family={Calderbank},
+           familyi={C\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod}}}%
+        {{hash=800c1effed4f6ae3c279c33f78298a2d}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Taotao},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{7472b86d185cabb5fc358708e106ce96}
+      \strng{fullhash}{f69761417fff7eef3f0aaaaaa8fc2777}
+      \strng{fullhashraw}{f69761417fff7eef3f0aaaaaa8fc2777}
+      \strng{bibnamehash}{f69761417fff7eef3f0aaaaaa8fc2777}
+      \strng{authorbibnamehash}{f69761417fff7eef3f0aaaaaa8fc2777}
+      \strng{authornamehash}{7472b86d185cabb5fc358708e106ce96}
+      \strng{authorfullhash}{f69761417fff7eef3f0aaaaaa8fc2777}
+      \strng{authorfullhashraw}{f69761417fff7eef3f0aaaaaa8fc2777}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{Applied and Computational Harmonic Analysis}
+      \field{number}{1}
+      \field{title}{Robust dimension reduction, fusion frames, and {Grassmannian} packings}
+      \field{volume}{26}
+      \field{year}{2009}
+      \field{pages}{64\bibrangedash 76}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1016/j.acha.2008.03.001
+      \endverb
+      \verb{eprint}
+      \verb 0709.2340
+      \endverb
+    \endentry
+    \entry{shieldsPass07}{unpublished}{}{}
+      \name{author}{1}{}{%
+        {{hash=e9d5bb1585b403f899a1bd58dae8284f}{%
+           family={Shields},
+           familyi={S\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{fullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{fullhashraw}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{bibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorbibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authornamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorfullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorfullhashraw}{e9d5bb1585b403f899a1bd58dae8284f}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{10}
+      \field{month}{10}
+      \field{note}{Continuance research Pass 07, author-review version 0.1. Sections 2--4. Unpublished project source, preserved in the companion package}
+      \field{title}{One Source, Several Gravitational Readings}
+      \field{year}{2026}
+      \field{dateera}{ce}
+    \endentry
+    \entry{iorio2024}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=dbed625d9fd20e1fcf61ba56df8e82eb}{%
+           family={Iorio},
+           familyi={I\bibinitperiod},
+           given={Lorenzo},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{dbed625d9fd20e1fcf61ba56df8e82eb}
+      \strng{fullhash}{dbed625d9fd20e1fcf61ba56df8e82eb}
+      \strng{fullhashraw}{dbed625d9fd20e1fcf61ba56df8e82eb}
+      \strng{bibnamehash}{dbed625d9fd20e1fcf61ba56df8e82eb}
+      \strng{authorbibnamehash}{dbed625d9fd20e1fcf61ba56df8e82eb}
+      \strng{authornamehash}{dbed625d9fd20e1fcf61ba56df8e82eb}
+      \strng{authorfullhash}{dbed625d9fd20e1fcf61ba56df8e82eb}
+      \strng{authorfullhashraw}{dbed625d9fd20e1fcf61ba56df8e82eb}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{447}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{Universe}
+      \field{number}{12}
+      \field{title}{Using the Difference of the Inclinations of a Pair of Counter-Orbiting Satellites to Measure the {Lense--Thirring} Effect}
+      \field{volume}{10}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.3390/universe10120447
+      \endverb
+      \verb{eprint}
+      \verb 2412.03945
+      \endverb
+    \endentry
+    \entry{boyd2004}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=ec94d94cc487dd71939a90cbeaaf47d0}{%
+           family={Boyd},
+           familyi={B\bibinitperiod},
+           given={Stephen},
+           giveni={S\bibinitperiod}}}%
+        {{hash=2608d599a0bc2a784c301329a8da5f7b}{%
+           family={Vandenberghe},
+           familyi={V\bibinitperiod},
+           given={Lieven},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{436abed3bce8d1b1d30640d4e5ff3d58}
+      \strng{fullhash}{436abed3bce8d1b1d30640d4e5ff3d58}
+      \strng{fullhashraw}{436abed3bce8d1b1d30640d4e5ff3d58}
+      \strng{bibnamehash}{436abed3bce8d1b1d30640d4e5ff3d58}
+      \strng{authorbibnamehash}{436abed3bce8d1b1d30640d4e5ff3d58}
+      \strng{authornamehash}{436abed3bce8d1b1d30640d4e5ff3d58}
+      \strng{authorfullhash}{436abed3bce8d1b1d30640d4e5ff3d58}
+      \strng{authorfullhashraw}{436abed3bce8d1b1d30640d4e5ff3d58}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Convex Optimization}
+      \field{year}{2004}
+      \verb{doi}
+      \verb 10.1017/CBO9780511804441
+      \endverb
+      \verb{urlraw}
+      \verb https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf
+      \endverb
+      \verb{url}
+      \verb https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

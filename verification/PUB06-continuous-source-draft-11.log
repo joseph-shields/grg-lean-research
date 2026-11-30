@@ -1,0 +1,11 @@
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:103:2: error: Type mismatch: After simplification, term
+  h
+ has type
+  (solidAngleIntegral fun n => F n + -G n) = solidAngleIntegral F + solidAngleIntegral fun n => -G n
+but is expected to have type
+  (solidAngleIntegral fun n => F n + -G n) = solidAngleIntegral F + -solidAngleIntegral G
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:114:14: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:123:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:127:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:145:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:213:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead

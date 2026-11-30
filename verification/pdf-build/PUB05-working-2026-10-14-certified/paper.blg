@@ -1,0 +1,15 @@
+[0] Config.pm:307> INFO - This is Biber 2.17
+[0] Config.pm:310> INFO - Logfile is 'paper.blg'
+[37] biber:340> INFO - === Wed Oct 14, 2026, 15:34:30
+[45] Biber.pm:418> INFO - Reading 'paper.bcf'
+[85] Biber.pm:972> INFO - Found 12 citekeys in bib section 0
+[92] Biber.pm:4383> INFO - Processing section 0
+[99] Biber.pm:4574> INFO - Looking for bibtex file 'source/references.bib' for section 0
+[99] bibtex.pm:1713> INFO - LaTeX decoding ...
+[106] bibtex.pm:1518> INFO - Found BibTeX data source 'source/references.bib'
+[170] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[170] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[170] Biber.pm:4203> INFO - Sorting list 'none/global//global/global' of type 'entry' with template 'none' and locale 'en-US'
+[170] Biber.pm:4209> INFO - No sort tailoring available for locale 'en-US'
+[176] bbl.pm:654> INFO - Writing 'paper.bbl' with encoding 'UTF-8'
+[180] bbl.pm:757> INFO - Output to paper.bbl

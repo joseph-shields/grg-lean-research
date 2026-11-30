@@ -1,0 +1,29 @@
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:147:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:153:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ∫ (x : ℝ) in ?m.73..?m.74, Real.sin x ^ 2 * Real.cos x ^ 2
+in the target expression
+  ∫ (phi : ℝ) in 0..Real.pi * 2, Real.cos phi ^ 2 * Real.sin phi ^ 2 = Real.pi / 4
+
+⊢ ∫ (phi : ℝ) in 0..Real.pi * 2, Real.cos phi ^ 2 * Real.sin phi ^ 2 = Real.pi / 4
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:157:78: error: unsolved goals
+⊢ 2 * (2 * Real.pi) = 4 * Real.pi
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:162:50: error: unsolved goals
+⊢ 4 / 3 * Real.pi = 4 * Real.pi / 3
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:167:50: error: unsolved goals
+⊢ 4 / 3 * Real.pi = 4 * Real.pi / 3
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:172:50: error: unsolved goals
+⊢ 2 / 3 * (2 * Real.pi) = 4 * Real.pi / 3
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:177:50: error: unsolved goals
+⊢ 16 / 15 * (3 * Real.pi / 4) = 4 * Real.pi / 5
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:182:50: error: unsolved goals
+⊢ 16 / 15 * (3 * Real.pi / 4) = 4 * Real.pi / 5
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:187:50: error: unsolved goals
+⊢ 2 / 5 * (2 * Real.pi) = 4 * Real.pi / 5
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:192:51: error: unsolved goals
+⊢ 16 / 15 * (Real.pi / 4) = 4 * Real.pi / 15
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:197:51: error: unsolved goals
+⊢ 4 / 15 * Real.pi = 4 * Real.pi / 15
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:202:51: error: unsolved goals
+⊢ 4 / 15 * Real.pi = 4 * Real.pi / 15

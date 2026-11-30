@@ -1,0 +1,26 @@
+✖ [1917/1919] Building Continuance.ScheduledRecovery.OptimalCharacterization (1.1s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/OptimalCharacterization.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/OptimalCharacterization.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/OptimalCharacterization.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/OptimalCharacterization.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/OptimalCharacterization.setup.json --json
+error: Continuance/ScheduledRecovery/OptimalCharacterization.lean:30:4: Tactic `apply` failed: could not unify the conclusion of `@Finset.sup_le`
+  Finset.sup ?s ?f ≤ ?a
+with the goal
+  primeFactorBucket coefficient times factor ≤ ceiling
+
+Note: The full type of `@Finset.sup_le` is
+  ∀ {α : Type ?u.22} {β : Type ?u.21} [inst : SemilatticeSup α] [inst_1 : OrderBot α] {s : Finset β} {f : β → α}
+    {a : α}, (∀ b ∈ s, f b ≤ a) → s.sup f ≤ a
+
+case mp
+Index : Type u_1
+inst✝ : Fintype Index
+modulus coefficient : ℕ
+times : Index → ℕ
+ceiling : ℕ
+all_classes :
+  ∀ (factor : SchedulePrimeFactor modulus) (residue : Fin (primeFieldRank coefficient factor)),
+    primeClassCount coefficient times factor residue ≤ ceiling
+factor : SchedulePrimeFactor modulus
+a✝ : factor ∈ Finset.univ
+⊢ primeFactorBucket coefficient times factor ≤ ceiling
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.OptimalCharacterization
+error: build failed

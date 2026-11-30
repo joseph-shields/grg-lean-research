@@ -1,0 +1,11 @@
+CheckNames.lean:3:7: error(lean.unknownIdentifier): Unknown identifier `addOrderOf_nsmul_addOrderOf_div`
+CheckNames.lean:4:7: error(lean.unknownIdentifier): Unknown identifier `addOrderOf_nsmul_orderOf_div`
+CheckNames.lean:5:7: error(lean.unknownIdentifier): Unknown identifier `addOrderOf_nsmul_addOrderOf`
+addOrderOf_nsmul'.{u_1} {G : Type u_1} [AddMonoid G] (x : G) {n : ℕ} (h : n ≠ 0) :
+  addOrderOf (n • x) = addOrderOf x / (addOrderOf x).gcd n
+addOrderOf_nsmul_of_dvd.{u_1} {G : Type u_1} [AddMonoid G] {x : G} {n : ℕ} (hn : n ≠ 0) (dvd : n ∣ addOrderOf x) :
+  addOrderOf (n • x) = addOrderOf x / n
+addOrderOf_nsmul.{u_1} {G : Type u_1} [AddLeftCancelMonoid G] [Finite G] {n : ℕ} (x : G) :
+  addOrderOf (n • x) = addOrderOf x / (addOrderOf x).gcd n
+ZMod.lift_coe.{u_2} (n : ℕ) {A : Type u_2} [AddGroup A] (f : { f // f ↑n = 0 }) (x : ℤ) : ((ZMod.lift n) f) ↑x = ↑f x
+Nat.mul_dvd_mul_iff_left {a b c : ℕ} (h : 0 < a) : a * b ∣ a * c ↔ b ∣ c

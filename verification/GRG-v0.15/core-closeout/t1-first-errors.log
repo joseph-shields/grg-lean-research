@@ -1,0 +1,20 @@
+✖ [2439/2439] Building Continuance.GRG.WholeContrast (1.7s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/GRG/WholeContrast.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/GRG/WholeContrast.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/GRG/WholeContrast.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/GRG/WholeContrast.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/GRG/WholeContrast.setup.json --json
+warning: Continuance/GRG/WholeContrast.lean:60:0: Definition `Continuance.GRG.innerProductFromQuadraticNorm` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+info: Continuance/GRG/WholeContrast.lean:88:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+error: Continuance/GRG/WholeContrast.lean:81:70: unsolved goals
+case e_a.e_a
+E : Type u_1
+inst✝¹ : NormedAddCommGroup E
+inst✝ : InnerProductSpace ℝ E
+normal vector : E
+⊢ inner ℝ vector normal * (↑‖normal‖)⁻¹ ^ 2 * 2 = inner ℝ vector normal * ‖normal‖⁻¹ ^ 2 * 2
+Some required targets logged failures:
+- Continuance.GRG.WholeContrast
+error: build failed

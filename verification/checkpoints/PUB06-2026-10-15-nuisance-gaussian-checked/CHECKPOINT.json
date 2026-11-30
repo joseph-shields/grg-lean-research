@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-10-15T16:43:06.209662+11:00",
+  "scope": "PUB06 Proposition 7.1 all printed clauses Lean checked, including raw zero-mean Gaussian noise with covariance Sigma, exact whitening, and chi-square residual law at 2N-rank[LD LB] degrees of freedom. Plain non-Git tree.",
+  "files_sha256": {
+    "claim-registry.json": "a81f65b8f7f878d9c4c2fc30f6a0a1494b479d374bb563b3ccbf8ac956ac9a42",
+    "Continuance.lean": "8a912d6b9744ef508a36283794b4e7da565fdaa4179557450ce42fad8c336933",
+    "AxiomAudit.lean": "df3205448ee134d7c13fb849b01fc1aade1cb5bac753ef0def8f274c0a6df377",
+    "Continuance/OrbitalQuadrupole/NuisanceIdentifiability.lean": "40cbba4542237ebdd599d6fc6452d3810c19bb0aeb769de364cfd23d92b0c537",
+    "Continuance/OrbitalQuadrupole/NuisanceLeastSquares.lean": "4840d1b9e50ec924c3a528f51ba15c7fb9a897851e3e194d09bf144a1df0e215",
+    "Continuance/OrbitalQuadrupole/NuisanceCovariance.lean": "d7343e634e7c6d89c5a0567f8de6539d80aff4902631d21ffc6b25953b2cf039",
+    "Continuance/OrbitalQuadrupole/NuisanceResidual.lean": "ea85d373a00f3fdb705912fb10307923042f316ff8026f380dc13c11ce6b2a30",
+    "Continuance/OrbitalQuadrupole/NuisanceGaussian.lean": "19da278a68cad292130779addb6f08f31cc2134528b066cb3f6e4dfb71cf31b7",
+    "docs/PUB06 - Nuisance removal and rank proof.md": "20f63d606293210f359ff22ad7d3bcaf41a653f26db9c5d577e209c99bd7ee34",
+    "docs/PUB06 - Proof Package.md": "a656563160a3893eda3beee950e47435b71e51f1ae2bba161ee4fb0fc3d7bccd",
+    "docs/00 - Proof Packages.md": "83ff017aae3d299d7e0011ed46dc889f4168c7a2d35189c060d49974d84338d7",
+    "tools/render_indexes.py": "61aae2993839fd54b10b2e660a5c6abe329cfe8295317edf347398762d022815",
+    "verification/current-proof-receipt.json": "f0e4c0beda25da454767905f8645bd179716f0b8073d6decd9da4212e09a5f66",
+    "verification/current-build.log": "7f8ff5df6ff91ec0965f0dc088effd567879ed08a97b2857ee1fa1190f409b32",
+    "verification/current-axioms.log": "607dcc68318d7a9f8df7014be9338d6bb19846fceaa30d24695edfd5bb115e15",
+    "verification/proof-preview/render-receipt.json": "fd8f48df37a92c1b209b86c3331531a918d244809a96f591cbafcb130c4890cc",
+    "verification/statement-bindings.json": "d170ae544cc5baa224229f96b267c93c60c21b8b2c5346c25877d8213a728259"
+  },
+  "source_sha256": "90601d5c38e0b8151a1da91461df061475084003743e29cc7dd56be578aab694"
+}

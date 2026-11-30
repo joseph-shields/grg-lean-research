@@ -1,0 +1,110 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Spectral simplex projection proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 — eigenvalue projection onto physical states</h1>
+<p><strong>Status: Lean checked for exact projection and the declared quantitative certificate-admission contract.</strong> Lean constructs the descending eigenvalue-label permutation, executes the four-entry prefix rule in its real-arithmetic model, and proves the reconstructed matrix is physical and Frobenius-nearest. The working edition distinguishes the original stored return from a certified physical candidate; unrestricted producer/backend success is not claimed.</p>
+<p>Paper index · Projection guarantees · Supporting evidence map.</p>
+<h2>Source and goal</h2>
+<p>The source statement is <code>sources/PUB05/source/paper.tex</code>, line 291. The implementation is <code>sources/PUB05/code/two_spin.py</code>, <code>project_density</code>, lines 134–142.</p>
+<p>Given a Hermitian matrix $A$, write its spectral decomposition as</p>
+<p>$$
+A=U\operatorname{diag}(\lambda)U^*,\qquad U^*U=UU^*=I.
+$$</p>
+<p>The intended algorithm shifts and clips the real eigenvalues:</p>
+<p>$$
+p_i=\max(\lambda_i-t,0),\qquad\sum_i p_i=1,
+$$</p>
+<p>then returns $P=U\operatorname{diag}(p)U^*$. The proved mathematical theorem is that $P$ is positive, has trace one and minimizes the Frobenius distance to $A$ among all physical matrices.</p>
+<h2>Nearest point of the probability simplex</h2>
+<p>For an arbitrary finite nonempty real vector $x$, let $p_i=\max(x_i-t,0)$ and suppose its sum is one. For every nonnegative vector $q$ with sum one, Lean proves</p>
+<p>$$
+\sum_i(x_i-p_i)(q_i-p_i)\leq0.
+$$</p>
+<p>If $p_i&gt;0$, then $x_i-p_i=t$. If $p_i=0$, then $x_i\leq t$ and $q_i\geq0$. Each summand is therefore at most $t(q_i-p_i)$; their sum is zero because both vectors sum to one.</p>
+<p>Expanding the squares gives the stronger distance bound</p>
+<p>$$
+\sum_i(p_i-x_i)^2+\sum_i(q_i-p_i)^2\leq\sum_i(q_i-x_i)^2.
+$$</p>
+<p>Thus the clipped vector is nearest in squared Euclidean distance. The proof applies to every real input, including repeated eigenvalues and zero clipped entries.</p>
+<h2>A normalizing threshold exists</h2>
+<p>The threshold premise is discharged by a separate theorem for every finite nonempty input. Define $L=1+\sum_i|x_i|$. The continuous function</p>
+<p>$$
+F(t)=\sum_i\max(x_i-t,0)
+$$</p>
+<p>satisfies $F(L)=0$ and $F(-L)\geq1$. The intermediate value theorem supplies a threshold with $F(t)=1$. No input normalization or optimizer-existence assumption is required.</p>
+<h2>Lifting the result to matrices</h2>
+<p>Take any positive trace-one competitor $\rho$ and set $Q=U^*\rho U$. Its diagonal entries are nonnegative real numbers with sum one. Unitary conjugation preserves the Frobenius norm, so</p>
+<p>$$
+\|\rho-A\|_F^2=\|Q-\operatorname{diag}(\lambda)\|_F^2.
+$$</p>
+<p>The right side includes all off-diagonal squared entry norms. Dropping those nonnegative terms yields</p>
+<p>$$
+\sum_i(Q_{ii}-\lambda_i)^2\leq\|\rho-A\|_F^2.
+$$</p>
+<p>The simplex theorem compares $p$ with the diagonal of $Q$. Consequently,</p>
+<p>$$
+\|P-A\|_F^2=\sum_i(p_i-\lambda_i)^2\leq\|\rho-A\|_F^2.
+$$</p>
+<p>Lean proves this with Mathlib's actual Hermitian spectral decomposition and matrix Frobenius norm. Positivity and trace one of $P$ follow from the nonnegative normalized diagonal and unitary reconstruction. The competitor may have arbitrary off-diagonal entries.</p>
+<h2>The source four-entry threshold rule</h2>
+<p>For a descending vector $x_0\geq x_1\geq x_2\geq x_3$, define the four prefix thresholds</p>
+<p>$$
+t_k=\frac{\sum_{j=0}^{k}x_j-1}{k+1}\qquad(k=0,1,2,3).
+$$</p>
+<p>The source selects the last index $k$ satisfying $x_k&gt;t_k$ and uses $t=t_k$. The first test always succeeds because $x_0&gt;x_0-1$. Lean proves the selected index is the last positive test and that clipping at its threshold sums to one for every descending real input.</p>
+<p>The proof covers all four possible active-prefix lengths. A failed next-prefix test forces the following eigenvalue below the selected threshold. Descending order then bounds every remaining entry. Equality at the threshold gives a zero clipped entry and is included.</p>
+<p>An explicit equivalence from the four ordered labels to the source eigenvalue labels transfers normalization back to the original eigenvalue order. <code>source_ordered_spectral_projection_theorem</code> combines this with the physical nearest-matrix result.</p>
+<h2>The sorting step is proved</h2>
+<p>The sorting construction starts with all four distinct eigenvalue labels. It uses the library's merge sort, comparing the associated real eigenvalues in descending order.</p>
+<p>Lean proves the resulting list has length four, contains every label, has no duplicates and is ordered by the corresponding eigenvalues. Its indexed entries therefore form a bijection. Tied eigenvalues retain their distinct labels; no distinct-eigenvalue hypothesis is required.</p>
+<p>This produces the label equivalence and descending-order inequalities needed above. <code>source_computed_spectral_projection_theorem</code> establishes the physical nearest-matrix guarantee for every Hermitian input without a supplied sorting assumption.</p>
+<h2>Connecting the source operations</h2>
+<p>The following table records the exact-arithmetic correspondence to the pinned source routine. The numerical behavior of these operations remains a separate gate.</p>
+<table>
+<thead>
+<tr>
+<th>Source operation</th>
+<th>Lean mathematical operation and result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>np.linalg.eigh(h)</code></td>
+<td>Actual Hermitian spectral decomposition and unitary eigenvector matrix</td>
+</tr>
+<tr>
+<td><code>np.sort(eig)[::-1]</code></td>
+<td>Proved descending label permutation; original eigenvalue labels remain available</td>
+</tr>
+<tr>
+<td><code>np.cumsum(descending)-1</code></td>
+<td><code>sourceCumulativeEigenvalueShift</code>, the prefix sum minus one</td>
+</tr>
+<tr>
+<td>Last positive index from <code>np.nonzero</code></td>
+<td>Maximum of the proved nonempty positive-prefix test set; equals the checked active index</td>
+</tr>
+<tr>
+<td><code>c[k]/(k+1)</code></td>
+<td><code>sourceExactArithmeticThreshold</code>; proved equal to the normalizing prefix threshold</td>
+</tr>
+<tr>
+<td><code>np.maximum(eig-threshold,0)</code></td>
+<td>Original-order <code>sourceSimplexClip</code>, with nonnegative entries summing to one</td>
+</tr>
+<tr>
+<td><code>(u*p)@u.conj().T</code></td>
+<td>Column scaling equals multiplication by the clipped diagonal, followed by unitary reconstruction</td>
+</tr>
+</tbody>
+</table>
+<p>The first prefix test always succeeds, so selecting the last positive test is defined in the exact model. Lean proves that this direct source-operation model equals the computed spectral estimator. <code>source_exact_arithmetic_projection_theorem</code> then gives positivity, trace one and the universal nearest-matrix guarantee.</p>
+<h2>Remaining source correspondence</h2>
+<p>The mathematical algorithm uses exact Hermitian inputs, exact real arithmetic and an exact unitary eigendecomposition. The Python routine uses floating-point arithmetic, a numerical eigensolver and a finite Hermitian input tolerance. These need an explicit numerical error contract and their own verification. Source hashing records code identity and does not prove unrestricted Python/NumPy correctness.</p>
+<p>The numerical certificate proof now establishes a general posterior excess-loss/distance contract and physical normalization without an exact unitary premise. It also binds one actual source return to a Lean-checked trace defect and error below $10^{-15}$. The runtime and input-tolerance checkers have universal soundness proofs and twelve source-bound kernel-certified records.</p>
+<h2>Formal evidence</h2>
+<ul>
+<li><code>Continuance/SpinReadout/SimplexProjection.lean</code>: clipping, variational and distance bounds, threshold existence.</li>
+<li><code>Continuance/SpinReadout/SpectralProjection.lean</code>: matrix norm identities, positivity, trace one and <code>source_spectral_projection_exists</code> for every Hermitian input.</li>
+<li><code>Continuance/SpinReadout/SortedSimplex.lean</code>: source prefix rule, normalization, permutation transfer and <code>source_ordered_spectral_projection_theorem</code> under the explicit descending-order contract.</li>
+<li><code>Continuance/SpinReadout/EigenvalueSorting.lean</code>: actual label sorting, bijection and descending-order proofs, and unconditional <code>source_computed_spectral_projection_theorem</code>.</li>
+<li><code>Continuance/SpinReadout/ProjectionSourceArithmetic.lean</code>: cumulative shifts, nonempty positive tests, last index, threshold and column-scaling correspondence; <code>source_exact_arithmetic_projection_theorem</code> assembles the source-operation mathematical model.</li>
+</ul>
+<p><code>claim-registry.json</code> records checked and pending subclaims under <code>PUB05/SPECTRAL-PROJECTION-ALGORITHM</code>. All public declarations are included in the standard axiom audit.</p></body></html>

@@ -1,0 +1,88 @@
+{
+  "paper": "PUB01",
+  "started_utc": "2026-10-11T15:25:45.548176+00:00",
+  "finished_utc": "2026-10-11T15:25:47.753434+00:00",
+  "python": "3.14.7",
+  "optimization": 1,
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sympy": "1.14.0"
+  },
+  "source_sha256": {
+    "sources/PUB01/code/ocean.py": "f6483489b49ef2cae9b659e7dfea7e5b8ef90615c54a4dae4aa25a5b547fb580",
+    "sources/PUB01/code/reproduce.py": "d8a6b2034782ec71477382da934c9e4aafd91198ee68cc12f8c6088af68ba390",
+    "sources/PUB01/code/test_paper.py": "dff911d069cbdc53541c2a408681ad8068f3ebea06d6a7c0c34b8c431a4f996c",
+    "sources/PUB01/code/validate_release.py": "cf5badcfdac692297b1cba514bffbbe98da130219cfd2f21d8b6c8d35b196d8d"
+  },
+  "method_count": 9,
+  "success": true,
+  "methods": [
+    {
+      "method": "supplied_checks.PaperChecks.test_01_division_composition_and_complements",
+      "passed": true,
+      "elapsed_seconds": 0.07431971000005433
+    },
+    {
+      "method": "supplied_checks.PaperChecks.test_02_polynomial_counts_and_onset",
+      "passed": true,
+      "elapsed_seconds": 0.013912170000367041
+    },
+    {
+      "method": "supplied_checks.PaperChecks.test_03_word_language_and_recovery",
+      "passed": true,
+      "elapsed_seconds": 0.0064440959995408775
+    },
+    {
+      "method": "supplied_checks.PaperChecks.test_04_carry_to_digit",
+      "passed": true,
+      "elapsed_seconds": 0.0008725830002731527
+    },
+    {
+      "method": "supplied_checks.PaperChecks.test_05_spectral_transfer_and_inverse",
+      "passed": true,
+      "elapsed_seconds": 0.1136446580003394
+    },
+    {
+      "method": "supplied_checks.PaperChecks.test_06_dual_roots_discriminant_and_triangular_repair",
+      "passed": true,
+      "elapsed_seconds": 0.19592602200009424
+    },
+    {
+      "method": "supplied_checks.PaperChecks.test_07_generating_functions_and_finite_words",
+      "passed": true,
+      "elapsed_seconds": 0.03652726900054404
+    },
+    {
+      "method": "supplied_checks.PaperChecks.test_08_future_partition_and_joint_views",
+      "passed": true,
+      "elapsed_seconds": 0.06363277499985998
+    },
+    {
+      "method": "supplied_checks.PaperChecks.test_09_recurrence_powers_and_fraction_orientation",
+      "passed": true,
+      "elapsed_seconds": 0.13575974499963195
+    }
+  ],
+  "scopes": {
+    "SCOPE": {
+      "composition_state_multiplier_cases": 33264,
+      "onset_cases": 3495,
+      "full_orbit_states": 1552,
+      "word_recovery_states": 1553,
+      "carry_mod89_states": 89,
+      "carry_mod43_states": 43,
+      "carry_mod79_states": 79,
+      "fourier_cases": 24,
+      "max_normalized_fourier_residual": 7.727379113557587e-16,
+      "exact_spectral_gcd_checks": 5,
+      "dual_systems": 152,
+      "dual_small_pairs": 95192,
+      "dual_mod89_pairs": 7921,
+      "periodic_fraction_checks": 3822,
+      "future_partition_systems": 5896,
+      "quadratic_power_identities": 133
+    }
+  },
+  "limitation": "Supplied bounded exact/symbolic/numerical checks; no universal formal-proof or empirical validation claim."
+}

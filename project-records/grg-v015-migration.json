@@ -1,0 +1,327 @@
+{
+  "version": "GRG-v0.15-definition-migration-1",
+  "scope": "Enhanced definitions and source-address bridges in the existing Continuance Lean framework; per-clause coverage below, not a whole-atlas completion claim.",
+  "source_archive": "/mnt/Data/Downloads/GRG_Complete_PC_Handover_v0.15.zip",
+  "source_archive_sha256": "a4acac0436929fca24ad83c27e1a2b57a6c9f112ab9dab6c5eaecd593372948b",
+  "source_manifest": "sources/GRG-v0.15/MANIFEST.csv",
+  "source_manifest_sha256": "9757dcd1d0c40d496acdde95885a53ca2bfa6dfae59df1ff2d83ae1bcb41548f",
+  "source_files": {
+    "sources/GRG-v0.15/01_Current/GRG_Condensed_Construction_2026-11-29_v0.15.md": "8fa9eb7944949f8923b8918664d9dbaf0227ff9e2a73102c82ee44ff941e8ad7",
+    "sources/GRG-v0.15/01_Current/GRG_Condensed_Construction_v0.15.pdf": "1bc73f27237539e689c7c90d84133bfa0d62457e07bbeef5fdc9d55f03c9272f",
+    "sources/GRG-v0.15/01_Current/GRG_Condensed_Construction_v0.15.tex": "4e85df4fef6cc00159362172146297aea18fd0b438367dfead07cee39c938722",
+    "sources/GRG-v0.15/01_Current/GRG_Construction_Recovery_Ledger_2026-11-28_v0.21.md": "54e1d17bb2d36f40cdbe3a9b1f2f160516271fe85babf69b35159adf0a56e9f1",
+    "sources/GRG-v0.15/01_Current/GRG_Foundational_Dependency_Audit_2026-11-29_v0.28.md": "d7207c7e85f1dad1600da7fe533448b314ada29a70624245f5ca3d1c8219c458",
+    "sources/GRG-v0.15/01_Current/GRG_Foundational_Dependency_Audit_2026-11-29_v0.30.md": "f84c3464fada96a8ad438aadce13d37ff3031f31e7c8372b6a5e65598e7d3637",
+    "sources/GRG-v0.15/01_Current/GRG_Foundational_Dependency_Audit_2026-11-29_v0.39.md": "f6669932c058ac9bd496ae1020b3ae9cfe7e7615c961cdb5d292f855a4ee6722",
+    "sources/GRG-v0.15/01_Current/GRG_Governing_Roles_Crosswalk_2026-11-29_v0.1.md": "497ba10853d55bf87e8ef62d2d47be99cf108c0b1c008e09d9e6976a83876212",
+    "sources/GRG-v0.15/01_Current/GRG_Integrated_Dependency_Map_2026-11-29_v0.1.md": "7ce9de05e33bf5e5e7a3e6d6b5cc519e7f3a3acfb701a61cbe01b040a6460951",
+    "sources/GRG-v0.15/01_Current/GRG_Master_Manuscript_2026-11-29_v0.1.md": "c7334d1b091c42f7bb380c4b6c6ee980f58efe39c1e059b7bcfea04277ed7172",
+    "sources/GRG-v0.15/01_Current/GRG_Mathematical_Compression_Review_2026-11-29_v0.1.md": "951e4e6b3113c9b7f1c9086994cdc398e3e91b1d3c48ba8dc149b02284b9d8bd",
+    "sources/GRG-v0.15/01_Current/GRG_Operation_Cross_Index_2026-11-28_v0.1.md": "1cee8a1faa4d6587923435127c6c0eec099f6cf985da9affa7bf5bb697b4d96d",
+    "sources/GRG-v0.15/01_Current/GRG_Proof_Obligation_Register_2026-11-29_v0.1.md": "07270d28c8547a8dca571300ed9cb4d6dd394b6a3a7ea0ffb81c7df9720239b2",
+    "sources/GRG-v0.15/01_Current/GRG_Theorem_and_Source_Atlas_2026-11-29_v0.15.md": "4ff96a9918f1e1fb682598d9202224b2caff2675d194e259d19f20457d993750"
+  },
+  "baseline_manifest": "verification/GRG-v0.15/baseline-source-hashes.json",
+  "baseline_manifest_sha256": "7d6fae4c6411ba9337c1b1766447893502e4a21a813315d71d6878198d4a51e7",
+  "allowed_baseline_changes": [
+    "Continuance.lean",
+    "AxiomAudit.lean"
+  ],
+  "addresses": [
+    {
+      "address": "T1",
+      "statement": "Whole and retained distinction",
+      "module": "Continuance.GRG.WholeContrast",
+      "checked_declarations": [
+        "Continuance.GRG.whole_square",
+        "Continuance.GRG.sumContrastEquiv",
+        "Continuance.GRG.ordered_parts_recovered",
+        "Continuance.GRG.unsigned_residual_loses_order",
+        "Continuance.GRG.innerProductFromQuadraticNorm",
+        "Continuance.GRG.quadratic_polarization",
+        "Continuance.GRG.quadratic_reflection_formula",
+        "Continuance.GRG.quadratic_reflection_preserves_norm",
+        "Continuance.GRG.quadratic_reflection_involution"
+      ],
+      "scope_and_remaining": [
+        "Core square/inverse and the vector polarization/reflection extension are checked. Norm reconstruction requires the stated parallelogram law."
+      ],
+      "core_status": "checked"
+    },
+    {
+      "address": "T2",
+      "statement": "Sufficient relational description",
+      "module": "Continuance.GRG.RelationalDescription",
+      "checked_declarations": [
+        "Continuance.GRG.profile_eq_iff_future_equivalent",
+        "Continuance.GRG.profile_update",
+        "Continuance.GRG.profile_quotient_equality",
+        "Continuance.GRG.equivalent_representation_preserves_profile",
+        "Continuance.GRG.partial_description_iff_domain_and_output",
+        "Continuance.GRG.context_profile_congruence"
+      ],
+      "scope_and_remaining": [
+        "Finite-arity congruence uses the declared family of homogeneous one-hole application contexts, including all fixed arguments. Domain/readout choices remain explicit."
+      ],
+      "core_status": "checked"
+    },
+    {
+      "address": "T3",
+      "statement": "Golden continuation and contrast",
+      "module": "Continuance.GRG.GoldenContinuation",
+      "checked_declarations": [
+        "Continuance.GRG.copy_update_reversible",
+        "Continuance.GRG.positive_copy_ratio",
+        "Continuance.GRG.golden_contrast_step",
+        "Continuance.GRG.golden_contrast_iterate",
+        "Continuance.GRG.golden_fixed_point_has_zero_contrast",
+        "Continuance.GRG.golden_occurrence_readout",
+        "Continuance.GRG.golden_fixed_orbit",
+        "Continuance.GRG.golden_no_nonfixed_period",
+        "Continuance.GRG.golden_flip_involution",
+        "Continuance.GRG.golden_flip_stretch",
+        "Continuance.GRG.golden_stretch_flip",
+        "Continuance.GRG.golden_copy_square_is_stretch_square",
+        "Continuance.GRG.golden_flip_preserves_squared_norm",
+        "Continuance.GRG.golden_stretch_symmetric",
+        "Continuance.GRG.golden_stretch_positive"
+      ],
+      "scope_and_remaining": [
+        "The printed logarithmic occurrence readout is checked for a positive nonfixed initial ratio and calibrated initial contrast; the fixed ratio is fixed at every iterate and nonfixed ratios have no positive period. The explicit commuting flip/stretch polar factors, orthogonality, positive symmetric stretch and copy-square/stretch-square equality are checked. No physical clock duration is inferred; further normalized-exchange chart expansions are not newly bound."
+      ],
+      "core_status": "checked"
+    },
+    {
+      "address": "T4",
+      "statement": "Equivalent E8 completion",
+      "module": "Continuance.GRG.RootCarrier",
+      "checked_declarations": [
+        "Continuance.GRG.binary_code_weight_enumerator",
+        "Continuance.GRG.code_lattice_iff_binary_code",
+        "Continuance.GRG.codeLatticeEquiv",
+        "Continuance.GRG.code_pair_inner_product",
+        "Continuance.GRG.existing_roots_have_code_parity",
+        "Continuance.GRG.existing_roots_have_code_norm",
+        "Continuance.GRG.existing_roots_code_round_trip",
+        "Continuance.GRG.existing_root_split",
+        "Continuance.GRG.code_pair_reflection_coefficient",
+        "Continuance.GRG.code_pair_reflection_intertwines",
+        "Continuance.GRG.standard_lattice_minimum",
+        "Continuance.GRG.code_lattice_minimum",
+        "Continuance.GRG.standardShortestEquiv",
+        "Continuance.GRG.codeShortestEquiv",
+        "Continuance.GRG.standard_shortest_vector_count",
+        "Continuance.GRG.code_shortest_vector_count",
+        "Continuance.GRG.code_root_split_checked",
+        "Continuance.GRG.eight_generators_reach_every_root"
+      ],
+      "scope_and_remaining": [
+        "Core completion checked: universal standard/code minimum and shortest-vector exhaustion, explicit bijections with all 240 existing roots, both 112/128 and 16/224 splits, coordinate/reflection equivalence and eight-generator reachability. Minimum possible generator count is an atlas expansion outside the selected core finish line."
+      ],
+      "core_status": "checked",
+      "supporting_modules": [
+        "Continuance.GRG.RootCompletion"
+      ]
+    },
+    {
+      "address": "T5",
+      "statement": "Retained occurrence",
+      "module": "Continuance.GRG.RetainedOccurrence",
+      "checked_declarations": [
+        "Continuance.GRG.nonempty_return_changes_retained_state",
+        "Continuance.GRG.four_quarter_turns_return",
+        "Continuance.GRG.four_turns_retain_four",
+        "Continuance.GRG.parityFibreEquiv",
+        "Continuance.GRG.parity_fibre_card",
+        "Continuance.GRG.fixed_length_encoding_bound",
+        "Continuance.GRG.parity_fibre_encoding_optimal",
+        "Continuance.GRG.signed_turn_word_formula",
+        "Continuance.GRG.signed_turn_endpoint_iff_parity",
+        "Continuance.GRG.signedTurnVectorFibreEquiv",
+        "Continuance.GRG.signed_turn_vector_fibre_card",
+        "Continuance.GRG.signed_turn_vector_encoding_optimal",
+        "Continuance.GRG.root_quarter_turn_closed",
+        "Continuance.GRG.four_root_turns_retain_four"
+      ],
+      "scope_and_remaining": [
+        "Actual signed-quarter-turn endpoint fibres for a nonzero integer paired vector are now equivalent to n free bits after n+1 turns, including Index=Fin 4 for eight doubled root coordinates. The zero vector is explicitly excluded. Helix and affine-null-grade expansions are not newly bound. No physical time calibration is inferred."
+      ],
+      "core_status": "checked",
+      "supporting_modules": [
+        "Continuance.GRG.RootDynamics"
+      ]
+    },
+    {
+      "address": "T6",
+      "statement": "Ordered comparison and response",
+      "module": "Continuance.GRG.GeometricResponse",
+      "checked_declarations": [
+        "Continuance.GRG.opposed_commutator",
+        "Continuance.GRG.common_response_kernel",
+        "Continuance.GRG.tidal_velocity_is_existing_inverse",
+        "Continuance.GRG.completeTidalInverse",
+        "Continuance.GRG.complex_generator_is_quarter_turn",
+        "Continuance.GRG.exchange_reverses_opposed_generator",
+        "Continuance.GRG.opposed_transport_coordinates",
+        "Continuance.GRG.opposed_transport_inverse",
+        "Continuance.GRG.opposed_exponential_commutator",
+        "Continuance.GRG.opposed_quarter_turn_commutator"
+      ],
+      "scope_and_remaining": [
+        "Core exp(alpha K) commutator and alpha=pi/2 endpoint are checked in complex coordinates for the two real planes, with I identified as J and exchange reversing K. Smooth metric/holonomy, constrained common-null quotient, and additional BG/R examples remain explanatory expansions outside the chosen finish line. Physical calibration remains explicit."
+      ],
+      "core_status": "checked"
+    },
+    {
+      "address": "T7",
+      "statement": "Prime-power valuation identity",
+      "module": "Continuance.GRG.ArithmeticContinuation",
+      "checked_declarations": [
+        "Continuance.GRG.ramp_exponent_floor",
+        "Continuance.GRG.reciprocal_grid_product",
+        "Continuance.GRG.prime_power_lcm_expansion",
+        "Continuance.GRG.prime_power_valuation_identity",
+        "Continuance.GRG.prime_power_rounding_bound"
+      ],
+      "scope_and_remaining": [
+        "Primes and positive powers are indexed by primesLE N and 1..log_p(N). The identity holds for all natural N,b; the normalized rounding bound requires b>0. Independent Collatz and other expanded arithmetic branches are not covered by this new address."
+      ],
+      "core_status": "checked"
+    },
+    {
+      "address": "T8",
+      "statement": "Square-root optimization",
+      "module": "Continuance.GRG.WholeContrast",
+      "checked_declarations": [
+        "Continuance.GRG.square_root_balance",
+        "Continuance.GRG.square_root_lower_bound",
+        "Continuance.GRG.square_root_equality_iff"
+      ],
+      "scope_and_remaining": [
+        "The elementary optimization is checked for x>=0,m>0. Local divisibility estimates, transfer/nonvanishing, admissible parameters, global extraction and the analytic interval criterion remain separate imported research inputs. No unconditional RH result is claimed."
+      ],
+      "core_status": "checked"
+    }
+  ],
+  "targeted_followup": {
+    "scope": "T5 signed-turn fibres only; changed-module compilation and 19 new-declaration axiom checks. No fresh full build or complete axiom/numerical audit claimed.",
+    "evidence": "verification/GRG-v0.15/T5-signed-turns/",
+    "previous_migration_receipt": "verification/GRG-v0.15/current-migration-receipt.json",
+    "previous_receipt_status": "Historical checkpoint; its T5/source-map input hashes predate this follow-up."
+  },
+  "reflection_followup": {
+    "scope": "T4 reflection intertwining; one changed-module target and six new-declaration axiom checks only.",
+    "evidence": "verification/GRG-v0.15/T4-reflections/",
+    "previous_receipts": "Previous aggregate/T5 receipts retain their dated scope; map and global audit catalog now supersede their input hashes."
+  },
+  "golden_followup": {
+    "scope": "T3 logarithmic occurrence and source polar factors; one changed-module target plus 14 new axiom checks.",
+    "evidence": "verification/GRG-v0.15/T3-golden-readout/",
+    "previous_receipts": "Historical scoped receipts retained; map/catalog hashes now superseded."
+  },
+  "core_finish_line": "Joe selected core T1–T8 on 30 November 2026; explanatory geometry and expanded atlas are outside this finish line.",
+  "core_results": [
+    {
+      "address": "T1",
+      "statement": "Whole and signed difference",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.whole_square",
+        "Continuance.GRG.ordered_parts_recovered",
+        "Continuance.GRG.quadratic_polarization",
+        "Continuance.GRG.quadratic_reflection_formula"
+      ]
+    },
+    {
+      "address": "T2",
+      "statement": "Sufficient relational description",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.profile_eq_iff_future_equivalent",
+        "Continuance.GRG.profile_quotient_equality",
+        "Continuance.GRG.exact_encoding_preserves_profile",
+        "Continuance.GRG.context_profile_congruence"
+      ]
+    },
+    {
+      "address": "T3",
+      "statement": "Golden continuation",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.golden_contrast_iterate",
+        "Continuance.GRG.golden_occurrence_readout",
+        "Continuance.GRG.golden_no_nonfixed_period",
+        "Continuance.GRG.golden_flip_stretch",
+        "Continuance.GRG.golden_stretch_positive"
+      ]
+    },
+    {
+      "address": "T4",
+      "statement": "Equivalent E8 completion",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.standard_lattice_minimum",
+        "Continuance.GRG.code_lattice_minimum",
+        "Continuance.GRG.standardShortestEquiv",
+        "Continuance.GRG.codeShortestEquiv",
+        "Continuance.GRG.standard_shortest_vector_count",
+        "Continuance.GRG.code_shortest_vector_count",
+        "Continuance.GRG.existing_root_split",
+        "Continuance.GRG.code_root_split_checked",
+        "Continuance.GRG.code_pair_reflection_intertwines",
+        "Continuance.GRG.eight_generators_reach_every_root"
+      ]
+    },
+    {
+      "address": "T5",
+      "statement": "Retained occurrence",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.root_quarter_turn_closed",
+        "Continuance.GRG.four_root_turns_retain_four",
+        "Continuance.GRG.signed_turn_vector_fibre_card",
+        "Continuance.GRG.signed_turn_vector_encoding_optimal"
+      ]
+    },
+    {
+      "address": "T6",
+      "statement": "Ordered exponential comparison",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.complex_generator_is_quarter_turn",
+        "Continuance.GRG.exchange_reverses_opposed_generator",
+        "Continuance.GRG.opposed_transport_coordinates",
+        "Continuance.GRG.opposed_transport_inverse",
+        "Continuance.GRG.opposed_exponential_commutator",
+        "Continuance.GRG.opposed_quarter_turn_commutator"
+      ]
+    },
+    {
+      "address": "T7",
+      "statement": "Prime-power valuation identity",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.prime_power_valuation_identity",
+        "Continuance.GRG.prime_power_rounding_bound"
+      ]
+    },
+    {
+      "address": "T8",
+      "statement": "Square-root optimization",
+      "status": "checked",
+      "declarations": [
+        "Continuance.GRG.square_root_balance",
+        "Continuance.GRG.square_root_lower_bound",
+        "Continuance.GRG.square_root_equality_iff"
+      ]
+    }
+  ],
+  "core_closeout": {
+    "scope": "Core T1–T8; final integration build plus new and core-anchor axiom checks. Earlier dated full/numerical receipts remain historical.",
+    "evidence": "verification/GRG-v0.15/core-closeout/",
+    "status": "checked",
+    "receipt": "verification/GRG-v0.15/core-closeout/receipt.json",
+    "selected_axiom_checks": 76,
+    "new_declarations": 56
+  }
+}

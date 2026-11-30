@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Modulo 1553 orbit and language proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — complete orbit and word language modulo 1553</h1>
+<p><strong>Source:</strong> Section “An exact boundary between local words and whole paths,” <code>PUB01/paper.tex</code>, lines 329–348. <strong>Status:</strong> the full nonzero orbit, the width formula for every $k\ge0$, and the stated zero-word example are Lean checked.</p>
+<h2>The orbit certificate</h2>
+<p>The update is $r\mapsto10r\bmod1553$, starting at $r=1$. Since $1552=2^4\cdot97$, it is enough to check</p>
+<p>$$10^{1552}\equiv1,\qquad10^{776}\not\equiv1,\qquad10^{16}\not\equiv1\pmod{1553}.$$</p>
+<p>The last two powers have residues 1552 and 1165. Lean checks these exact modular calculations and applies the prime-factor order criterion, proving that 10 has order 1552 modulo 1553. The first 1552 powers are distinct. Ten is coprime to 1553, so none is zero; there are exactly 1552 nonzero residues. Lean therefore proves that this power orbit is <strong>all</strong> nonzero states and that each power is the corresponding iterate of the manuscript’s remainder update.</p>
+<h2>Every word count</h2>
+<p>Write $N_k$ for the number of distinct width-$k$ quotient words on that orbit. Lean proves</p>
+<p>$$N_k=\min(10^k,1552)\qquad\text{for every }k\ge0.$$</p>
+<p>For $k\le3$, $10^k&lt;1553$. The full-space bin theorem shows that every valid word has a state. A positive state produces each nonzero word; state 1 produces word zero. The complete orbit contains every positive state, so all $10^k$ words occur. For $k\ge4$, $10^k\ge1553$. The checked word-recovery theorem makes the word map injective on all states, so the 1552 orbit states give 1552 different words. The Lean theorem covers all widths; the supplied source test and figure data separately list widths 1–8.</p>
+<h2>Why the graph permits an impossible string</h2>
+<p>State 1 prints a zero digit and moves to state 10, which also prints zero. Thus the one-digit projected graph has an edge $0\to0$. The three-digit word <code>000</code> occurs: state 1 has $\lfloor1000/1553\rfloor=0$. Every positive orbit state has a four-digit word at least $\lfloor10000/1553\rfloor=6$, and state 1 attains <code>0006</code>. In particular <code>0000</code> is absent, although the local graph can traverse its zero self-loop repeatedly. A separate Lean theorem rules out four consecutive zero digits from <strong>any positive initial state</strong>, so the graph path has no compatible underlying state history.</p>
+<h2>Exact Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Source claim</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exact modular residues, multiplicative order and 1,552 distinct powers</td>
+<td><code>mod1553_order_certificate</code>; <code>mod1553_order</code>; <code>mod1553_orbit_card</code></td>
+</tr>
+<tr>
+<td>Powers are all nonzero states and are actual update iterates</td>
+<td><code>mod1553_orbit_all_nonzero</code>; <code>mod1553_orbit_matches_successor</code>; <code>mod1553_orbit_values</code></td>
+</tr>
+<tr>
+<td>Every short word occurs and all-width count formula</td>
+<td><code>mod1553_small_word_attained</code>; <code>mod1553_language_count</code>; <code>mod1553_orbit_language_count</code></td>
+</tr>
+<tr>
+<td><code>000</code> occurs, <code>0000</code> does not, and <code>0006</code> is least</td>
+<td><code>mod1553_three_digit_zero_attained</code>; <code>mod1553_four_digit_zero_absent</code>; <code>mod1553_four_digit_word_lower_bound</code>; <code>mod1553_four_digit_six_attained</code></td>
+</tr>
+<tr>
+<td>One-digit graph has a zero self-loop</td>
+<td><code>mod1553_one_digit_zero_self_edge</code></td>
+</tr>
+<tr>
+<td>Four successive zero digits have no positive-state lift</td>
+<td><code>mod1553_no_four_zero_digits</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/Mod1553Language.lean</code>. The finite-history lift proof also checks that <code>000</code> survives and <code>0000</code> leaves no compatible nonzero-state candidate. The original source test <code>test_03_word_language_and_recovery</code> and <code>data/language_1553.csv</code> are separate exact finite checks for widths 1–8. <code>tools/pub01_language_1553_exact.py</code> independently recomputes the complete orbit and those eight figure rows; its current source-bound receipt is <code>verification/computations/PUB01-language-1553-exact.json</code>. These computations are not the basis of the all-width Lean proof. Independent mathematical review and further supporting-claim inventory remain open.</p>
+<p>PUB01 result map · Full-space bins · Future-equivalence theorem · All proof packages</p></body></html>

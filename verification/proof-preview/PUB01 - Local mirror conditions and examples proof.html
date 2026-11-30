@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Local mirror conditions and examples proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — local mirror conditions and examples</h1>
+<p><strong>Source:</strong> frozen PUB01 paper.tex, lines 224–226. <strong>Status:</strong> each printed clause and both numerical examples are Lean checked. These details supplement Theorem 4.</p>
+<h2>Why even order works at odd prime powers</h2>
+<p>Let $p$ be an odd prime, $e&gt;0$, and let the base be a unit modulo $p^e$. If its order is even, write that order as $2h$. The element $\beta^h$ is a nonidentity solution of $x^2=1$. Mathlib proves the unit group modulo an odd prime power is cyclic. In a cyclic group there are at most two solutions of $x^2=1$; here they are $1$ and $-1$, which differ since $p^e&gt;2$. Hence $\beta^h=-1$, so the local mirror is reached. The Lean declaration odd_prime_power_even_order_reaches_mirror checks this for every odd prime and positive exponent.</p>
+<h2>Powers of two and the endpoint</h2>
+<p>The unit $3\pmod8$ has order $2$, yet its powers alternate $1,3$, and none equals $7=-1\pmod8$. Lean checks the exact order and absence of a mirror for <strong>all</strong> exponents (modulo_eight_three_order; modulo_eight_three_no_mirror). At modulus $2$, every state equals its additive mirror (modulo_two_self_mirror). This is why Theorem 4 ignores an isolated factor $2$ and requires local reachability for larger powers of two.</p>
+<h2>Printed examples</h2>
+<table>
+<thead>
+<tr>
+<th>Base and modulus</th>
+<th>Checked local orders</th>
+<th>Global conclusion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\beta=2,\ q=15=3\cdot5$</td>
+<td>$L_3=2,\ L_5=4$; their powers of two differ</td>
+<td>No power of $2$ is $-1\pmod{15}$. Lean reduces every exponent modulo the actual period $4$ and checks all four residues.</td>
+</tr>
+<tr>
+<td>$\beta=5,\ q=21=3\cdot7$</td>
+<td>$L_3=2,\ L_7=6$; both have $v_2=1$</td>
+<td>Their lcm is $6$, and $5^3=125\equiv-1\pmod{21}$.</td>
+</tr>
+</tbody>
+</table>
+<p>The four local-order declarations prove <strong>least</strong> periods by checking the period and every smaller positive exponent. binary_fifteen_no_mirror and quinary_twentyone_mirror check the stated global outcomes.</p>
+<h2>Nonunit states</h2>
+<p>For any canonical residue $r\pmod q$, put $m=q/\gcd(r,q)$. Lean uses this shell index as the additive order of $r$, then proves for the actual update $T(r)=\beta r\pmod q$:</p>
+<p>$$T^n(r)=-r\pmod q\quad\Longleftrightarrow\quad\beta^n=-1\pmod m.$$</p>
+<p>This is shell_mirror_iff_reduced_modulus; it does <strong>not</strong> require the base to be a unit modulo $q$. For the zero state, $m=1$, and both sides hold automatically. The theorem justifies the source's reduced-shell instruction without inferring the full-modulus mirror from a nonunit state.</p>
+<p><strong>Code:</strong> Continuance/NumberOcean/MirrorDetails.lean. The computations use exact finite arithmetic inside Lean. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Supporting inventory · Shell cycles · PUB01 result map</p></body></html>

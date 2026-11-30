@@ -1,0 +1,21 @@
+test_01_counting_differences (__main__.ExpansionChecks.test_01_counting_differences) ... ok
+test_02_coarsest_future_partition (__main__.ExpansionChecks.test_02_coarsest_future_partition) ... ok
+test_03_noninjective_task_sufficiency (__main__.ExpansionChecks.test_03_noninjective_task_sufficiency) ... ok
+test_04_error_bound (__main__.ExpansionChecks.test_04_error_bound) ... ok
+test_05_quadratic_ring (__main__.ExpansionChecks.test_05_quadratic_ring) ... ok
+test_06_modular_factors_and_two_readings (__main__.ExpansionChecks.test_06_modular_factors_and_two_readings) ... ok
+test_07_two_root_witnesses (__main__.ExpansionChecks.test_07_two_root_witnesses) ... ok
+test_08_Clifford_products (__main__.ExpansionChecks.test_08_Clifford_products) ... ok
+test_09_Clifford_state_and_copy_recovery (__main__.ExpansionChecks.test_09_Clifford_state_and_copy_recovery) ... ok
+test_10_all_two_slot_maps_on_carrier (__main__.ExpansionChecks.test_10_all_two_slot_maps_on_carrier) ... ok
+test_11_pendulum_Euler_Lagrange (__main__.ExpansionChecks.test_11_pendulum_Euler_Lagrange) ... ok
+test_12_pendulum_scale_transport (__main__.ExpansionChecks.test_12_pendulum_scale_transport) ... ok
+test_13_same_position_different_future (__main__.ExpansionChecks.test_13_same_position_different_future) ... ok
+test_14_bucket_delay_balance (__main__.ExpansionChecks.test_14_bucket_delay_balance) ... ok
+test_15_joint_correlations (__main__.ExpansionChecks.test_15_joint_correlations) ... ok
+test_16_order_and_occurrence (__main__.ExpansionChecks.test_16_order_and_occurrence) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 2.219s
+
+OK

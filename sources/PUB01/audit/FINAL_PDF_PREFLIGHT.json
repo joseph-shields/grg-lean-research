@@ -1,0 +1,33 @@
+{
+  "paper_references": 15,
+  "public_references": 12,
+  "unpublished_inputs": 3,
+  "numbered_results": 11,
+  "numbered_figures": 5,
+  "documents": [
+    {
+      "document": "paper",
+      "pages": 17,
+      "bookmarks": 30,
+      "links": 69,
+      "external_links": 15,
+      "out_of_page_text": 0,
+      "missing_citations": 0,
+      "overflow_warnings": 0
+    },
+    {
+      "document": "supplement",
+      "pages": 6,
+      "bookmarks": 1,
+      "links": 0,
+      "external_links": 0,
+      "out_of_page_text": 0,
+      "missing_citations": 0,
+      "overflow_warnings": 0
+    }
+  ],
+  "preserved_inputs": 16,
+  "source_hashes_match": true,
+  "visual_review": "All 23 pages rendered at 108 dpi and reviewed in contact sheets; title, spectral proof, dual-root proof and references checked at full-page scale.",
+  "residual_log_notices": "unicode-math/mathtools command-overwrite notices only; unused bracket commands do not affect the typeset formulas."
+}

@@ -1,0 +1,8 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1505:5: error: expected token
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1513:18: warning: declaration uses `sorry`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1515:5: warning: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

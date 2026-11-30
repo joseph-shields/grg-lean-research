@@ -1,0 +1,48 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=7in,paperheight=10in,inner=.95in,outer=1.05in,top=.9in,bottom=.95in]{geometry}
+\usepackage{fontspec}
+\setmainfont{LibertinusSerif-Regular.otf}[BoldFont=LibertinusSerif-Bold.otf,ItalicFont=LibertinusSerif-Italic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[BoldFont=LibertinusSans-Bold.otf]
+\setmonofont{LibertinusMono-Regular.otf}[Scale=.83]
+\usepackage{amsmath,amssymb,unicode-math,booktabs,tabularx,xcolor,hyperref,fancyhdr}
+\setmathfont{LibertinusMath-Regular.otf}
+\definecolor{ink}{HTML}{1A1A1A}\definecolor{blue}{HTML}{1F3B57}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,pdftitle={PUB07 Working Verification Supplement},pdfauthor={Joseph Shields}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\sffamily\footnotesize RECIPROCAL RADIATION / VERIFICATION}\fancyhead[R]{\sffamily\footnotesize WORKING 0.1a}\fancyfoot[L]{\sffamily\footnotesize 17 October 2026}\fancyfoot[R]{\thepage}\renewcommand{\headrulewidth}{.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\begin{document}
+{\sffamily\bfseries\small VERIFICATION SUPPLEMENT / PUB07}\par\vspace{8mm}
+{\LARGE\bfseries A global consistency test for reciprocal radiation cosmologies}\par\vspace{4mm}
+{\large\color{blue}Working proof and evidence map}\par\vspace{5mm}
+Joseph Shields \quad / \quad Private working companion 0.1a\\17 October 2026
+\vspace{7mm}\hrule\vspace{5mm}
+
+\section*{S1. Parent and exact scope}
+This companion matches the private PUB07 working manuscript dated 17 October 2026. Its SHA-256 is
+\begin{quote}\scriptsize\ttfamily\nolinkurl{bd125c8e5a4685217cb29c55af17f663363762347b3be426ca3824b3b909fe47}\end{quote}
+The preserved author-review PDF and source notes remain separate dated evidence. The hash identifies this particular working parent; it is not a mathematical correctness certificate or a publication identifier.
+
+The mathematical task is a whole-history radiation FLRW model. The model fixes positive radiation and cosmological-constant parameters, a spatial-curvature normalization, a constant reciprocal scale-factor inversion and a specified equal-bridge-curvature prescription. A full expanding history must start at a Big Bang, increase strictly, tend to infinite radius over infinite future proper time, and have the required conformal endpoint. The result does not address generic conformal factors, inhomogeneous fields or observed cosmology.
+
+\section*{S2. Numbered result map}
+Both numbered results are Lean checked within the declared homogeneous coefficient model. The frozen-source statement bindings, exact Lean declarations and readable proofs are indexed in \texttt{claim-registry.json} and the PUB07 proof package.
+
+\begin{tabularx}{\linewidth}{@{}p{.17\linewidth}Y@{}}\toprule
+Result & Checked proof job and scope\\\midrule
+Proposition 4.1 & A full expanding radiation history exists exactly above the strict threshold $m\Lambda>9k^2/4$. Lean proves the necessary inequality and constructs a supercritical history satisfying both proper-time Friedmann equations, strict expansion, unbounded radius and finite remaining conformal duration.\\[6pt]
+Corollary 4.2 & The equal-curvature reciprocal matching conditions with one preserved positive physical $\Lambda$ force $m\Lambda=9k^2/4$. Proposition 4.1 requires a strict inequality for a full expanding history, giving the stated conditional incompatibility. The formal contradiction already excludes an old full expanding history, so the two-sided claim follows.\\\bottomrule
+\end{tabularx}
+
+The homogeneous curvature relations and reciprocal coefficient map are explicit formal premises. The proof package does not infer their validity for a generic metric or physical crossover. The printed hyperbolic, critical and subcritical branch formulae, Tod's alternative normalization, and the dust-power calculation have separate supporting scope; the two numbered Lean bindings do not certify every surrounding derivation.
+
+\section*{S3. Symbolic checks and limits}
+The working-edition source check \texttt{verification\_checks.py} was rerun with Python and SymPy 1.14.0 in an isolated build workspace. All 34 specified algebraic check groups passed, and the resulting JSON is byte-identical to the preserved source result. These checks exercise parameter maps, the bridge normalization, branch identities and related exact algebra. They are finite executable checks, not a proof of the global endpoint theorem. The mathematical argument and Lean proof establish that theorem under the stated assumptions.
+
+No observation, empirical fit, apparatus calibration, matter-era solution, generic CCC uniqueness theorem, independent peer review or public release is claimed. A physical application would have to establish the model and matching premises for its own setting. The source-notes companion records inspected predecessors and access limits; contribution priority remains for independent review.
+
+\section*{S4. Reproduction and custody}
+The working PDF receipt and manifest bind the parent and supplement source/PDF hashes, the symbolic-check script/result, build tool and visual QA. From the isolated PUB07 working build directory, the scoped algebra checks use
+\begin{quote}\small\ttfamily python verification\_checks.py\end{quote}
+with SymPy 1.14.0. The working paper and this supplement render with Tectonic 0.17.0 using bundled fonts. The original author-review PDF, source notes and their historical verification record have not been overwritten. Exact Lean checks and their current axiom audit are reproduced by \texttt{python3 tools/verify.py} from the proof-package root.
+\end{document}

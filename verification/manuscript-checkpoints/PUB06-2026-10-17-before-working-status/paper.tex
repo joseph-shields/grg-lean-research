@@ -1,0 +1,339 @@
+\documentclass[11pt]{article}
+\usepackage[research]{tex/continuancepaper}
+\usepackage{tex/continuance-evidence}
+\usepackage[backend=biber,style=numeric-comp,sorting=none,maxbibnames=6,giveninits=true,doi=true,isbn=false,url=false]{biblatex}
+\addbibresource{source/references.bib}
+\setlength{\bibitemsep}{4pt}\renewcommand*{\bibfont}{\small}
+\renewcommand{\CPRunning}{Quadrupole recovery / orbital precession}
+\renewcommand{\CPEdition}{Author-review draft 0.1}
+\fancyfoot[L]{\sffamily\fontsize{8}{10}\selectfont\color{CPMuted}11 October 2026}
+\hypersetup{pdftitle={Quadrupole Recovery from Orbital Precession},pdfauthor={Joseph Shields},pdfsubject={Exact secular-readout completeness, directional design and robustness}}
+\newcommand{\tr}{\operatorname{tr}}\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\diag}{\operatorname{diag}}\newcommand{\sym}{\operatorname{sym}}
+\newcommand{\STF}{\operatorname{Sym}_0(3)}\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}\newcommand{\dd}{\mathcal D}
+\newcommand{\ellv}{\boldsymbol\ell}\newcommand{\nn}{\boldsymbol n}
+\begin{document}
+\CPTitle{Gravitational inference / theoretical measurement design}{Quadrupole Recovery from Orbital Precession}{Completeness, balanced directions and robustness of secular readouts}{Joseph Shields}{Independent research / 11 October 2026 / Version 0.1}
+\begin{CPAbstract}
+A change of orbital plane measures only part of a gravitational source's quadrupole. For a fixed leading-order exterior mass quadrupole, the derivation establishes the normalized plane-turn and intrinsic apsidal readouts, then classifies their ability to reconstruct an arbitrary real symmetric trace-free source tensor. The null space of a collection of plane turns is determined by the span of the orbital normals and their nonorthogonality graph. Three perpendicular planes remain incomplete; two nonparallel planes become complete when their apsidal information is retained. An exact two-plane sensitivity spectrum shows that perpendicular normals are optimal for equal-noise full-vector readouts, despite their deficiency for plane turns alone. Six icosahedral axes give an explicit isotropic plane-turn inverse and attain the fixed-cost weakest-direction bound. The analysis calculates the information spectra after missing entire orbit records: any three of the six suffice, with a sharp worst-subset stability constant. A matched direction-reversed comparison separates a stated common-rotation nuisance, while covariance-aware reconstruction, calibration bounds and residual tests identify further conditions required for physical inference. These are results for separated secular channels, not an astronomical detection or a complete relativistic orbit fit.
+\end{CPAbstract}
+
+\section{Secular quadrupole readouts}\label{sec:intro}
+Consider a compact gravitating body and several much lighter objects in orbit around it. A perfectly spherical source supplies the leading Kepler motion. A small nonspherical part of the source changes the direction of each orbital plane and the orientation of its ellipse within that plane. Those changes can constrain the source's shape, but their information content depends on which changes are retained.
+
+An elementary example exposes the issue. Let the source quadrupole in a fixed orthonormal frame be
+\begin{equation}
+ Q=\epsilon\,\diag(1,2,-3),\qquad \epsilon\ne0.\label{eq:openingQ}
+\end{equation}
+Three orbital planes have normals along the three coordinate axes. None has a leading quadrupole-induced plane turn: each normal is already a principal direction of the source. Nevertheless, the quadrupole is not zero. The corresponding apsidal readings are proportional to $\epsilon,2\epsilon,-3\epsilon$. Discarding those readings hides a physically permitted source distinction. The scale $\epsilon$ carries the quadrupole units and can be chosen small enough for the approximation below.
+
+This paper asks which sets of these particular readings determine the same source tensor, and how their directions affect stability. It does not assume that a greater number of orbital planes necessarily provides greater independent information. It also distinguishes a complete inverse from a statistically informative observation: an inverse may exist at a geometry whose weakest response is too small to measure usefully.
+
+\subsection{Position relative to existing work}
+Orbital precession has long been used to constrain gravitational multipoles. Will's Galactic-centre proposal uses at least two stellar orbits to determine a spin vector and an axis-related quadrupole scalar and test a no-hair relation \cite{will2008}. The present unknown is instead an arbitrary five-component stationary mass quadrupole, and its channels are assumed separated from the other effects before the inverse is applied. A two-orbit count is therefore not itself a novel claim or a direct substitute for that relativistic observing programme.
+
+Balanced directional measurements also have established mathematical antecedents. Spherical designs provide finite sets reproducing sphere averages \cite{delsarte1977}; Haines applies them to optimal spherical-harmonic regression \cite[Sections 2--4]{haines2025}. The plane-turn map is half the tangential gradient of the quadratic function $\nn^TQ\nn$, so the relevant norm products have degree at most four. The explicit icosahedral moment calculation below is a specialization of that design principle, not an invention of a new polyhedron. The associated two-dimensional measurement subspaces form a tight fusion frame. Noise and missing subspaces in such frames have been studied by Kutyniok and collaborators \cite[Sections 2--3]{kutyniok2009}.
+
+The plane-turn kernel and balanced inverse were developed in an earlier project note \cite[Sections 2--4]{shieldsPass07}. Here they are assembled into a self-contained source-to-readout argument, with an exact two-full-orbit sensitivity spectrum, explicit missing-orbit spectra, and calibration and nuisance controls. Direction-reversal cancellation is likewise not new in orbital tests; Iorio gives a recent treatment with explicit matching requirements \cite[Sections 2--3]{iorio2024}. The contribution is the combined classification and its usable formulas at the declared scope. Exhaustive historical priority is not asserted.
+
+\section{A source tensor and its secular measurements}\label{sec:model}
+\subsection{Domain, units and physical approximation}
+Let the exterior potential per unit test mass be
+\begin{equation}
+ \Phi(\boldsymbol x)=-\frac{\mu}{r}
+             -\frac{3}{2r^5}\boldsymbol x^TQ\boldsymbol x,
+ \qquad r=\norm{\boldsymbol x},\quad Q\in\STF.\label{eq:potential}
+\end{equation}
+Here $\mu=GM>0$ has units $L^3T^{-2}$ and $Q$ includes $G$, with units $L^5T^{-2}$. The vector space $\STF$ consists of real symmetric trace-free $3\times3$ matrices and has dimension five. The frame is inertial and source-centred. The source is stationary over the averaging interval; the test body remains outside it and the quadrupole acceleration is a small perturbation of the monopole acceleration. A sufficient scale condition is $\norm{Q}/[\mu a^2(1-e)^2]\ll1$, with the orbit's pericentre outside the source.
+
+All subsequent source inverses are exact for the \emph{leading averaged model} obtained from \cref{eq:potential}. They do not remove the error of truncating that model. Relativistic spin terms, additional multipoles, distributed matter, tides, non-gravitational forces and reference-frame errors either need independent removal or must be included in a joint inference. Estimating a source from finite observed arcs is not replaced by assuming its secular rates are directly measured.
+
+A Kepler orbit is specified by semimajor axis $a>0$, eccentricity $0\le e<1$ and oriented unit angular-momentum normal $\ellv$. Set
+\begin{equation}
+ h=\sqrt{\mu a(1-e^2)},\qquad
+ C=\frac{3}{4a^3(1-e^2)^{3/2}}.\label{eq:orbitconstants}
+\end{equation}
+The quantity $h$ is specific angular momentum, not Planck's constant. An apsidal reading requires $e>0$. The circular limit of an equation is not a measurable periapsis on a perfect circle.
+
+\subsection{The force determines both readouts}
+\begin{proposition}[Normalized secular channels]\label[proposition]{prop:rates}
+At leading quadrupole order, the orbit-averaged plane and intrinsic apsidal rates are
+\begin{equation}
+ \dot{\ellv}=-\frac{2C}{h}\ellv\times Q\ellv,
+ \qquad \dot\varpi_{\rm int}=-\frac{3C}{h}\ellv^TQ\ellv.\label{eq:rates}
+\end{equation}
+The intrinsic apsidal rate is the rotation of the eccentricity direction within its instantaneous plane. In nonsingular orbital coordinates it is $\dot\omega+\cos i\,\dot\Omega$. The normalized readings therefore satisfy
+\begin{align}
+ y_\ell&=\frac h{2C}\ellv\times\dot{\ellv}
+        =(I-\ellv\ellv^T)Q\ellv,\label{eq:plane}\\
+ s_\ell&=-\frac h{3C}\dot\varpi_{\rm int}
+        =\ellv^TQ\ellv,\qquad
+ y_\ell+s_\ell\ellv=Q\ellv.\label{eq:full}
+\end{align}
+\end{proposition}
+\begin{proof}
+Write $f$ for true anomaly and $\widehat{\boldsymbol r}$ for the radial unit vector in the orbital plane. With $dt=r^2df/h$ and $r=a(1-e^2)/(1+e\cos f)$, time averaging gives
+\begin{equation}
+ \left\langle\frac{\widehat{\boldsymbol r}\widehat{\boldsymbol r}^T}{r^3}\right\rangle
+ =\frac{I-\ellv\ellv^T}{2a^3(1-e^2)^{3/2}}.\label{eq:average}
+\end{equation}
+Terms cubic in the sine and cosine of $f$ integrate to zero. Contracting with trace-free $Q$ yields $\langle\Phi_Q\rangle=C\ellv^TQ\ellv$.
+
+For completeness, regard this averaged Hamiltonian at fixed $a$ as a function of the specific angular-momentum vector $\boldsymbol h=h\ellv$. Since $C\propto h^{-3}$, its gradient is $(C/h)[2Q\ellv-5(\ellv^TQ\ellv)\ellv]$. The angular-momentum rotation bracket gives $\dot{\boldsymbol h}=\nabla_h\langle\Phi_Q\rangle\times\boldsymbol h$. The eccentricity vector transforms under the same rotation generator. Its intrinsic in-plane rate is the component of that gradient along $\ellv$, giving the two expressions in \cref{eq:rates}. Normalization and the vector triple-product identity give \cref{eq:plane,eq:full}. A separate force and eccentricity-vector integration checks these signs in the companion code.
+\end{proof}
+
+Plane motion supplies two tangent components. Apsidal motion supplies the longitudinal component missing from them. Their common scale is fixed by \cref{eq:orbitconstants}, not separately fitted to each component. Both $y_\ell$ and $s_\ell$ have the units of $Q$.
+
+\subsection{The allowed tensor directions have positive sources}
+\begin{lemma}[Positive-source realization]\label[lemma]{lem:positive}
+Every sufficiently small direction in $\STF$ is realized by a positive mass distribution of fixed total mass and zero dipole on a sphere.
+\end{lemma}
+\begin{proof}
+For $A\in\STF$ put mass per solid angle on the sphere of radius $R_0$ equal to
+\[
+ \sigma(\nn)=\frac M{4\pi}[1+\epsilon\nn^TA\nn],\qquad
+ |\epsilon|\norm{A}_2<1.
+\]
+This is strictly positive. The sphere's second and fourth moments give total mass $M$, zero dipole, and
+\begin{equation}
+ Q=GR_0^2\int\sigma(\nn)(\nn\nn^T-I/3)\,d\Omega
+   =\frac{2GMR_0^2\epsilon}{15}A.\label{eq:positive}
+\end{equation}
+Thus a small positive or negative perturbation in any tensor direction is permitted. This constructs an exterior moment, not a hydrostatic equilibrium for every material source.
+\end{proof}
+
+\section{Plane-turn null space}\label{sec:kernel}
+Let $\dd Q=(y_{\ell_1},\ldots,y_{\ell_N})$ for a nonempty collection of unit normals. An invisible tensor has $Q\ellv_i$ parallel to $\ellv_i$: every measured normal is its eigenvector. Symmetry constrains how many different such eigenvalues can survive.
+
+\begin{theorem}[Exact plane-turn null space]\label[theorem]{thm:kernel}
+Join normals $i,j$ when $\ellv_i\cdot\ellv_j\ne0$. Let $c$ be the number of components of that graph, let $r$ be the dimension of the span of all normals, and set $s=3-r$. Then
+\begin{equation}
+ \dim\ker\dd=c+\frac{s(s+1)}2-1.\label{eq:kernel}
+\end{equation}
+In particular, full plane-turn recovery occurs exactly when $r=3$ and $c=1$.
+\end{theorem}
+\begin{proof}
+For an invisible $Q$, write $Q\ellv_i=\alpha_i\ellv_i$. Symmetry implies
+$(\alpha_i-\alpha_j)\ellv_i\cdot\ellv_j=0$. Thus $Q$ acts as one scalar on the span of each graph component. Distinct component spans are mutually orthogonal. Symmetry also removes cross terms from the sampled span to its orthogonal complement. An arbitrary symmetric operator remains on that $s$-dimensional complement. There are $c+s(s+1)/2$ scalar parameters before the one independent trace constraint. Conversely every resulting trace-free block operator is invisible, proving equality. The only way the right side can vanish for a nonempty set in three dimensions is the stated full-span, connected case.
+\end{proof}
+
+\begin{table}[tb]
+\centering\begin{tabular}{@{}lr@{}}\toprule
+Orbital-normal geometry & Readable components out of five\\\midrule
+One normal & 2\\
+Two nonparallel, nonperpendicular normals & 4\\
+Two perpendicular normals & 3\\
+Three perpendicular normals & 3\\
+Connected normals spanning only a plane & 4\\
+Spanning normals with a connected graph & 5\\\bottomrule
+\end{tabular}
+\caption{Exact information in normalized plane-turn readings. Normal directions, source stationarity and channel separation are supplied. A near-zero numerical inner product is not a substitute for the exact graph criterion.}\label{tab:ranks}
+\end{table}
+
+A pair of nonorthogonal normals leaves one tensor direction: equal action on their plane, compensated by the trace in its perpendicular direction. Perpendicular normals allow separate diagonal actions and leave two directions. In the opening example \cref{eq:openingQ}, a third perpendicular normal reveals neither of those diagonal distinctions. Actual uncertainties must be assessed through singular values, not by rounding directions into or out of this exact graph.
+
+\section{Apsidal information changes the preferred geometry}\label{sec:full}
+\begin{theorem}[Two full orbital readings]\label[theorem]{thm:two}
+For any two nonparallel normals, the vectors $v_i=Q\ellv_i$, assembled from \cref{eq:full}, determine every $Q\in\STF$. One such vector does not. Compatible exact data satisfy
+\begin{equation}
+ \ellv_1^Tv_2=\ellv_2^Tv_1.\label{eq:symconsistency}
+\end{equation}
+\end{theorem}
+\begin{proof}
+A difference of compatible tensors annihilates the span of the two normals. By symmetry it is supported on their one-dimensional orthogonal complement; trace freedom sets its remaining eigenvalue to zero. A single full reading has a two-dimensional trace-free symmetric kernel on the orthogonal plane.
+
+An explicit inverse makes existence inspectable. Set $c=\ellv_1\cdot\ellv_2$, $s=\sqrt{1-c^2}$, $e_1=\ellv_1$, $e_2=(\ellv_2-c\ellv_1)/s$ and $e_3=e_1\times e_2$. In this orthonormal basis write $p=E^Tv_1$ and $z=E^T(v_2-cv_1)/s$. The tensor is
+\begin{equation}
+ Q=E\begin{pmatrix}p_1&p_2&p_3\\p_2&z_2&z_3\\p_3&z_3&-p_1-z_2\end{pmatrix}E^T,
+ \qquad p_2=z_1.\label{eq:twoinverse}
+\end{equation}
+The displayed consistency is equivalent to \cref{eq:symconsistency}. Substitution recovers both vectors. No division is made at the excluded parallel case.
+\end{proof}
+
+For two nonorthogonal plane-turn readings, one apsidal scalar already removes their one-dimensional remaining kernel. For perpendicular plane-turn readings, one apsidal scalar still leaves a diagonal ambiguity; two remove it. These statements concern these particular separated secular observables, not the minimum number of stars for all conceivable orbital inference methods.
+
+\begin{proposition}[Exact two-orbit sensitivity]\label[proposition]{prop:twospectrum}
+Use the Frobenius norm on $\STF$ and Euclidean norms on the two full vectors. Put $c=|\ellv_1\cdot\ellv_2|$. The five eigenvalues of the full-readout information operator are
+\begin{equation}
+ 1,\quad\frac{1+c}{2},\quad\frac{1-c}{2},\quad
+ \frac{2+\sqrt{1+3c^2}}3,\quad\frac{2-\sqrt{1+3c^2}}3.\label{eq:twospectrum}
+\end{equation}
+The smallest is the last. It is maximized at $c=0$, where it equals $1/3$.
+\end{proposition}
+\begin{proof}
+The squared reading norm is $\tr[Q^2(\ellv_1\ellv_1^T+\ellv_2\ellv_2^T)]$. The matrix in parentheses has eigenvalues $1+c,1-c,0$. Rotate to its eigenbasis. On the three normalized off-diagonal tensor coordinates the information eigenvalues are $1,(1+c)/2,(1-c)/2$. On diagonal trace-free coordinates $(\diag(1,-1,0)/\sqrt2,\diag(1,1,-2)/\sqrt6)$ the matrix is
+\[
+ \begin{pmatrix}1&c/\sqrt3\\c/\sqrt3&1/3\end{pmatrix}.
+\]
+Its eigenvalues give the remaining pair. The inequality between the smaller one and $(1-c)/2$ reduces to $3(1-c)^2\ge0$. It decreases with $c$, proving the optimum.
+\end{proof}
+
+Thus perpendicular geometry has opposite implications for two different tasks. It is deficient for plane turns alone, but optimal in the stated equal-noise full-vector task. The latter noise model requires equal independent variance in the two tangential components and the normalized apsidal component of each vector. Raw apsidal and nodal errors generally differ. Near-parallel directions also reveal why algebraic uniqueness is insufficient: the smallest information eigenvalue tends to zero.
+
+\begin{figure}[tb]\centering
+\includegraphics[width=.93\linewidth]{figures/two_plane_conditioning.pdf}
+\caption{Exact weakest-direction sensitivity of two full normalized orbital readings. The angle is between unoriented normals. Perpendicular normals attain $1/3$ under the equal full-vector noise convention; parallel normals are singular. This is a theoretical directional comparison, not a forecast for two observed stars.}\label{fig:two}
+\end{figure}
+
+\section{Balanced plane turns and missing orbits}\label{sec:balanced}
+\subsection{A six-axis inverse}
+Normalize the six directions
+\begin{equation}
+ \begin{gathered}
+ (0,1,\varphi),\ (0,1,-\varphi),\ (1,\varphi,0),\ (1,-\varphi,0),\\
+ (\varphi,0,1),\ (\varphi,0,-1),\qquad \varphi=\frac{1+\sqrt5}2.
+ \end{gathered}\label{eq:ico}
+\end{equation}
+They are the six antipodal axes of an icosahedron. A measured angular-momentum direction is still oriented; changing its sign changes $y_\ell$ consistently. The use of this familiar golden-ratio geometry does not assert that physical stars select these directions or that a separate recurrence determines their dynamics.
+
+\begin{theorem}[Isotropic plane-turn reconstruction]\label[theorem]{thm:balanced}
+For \cref{eq:ico} and every $Q\in\STF$,
+\begin{equation}
+ \sum_{i=1}^6\norm{y_i}^2=\frac65\norm{Q}_F^2,
+ \qquad Q=\frac56\sum_{i=1}^6\sym(y_i\ellv_i^T),\quad
+ \sym A=\tfrac12(A+A^T).\label{eq:balanced}
+\end{equation}
+Under equal independent isotropic tangent-noise variance $\sigma^2$ per normalized plane reading, the recovered tensor coordinates have covariance $(5/6)\sigma^2I_5$. This design maximizes the weakest directional sensitivity among six such plane measurements.
+\end{theorem}
+\begin{proof}
+Coordinate summation using $\varphi^2=\varphi+1$ gives
+\begin{align}
+ \sum_i\ellv_i\ellv_i^T&=2I,\nonumber\\
+ \sum_i\ell_{ia}\ell_{ib}\ell_{ic}\ell_{id}
+ &=\tfrac25(\delta_{ab}\delta_{cd}+\delta_{ac}\delta_{bd}+\delta_{ad}\delta_{bc}).\label{eq:moments}
+\end{align}
+Therefore $\sum_i\norm{Q\ellv_i}^2=2\norm{Q}_F^2$ and $\sum_i(\ellv_i^TQ\ellv_i)^2=4\norm{Q}_F^2/5$. Subtract to obtain the norm identity. The adjoint of $Q\mapsto y_i$ is $y_i\mapsto\sym(y_i\ellv_i^T)$, already trace-free for tangent $y_i$. Polarization gives $\dd^*\dd=6I_5/5$, proving the inverse and covariance.
+
+For any one normal, rotation to $e_3$ shows that its information operator has two eigenvalues $1/2$ and three zeros. Six planes therefore have information trace six. Their smallest eigenvalue cannot exceed the mean $6/5$, and the stated design attains equality in all five directions. This is the usual weakest-variance, or E-optimal, design criterion \cite[Section 7.5.2]{boyd2004}.
+\end{proof}
+
+The forward map and inverse have condition number one in these specified tensor and tangent norms. This is not a claim of unit condition number for the full astrometric problem. It also does not make six the minimum number of planes: three suitable normals already give rank five. The extra planes supply balanced sensitivity and redundancy.
+
+\begin{figure}[tb]\centering
+\includegraphics[width=.94\linewidth]{figures/plane_information.pdf}
+\caption{Information eigenvalues per orbital plane for three declared ideal designs, using Frobenius-orthonormal tensor coordinates and equal normalized tangent noise. The perpendicular design leaves two zero directions. The balanced design has five equal directions. Complete numerical input normals are supplied; the comparison does not assume equal errors in real orbital rate estimates.}\label{fig:information}
+\end{figure}
+
+\Needspace{13\baselineskip}
+\subsection{Orbit-record erasures}
+\begin{corollary}[Exact erasure boundary and stability]\label[corollary]{cor:erasures}
+Any three distinct axes from \cref{eq:ico} suffice for plane-turn recovery; any two do not. For $k$ retained axes, the worst-subset smallest information eigenvalue is
+\begin{equation}
+ \begin{array}{c|rrrrrr}
+ k&1&2&3&4&5&6\\\hline
+ \lambda_{\min}^{\rm worst}&0&0&\frac35-\frac1{\sqrt5}&\frac25&\frac7{10}&\frac65.
+ \end{array}\label{eq:erasures}
+\end{equation}
+For $k\ge3$, recomputing the least-squares inverse on the retained subset gives the uniform error bound $\norm{\widehat Q-Q}_F\le\norm{e}/\sqrt{\lambda_{\min}^{\rm worst}}$.
+\end{corollary}
+\begin{proof}
+Distinct axes have absolute dot product $1/\sqrt5$. A triple's Gram determinant is $2/5\pm2/(5\sqrt5)>0$, so it spans three dimensions and has a connected graph. A pair has rank four by \cref{thm:kernel}.
+
+One omitted plane subtracts a rank-two information operator with eigenvalues $1/2,1/2$ from $6I/5$, giving $7/10,7/10,6/5,6/5,6/5$. For two omitted planes, the two associated tensor subspaces have principal cosines $3/5$ and $1/\sqrt5$. Their information sum therefore has eigenvalues $4/5,1/5,1/2\pm1/(2\sqrt5),0$. Subtraction gives the four-plane minimum $2/5$.
+
+For three retained planes, sign choices make every pairwise dot product $s/\sqrt5$, where $s=\pm1$ is the triple-product sign. In either class the five information eigenvalues are
+\begin{equation}
+ \frac35+\frac{s}{\sqrt5},\qquad
+ \frac35-\frac{s\sqrt5}{20}\pm\frac{\sqrt{29}}{20}
+ \quad\text{(each of the latter two twice).}\label{eq:triple}
+\end{equation}
+The explicit information-entry formula and characteristic-polynomial factorization are given in Supplement S2. Equal triple Gram matrices are related by an orthogonal transformation, so these two calculations exhaust the subsets. The least value across both classes is $3/5-1/\sqrt5$. The singular-value bound for the retained inverse gives the final assertion.
+\end{proof}
+
+This is robustness to known missing \emph{entire} plane records, not correction of an unknown erroneous orbit, a changed source, or arbitrary unlabelled samples. The inverse must be recomputed for the retained set; zero-filling three missing inputs into the original balanced formula is not that inverse. Tight-frame erasure theory is a predecessor \cite{kutyniok2009}; the particular spectra in \cref{eq:erasures,eq:triple} follow from the orbital measurement subspaces. No global optimality under every erasure pattern or noise model is claimed.
+
+\section{A direction-reversed comparison with a specified nuisance}\label{sec:reversal}
+A purely geometric inverse assumes that the quadrupole contribution has been separated. To make one aspect of that requirement constructive, suppose a recorded plane rate additionally contains a common rotation term $\boldsymbol\omega\times\ellv$. This can model a specified frame-rate nuisance at the comparison epoch. It is not an arbitrary model for all systematic forces.
+
+Take a matched pair with the same $a,e,\mu$ and opposite angular-momentum directions $\pm\ellv$. Set $b=h/(2C)>0$. The normalized observations have the form
+\begin{equation}
+ z_+=y_\ell+b(I-\ellv\ellv^T)\boldsymbol\omega,
+ \qquad z_-=-y_\ell+b(I-\ellv\ellv^T)\boldsymbol\omega.\label{eq:reversalmodel}
+\end{equation}
+These signs follow by normalizing the raw rates, not by declaring every physical reversal to be the same operation.
+
+\begin{proposition}[Separation by paired orientation]\label[proposition]{prop:reversal}
+Under \cref{eq:reversalmodel}, the odd and even combinations recover
+\begin{equation}
+ \frac{z_+-z_-}{2}=y_\ell,
+ \qquad \frac{z_++z_-}{2}=b(I-\ellv\ellv^T)\boldsymbol\omega.\label{eq:oddeven}
+\end{equation}
+Across matched pairs, any complete nodal design recovers $Q$ from the odd data. Two nonparallel planes suffice to recover the common $\boldsymbol\omega$ from the even data. With the six axes, common $b$ and equal independent per-direction variance $\sigma^2$, the separate covariances are
+\begin{equation}
+ \Cov(\widehat q)=\frac{5\sigma^2}{12}I_5,
+ \qquad \Cov(\widehat{\boldsymbol\omega})=\frac{\sigma^2}{8b^2}I_3.\label{eq:paircov}
+\end{equation}
+\end{proposition}
+\begin{proof}
+Addition and subtraction give \cref{eq:oddeven}. The kernel of $I-\ellv\ellv^T$ is the normal line; two nonparallel such kernels have zero intersection. For six axes, $\sum_i(I-\ellv_i\ellv_i^T)=4I$. Independent plus/minus noises of equal covariance give odd and even noise covariance $\sigma^2/2$ on each tangent plane and zero cross-covariance. Apply the balanced inverse and the common-rotation normal equations to obtain \cref{eq:paircov}.
+\end{proof}
+
+The doubled data cost accounts for the variance reduction. Counter-orbiting cancellation has established orbital antecedents \cite{iorio2024}; the statement expresses its parity at the general tensor-readout level. It requires truly matched pairs and one consistent sign and normalization convention. A mismatch in $a,e$ or calibration leaks the nuisance into the odd data. A common rotation may also be indistinguishable from another effect with the same even response, including an appropriate leading spin-precession term in a matched orbit family. The calculation therefore separates response parity, not the unique physical origin of every nuisance. Recovering an absolute tensor orientation also requires the reference-frame conventions already declared.
+
+\section{Covariance, calibration and tests beyond fitting}\label{sec:errors}
+\subsection{Whiten the actual measurement, then eliminate its nuisances}
+Choose an orthonormal tangent basis for each plane and collect the $2N$ scalar means into $z$. Let $D$ be the resulting $2N\times5$ design matrix in Frobenius-orthonormal tensor coordinates $q$. With specified nuisance columns $B$ and positive-definite measurement covariance $\Sigma$, the model is
+\begin{equation}
+ z=Dq+B\theta+e.\label{eq:linear}
+\end{equation}
+The covariance is a property of this measurement model. It may be unequal and correlated after converting orbital rates to the normalized data. Treating normalization estimates as exact must be justified or included in their uncertainty.
+
+\begin{proposition}[Identifiability after nuisance removal]\label[proposition]{prop:nuisance}
+Let $L\Sigma L^T=I$, let $P$ project orthogonally off $\operatorname{im}(LB)$ and put $A=PLD$. Then $q$ is identifiable from \cref{eq:linear}, with unrestricted nuisance coefficients, exactly when $\rank A=5$. In that case
+\begin{equation}
+ \widehat q=A^+PLz,\qquad
+ \Cov(\widehat q)=(A^TA)^{-1}.\label{eq:profile}
+\end{equation}
+For correctly specified zero-mean Gaussian noise with known $\Sigma$, the squared whitened residual has a chi-square distribution with $2N-\rank[LD\ LB]$ degrees of freedom.
+\end{proposition}
+\begin{proof}
+Whitening makes the noise covariance identity. Projection removes exactly the nuisance column space. A nonzero $q$ difference is hidden by a nuisance if and only if $Aq=0$, proving the rank criterion. Least squares gives the left inverse in \cref{eq:profile}. Because $PA=A$ and $P=P^T=P^2$, its propagated covariance is $(A^TA)^{-1}$. The final residual is the orthogonal projection of a standard Gaussian onto the complement of $\operatorname{im}[LD\ LB]$; its squared norm is the sum of squares of that many independent standard normals. These are standard linear-estimation operations, written here for the supplied orbital channels \cite[Chapters 6--7]{boyd2004}.
+\end{proof}
+
+A six-plane design has twelve tangent means and five coefficients, leaving seven residual directions when no nuisances are fitted. A perturbation in those residual directions can be detected independently of reconstructing $Q$. But an unmodelled term lying in $\operatorname{im}D$ is indistinguishable from a different source tensor and can have zero residual. Goodness of fit is not identification among all possible source models. In particular, nuisance columns that overlap a quadrupole direction can destroy identifiability even when the original $D$ is perfectly balanced.
+
+\subsection{A deterministic direction-and-gain bound}
+Use the stacked Cartesian tangent map for the following norm statement. Let $\widetilde{\ellv}_i$ be the true unit direction and $\ellv_i$ the nominal one. Define $\delta_i=\norm{\widetilde{\ellv}_i-\ellv_i}$ after consistent orientation choices, and let $\gamma_i$ be its multiplicative normalized-gain error.
+
+\begin{theorem}[Calibration and reconstruction error]\label[theorem]{thm:calibration}
+Let $\widetilde D$ use blocks $(1+\gamma_i)D_{\widetilde\ell_i}$ and $D$ use $D_{\ell_i}$. Then
+\begin{equation}
+ \norm{\widetilde D-D}_2\le
+ \left[\sum_i\left(2\delta_i+\frac{|\gamma_i|}{\sqrt2}\right)^2\right]^{1/2}
+ =:\varepsilon_D.\label{eq:designerror}
+\end{equation}
+If the true data are $(D+E)q+e$, the nominal full-rank inverse obeys
+\begin{equation}
+ \norm{\widehat q-q}_2\le
+ \frac{\norm e+\norm E_2\norm q}{s_{\min}(D)}.\label{eq:nominalerror}
+\end{equation}
+When $\norm E_2<s_{\min}(D)$, the calibrated design $D+E$ is still full rank and its noise-only error is at most $\norm e/[s_{\min}(D)-\norm E_2]$.
+\end{theorem}
+\begin{proof}
+With $P_n=I-nn^T$,
+\[
+ D_mQ-D_nQ=P_mQ(m-n)+(P_m-P_n)Qn.
+\]
+For unit vectors, $\norm{P_m-P_n}_2\le\norm{m-n}$; also $\norm Q_2\le\norm Q_F$. The directional difference therefore has norm at most $2\norm{m-n}\norm Q_F$. The operator norm of any one $D_m$ is $1/\sqrt2$, as used in \cref{thm:balanced}. Splitting the gain term gives the block bound; summing its squares gives \cref{eq:designerror}. A fixed orthonormal projection to the nominal tangent coordinates cannot enlarge it.
+
+The nominal error is $D^+(Eq+e)$, proving \cref{eq:nominalerror}. Finally $\norm{(D+E)v}\ge[s_{\min}(D)-\norm E_2]\norm v$, which proves the rank and calibrated-inverse bounds.
+\end{proof}
+
+These are conservative bounds for declared finite errors. They do not replace a stochastic orbit-fitting calculation, nor do they say that $Q$ is known in advance; an independent source bound or a justified a posteriori enclosure is needed to turn \cref{eq:nominalerror} into an absolute certification. Direction uncertainty, scale uncertainty and a changed force law have different roles and should not be absorbed into an arbitrary fitted ``information'' coefficient.
+
+\section{What is established, and what an observation still requires}\label{sec:scope}
+The reconstruction determines one fixed leading mass quadrupole from its specified secular channels. It does not determine all source multipoles, mass and distance calibration, or the complete spacetime metric. The matched and balanced geometries are measurement designs; no claim is made that a suitable observed collection of stars exists or can be reoriented to realize them.
+
+The inherited S301 source recorded a general-quadrupole closure power of $0.0035$ against a false-positive rate of $0.002833$ for its saved single-star programme \cite[Section 4.3]{shieldsPass07}. That negative sensitivity result is not changed by the present inverse. Those numbers are retained as attributed source context; neither its simulations nor a new S301 fit were run for this manuscript. A real multi-orbit analysis would have to carry spin, finite arcs, source evolution, surrounding matter, light propagation, reference-frame terms and the instrumental likelihood together. A quadrupole test cannot impose the relation it is meant to test while fitting the quadrupole.
+
+The companion provides 34 dedicated mathematical test methods, executed in normal and optimized Python. They include independent force averaging, exact kernel inventories, symbolic information identities, two-plane and erasure spectra, covariance and nuisance tests, and positive-source and calibration controls. A separate run replays 21 selected unchanged quadrupole methods from the prior note; the overlapping calculations are not counted as independent discoveries. The proofs establish the stated families, while the computations test the implementations, coefficients and examples. No empirical curve or formal proof-assistant acceptance is claimed.
+
+\section{Conclusion}
+An orbital plane reads a tangent projection of the source tensor. The geometry of the retained normals determines exactly which distinctions that projection hides. Apsidal information repairs the missing longitudinal component and changes which two-plane geometry is best conditioned. A balanced six-axis arrangement gives an isotropic inverse, and its redundancy survives loss of any three whole plane records with an explicit stability bound. Direction-reversed comparisons and nuisance-aware estimation state what additional separation is required when the recorded turns contain more than one cause. These results provide a finite, inspectable measurement-design problem within the adopted gravitational model, rather than an observational claim inferred from algebra alone.
+
+\section*{Reproducibility}
+Source editions, formal coverage and computational receipts are indexed in the accompanying proof package.
+
+\printbibliography
+\end{document}

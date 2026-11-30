@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-10-14T16:11:02+11:00",
+  "scope": "PUB06 partial normalized-channel checkpoint; copied files match this final full-build receipt. Other imported dependency identities remain in receipt input_sha256, not copied here.",
+  "files_sha256": {
+    "verification/current-proof-receipt.json": "89887749439fa2d53868ec0b64b8c2802cda75338d86ee151e94a36edc1de37e",
+    "verification/current-build.log": "354e3b881252cbe80efc0b6df8b456a6cc88417ce8267ed25b40167530819b3a",
+    "verification/current-axioms.log": "9bb637e9894fe30eac54732798b6e15e1ae2a4cb3d8364641ce28f22fd633aa6",
+    "verification/proof-preview/render-receipt.json": "c5e26a1b92dc121a61fab01ccf2ef85fb25508157152d5529d8c4597c1b8c62c",
+    "claim-registry.json": "af8c3134f49e20555ee59afcf91baa3f73384e95c6772c0f8fd8b054d9ede5f2",
+    "Continuance.lean": "9b1d855abf32b8df4450fb4f13cdaffb92ac2e6ba5107ab5222d8ec9aa16e24d",
+    "AxiomAudit.lean": "23bcf29361fb5bdc910dde4a75aca38cfb4fadf64b328ddab772ebbea0fcafcd",
+    "docs/PUB06 - Normalized secular channels proof.md": "e2a9f8bae8daa1508810722a0740b090f6631c1037d8c9f669077e47db234193",
+    "docs/PUB06 - Proof Package.md": "eae8d0b065d960d9c36c7857005d98c075bb0e16b8256d541e2ee90fce87f05e",
+    "Continuance/OrbitalQuadrupole/AveragedHamiltonian.lean": "68909354677069b5cb6c0d2430635faeb606b89ce4d5efd280dd39d6fd54f994",
+    "Continuance/OrbitalQuadrupole/OrbitAverage.lean": "871259fd71b5bd16c167cf101c6d49875f660ddfcfbb0a73839f86f198860832",
+    "Continuance/OrbitalQuadrupole/Readout.lean": "1c164141b031153f32864ee09cee1595f0fc54c41c8fdfe62347169848edda58"
+  }
+}

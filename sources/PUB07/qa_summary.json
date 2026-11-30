@@ -1,0 +1,33 @@
+{
+  "version": "1.4.1",
+  "scope": "abstract sentence and edition label only",
+  "body_source_unchanged": true,
+  "original_script_sha256": "8d3275d6020d51d6cb00fdbc324e3d3dd67027f718beeb0e7c29894dbc175a36",
+  "checks_rerun": 34,
+  "checks_passed": 34,
+  "python_version": "3.13.5",
+  "pdf_pages": 11,
+  "changed_pages": [
+    1,
+    2
+  ],
+  "unchanged_rendered_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "warning_scan_terms": [
+    "Warning",
+    "Overfull",
+    "Missing character",
+    "undefined"
+  ],
+  "compiler_warning_matches": [],
+  "changed_pages_visually_inspected": true
+}

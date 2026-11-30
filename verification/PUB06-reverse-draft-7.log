@@ -1,0 +1,24 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1628:24: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+case refine_1.refine_3
+ι : Type u_1
+inst✝ : Fintype ι
+ell : ι → Vector3
+p :
+  (Quotient (planeComponentSetoid ell) → ℝ) ×
+    ↥(symmetricMatrixSubspace (Fin (Module.finrank ℝ ↥(planeSampledEuclideanSpan ell)ᗮ)))
+T : Module.End ℝ (EuclideanSpace ℝ (Fin 3)) := planeParameterEuclideanOperator ell p
+hpair :
+  ∀ (b c : Quotient (planeComponentSetoid ell) ⊕ Unit) (x y : EuclideanSpace ℝ (Fin 3)),
+    x ∈ planeBlockSpace ell b → y ∈ planeBlockSpace ell c → ⟪T x, y⟫_ℝ = ⟪x, T y⟫_ℝ
+x y : EuclideanSpace ℝ (Fin 3)
+hx : x ∈ ⨆ b, planeBlockSpace ell b
+b : Quotient (planeComponentSetoid ell) ⊕ Unit
+u : EuclideanSpace ℝ (Fin 3)
+hu : u ∈ planeBlockSpace ell b
+z✝ : EuclideanSpace ℝ (Fin 3)
+hz✝ : z✝ ∈ ⨆ c, planeBlockSpace ell c
+w z : EuclideanSpace ℝ (Fin 3)
+hw : ⟪T u, w⟫_ℝ = ⟪u, T w⟫_ℝ
+hz : ⟪T u, z⟫_ℝ = ⟪u, T z⟫_ℝ
+⊢ ⟪T u, w + z⟫_ℝ = ⟪u, T (w + z)⟫_ℝ

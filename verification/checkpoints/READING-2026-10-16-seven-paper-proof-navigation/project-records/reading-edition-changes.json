@@ -1,0 +1,68 @@
+{
+  "changes": [
+    {
+      "date_local": "2026-10-16T12:25:00.686892+11:00",
+      "path": "Supplements/PUB02 - Verification Supplement.md",
+      "before_working_sha256": "191694c260f38c4c893ad6f6ce60b9b4236b56162be4f3466ae90cac9c10c2aa",
+      "after_working_sha256": "2bc35acd696249b6540336c03c78ee88471328ec6a8ac9dac800b2f4b86490d7",
+      "original_archive_sha256": "e5157c8e591b51ad19aaeabc2c43d1ea00abdcad771ca0e5f04e520e0c3523f6",
+      "reason": "Align the live PUB02 Obsidian verification supplement with its already impersonal matched working PDF; only the first-person possessive in the predecessor comparison changed."
+    },
+    {
+      "date_local": "2026-10-16T12:26:42.372901+11:00",
+      "path": "Papers/PUB01 - Number Ocean.md",
+      "before_working_sha256": "d2220b5419a54419cedcbd34af3cb254457885c1b8bcb88c068079c64686d6c8",
+      "after_working_sha256": "105a342f0f680422cac8657a9f067002fe79b625440d7852e1b2241e273db5d3",
+      "original_archive_sha256": "2a01fd683fa6b4d99f34bee003ced00791b9b3418342d237aa3676069be746f2",
+      "reason": "Place a direct proof-package and companion link before the abstract in the live Obsidian reading copy; PUB01 source note also distinguishes preserved original from tracked working edition."
+    },
+    {
+      "date_local": "2026-10-16T12:26:42.373629+11:00",
+      "path": "Papers/PUB02 - Scheduled Scalar Recovery and Error Correction for Modular Recurrences.md",
+      "before_working_sha256": "a0572f90b4d8accb2326ef7dd378d270659206cf4c5799bed1d411dd9818d20b",
+      "after_working_sha256": "499c0c8d9c83aadd452f727df2f928cebe7299803a89d80a89e728bc90196ea9",
+      "original_archive_sha256": "106ecf1e6bfbd43439ca1f0b6df0ff90b0e036575a0eb41de58d4b43906864d2",
+      "reason": "Place a direct proof-package and companion link before the abstract in the live Obsidian reading copy; PUB01 source note also distinguishes preserved original from tracked working edition."
+    },
+    {
+      "date_local": "2026-10-16T12:26:42.374340+11:00",
+      "path": "Papers/PUB03 - Tidal Reconstruction from Distance Histories.md",
+      "before_working_sha256": "fc82cd13b395d10a22ab1dad2e27b2fd6fa81682bfb6b4b9e98009d31daf07d7",
+      "after_working_sha256": "0dd7d4ee7fdace9300fc080566a09683d103f3cf6a04931fb83223e85b714f21",
+      "original_archive_sha256": "9898b17ebf723b8cfb8aae5c49a973faa90ceccaf5ba6694e150da943921f0ed",
+      "reason": "Place a direct proof-package and companion link before the abstract in the live Obsidian reading copy; PUB01 source note also distinguishes preserved original from tracked working edition."
+    },
+    {
+      "date_local": "2026-10-16T12:26:42.375350+11:00",
+      "path": "Papers/PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md",
+      "before_working_sha256": "b09713f9c95adca135542a11f89c47c4b1174b9a761d7b3d6179f35dd7cc4466",
+      "after_working_sha256": "41c38255428218b26fbe3f38fc2c8fb3c1710d67cb0415627aa55a63a397b53c",
+      "original_archive_sha256": "441f92ddedea2b0ad2d6ff981669fc9b9afe72ea5872966b06443067f4fc5938",
+      "reason": "Place a direct proof-package and companion link before the abstract in the live Obsidian reading copy; PUB01 source note also distinguishes preserved original from tracked working edition."
+    },
+    {
+      "date_local": "2026-10-16T12:26:42.376590+11:00",
+      "path": "Papers/PUB05 - Two-Spin State Reconstruction from One-Spin Readout.md",
+      "before_working_sha256": "1c464bba8028fb5174919142ce19b3784ecabca897ecc2145b738a6e3020c3c8",
+      "after_working_sha256": "8c5a6695e846e7763e14b328eecf8798c66deacfd568c8d8687241cfcbd02d16",
+      "original_archive_sha256": "f077586df401a1ad0ffa34c3990eb7c2237ac98acfeb55304869f0a08be3e9f3",
+      "reason": "Place a direct proof-package and companion link before the abstract in the live Obsidian reading copy; PUB01 source note also distinguishes preserved original from tracked working edition."
+    },
+    {
+      "date_local": "2026-10-16T12:26:42.377295+11:00",
+      "path": "Papers/PUB06 - Quadrupole Recovery from Orbital Precession.md",
+      "before_working_sha256": "ccd1533ced1a767612fb802252f1f97332ff3aa746f2d71e073721511c73aa7d",
+      "after_working_sha256": "58ad1129af57ec77d684d7184ada82423988c8c673f47fe2b9ab7858a01fd1c8",
+      "original_archive_sha256": "4bc323c5c8cdb78481620943b860ebdcaf0a2665ac1653622535983748ceb74f",
+      "reason": "Place a direct proof-package and companion link before the abstract in the live Obsidian reading copy; PUB01 source note also distinguishes preserved original from tracked working edition."
+    },
+    {
+      "date_local": "2026-10-16T12:26:42.377928+11:00",
+      "path": "Papers/PUB07 - A Global Consistency Test for Reciprocal Radiation Cosmologies.md",
+      "before_working_sha256": "016b44e90bb771f4ff3d439ab3d85ed83a9a0ed597481281727b32ae6e217dd1",
+      "after_working_sha256": "74d50c69388b67dde715db345756d8db037b93df7028966226d44b451a0909b5",
+      "original_archive_sha256": "272d8c19ca779ba4ce7af631be97ac8b221b5e499852771d04f813b4373a5cd0",
+      "reason": "Place a direct proof-package and companion link before the abstract in the live Obsidian reading copy; PUB01 source note also distinguishes preserved original from tracked working edition."
+    }
+  ]
+}

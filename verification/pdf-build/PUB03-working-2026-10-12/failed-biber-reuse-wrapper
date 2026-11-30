@@ -1,0 +1,4 @@
+#!/bin/sh
+printf '%s\n' "$@" > /home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-12/biber-wrapper-args.txt
+cp /home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-12/paper-tectonic-compat.bbl paper.bbl
+cp /home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-12/paper-tectonic-compat.bbl ../paper.bbl

@@ -1,0 +1,37 @@
+{
+  "distinct_test_methods": 64,
+  "all_passed": true,
+  "input_hashes_match": true,
+  "runs": [
+    {
+      "suite": "v04",
+      "distinct_methods": 24,
+      "exit_code": 0,
+      "seconds": 4.141388467999832
+    },
+    {
+      "suite": "v05",
+      "distinct_methods": 15,
+      "exit_code": 0,
+      "seconds": 3.422787920000019
+    },
+    {
+      "suite": "bridge",
+      "distinct_methods": 16,
+      "exit_code": 0,
+      "seconds": 3.945622055000058
+    },
+    {
+      "suite": "paper",
+      "distinct_methods": 9,
+      "exit_code": 0,
+      "seconds": 2.288703756999894
+    },
+    {
+      "suite": "paper_optimized",
+      "distinct_methods": 0,
+      "exit_code": 0,
+      "seconds": 2.947303988000158
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+Continuance/OrbitalQuadrupole/KeplerKinematics.lean:131:4: error: ring failed, ring expressions not equal
+u v : Vector3
+mu a e f : ℝ
+hmu : 0 < mu
+ha : 0 < a
+he0 : 0 ≤ e
+he1 : e < 1
+hr : HasDerivAt (orbitRadius a e) (a * (1 - e ^ 2) * e * Real.sin f / (1 + e * Real.cos f) ^ 2) f
+hw : HasDerivAt (radialDirection u v) (-Real.sin f • u + Real.cos f • v) f
+hh : orbitMomentum mu a e ≠ 0
+hd : 0 < 1 + e * Real.cos f
+hx : 0 < 1 - e ^ 2
+hm : orbitMomentum mu a e ^ 2 = mu * a * (1 - e ^ 2)
+i : Fin 3
+⊢ -(e * Real.sin f ^ 2 * v i * orbitMomentum mu a e ^ 2 * 2) - e * Real.cos f ^ 2 * v i * orbitMomentum mu a e ^ 2 * 2 +
+      e * v i * orbitMomentum mu a e ^ 2 * 2 =
+    0
+Continuance/OrbitalQuadrupole/KeplerKinematics.lean:152:4: error: No goals to be solved

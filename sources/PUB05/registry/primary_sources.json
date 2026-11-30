@@ -1,0 +1,92 @@
+[
+  {
+    "bib_key": "liu2004",
+    "url": "https://arxiv.org/pdf/quant-ph/0402179",
+    "role": "Exchange and local-operation state reconstruction; equations 1-2 and operation discussion",
+    "inspection": "Full PDF text/equations inspected; table screenshot failed; no visual table transcription",
+    "access_date": "2026-10-11",
+    "priority_review": "bounded, not exhaustive",
+    "redistributed": false
+  },
+  {
+    "bib_key": "dalessandro2003",
+    "url": "https://arxiv.org/pdf/quant-ph/0307127",
+    "role": "Observable-space indistinguishability, Definition 1 and Theorem 1",
+    "inspection": "Full relevant text inspected",
+    "access_date": "2026-10-11",
+    "priority_review": "bounded, not exhaustive",
+    "redistributed": false
+  },
+  {
+    "bib_key": "dalessandro2006",
+    "url": "https://arxiv.org/pdf/quant-ph/0509054",
+    "role": "Generalized observable-space formulation, Theorem 1",
+    "inspection": "Full relevant text inspected",
+    "access_date": "2026-10-11",
+    "priority_review": "bounded, not exhaustive",
+    "redistributed": false
+  },
+  {
+    "bib_key": "yang2020",
+    "url": "https://arxiv.org/pdf/1909.09980",
+    "role": "Single-subsystem drive/readout with random fields; distinct control class",
+    "inspection": "Main theoretical text and experimental description inspected",
+    "access_date": "2026-10-11",
+    "priority_review": "bounded, not exhaustive",
+    "redistributed": false
+  },
+  {
+    "bib_key": "li2017",
+    "url": "https://arxiv.org/pdf/1705.01524",
+    "role": "Readout set-cover optimization and resource-specific minima",
+    "inspection": "Text inspected; figure screenshot failed, no visual figure claim",
+    "access_date": "2026-10-11",
+    "priority_review": "bounded, not exhaustive",
+    "redistributed": false
+  },
+  {
+    "bib_key": "nunn2010",
+    "url": "https://arxiv.org/pdf/0911.4310",
+    "role": "Classical measurement allocation; analytic minimal-tomography designs",
+    "inspection": "Relevant sections inspected; published title and author order checked against APS",
+    "access_date": "2026-10-11",
+    "priority_review": "bounded, not exhaustive",
+    "redistributed": false
+  },
+  {
+    "bib_key": "smolin2012",
+    "url": "https://arxiv.org/pdf/1106.5458",
+    "role": "Nearest physical density matrix by eigenvalue correction",
+    "inspection": "Relevant algorithm text inspected; not applied as binomial MLE here",
+    "access_date": "2026-10-11",
+    "priority_review": "bounded, not exhaustive",
+    "redistributed": false
+  },
+  {
+    "bib_key": "hoeffding1963",
+    "url": "https://doi.org/10.1080/01621459.1963.10500830",
+    "role": "Classical bounded-sum concentration",
+    "inspection": "Metadata and abstract inspected, full theorem not fetched; required binary bound proved in supplement",
+    "access_date": "2026-10-11",
+    "priority_review": "bounded, not exhaustive",
+    "redistributed": false
+  },
+  {
+    "bib_key": "ziman2001",
+    "url": "https://arxiv.org/pdf/quant-ph/0110164",
+    "role": "Partial-swap dynamical antecedent",
+    "inspection": "Relevant text inspected",
+    "access_date": "2026-10-11",
+    "priority_review": "bounded, not exhaustive",
+    "redistributed": false
+  },
+  {
+    "bib_key": "nistHyperfine",
+    "url": "https://www.nist.gov/pml/atomic-spectroscopy-compendium-basic-ideas-notation-data-and-formulas/atomic-spectroscopy-10",
+    "role": "Magnetic origin of hydrogen hyperfine structure",
+    "inspection": "Relevant official subsection inspected",
+    "access_date": "2026-10-11",
+    "priority_review": "bounded, not exhaustive",
+    "redistributed": false
+  }
+]

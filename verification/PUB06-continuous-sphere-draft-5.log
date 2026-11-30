@@ -1,0 +1,30 @@
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:79:2: error: Type mismatch: After simplification, term
+  h
+ has type
+  ∫ (x : ℝ) in 0..Real.pi * 2, Real.cos x ^ (n * 2 + 1) * Real.sin x ^ q =
+    ∫ (u : ℝ) in 0..Real.sin (Real.pi * 2), u ^ q * (1 - u ^ 2) ^ n
+but is expected to have type
+  ∫ (phi : ℝ) in 0..Real.pi * 2, Real.cos phi ^ (n * 2 + 1) * Real.sin phi ^ q = 0
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:86:2: error: Type mismatch: After simplification, term
+  h
+ has type
+  ∫ (x : ℝ) in 0..Real.pi * 2, Real.cos x ^ p * Real.sin x ^ (n * 2 + 1) =
+    ∫ (u : ℝ) in Real.cos (Real.pi * 2)..1, u ^ p * (1 - u ^ 2) ^ n
+but is expected to have type
+  ∫ (phi : ℝ) in 0..Real.pi * 2, Real.cos phi ^ p * Real.sin phi ^ (n * 2 + 1) = 0
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:101:24: warning: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:101:24: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:119:45: error: `IntervalIntegrable (fun u => u ^ 2) volume (-1)
+  1` is not a `fun_prop` goal! Consider marking `IntervalIntegrable` with `@[fun_prop]`.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:119:45: error: `IntervalIntegrable (fun u => u ^ 4) volume (-1)
+  1` is not a `fun_prop` goal! Consider marking `IntervalIntegrable` with `@[fun_prop]`.
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:125:2: error: Type mismatch: After simplification, term
+  h
+ has type
+  ∫ (x : ℝ) in 0..Real.pi, Real.sin x * Real.cos x ^ 4 = (1 - (-1) ^ 5) / (4 + 1)
+but is expected to have type
+  ∫ (theta : ℝ) in 0..Real.pi, Real.sin theta * Real.cos theta ^ 4 = 2 / 5

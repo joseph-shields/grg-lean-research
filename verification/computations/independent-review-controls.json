@@ -1,0 +1,112 @@
+{
+  "started_utc": "2026-10-11T15:24:01.942062+00:00",
+  "finished_utc": "2026-10-11T15:24:02.459578+00:00",
+  "python": "3.14.7",
+  "sympy": "1.14.0",
+  "source_sha256": "6f6aeb5422e45d72f25a9500d363563f48a500ffcc58b3020a7d1b05ec088f6e",
+  "methods": [
+    {
+      "method": "__main__.ReviewControls.test_01_quotient_carry_composition",
+      "passed": true,
+      "elapsed_s": 0.0008967689991550287
+    },
+    {
+      "method": "__main__.ReviewControls.test_02_exact_word_boundary",
+      "passed": true,
+      "elapsed_s": 0.0003802369992627064
+    },
+    {
+      "method": "__main__.ReviewControls.test_03_reflection_boundary_term",
+      "passed": true,
+      "elapsed_s": 0.0010163140004806337
+    },
+    {
+      "method": "__main__.ReviewControls.test_04_acquired_vs_absent_identity",
+      "passed": true,
+      "elapsed_s": 5.8309999985795e-05
+    },
+    {
+      "method": "__main__.ReviewControls.test_05_joint_views_not_composition",
+      "passed": true,
+      "elapsed_s": 3.778099926421419e-05
+    },
+    {
+      "method": "__main__.ReviewControls.test_06_mirror_component_conditions",
+      "passed": true,
+      "elapsed_s": 2.906400004576426e-05
+    },
+    {
+      "method": "__main__.ReviewControls.test_07_dual_roots_and_triangular_repair",
+      "passed": true,
+      "elapsed_s": 0.008798521000244364
+    },
+    {
+      "method": "__main__.ReviewControls.test_08_eigen_sensor_is_not_full_carrier",
+      "passed": true,
+      "elapsed_s": 5.9502000112843234e-05
+    },
+    {
+      "method": "__main__.ReviewControls.test_09_full_orbit_language",
+      "passed": true,
+      "elapsed_s": 0.008396332999836886
+    },
+    {
+      "method": "__main__.ReviewControls.test_10_original_debruijn_word",
+      "passed": true,
+      "elapsed_s": 7.509099941671593e-05
+    },
+    {
+      "method": "__main__.ReviewControls.test_11_nine_symbol_distance_and_sharp_failure",
+      "passed": true,
+      "elapsed_s": 0.001555480000206444
+    },
+    {
+      "method": "__main__.ReviewControls.test_12_reciprocal_coefficients",
+      "passed": true,
+      "elapsed_s": 0.019259583000348357
+    },
+    {
+      "method": "__main__.ReviewControls.test_13_fixed_point_and_threshold",
+      "passed": true,
+      "elapsed_s": 0.10550832199987781
+    },
+    {
+      "method": "__main__.ReviewControls.test_14_both_critical_branches",
+      "passed": true,
+      "elapsed_s": 0.0616082219994496
+    },
+    {
+      "method": "__main__.ReviewControls.test_15_complete_bang_family",
+      "passed": true,
+      "elapsed_s": 0.17912112199974217
+    },
+    {
+      "method": "__main__.ReviewControls.test_16_signed_critical_bridge",
+      "passed": true,
+      "elapsed_s": 0.10235913099950267
+    },
+    {
+      "method": "__main__.ReviewControls.test_17_tod_alternative",
+      "passed": true,
+      "elapsed_s": 0.0020194740000079037
+    },
+    {
+      "method": "__main__.ReviewControls.test_18_dust_power_and_sign",
+      "passed": true,
+      "elapsed_s": 0.008767492999140813
+    },
+    {
+      "method": "__main__.ReviewControls.test_19_common_unit_covariance",
+      "passed": true,
+      "elapsed_s": 0.015039464999972552
+    },
+    {
+      "method": "__main__.ReviewControls.test_20_source_pair_contrast_from_independent_inverse",
+      "passed": true,
+      "elapsed_s": 0.0020981210000172723
+    }
+  ],
+  "count": 20,
+  "success": true,
+  "role": "bounded independent review controls; no new empirical or global proof claims"
+}

@@ -1,0 +1,13 @@
+{
+  "manuscript_id": "PUB06",
+  "version": "0.1",
+  "manuscript_date": "2026-10-11",
+  "title": "Quadrupole Recovery from Orbital Precession",
+  "pdf_sha256": "9dfef8f06cad966b22818f2861265671e8b466b527efa45fa1daf9289a7b034b",
+  "source_sha256": "7ad30050dafa3b1ab672cb2970e3691dee5075dfecdaec26fae334a4e1a1027c",
+  "bib_sha256": "24e91e023d0b1e61c2f9b589f10951f9af9bcdef3a7cd81c1a5729148177e1ee",
+  "status": "author_review_draft",
+  "published": false,
+  "submitted": false,
+  "doi": null
+}

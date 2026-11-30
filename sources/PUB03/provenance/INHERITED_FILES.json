@@ -1,0 +1,45 @@
+{
+  "files": [
+    {
+      "path": "provenance/pass05/geometry_recovery.py",
+      "origin_archive": "Continuance_Geometry_Pass05_v0.1.zip",
+      "origin_archive_sha256": "8c1a119e61ee76d0cc1928e59b64abca271925ec924dcf1a95bf6649f9c92d54",
+      "origin_member": "Continuance_Geometry_Pass05_v0.1/src/geometry_recovery.py",
+      "sha256": "1f415bf80cbeb5bc2bc90b786c1ae36ef44a4517c32508461d6e96536a5c28f5",
+      "byte_identical": true
+    },
+    {
+      "path": "provenance/pass05/verify_pass05.py",
+      "origin_archive": "Continuance_Geometry_Pass05_v0.1.zip",
+      "origin_archive_sha256": "8c1a119e61ee76d0cc1928e59b64abca271925ec924dcf1a95bf6649f9c92d54",
+      "origin_member": "Continuance_Geometry_Pass05_v0.1/src/verify_pass05.py",
+      "sha256": "ca4d2544293ad3b77e1e8a83a12b0307b61df3b1bfc4b03fec56ad4ab361af33",
+      "byte_identical": true
+    },
+    {
+      "path": "provenance/PASS05_GEOMETRY_RESULTS.md",
+      "origin_archive": "Continuance_Geometry_Pass05_v0.1.zip",
+      "origin_archive_sha256": "8c1a119e61ee76d0cc1928e59b64abca271925ec924dcf1a95bf6649f9c92d54",
+      "origin_member": "Continuance_Geometry_Pass05_v0.1/GEOMETRY_RESULTS.md",
+      "sha256": "c8ab6f271b461f76c5afc767a7390ea584b80387baad4fd6fadf90a071bb59be",
+      "byte_identical": true
+    },
+    {
+      "path": "tex/continuancepaper.sty",
+      "origin_archive": "Continuance_Publication_Design_System_v0.1.zip",
+      "origin_archive_sha256": "4c8f21c135fc842e84787e74a2c01c1f2a8225809d26f93f166467110bc0867e",
+      "origin_member": "Continuance_Publication_Design_System_v0.1/tex/continuancepaper.sty",
+      "sha256": "983a926dbe2a74cfa0fdd84409a3d6d36c47547576906c491f4f40b8312c3de5",
+      "byte_identical": true
+    },
+    {
+      "path": "tex/continuance-evidence.sty",
+      "origin_archive": "Continuance_Publication_Design_System_v0.1.zip",
+      "origin_archive_sha256": "4c8f21c135fc842e84787e74a2c01c1f2a8225809d26f93f166467110bc0867e",
+      "origin_member": "Continuance_Publication_Design_System_v0.1/tex/continuance-evidence.sty",
+      "sha256": "1b69b520c7b8c60bc629ab7030988dd1f2b6969d2fd557fded8ec7597961e694",
+      "byte_identical": true
+    }
+  ],
+  "originals_edited": false
+}

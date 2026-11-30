@@ -1,0 +1,189 @@
+{
+  "paper": "PUB03",
+  "started_utc": "2026-10-11T15:18:00.117990+00:00",
+  "finished_utc": "2026-10-11T15:18:04.585759+00:00",
+  "python": "3.14.7",
+  "optimization": 0,
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sympy": "1.14.0"
+  },
+  "source_sha256": {
+    "sources/PUB03/code/build_papers.py": "8ab3df48288e169e1525a44a52e812d856eea9bd12729f09caebfcdea5a83eff",
+    "sources/PUB03/code/generate_data.py": "15e94f14a6a016a423fba52ecd7b32eac776f0406dc3e981ae0e0d711946dd43",
+    "sources/PUB03/code/make_figures.py": "55b716ccfa49a78653704138264c523e17ef866cb06d8b63c0d7318a57977baa",
+    "sources/PUB03/code/replay_inherited.py": "044a5373f45da0428accb7bedc415b973193273a4c4e7599ce6b29b6583cbcd1",
+    "sources/PUB03/code/run_checks.py": "bff6b02670f3686be06363bb143be04922c0814fe97fd6ec930e39271f0a4cb4",
+    "sources/PUB03/code/test_tidal.py": "d9e0700a28fa7cfd84fe4edaa32dbb3d4cae40bdbdce00d97e804db531cad4b7",
+    "sources/PUB03/code/tidal.py": "f813e27039e0314f5ce9ce2e77ad13740bea6dfde8f2c154aa72de32c33bd75b"
+  },
+  "method_count": 30,
+  "success": true,
+  "methods": [
+    {
+      "method": "supplied_checks.TidalTests.test_01_distance_polarization",
+      "passed": true,
+      "elapsed_seconds": 0.005955001000074844
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_02_fixed_orthogonal_ambiguity",
+      "passed": true,
+      "elapsed_seconds": 0.012853899000219826
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_03_wronskian_conservation",
+      "passed": true,
+      "elapsed_seconds": 0.002506953999727557
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_04_exact_gram_tide_and_rate",
+      "passed": true,
+      "elapsed_seconds": 0.09595229699971242
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_05_generalized_eigenvalues",
+      "passed": true,
+      "elapsed_seconds": 0.02990614000009373
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_06_material_basis_covariance",
+      "passed": true,
+      "elapsed_seconds": 0.043686144999810494
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_07_constant_ruler",
+      "passed": true,
+      "elapsed_seconds": 0.02505056199970568
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_08_clock_units",
+      "passed": true,
+      "elapsed_seconds": 0.01687956500063592
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_09_trace_identity",
+      "passed": true,
+      "elapsed_seconds": 0.0746281279998584
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_10_trace_sharpness_and_growth",
+      "passed": true,
+      "elapsed_seconds": 0.001300210000408697
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_11_no_matrix_order",
+      "passed": true,
+      "elapsed_seconds": 0.024204958000154875
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_12_isotropic_family_exact",
+      "passed": true,
+      "elapsed_seconds": 0.5745115959998657
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_13_distinct_motion_same_spectral_tide",
+      "passed": true,
+      "elapsed_seconds": 0.008270122999419982
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_14_local_metric_curvature",
+      "passed": true,
+      "elapsed_seconds": 0.011133969000184152
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_15_forward_inverse_noncommuting",
+      "passed": true,
+      "elapsed_seconds": 0.5170373709997875
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_16_initial_factor_gauge",
+      "passed": true,
+      "elapsed_seconds": 0.23430958400058444
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_17_determinant_identity",
+      "passed": true,
+      "elapsed_seconds": 0.006610616000216396
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_18_nonconstant_W_control",
+      "passed": true,
+      "elapsed_seconds": 0.0015319170006478089
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_19_rotating_camera",
+      "passed": true,
+      "elapsed_seconds": 0.044544232000589545
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_20_drifting_ruler",
+      "passed": true,
+      "elapsed_seconds": 0.002982779999911145
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_21_flat_caustic",
+      "passed": true,
+      "elapsed_seconds": 0.001280261999454524
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_22_Gdd_bound_attained",
+      "passed": true,
+      "elapsed_seconds": 0.028937555000084103
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_23_W_error_bound",
+      "passed": true,
+      "elapsed_seconds": 0.04929096599971672
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_24_joint_error_bound",
+      "passed": true,
+      "elapsed_seconds": 0.33181210099974123
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_25_bound_budget_guard",
+      "passed": true,
+      "elapsed_seconds": 0.001071769000191125
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_26_finite_sample_ambiguity",
+      "passed": true,
+      "elapsed_seconds": 0.13024081399998977
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_27_no_C0_stability",
+      "passed": true,
+      "elapsed_seconds": 3.947400000470225e-05
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_28_scalar_case",
+      "passed": true,
+      "elapsed_seconds": 0.007054462000269268
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_29_validation",
+      "passed": true,
+      "elapsed_seconds": 0.0004356910003480152
+    },
+    {
+      "method": "supplied_checks.TidalTests.test_30_noncommuting_algebraic_compatibility",
+      "passed": true,
+      "elapsed_seconds": 1.6887475079993237
+    }
+  ],
+  "scopes": {
+    "max_spectrum_error": 4.440892098500626e-16,
+    "max_trace_identity_error": 2.3314683517128287e-15,
+    "max_lift_error": 1.5543122344752192e-15,
+    "max_reconstructed_tide_error": 1.8041124150158794e-16,
+    "max_W_drift": 1.942890293094024e-16,
+    "min_example_gram_eigenvalue": 0.7813242348400802,
+    "max_Gdd_ratio_roundoff": 5.0486392066950714e-08,
+    "max_W_error_bound_ratio": 0.45420122757964587,
+    "max_joint_bound_ratio": 0.6824959828886927,
+    "max_inverse_root_bound_ratio": 0.9999586187579085,
+    "max_material_bound_ratio": 0.7971295536951324
+  },
+  "limitation": "Supplied bounded exact/symbolic/numerical checks; no universal formal-proof or empirical validation claim."
+}

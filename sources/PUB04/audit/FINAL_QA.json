@@ -1,0 +1,38 @@
+{
+  "reviewed_utc": "2026-10-10T23:41:02.534960+00:00",
+  "documents": {
+    "Source_Pair_Filtering_v0.1.pdf": {
+      "pages": 13,
+      "sha256": "4fc4b8015510ab867302d12709c0c6bb63c2d85c4d5faff351112965465aa140",
+      "words_extracted": 5039,
+      "metadata_subject": "Fixed-marginal spectral preparation, sharp contrast and finite-source range recovery",
+      "rendered_with": "PDFium at 120 dpi",
+      "visual_review": "All pages inspected; affected final typography pages re-inspected",
+      "not_pdf_ua_certified": true
+    },
+    "Verification_Supplement_v0.1.pdf": {
+      "pages": 7,
+      "sha256": "cc4e18bd422d9b829f639513ad4f3ffe4b2e9f399e6676e11ed5582f4427b7d0",
+      "words_extracted": 2830,
+      "metadata_subject": "Proof, source, contrast and finite-source verification for PUB04",
+      "rendered_with": "PDFium at 120 dpi",
+      "visual_review": "All pages inspected; affected final typography pages re-inspected",
+      "not_pdf_ua_certified": true
+    }
+  },
+  "numbered_mathematical_results": 11,
+  "calculated_figures": 5,
+  "overfull_boxes": 0,
+  "missing_characters": 0,
+  "unresolved_references": 0,
+  "text_outside_page": [],
+  "figure_readability": "Final figure labels enlarged to at least approximately 8.8 pt at print size; direct signs/values and line styles supplement colour",
+  "visual_layout_changes": [
+    "Tables placed after their introduction rather than interrupting the preceding proof",
+    "Grouped preparation equations given one semantic equation number",
+    "Long plot labels wrapped, first preparation legend separated from labels"
+  ],
+  "scientific_changes_during_layout": "None",
+  "external_peer_review": false,
+  "publication_authorized": false
+}

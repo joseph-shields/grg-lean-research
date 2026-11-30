@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Product stationarity and singlet preparation proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 Section 9 — product stationarity and singlet preparation</h1>
+<p><strong>Status: Lean checked for the explicit physical preparation model.</strong> This is an unnumbered supporting example, registered separately from the ten numbered results.</p>
+<h2>State and domain</h2>
+<p>The frozen source is <code>sources/PUB05/source/paper.tex</code>, lines 357–363. The population parameters must satisfy $u,r\geq0$ and $u+r=1$; the phase $\gamma$ and rotation angle $\theta$ are arbitrary real values. Lean makes this population domain explicit.</p>
+<p>The one-spin state is</p>
+<p>$$
+\chi=\begin{pmatrix}\sqrt u\\e^{i\gamma}\sqrt r\end{pmatrix}.
+$$</p>
+<p>The two-spin vector is $\psi=\chi\otimes\chi$, and its density matrix is $\rho=\psi\psi^\dagger$. Lean derives the component squared norms $u,r$, proves the tensor density positive semidefinite and proves its trace is one.</p>
+<h2>Symmetric sector and exact stationarity</h2>
+<p>For an arbitrary complex spinor $a$, the identical product has swap eigenvalue $+1$:</p>
+<p>$$
+\mathsf S(a\otimes a)=a\otimes a.
+$$</p>
+<p>The corresponding density satisfies $\mathsf S\rho=\rho=\rho\mathsf S$. It has zero component in the antisymmetric sector, so it lies in the triplet sector.</p>
+<p>The checked exchange evolution is a linear combination of $I$ and $\mathsf S$. On this symmetric vector it multiplies by a scalar phase. Lean proves that phase cancels from the density conjugation, giving $U\rho U^\dagger=\rho$ for every evolution phase. It then uses the exact Hamiltonian-exponential identity to prove stationarity under the actual source exchange Hamiltonian, including its additional global phase.</p>
+<h2>Local z gate and singlet projector</h2>
+<p>The one-spin gate is</p>
+<p>$$
+V_z(\theta)=\begin{pmatrix}
+\cos(\theta/2)-i\sin(\theta/2)&amp;0\\
+0&amp;\cos(\theta/2)+i\sin(\theta/2)
+\end{pmatrix}.
+$$</p>
+<p>Lean checks that this agrees with the source formula $\cos(\theta/2)I-i\sin(\theta/2)\sigma_z$ and is unitary. Applying it only to the first spin produces the vector $(V_z\chi)\otimes\chi$. The vector and density descriptions are proved equal to the actual first-spin matrix preparation. The prepared density remains positive and trace one.</p>
+<p>The antisymmetric projector is</p>
+<p>$$
+P_S=\frac{I-\mathsf S}{2}.
+$$</p>
+<p>Lean proves it Hermitian, idempotent and positive semidefinite.</p>
+<h2>Exact probability</h2>
+<p>For arbitrary spinors $a,b$, the projector trace is</p>
+<p>$$
+\operatorname{tr}\bigl(|a\otimes b\rangle\langle a\otimes b|P_S\bigr)
+=\frac{|a_0b_1-a_1b_0|^2}{2}.
+$$</p>
+<p>A two-component norm identity also gives</p>
+<p>$$
+\frac{\|a\|^2\|b\|^2-|\langle b,a\rangle|^2}{2}.
+$$</p>
+<p>For $a=V_z\chi$, $b=\chi$, both norms are one. This yields the first displayed source formula,</p>
+<p>$$
+p_S=\frac{1-|\langle\chi,V_z\chi\rangle|^2}{2}.
+$$</p>
+<p>The antisymmetric amplitude simplifies to $-2i\sin(\theta/2)\chi_0\chi_1$. Taking its squared modulus gives</p>
+<p>$$
+p_S=2ur\sin^2(\theta/2).
+$$</p>
+<p>Lean derives this identity for the actual prepared density. It also proves $0\leq p_S\leq1/2$. At a half-turn, $\sin^2(\pi/2)=1$, so $p_S=2ur$.</p>
+<h2>Golden population and decimal certificate</h2>
+<p>The illustrative choice is $r=1/(2\varphi)$ and $u=1-r$, with $\varphi=(1+\sqrt5)/2$. Lean checks that these are admissible populations and obtains</p>
+<p>$$
+r=\frac{\sqrt5-1}{4},\qquad p_S=\frac{3\sqrt5-5}{4}.
+$$</p>
+<p>The printed decimal has a rational certificate:</p>
+<p>$$
+0.42705098305&lt;p_S&lt;0.42705098315.
+$$</p>
+<p>The bounds follow from rational lower and upper bounds on $\sqrt5$ and are checked by Lean's kernel. They justify rounding to the source's $0.4270509831$.</p>
+<p>This population is an input to an illustrative preparation. The calculation does not derive an atomic frequency or an independent tomography theorem.</p>
+<h2>Proof files and navigation</h2>
+<p>The Lean source is <code>Continuance/SpinReadout/SingletPreparation.lean</code>. The assembled physical example is <code>source_singlet_preparation_theorem</code>; the source overlap formula, half-turn value and decimal interval have separate named declarations. The Hamiltonian stationarity theorem is <code>identical_product_hamiltonian_stationary</code>.</p>
+<p>Supporting-claim map · Numbered results and source contract.</p></body></html>

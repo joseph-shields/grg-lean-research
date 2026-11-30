@@ -1,0 +1,465 @@
+{
+  "changes": [
+    {
+      "path": "sources/PUB01/source/paper.tex",
+      "before_sha256": "a9f94b2ef87921a2f029306d8a3cbc8b9bcbfdca1689df8f1b9eec145de634d1",
+      "after_sha256": "5004e5a83733125c378fdf1fd71ea3fe881033f90c2874b69b28015ee77e11cf",
+      "reason": "PUB01 working 1.0a matched paper/supplement: current 11/11 Lean status, dated parent identity, accurate archived-execution scope and buildable Libertinus font fallback; delivered v1.0 preserved."
+    },
+    {
+      "path": "sources/PUB02/source/paper.tex",
+      "before_sha256": "16fe42670752b586d2d4d8261babad71f44ac5343b8bbf13e15ac9ccac6b41ff",
+      "after_sha256": "ff17714066daab4dcb7da941c19698a95deac071faf3b43d0daabcb054be4f59",
+      "reason": "Impersonal prose, neutral headings and relocated declarations; PUB02 integer-count clarification and PUB04 label-kind repairs also retained."
+    },
+    {
+      "path": "sources/PUB03/source/paper.tex",
+      "before_sha256": "7009dd0f424bc2a0fc8f0b78f2d9fa90e4236a1289ed1984660ef1b185b82b11",
+      "after_sha256": "04b82961345ba742d5bf46e4bc903b5d6cac944851ea147abbeafee0298cf9b7",
+      "reason": "Impersonal prose, neutral headings and relocated declarations; PUB03 admitted interval now requires at least two points and fixes endpoint derivatives as continuous one-sided limits. PUB03 19 October 2026 caustic wording correction restricts the least-Gram-eigenvalue equality to 0≤t<1, exactly matching the plotted approach interval and Lean theorem; prior PDF/source edition preserved. Updated 20 October 0.1r pair: corrected expansion-dependent prose and source-bound angular-speed/opposite-rotation clauses; matched supplement status, readable parent identity and new PDF build. Preserved 0.1q inputs under verification/working-editions/PUB03-0.1q/."
+    },
+    {
+      "path": "sources/PUB04/source/paper.tex",
+      "before_sha256": "043299530531dc912957b3788390484330d307867b8e1c40bd7c494c3a7e1081",
+      "after_sha256": "242338804c9928e2dd15d3d1d888f992042ae2791b030bccc105820ed1293e48",
+      "reason": "Tracked PUB04 working 0.1f: strengthen Proposition 2.1 from globally C2 to globally continuous decaying same-source differences, with pointwise equality, using the checked bounded-tempered, mollifier and maximum-principle Lean proof. The separate global L1 almost-everywhere paragraph remains. Frozen author-review source unchanged; 0.1e TeX/Markdown/PDF preserved. Updated 20 October working pair: 0.1g regular-source compact-test variation conditions in the parent; 0.1d supplement status and exact new parent PDF identity. Preserved 0.1f/0.1c inputs under verification/working-editions/PUB04-0.1f-0.1c/."
+    },
+    {
+      "path": "sources/PUB05/source/paper.tex",
+      "before_sha256": "ecca640dba5efb1221d9da8ba3065462121074b3f9b83647809c740f87d52004",
+      "after_sha256": "27052c1d1d5bdf0cbd61f8ce1df201f1ec7e7036d1070b46e18de8ab17927b24",
+      "reason": "PUB05 working 0.1c: exact/quantitative numerical contract, neutral prose, archived execution scope, unused float dependency removed and matched parent PDF identity. Numbered bodies unchanged; archives/checkpoint preserved."
+    },
+    {
+      "path": "sources/PUB06/source/paper.tex",
+      "before_sha256": "7ad30050dafa3b1ab672cb2970e3691dee5075dfecdaec26fae334a4e1a1027c",
+      "after_sha256": "55678314f67570fe4292aaec03c7d9e032c43cf389fa4b4675fe4641c5217cc2",
+      "reason": "PUB06 working 0.1a: accurate Lean scope, matched parent identity, impersonal text and buildable supplement; frozen source preserved."
+    },
+    {
+      "path": "sources/PUB07/Reciprocal_Radiation_Consistency_v1_4_1.tex",
+      "before_sha256": "2710ad9b68070470d29ee615a537e4d8cba23d82eb4e9c6230326b1177f30d97",
+      "after_sha256": "1d01445da4654b5e94f8214abee39dc723c965c3c754fc6d2405023f47b0ad3a",
+      "reason": "PUB07 working 1.4.2 dated 17 October 2026: explicit two-result Lean scope and conditional model premises, impersonal prose, historical original preserved; matched supplement and PDF identity."
+    },
+    {
+      "path": "sources/PUB05/source/supplement.tex",
+      "before_sha256": "19dba2eb3009ace0335a91122c66967b98612ff5b0b56b67cfad0692a310fb49",
+      "after_sha256": "e8aeacce83bab4beb74c17fe3251a7df6a62d94c44be4d45b20655f188932317",
+      "reason": "PUB05 working supplement 0.1d aligns Lean status, preserves the 0.1c parent and earlier supplement, and labels the separate Tectonic build; numbered mathematics unchanged."
+    },
+    {
+      "path": "sources/PUB05/source/parent_identity.tex",
+      "before_sha256": "f8e18f19242491b52a5910912e993806f5fe1a19f476efb28ef9fa2490550e7d",
+      "after_sha256": "85ac6143a513c10b8a77a1edb26b20f69403fe82777fd559e4979296f6e3974a",
+      "reason": "PUB05 working 0.1c: exact/quantitative numerical contract, neutral prose, archived execution scope, unused float dependency removed and matched parent PDF identity. Numbered bodies unchanged; archives/checkpoint preserved."
+    },
+    {
+      "path": "sources/PUB02/source/supplement.tex",
+      "before_sha256": "ea056f3b6313fe42fb652dd7568490f2184a5c9ac33ae3754a38726afb59fdc0",
+      "after_sha256": "67176561ff2d309d6d58c10088b349484d89a5004ac3801b2369ba6fb66b6eb6",
+      "reason": "PUB02 0.1a tracked supplement and parent identity aligned to unchanged 12 October working parent and current Lean status; frozen and 16 October editions preserved."
+    },
+    {
+      "path": "sources/PUB03/source/supplement.tex",
+      "before_sha256": "d80d1994c8ccaf9df2936c77c3abf032cce677cfe769d5e58afe22efe505ffd6",
+      "after_sha256": "624d460bdd1ffc7793602f8889a69e4ca8e1b4e5b2e84ff8141ce67fdf104d4b",
+      "reason": "PUB03 0.1o tracked supplement and parent identity aligned to unchanged 12 October working parent and current 11/11 Lean status; frozen and 0.1n editions preserved. PUB03 0.1p matched 19 October 2026 caustic-corrected parent: updated date, parent PDF identity/path and accurate eight-supporting-claim scope; 0.1o remains archived. Updated 20 October 0.1r pair: corrected expansion-dependent prose and source-bound angular-speed/opposite-rotation clauses; matched supplement status, readable parent identity and new PDF build. Preserved 0.1q inputs under verification/working-editions/PUB03-0.1q/."
+    },
+    {
+      "path": "sources/PUB06/source/supplement.tex",
+      "before_sha256": "fab0e3f33095acbb53ec017a91c27e6ddb24b3fd0f60e86d109b205c27c5f1b7",
+      "after_sha256": "e0062fac4d53decf4bc1b634efc14c8b12da3afb80b4e7a72ad9cf02713dd814",
+      "reason": "PUB06 working 0.1a: accurate Lean scope, matched parent identity, impersonal text and buildable supplement; frozen source preserved."
+    },
+    {
+      "path": "sources/PUB06/source/parent_identity.tex",
+      "before_sha256": "8a76633947456b8a937e50476061c6904098fde747dc0fe3fecd932d960d767b",
+      "after_sha256": "21d1f5f40d46e836241261f2c8c12491f5c7629101723bc2eff9ef650814c902",
+      "reason": "PUB06 working 0.1a supplement points to the matched working parent PDF; frozen original identity preserved in its archive."
+    },
+    {
+      "path": "sources/PUB04/source/supplement.tex",
+      "before_sha256": "fee1674fad375b3bd5a720f13f21493e03f2022fe92df8b663d1ab59ca9e9a68",
+      "after_sha256": "4fb15d6aaedfff0d9426a66dc9059aed6fbc528216b34b0e04e0817595554ab4",
+      "reason": "PUB04 matched working supplement 0.1a: accurate Lean status, working parent identity and render-safe provenance; frozen author-review source preserved. Updated 20 October working pair: 0.1g regular-source compact-test variation conditions in the parent; 0.1d supplement status and exact new parent PDF identity. Preserved 0.1f/0.1c inputs under verification/working-editions/PUB04-0.1f-0.1c/."
+    },
+    {
+      "path": "sources/PUB04/source/parent_identity.tex",
+      "before_sha256": "163d63dfa054c50804306972f7006fb28cdda33b12b7eb0378b8430cae904594",
+      "after_sha256": "fa1de87460829e0f61905e5dc1fa34cdba6f2c8a687ad0966fde1eb8acaf5555",
+      "reason": "PUB04 matched working supplement 0.1a: accurate Lean status, working parent identity and render-safe provenance; frozen author-review source preserved. Updated 20 October working pair: 0.1g regular-source compact-test variation conditions in the parent; 0.1d supplement status and exact new parent PDF identity. Preserved 0.1f/0.1c inputs under verification/working-editions/PUB04-0.1f-0.1c/."
+    },
+    {
+      "path": "sources/PUB02/source/parent_identity.tex",
+      "before_sha256": "223af2d94d808e1d5977edd8bbeeae2a89f77d523ad2b44dad585869bd119e22",
+      "after_sha256": "a8965391ac45a5edeebbb5380a88ea7843ccd26e2782327fe4e0c1bff7c84c25",
+      "reason": "PUB02 0.1a tracked supplement and parent identity aligned to unchanged 12 October working parent and current Lean status; frozen and 16 October editions preserved."
+    },
+    {
+      "path": "sources/PUB03/source/parent_identity.tex",
+      "before_sha256": "f432b04d6bf25dddadfb5624a53a7fd58758e8c54cc04d4e79f4de3bdfb1175c",
+      "after_sha256": "fb9a5cb1e12857cdbd8f7342b54b498a9e677c051f51fa20be1c6a210b3a5c51",
+      "reason": "PUB03 0.1o tracked supplement and parent identity aligned to unchanged 12 October working parent and current 11/11 Lean status; frozen and 0.1n editions preserved. PUB03 0.1p points to the matched 19 October 2026 caustic-corrected parent PDF; prior identity remains in historical checkpoint. Updated 20 October 0.1r pair: corrected expansion-dependent prose and source-bound angular-speed/opposite-rotation clauses; matched supplement status, readable parent identity and new PDF build. Preserved 0.1q inputs under verification/working-editions/PUB03-0.1q/."
+    },
+    {
+      "path": "sources/PUB01/source/supplement.tex",
+      "before_sha256": "e4e02024791d58468372433841edafb4ea7a2d742a627010836278f0e5517e6c",
+      "after_sha256": "395b0efea5f6e7c9947562e193b5444c1b4b2017129f1eba687691bf34be25fc",
+      "reason": "PUB01 working 1.0a matched paper/supplement: current 11/11 Lean status, dated parent identity, accurate archived-execution scope and buildable Libertinus font fallback; delivered v1.0 preserved."
+    },
+    {
+      "path": "sources/PUB01/source/preamble.tex",
+      "before_sha256": "2bf7c0d755c515227be0dea28c31ab5b9583082070bb1e8172a7046f255679c2",
+      "after_sha256": "05317619e057150358c5a54a4aaa9e172ee3bf5bb6da84d802e46e586dde18f8",
+      "reason": "PUB01 working 1.0a matched paper/supplement: current 11/11 Lean status, dated parent identity, accurate archived-execution scope and buildable Libertinus font fallback; delivered v1.0 preserved."
+    }
+  ],
+  "archived_manifests": "Historical records of the unmodified supplied source editions.",
+  "edition_history": [
+    {
+      "path": "sources/PUB05/source/paper.tex",
+      "before_working_sha256": "f54b9033d214a3bc590007b2ab78d11a1c0ea31330063eb265ece45d3b323390",
+      "after_working_sha256": "9a36248a5e4754d84d7bd85a66b12978243dd4b1d6c158263a78a070c4d5be87",
+      "date_utc": "2026-10-14T04:29:20.098873+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB05-2026-10-14-before-certified-numerics",
+      "reason": "Tracked impersonal working edition; PUB05 0.1c aligns exact projection, certified numerical admission and ideal-confidence scope. Numbered mathematical statements unchanged; archives/checkpoint retained."
+    },
+    {
+      "path": "sources/PUB05/source/supplement.tex",
+      "before_working_sha256": "19dba2eb3009ace0335a91122c66967b98612ff5b0b56b67cfad0692a310fb49",
+      "after_working_sha256": "acf2b443442f3fbfec7d794e331c60547d46ef9027502b4751d4d4e99a46ceb9",
+      "date_utc": "2026-10-14T04:29:20.099219+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB05-2026-10-14-before-certified-numerics",
+      "reason": "Tracked impersonal working edition; PUB05 0.1c aligns exact projection, certified numerical admission and ideal-confidence scope. Numbered mathematical statements unchanged; archives/checkpoint retained."
+    },
+    {
+      "path": "sources/PUB05/source/paper.tex",
+      "before_working_sha256": "9a36248a5e4754d84d7bd85a66b12978243dd4b1d6c158263a78a070c4d5be87",
+      "after_working_sha256": "27052c1d1d5bdf0cbd61f8ce1df201f1ec7e7036d1070b46e18de8ab17927b24",
+      "date_utc": "2026-10-14T04:43:15.538313+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB05-2026-10-14-before-certified-numerics",
+      "reason": "PUB05 working 0.1c: exact/quantitative numerical contract, neutral prose, archived execution scope, unused float dependency removed and matched parent PDF identity. Numbered bodies unchanged; archives/checkpoint preserved."
+    },
+    {
+      "path": "sources/PUB05/source/supplement.tex",
+      "before_working_sha256": "acf2b443442f3fbfec7d794e331c60547d46ef9027502b4751d4d4e99a46ceb9",
+      "after_working_sha256": "224759b990f8d6a7bf84f9e200328b477db63c1129289ecb139ee4401ff34287",
+      "date_utc": "2026-10-14T04:43:15.538382+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB05-2026-10-14-before-certified-numerics",
+      "reason": "PUB05 working 0.1c: exact/quantitative numerical contract, neutral prose, archived execution scope, unused float dependency removed and matched parent PDF identity. Numbered bodies unchanged; archives/checkpoint preserved."
+    },
+    {
+      "path": "sources/PUB05/source/parent_identity.tex",
+      "before_working_sha256": "f8e18f19242491b52a5910912e993806f5fe1a19f476efb28ef9fa2490550e7d",
+      "after_working_sha256": "85ac6143a513c10b8a77a1edb26b20f69403fe82777fd559e4979296f6e3974a",
+      "date_utc": "2026-10-14T04:43:15.538418+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB05-2026-10-14-before-certified-numerics",
+      "reason": "PUB05 working 0.1c: exact/quantitative numerical contract, neutral prose, archived execution scope, unused float dependency removed and matched parent PDF identity. Numbered bodies unchanged; archives/checkpoint preserved."
+    },
+    {
+      "path": "sources/PUB02/source/supplement.tex",
+      "before_working_sha256": "ea056f3b6313fe42fb652dd7568490f2184a5c9ac33ae3754a38726afb59fdc0",
+      "after_working_sha256": "f38a910b9d1e8b33a46e596081541a4d1d88aeed2919f189e47f4708a19da1df",
+      "date_utc": "2026-10-16T07:04:15.935028+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/2026-10-16-impersonal-supplement-prose",
+      "reason": "Correct personal narrative in supplement prose; numbered mathematics unchanged."
+    },
+    {
+      "path": "sources/PUB03/source/supplement.tex",
+      "before_working_sha256": "d80d1994c8ccaf9df2936c77c3abf032cce677cfe769d5e58afe22efe505ffd6",
+      "after_working_sha256": "a5b612ce5e69c5ccb63ff57681e71619041255b2fb73fec5f59935fae38942b1",
+      "date_utc": "2026-10-16T07:04:15.935028+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/2026-10-16-impersonal-supplement-prose",
+      "reason": "Correct personal narrative in supplement prose; numbered mathematics unchanged."
+    },
+    {
+      "path": "sources/PUB06/source/supplement.tex",
+      "before_working_sha256": "fab0e3f33095acbb53ec017a91c27e6ddb24b3fd0f60e86d109b205c27c5f1b7",
+      "after_working_sha256": "b0deb5b4a52c6383a51d04979ac074b905c2ba0316e963f0974adfa3417c29f4",
+      "date_utc": "2026-10-16T07:04:15.935028+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/2026-10-16-impersonal-supplement-prose",
+      "reason": "Correct personal narrative in supplement prose; numbered mathematics unchanged."
+    },
+    {
+      "path": "sources/PUB04/source/paper.tex",
+      "before_working_sha256": "4a953b394512fea0ff451fbf58abd5997faed035112c0222a3dc1222ef756251",
+      "after_working_sha256": "76cf2e9b909770ca9e7db516fd9c53a81557c32d0bbf17d5ba4f0983b28c3e7a",
+      "date_utc": "2026-10-17T07:07:29.397207+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB04-2026-10-17-before-admissible-claim",
+      "reason": "Tracked working PUB04 revision: Proposition 2.1 now states the globally C2 decaying difference class and its distributional source uniqueness proof; frozen supplied source remains unchanged. Working edition label and date updated to 0.1d, 17 October 2026."
+    },
+    {
+      "path": "sources/PUB06/source/paper.tex",
+      "before_working_sha256": "c351d93a6c3a1db1aef506b4ca9dc64b6666cd8e73f419a58e319592f8443ecd",
+      "after_working_sha256": "55678314f67570fe4292aaec03c7d9e032c43cf389fa4b4675fe4641c5217cc2",
+      "date_utc": "2026-10-17T07:25:20.411995+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB06-2026-10-17-before-working-status",
+      "reason": "PUB06 0.1a aligns the working edition with ten Lean-checked numbered results under model assumptions, matches the supplement to the new parent PDF, and replaces a Tectonic-crashing hash macro with printable text; frozen author-review package unchanged."
+    },
+    {
+      "path": "sources/PUB06/source/supplement.tex",
+      "before_working_sha256": "b0deb5b4a52c6383a51d04979ac074b905c2ba0316e963f0974adfa3417c29f4",
+      "after_working_sha256": "e0062fac4d53decf4bc1b634efc14c8b12da3afb80b4e7a72ad9cf02713dd814",
+      "date_utc": "2026-10-17T07:25:20.411995+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB06-2026-10-17-before-working-status",
+      "reason": "PUB06 0.1a aligns the working edition with ten Lean-checked numbered results under model assumptions, matches the supplement to the new parent PDF, and replaces a Tectonic-crashing hash macro with printable text; frozen author-review package unchanged."
+    },
+    {
+      "path": "sources/PUB06/source/parent_identity.tex",
+      "before_working_sha256": "8a76633947456b8a937e50476061c6904098fde747dc0fe3fecd932d960d767b",
+      "after_working_sha256": "21d1f5f40d46e836241261f2c8c12491f5c7629101723bc2eff9ef650814c902",
+      "date_utc": "2026-10-17T07:25:20.411995+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB06-2026-10-17-before-working-status",
+      "reason": "PUB06 0.1a aligns the working edition with ten Lean-checked numbered results under model assumptions, matches the supplement to the new parent PDF, and replaces a Tectonic-crashing hash macro with printable text; frozen author-review package unchanged."
+    },
+    {
+      "path": "sources/PUB04/source/supplement.tex",
+      "before_working_sha256": "fee1674fad375b3bd5a720f13f21493e03f2022fe92df8b663d1ab59ca9e9a68",
+      "after_working_sha256": "7df7124381da7e6e472b90a9f7b810c2fc64ff5ebc4dad3b23e9a441f60aa4ff",
+      "date_utc": "2026-10-17T07:31:55.907835+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB04-2026-10-17-before-matched-supplement",
+      "reason": "PUB04 0.1a supplement matched to proof-aligned working manuscript 0.1d; frozen-source Proposition 2.1 remains partial."
+    },
+    {
+      "path": "sources/PUB04/source/parent_identity.tex",
+      "before_working_sha256": "163d63dfa054c50804306972f7006fb28cdda33b12b7eb0378b8430cae904594",
+      "after_working_sha256": "9a58a11cd37e4abe51c8d7cb24da0a0180d65ea4aa21f8380c024d18bbbc7330",
+      "date_utc": "2026-10-17T07:31:55.907835+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB04-2026-10-17-before-matched-supplement",
+      "reason": "PUB04 0.1a supplement matched to proof-aligned working manuscript 0.1d; frozen-source Proposition 2.1 remains partial."
+    },
+    {
+      "path": "sources/PUB05/source/supplement.tex",
+      "before_working_sha256": "224759b990f8d6a7bf84f9e200328b477db63c1129289ecb139ee4401ff34287",
+      "after_working_sha256": "e8aeacce83bab4beb74c17fe3251a7df6a62d94c44be4d45b20655f188932317",
+      "date_utc": "2026-10-17T07:36:38.826714+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB05-2026-10-17-before-formal-status",
+      "reason": "Correct stale proof-assistant disclaimer and render a separately labelled PUB05 0.1d supplement matched to unchanged 0.1c parent."
+    },
+    {
+      "path": "sources/PUB02/source/supplement.tex",
+      "before_working_sha256": "f38a910b9d1e8b33a46e596081541a4d1d88aeed2919f189e47f4708a19da1df",
+      "after_working_sha256": "0efddc9a5a529469ee89a55eeb57bc1bc0642fb0303d507a8baa192472551579",
+      "date_utc": "2026-10-17T07:41:10.059411+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB02-2026-10-17-before-source-alignment",
+      "reason": "PUB02 0.1a tracked supplement and parent identity aligned to unchanged 12 October working parent and current Lean status; frozen and 16 October editions preserved."
+    },
+    {
+      "path": "sources/PUB02/source/parent_identity.tex",
+      "before_working_sha256": "223af2d94d808e1d5977edd8bbeeae2a89f77d523ad2b44dad585869bd119e22",
+      "after_working_sha256": "59d535e4532a4cfbf796a487dad28cc2a3f3c7518d5eb82ae55bdc3c79617717",
+      "date_utc": "2026-10-17T07:41:10.059411+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB02-2026-10-17-before-source-alignment",
+      "reason": "PUB02 0.1a tracked supplement and parent identity aligned to unchanged 12 October working parent and current Lean status; frozen and 16 October editions preserved."
+    },
+    {
+      "path": "sources/PUB03/source/supplement.tex",
+      "before_working_sha256": "a5b612ce5e69c5ccb63ff57681e71619041255b2fb73fec5f59935fae38942b1",
+      "after_working_sha256": "14c91e25904e913bbf166b43d6eb258872aecd78df3e6bcf3cd12d3346c49e10",
+      "date_utc": "2026-10-17T07:45:22.271783+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB03-2026-10-17-before-source-alignment",
+      "reason": "PUB03 0.1o tracked supplement and parent identity aligned to unchanged 12 October working parent and current 11/11 Lean status; frozen and 0.1n editions preserved."
+    },
+    {
+      "path": "sources/PUB03/source/parent_identity.tex",
+      "before_working_sha256": "f432b04d6bf25dddadfb5624a53a7fd58758e8c54cc04d4e79f4de3bdfb1175c",
+      "after_working_sha256": "54b71a65bc421dd3d50054c9d090ce8244ebd3c884b7818d74605064e26ee1ce",
+      "date_utc": "2026-10-17T07:45:22.271783+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB03-2026-10-17-before-source-alignment",
+      "reason": "PUB03 0.1o tracked supplement and parent identity aligned to unchanged 12 October working parent and current 11/11 Lean status; frozen and 0.1n editions preserved."
+    },
+    {
+      "path": "sources/PUB01/source/paper.tex",
+      "before_working_sha256": "c197cab5af204dda8888a766316e056555a1b7c3c7306e004475d24b7f0dfae1",
+      "after_working_sha256": "0d37003a7483eda93ddd74829d055ccc6975c2f5acdc8bab3e20e1a4537c45c0",
+      "date_utc": "2026-10-17T07:52:19.097462+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB01-2026-10-17-before-working-pdfs",
+      "reason": "PUB01 working 1.0a matched paper/supplement: current 11/11 Lean status, dated parent identity, accurate archived-execution scope and buildable Libertinus font fallback; delivered v1.0 preserved."
+    },
+    {
+      "path": "sources/PUB01/source/supplement.tex",
+      "before_working_sha256": "e4e02024791d58468372433841edafb4ea7a2d742a627010836278f0e5517e6c",
+      "after_working_sha256": "828293e848a620834cb6d6a67de353706472002ed4373587338908c7c855d57c",
+      "date_utc": "2026-10-17T07:52:19.097462+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB01-2026-10-17-before-working-pdfs",
+      "reason": "PUB01 working 1.0a matched paper/supplement: current 11/11 Lean status, dated parent identity, accurate archived-execution scope and buildable Libertinus font fallback; delivered v1.0 preserved."
+    },
+    {
+      "path": "sources/PUB01/source/preamble.tex",
+      "before_working_sha256": "2bf7c0d755c515227be0dea28c31ab5b9583082070bb1e8172a7046f255679c2",
+      "after_working_sha256": "5300a27d4470d49de653ba43b761b303a3c8829439e0103dc90ccafa7d865bfd",
+      "date_utc": "2026-10-17T07:52:19.097462+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB01-2026-10-17-before-working-pdfs",
+      "reason": "PUB01 working 1.0a matched paper/supplement: current 11/11 Lean status, dated parent identity, accurate archived-execution scope and buildable Libertinus font fallback; delivered v1.0 preserved."
+    },
+    {
+      "path": "sources/PUB07/Reciprocal_Radiation_Consistency_v1_4_1.tex",
+      "before_working_sha256": "ba1533e569cd8b55012946e030d5d6783d5ae46819812b3f8b8d2ac8121df9e7",
+      "after_working_sha256": "6ad1b5631ddda4123e0a060392bfe6d69d743791849c8436756c79596c5be065",
+      "date_utc": "2026-10-18T00:17:28.899660+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB07-2026-10-17-before-working-pdfs",
+      "reason": "PUB07 working 1.4.2 dated 17 October 2026: explicit two-result Lean scope and conditional model premises, impersonal prose, historical original preserved; matched supplement and PDF identity."
+    },
+    {
+      "path": "sources/PUB07/verification_supplement_working_2026_10_17.tex",
+      "before_working_sha256": null,
+      "after_working_sha256": "9ed2eddcaa0df9d0b6634bb716ab038e26cd07448c11377d2a94c6ff231ea70a",
+      "date_utc": "2026-10-18T00:17:28.899697+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB07-2026-10-17-before-working-pdfs",
+      "reason": "New private 0.1a verification companion, matched by printed parent PDF SHA-256; no supplied original supplement is claimed."
+    },
+    {
+      "path": "sources/PUB04/source/paper.tex",
+      "before_working_sha256": "76cf2e9b909770ca9e7db516fd9c53a81557c32d0bbf17d5ba4f0983b28c3e7a",
+      "after_working_sha256": "bf85a2dc45a359cbc506ee93b56383164b2f1388ca08dfc82cc5733b0996558b",
+      "date_utc": "2026-10-18T04:27:48.135156+00:00",
+      "checkpoint": "verification/working-editions/PUB04-0.1d/paper.tex",
+      "reason": "PUB04 working 0.1e: separate global L1 almost-everywhere same-source uniqueness from the existing global C2 pointwise proposition; edition date and rendered PDF updated. Frozen source unchanged."
+    },
+    {
+      "path": "sources/PUB04/source/paper.tex",
+      "before_working_sha256": "bf85a2dc45a359cbc506ee93b56383164b2f1388ca08dfc82cc5733b0996558b",
+      "after_working_sha256": "2b8c329dcbe9e143a7cada3752801693391217233acb1abafde22a6592fe589b",
+      "date_utc": "2026-10-18T05:41:04.624477+00:00",
+      "checkpoint": "verification/working-editions/PUB04-0.1e/paper.tex",
+      "reason": "PUB04 working 0.1f: globally continuous decaying pointwise Proposition 2.1 replaces the narrower C2 working contract; frozen author-review source unchanged."
+    },
+    {
+      "path": "sources/PUB04/source/supplement.tex",
+      "before_working_sha256": "7df7124381da7e6e472b90a9f7b810c2fc64ff5ebc4dad3b23e9a441f60aa4ff",
+      "after_working_sha256": "18708bc5a4803027199b36be6e1186c62b0ff59b75b0a17675c067c27e7d4cee",
+      "date_utc": "2026-10-18T05:49:00+00:00",
+      "checkpoint": "verification/working-editions/PUB04-supplement-0.1a/supplement.tex",
+      "reason": "PUB04 working supplement 0.1b aligns the proof scope and printed parent hash to current working manuscript 0.1f; preserved 0.1a/0.1d pair remains intact."
+    },
+    {
+      "path": "sources/PUB04/source/parent_identity.tex",
+      "before_working_sha256": "9a58a11cd37e4abe51c8d7cb24da0a0180d65ea4aa21f8380c024d18bbbc7330",
+      "after_working_sha256": "01600985bac7830795bef5462b79bfc28c89a06e96c89f7a3b0854747de171bc",
+      "date_utc": "2026-10-18T05:49:00+00:00",
+      "checkpoint": "verification/working-editions/PUB04-supplement-0.1a/parent_identity.tex",
+      "reason": "PUB04 working supplement 0.1b aligns the proof scope and printed parent hash to current working manuscript 0.1f; preserved 0.1a/0.1d pair remains intact."
+    },
+    {
+      "path": "sources/PUB01/source/paper.tex",
+      "before_working_sha256": "0d37003a7483eda93ddd74829d055ccc6975c2f5acdc8bab3e20e1a4537c45c0",
+      "after_working_sha256": "802406f3abb38baea5bb5ec790768782f00fa48cfe0a8b1c9333554f7838e24b",
+      "date_utc": "2026-10-19T07:10:43.402811+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB01-2026-10-19-before-source-era-label",
+      "reason": "PUB01 working 1.0b: label archived execution in paper, update dated matched supplement and paper footer; numbered statements unchanged. Prior working PDFs preserved."
+    },
+    {
+      "path": "sources/PUB01/source/supplement.tex",
+      "before_working_sha256": "828293e848a620834cb6d6a67de353706472002ed4373587338908c7c855d57c",
+      "after_working_sha256": "86b7558cecd5d38efc3fa9916aa28247d8760f61cab71cf56a709a8d355c31fc",
+      "date_utc": "2026-10-19T07:10:43.402850+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB01-2026-10-19-before-source-era-label",
+      "reason": "PUB01 working 1.0b: label archived execution in paper, update dated matched supplement and paper footer; numbered statements unchanged. Prior working PDFs preserved."
+    },
+    {
+      "path": "sources/PUB01/source/preamble.tex",
+      "before_working_sha256": "5300a27d4470d49de653ba43b761b303a3c8829439e0103dc90ccafa7d865bfd",
+      "after_working_sha256": "b04e60bb19bc15bd14813e12acf67442003a0d648edac5c2e67eeb4c8125e8eb",
+      "date_utc": "2026-10-19T07:10:43.402875+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB01-2026-10-19-before-source-era-label",
+      "reason": "PUB01 working 1.0b: label archived execution in paper, update dated matched supplement and paper footer; numbered statements unchanged. Prior working PDFs preserved."
+    },
+    {
+      "path": "sources/PUB01/source/paper.tex",
+      "before_working_sha256": "802406f3abb38baea5bb5ec790768782f00fa48cfe0a8b1c9333554f7838e24b",
+      "after_working_sha256": "5004e5a83733125c378fdf1fd71ea3fe881033f90c2874b69b28015ee77e11cf",
+      "date_utc": "2026-10-19T07:21:42.839332+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB01-2026-10-19-before-abstract-reading-alignment",
+      "reason": "PUB01 working 1.0c: readable source abstract, matched PDF and Obsidian reading paper/supplement; numbered statements unchanged. Earlier editions preserved."
+    },
+    {
+      "path": "sources/PUB01/source/supplement.tex",
+      "before_working_sha256": "86b7558cecd5d38efc3fa9916aa28247d8760f61cab71cf56a709a8d355c31fc",
+      "after_working_sha256": "395b0efea5f6e7c9947562e193b5444c1b4b2017129f1eba687691bf34be25fc",
+      "date_utc": "2026-10-19T07:21:42.839332+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB01-2026-10-19-before-abstract-reading-alignment",
+      "reason": "PUB01 working 1.0c: readable source abstract, matched PDF and Obsidian reading paper/supplement; numbered statements unchanged. Earlier editions preserved."
+    },
+    {
+      "path": "sources/PUB01/source/preamble.tex",
+      "before_working_sha256": "b04e60bb19bc15bd14813e12acf67442003a0d648edac5c2e67eeb4c8125e8eb",
+      "after_working_sha256": "05317619e057150358c5a54a4aaa9e172ee3bf5bb6da84d802e46e586dde18f8",
+      "date_utc": "2026-10-19T07:21:42.839332+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB01-2026-10-19-before-abstract-reading-alignment",
+      "reason": "PUB01 working 1.0c: readable source abstract, matched PDF and Obsidian reading paper/supplement; numbered statements unchanged. Earlier editions preserved."
+    },
+    {
+      "path": "sources/PUB02/source/paper.tex",
+      "before_working_sha256": "57671c97be4761220bb30d70df86806a7e7677e51bf1ca0f72240b4ed788fbff",
+      "after_working_sha256": "ff17714066daab4dcb7da941c19698a95deac071faf3b43d0daabcb054be4f59",
+      "date_utc": "2026-10-20T01:15:03.308470+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB02-2026-10-20-before-abstract",
+      "reason": "PUB02 working 0.1b: readable abstract and matched paper/supplement/reading edition; numbered statements unchanged."
+    },
+    {
+      "path": "sources/PUB02/source/supplement.tex",
+      "before_working_sha256": "0efddc9a5a529469ee89a55eeb57bc1bc0642fb0303d507a8baa192472551579",
+      "after_working_sha256": "67176561ff2d309d6d58c10088b349484d89a5004ac3801b2369ba6fb66b6eb6",
+      "date_utc": "2026-10-20T01:15:03.308470+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB02-2026-10-20-before-abstract",
+      "reason": "PUB02 working 0.1b: readable abstract and matched paper/supplement/reading edition; numbered statements unchanged."
+    },
+    {
+      "path": "sources/PUB02/source/parent_identity.tex",
+      "before_working_sha256": "59d535e4532a4cfbf796a487dad28cc2a3f3c7518d5eb82ae55bdc3c79617717",
+      "after_working_sha256": "a8965391ac45a5edeebbb5380a88ea7843ccd26e2782327fe4e0c1bff7c84c25",
+      "date_utc": "2026-10-20T01:15:03.308470+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB02-2026-10-20-before-abstract",
+      "reason": "PUB02 working 0.1b: readable abstract and matched paper/supplement/reading edition; numbered statements unchanged."
+    },
+    {
+      "path": "sources/PUB04/source/supplement.tex",
+      "before_working_sha256": "18708bc5a4803027199b36be6e1186c62b0ff59b75b0a17675c067c27e7d4cee",
+      "after_working_sha256": "a0c55173d7cc904df3786864440391a3470bac39384ab5b39d7594515446edd7",
+      "date_utc": "2026-10-20T01:23:25.768513+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB04-2026-10-20-before-supplement-status",
+      "reason": "PUB04 0.1c supplement now states current 0.1f Proposition 2.1 and 11/11 checked working results; old ambiguous author-review sentence is archive provenance, not active proof evidence."
+    },
+    {
+      "path": "sources/PUB03/source/paper.tex",
+      "before_working_sha256": "c26a93af0de5c2f0bfeb562151346b6793e2c29ac1168cc70e930cfa8c5242a8",
+      "after_working_sha256": "a89a7d3abdca25ff82759c11913768ef7db76eec1bc0c7b31ba2c05c3b4bc964",
+      "date_utc": "2026-10-20T01:27:49.878895+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB03-2026-10-20-before-readable-abstract",
+      "reason": "PUB03 matched 0.1q paper/supplement: shorter readable abstract, corrected edition/status and current programme count; numbered statements unchanged."
+    },
+    {
+      "path": "sources/PUB03/source/supplement.tex",
+      "before_working_sha256": "b44383e1ec79f766c38f09a0c1b6c5641d0181eb9cdf211ff704eb966d9dbacd",
+      "after_working_sha256": "37e9f9411aac3971eef1e1c47d679c6f7201d70e9e190b7abe68d54780df6ae2",
+      "date_utc": "2026-10-20T01:27:49.878895+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB03-2026-10-20-before-readable-abstract",
+      "reason": "PUB03 matched 0.1q paper/supplement: shorter readable abstract, corrected edition/status and current programme count; numbered statements unchanged."
+    },
+    {
+      "path": "sources/PUB03/source/parent_identity.tex",
+      "before_working_sha256": "9d926c3953cbe4ba730505d4e7cda20f198b8428710206be3b785cadca6c466b",
+      "after_working_sha256": "6dbc85b5712f3541e3b48a0dd232a4a3b683f631ba59df93d0795cfb8fc39c3d",
+      "date_utc": "2026-10-20T01:27:49.878895+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB03-2026-10-20-before-readable-abstract",
+      "reason": "PUB03 matched 0.1q paper/supplement: shorter readable abstract, corrected edition/status and current programme count; numbered statements unchanged."
+    },
+    {
+      "path": "sources/PUB07/Reciprocal_Radiation_Consistency_v1_4_1.tex",
+      "before_working_sha256": "6ad1b5631ddda4123e0a060392bfe6d69d743791849c8436756c79596c5be065",
+      "after_working_sha256": "1d01445da4654b5e94f8214abee39dc723c965c3c754fc6d2405023f47b0ad3a",
+      "date_utc": "2026-10-20T01:32:04.555606+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB07-2026-10-20-before-readable-abstract",
+      "reason": "PUB07 matched 1.4.3/0.1b abstract and verification companion: clearer conditional compatibility statement, current parent identity and edition; numbered statements unchanged."
+    },
+    {
+      "path": "sources/PUB07/verification_supplement_working_2026_10_17.tex",
+      "before_working_sha256": "9ed2eddcaa0df9d0b6634bb716ab038e26cd07448c11377d2a94c6ff231ea70a",
+      "after_working_sha256": "4db6ffe431b5970a258a2456e42d6d5e00365027439e37069c24dfbb202c9738",
+      "date_utc": "2026-10-20T01:32:04.555606+00:00",
+      "checkpoint": "verification/manuscript-checkpoints/PUB07-2026-10-20-before-readable-abstract",
+      "reason": "PUB07 matched 1.4.3/0.1b abstract and verification companion: clearer conditional compatibility statement, current parent identity and edition; numbered statements unchanged."
+    }
+  ]
+}

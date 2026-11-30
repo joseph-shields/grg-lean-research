@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Hermitian positivity radius proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 — arbitrary Hermitian positivity radius</h1>
+<p><strong>Source:</strong> current working paper 0.1c, line 72. <strong>Status:</strong> Lean checked as <code>PUB05/HERMITIAN-POSITIVITY-RADIUS</code>.</p>
+<p>Numbered results · Supporting claims · Source-line map</p>
+<h2>The exact claim</h2>
+<p>Let $D$ be any nonzero, traceless Hermitian $4\times4$ matrix. Write $\|D\|_2$ for its <strong>operator norm</strong> on the four-dimensional complex Hilbert space. For every real $0&lt;\epsilon&lt;\|D\|_2^{-1}$, both</p>
+<p>$$
+\rho_+=\frac{I_4+\epsilon D}{4},\qquad
+\rho_-=\frac{I_4-\epsilon D}{4}
+$$</p>
+<p>are positive semidefinite and have trace one. Lean also proves that they differ.</p>
+<h2>Why the radius works</h2>
+<p>For either sign and any vector $x$, Cauchy–Schwarz and the operator-norm bound give</p>
+<p>$$
+\left|\operatorname{Re}\langle\epsilon D x,x\rangle\right|
+\leq \epsilon\,\|D\|_2\,\|x\|^2
+\leq\|x\|^2.
+$$</p>
+<p>Thus $\langle x,(I_4\pm\epsilon D)x\rangle\geq0$. Hermiticity supplies the other part of the positive-semidefinite condition. The nonzero assumption makes $\|D\|_2$ positive and the reciprocal meaningful. Tracelessness is used only for trace one: $\operatorname{tr}(I_4\pm\epsilon D)/4=(4\pm0)/4=1$. Positive $\epsilon$ and nonzero $D$ make the two states distinct.</p>
+<p>This establishes the physical neighborhood asserted at paper line 72 for an <strong>arbitrary</strong> Hermitian direction. It does not identify a particular measurement null direction; the readout-kernel theorems handle that separate condition.</p>
+<p><strong>Lean source:</strong> <code>Continuance/SpinReadout/HermitianRadius.lean</code> · <strong>Verified claim record:</strong> <code>PUB05/HERMITIAN-POSITIVITY-RADIUS</code> in <code>claim-registry.json</code> · <strong>Full proof receipt:</strong> <code>verification/current-proof-receipt.json</code>.</p></body></html>

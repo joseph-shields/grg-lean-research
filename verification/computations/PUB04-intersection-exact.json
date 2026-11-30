@@ -1,0 +1,59 @@
+{
+  "success": true,
+  "method": "Exact integer scan of every ordered root pair and its 56 neighbours",
+  "source_sha256": "fec9758f0acabc2bf822ebb253af71fbc4dad944890ef233ece63de905a4ecf6",
+  "ordered_pairs": 57600,
+  "neighbor_checks": 3225600,
+  "relation_pair_counts": [
+    240,
+    13440,
+    30240,
+    13440,
+    240
+  ],
+  "intersection_table": [
+    [
+      0,
+      56,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      27,
+      27,
+      1,
+      0
+    ],
+    [
+      0,
+      12,
+      32,
+      12,
+      0
+    ],
+    [
+      0,
+      1,
+      27,
+      27,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      56,
+      0
+    ]
+  ],
+  "levels": [
+    0,
+    28,
+    48,
+    58,
+    60
+  ],
+  "scope": "Independent exact Python cross-check of the same all-pairs table proved in Lean by reflection transport."
+}

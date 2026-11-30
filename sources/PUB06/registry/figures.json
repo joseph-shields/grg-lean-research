@@ -1,0 +1,111 @@
+[
+  {
+    "id": "PUB06/FIG/plane_information",
+    "claims": [
+      "PUB06/PLANE-KERNEL",
+      "PUB06/BALANCED-INVERSE"
+    ],
+    "evidence_type": "calculated_model",
+    "description_and_alt_text": "Normalized information per orbit: perpendicular, oblique and balanced directions.",
+    "data_file": "data/information_spectra.csv",
+    "data_sha256": "5cafa09e762e7006c2e07d9e6910b3d118c4c72e946c3d7732f851262954ff05",
+    "generator": "code/make_figures.py",
+    "generator_sha256": "a12a5c7272ea44191cbf7b60cbdafb1a3f96d10eaed1ef7c899cc84317c11595",
+    "outputs": {
+      "pdf": {
+        "path": "figures/plane_information.pdf",
+        "sha256": "c817207ad021e4acf787270dfe8c88244f00eb1d648791ff2e387fc062b35d74"
+      },
+      "svg": {
+        "path": "figures/plane_information.svg",
+        "sha256": "601330e16ca7f2884bbdf02f3f485e148dafa8367c8cb353e7ddc7985428e0aa"
+      },
+      "png": {
+        "path": "figures/plane_information.png",
+        "sha256": "74ca71edfbf82802665d13c71d97dd6cb21d1c51cb4be877afa44ecbe409280f"
+      }
+    },
+    "empirical": false
+  },
+  {
+    "id": "PUB06/FIG/two_plane_conditioning",
+    "claims": [
+      "PUB06/TWO-FULL-SENSITIVITY"
+    ],
+    "evidence_type": "calculated_model",
+    "description_and_alt_text": "Smallest full-readout information eigenvalue against the angle of two unoriented normals.",
+    "data_file": "data/two_full_angle.csv",
+    "data_sha256": "c855ba878c0b7a32e8f2c1479ca6e02971da34a4fc426a572a190a1b43edf658",
+    "generator": "code/make_figures.py",
+    "generator_sha256": "a12a5c7272ea44191cbf7b60cbdafb1a3f96d10eaed1ef7c899cc84317c11595",
+    "outputs": {
+      "pdf": {
+        "path": "figures/two_plane_conditioning.pdf",
+        "sha256": "d3301462b819c014a5ec390326a18f2043ce14969d2c8887a815d8353651ed7d"
+      },
+      "svg": {
+        "path": "figures/two_plane_conditioning.svg",
+        "sha256": "8081e81b8d6b46bcd12f90a132846a09f12d874ef21f1e9293e59542666941b4"
+      },
+      "png": {
+        "path": "figures/two_plane_conditioning.png",
+        "sha256": "e1f14019d8cd64be07af2bb0d60bd1e22f468fbb1e738b4fdc611edbc6d3441a"
+      }
+    },
+    "empirical": false
+  },
+  {
+    "id": "PUB06/FIG/lost_orbits",
+    "claims": [
+      "PUB06/WHOLE-ORBIT-ERASURE"
+    ],
+    "evidence_type": "calculated_model",
+    "description_and_alt_text": "Best and worst retained-set smallest information eigenvalues among all subsets of the six prescribed axes.",
+    "data_file": "data/erasure_spectra.csv",
+    "data_sha256": "5c6b4549cac455c2012bfb82bfbdd7bdfd12a9ea9da79f42188ed8cc214a6a73",
+    "generator": "code/make_figures.py",
+    "generator_sha256": "a12a5c7272ea44191cbf7b60cbdafb1a3f96d10eaed1ef7c899cc84317c11595",
+    "outputs": {
+      "pdf": {
+        "path": "figures/lost_orbits.pdf",
+        "sha256": "5c3ecdb414b828f290b2b322dfa22b23abc3ced2ea040e5a265bf4c71acbea55"
+      },
+      "svg": {
+        "path": "figures/lost_orbits.svg",
+        "sha256": "f531133ca0926736bb8b662688daadcade39cfbcf50c4618746c6245d1b31882"
+      },
+      "png": {
+        "path": "figures/lost_orbits.png",
+        "sha256": "c8a4e7c60d53963e5fb847cef9e2902c998a87441f537652d84df57908d4bd7e"
+      }
+    },
+    "empirical": false
+  },
+  {
+    "id": "PUB06/FIG/reversed_pairs",
+    "claims": [
+      "PUB06/MATCHED-REVERSAL"
+    ],
+    "evidence_type": "calculated_model",
+    "description_and_alt_text": "Bias from a specified common-rotation nuisance, before and after matched direction-reversed subtraction.",
+    "data_file": "data/reversed_pair_control.csv",
+    "data_sha256": "2f37ee7c2648976d28ce72fa090c8ac67646894445299d647f38cca269de5393",
+    "generator": "code/make_figures.py",
+    "generator_sha256": "a12a5c7272ea44191cbf7b60cbdafb1a3f96d10eaed1ef7c899cc84317c11595",
+    "outputs": {
+      "pdf": {
+        "path": "figures/reversed_pairs.pdf",
+        "sha256": "2ab51cf1c278820fb954450c2285d319531b4e3d18e00d58a3626418ac75a072"
+      },
+      "svg": {
+        "path": "figures/reversed_pairs.svg",
+        "sha256": "2e7660474a892c8a40e4820371642ecf2cd710b8d6b27f2846066aa7ca39a846"
+      },
+      "png": {
+        "path": "figures/reversed_pairs.png",
+        "sha256": "94468bc205576184c25bb9f68e67a61fa092009c635c766d52ba1fa4d20b00ae"
+      }
+    },
+    "empirical": false
+  }
+]

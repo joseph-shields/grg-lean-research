@@ -1,0 +1,7 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1801:2: error: Type mismatch: After simplification, term
+  Eq.symm h
+ has type
+  p.1 q • planeVectorEuclideanEquiv (ell i) =
+    (planeParameterEuclideanOperator ell p) (planeVectorEuclideanEquiv (ell i))
+but is expected to have type
+  planeVectorEuclideanEquiv (planeParameterTensor ell p *ᵥ ell i) = p.1 ⟦i⟧ • planeVectorEuclideanEquiv (ell i)

@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-10-15T18:55:38.285737+11:00",
+  "scope": "PUB01 Theorem 2 Lean checked: polynomial operator evaluation, integer normal form, evaluation ideal, exact kernel list and image count. Plain non-Git tree.",
+  "files_sha256": {
+    "Continuance.lean": "f7a1e1a0ab581e6aadfccbaef48fc3f99de7b8610b91701f4c11a30f1cbfe3aa",
+    "AxiomAudit.lean": "f525c72fd711b9772c1df7d4b97d90c70a4a990c8a4424d3f1bbb8cc1010be06",
+    "claim-registry.json": "fc8c7ab9ca6e7f8d92d4f3dea1ec451bcde149e19d1791a1bf4ef19271f35b03",
+    "Continuance/NumberOcean/PolynomialStateLaw.lean": "48833788f9da85bec1905939f100e33985e9f553de720ea5575f847fb6049312",
+    "Continuance/NumberOcean/DualModular.lean": "5f7ee359d316e4eed838b2717788c29f0fae121a3023e04d98da14bd1a0c0334",
+    "docs/PUB01 - Polynomial state-law proof.md": "84b4ed7ff44778368f995f05f20ab2685939f5713e0748aedd1de2c587e0f8e7",
+    "docs/PUB01 - Proof Package.md": "6189ead8d2830a621685628899fd4f5218bfaee6215498646effbe91a5206b8c",
+    "docs/00 - Proof Packages.md": "1a45ae93024ae23b017bf94a8463bede34bb28236f3235bdbf7ee1a1bb1f9405",
+    "tools/render_indexes.py": "791e9c84801eb97a9d9918fe877c24cd5fa73e38952e1f525034c356b029c34c",
+    "verification/current-proof-receipt.json": "c4c76a99deaa1824723873b60c6a4861d735d49f88e0861be5d7d8c63b5439f4",
+    "verification/current-build.log": "ca9dc0e446b57dfe8a88e7a7eec3860e00324c9f24a71745057f7d5a8aa6c172",
+    "verification/current-axioms.log": "3388f78fc8869a4fb0176b1a1ada45daa0eea2783eda3806246070a1ab229755",
+    "verification/proof-preview/render-receipt.json": "9348650da9f7605e85724556f5a9855aa528c577d8ae7a0da26638e496c904ac"
+  },
+  "source_snapshot_sha256": "a9f94b2ef87921a2f029306d8a3cbc8b9bcbfdca1689df8f1b9eec145de634d1"
+}

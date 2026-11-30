@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Physical projection proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 Corollary 7.2 — physical projection</h1>
+<p><strong>Status: Lean checked.</strong> The nearest positive unit-trace reconstruction exists, cannot enlarge Frobenius error to a physical target, and obeys the source's trace-distance bound capped at one.</p>
+<h2>Source and state space</h2>
+<p>The frozen manuscript is sources/PUB05/source/paper.tex, Corollary 7.2, lines 282–291. The raw inverse is Hermitian and trace one; it can have a negative eigenvalue. The true state is positive and trace one.</p>
+<p>The source-coordinate state map sends a fifteen-dimensional Euclidean vector to the exact Pauli reconstruction used by Theorem 7.1. Lean proves that its positive-state preimage is nonempty, closed and convex. Every positive unit-trace two-spin matrix is represented by its source coordinates, so minimizing over this set covers all admissible density matrices.</p>
+<h2>Nearest-state and Frobenius guarantee</h2>
+<p>Mathlib's Hilbert projection theorem supplies a nearest physical point $p$ for every raw vector $x$. Its convex projection condition implies, for every physical target $z$,</p>
+<p>$$
+\|p-z\|_2\leq\|x-z\|_2.
+$$</p>
+<p>The exact Pauli trace-square identity gives</p>
+<p>$$
+\sqrt{\operatorname{tr}((\rho(u)-\rho(v))^2)}
+  =\frac12\|u-v\|_2.
+$$</p>
+<p>Lean separately proves that the expression on the left equals Mathlib's matrix Frobenius norm for Hermitian differences: the trace of the square is the sum of squared absolute matrix entries. Therefore the projected matrix is Frobenius-nearest among <strong>all</strong> positive unit-trace two-spin matrices, and its Frobenius error to the true state cannot exceed that of the raw estimate. No positivity assumption is made for the raw estimate.</p>
+<h2>Trace-distance bound and cap</h2>
+<p>Theorem 7.1 bounds the raw coordinate error. The four-dimensional Hermitian trace-norm inequality converts the projected Frobenius guarantee into the same printed trace-distance right-hand side.</p>
+<p>For the cap, diagonalize the Hermitian difference $A=\rho_+-\rho$ with a unitary $U$. In that eigenbasis, the diagonal entries $b_i$ and $c_i$ of the transformed positive unit-trace states are nonnegative, and each family sums to one. Each real eigenvalue of $A$ equals $b_i-c_i$, so</p>
+<p>$$
+\frac12\|A\|_1
+ =\frac12\sum_i|b_i-c_i|
+ \leq\frac12\sum_i(b_i+c_i)=1.
+$$</p>
+<p>Combining both bounds gives the source's $\min(1,(\|e\|_2+\sqrt3\|D\|_2)/(2s_*))$ radius. The final Lean theorem also states that the source-coordinate representation of the true physical input is exactly the given matrix.</p>
+<h2>Evidence and scope</h2>
+<p>The main declaration is source_physical_projection_corollary in Continuance/SpinReadout/PositivityProjection.lean. The supporting declarations include source_frobenius_distance_eq_matrix_norm, physical_trace_distance_le_one and physical_source_trace_distance_le_one. The result concerns deterministic Frobenius projection of the raw linear inverse; it does not assert maximum likelihood for the measurement noise or improvement of the raw estimate's actual trace distance. Independent specialist review and physical validation remain separate programme tasks.</p></body></html>

@@ -1,0 +1,24 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1684:77: error: unsolved goals
+ι : Type u_1
+inst✝ : Fintype ι
+ell : ι → Vector3
+p :
+  (Quotient (planeComponentSetoid ell) → ℝ) ×
+    ↥(symmetricMatrixSubspace (Fin (Module.finrank ℝ ↥(planeSampledEuclideanSpan ell)ᗮ)))
+q : Quotient (planeComponentSetoid ell)
+⊢ (LinearMap.trace ℝ ↥(planeComponentEuclideanSpace ell q)) (p.1 q • LinearMap.id) =
+    p.1 q * ↑(Module.finrank ℝ ↥(planeComponentEuclideanSpace ell q))
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1687:8: warning: This simp argument is unused:
+  LinearMap.trace_id
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_comm, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1687:38: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.trace_id, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

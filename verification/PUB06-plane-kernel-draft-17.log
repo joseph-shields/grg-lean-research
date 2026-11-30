@@ -1,0 +1,66 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:77:2: error: unsolved goals
+case left.«0».«0»
+v : Fin 5 → ℝ
+⊢ ![![v 0, v 2, v 3], ![v 2, v 1, v 4], ![v 3, v 4, -v 0 - v 1]]ᵀ 0 0 = v 0
+
+case left.«0».«1»
+v : Fin 5 → ℝ
+⊢ ![![v 0, v 2, v 3], ![v 2, v 1, v 4], ![v 3, v 4, -v 0 - v 1]]ᵀ 0 1 = v 2
+
+case left.«0».«2»
+v : Fin 5 → ℝ
+⊢ ![![v 0, v 2, v 3], ![v 2, v 1, v 4], ![v 3, v 4, -v 0 - v 1]]ᵀ 0 2 = v 3
+
+case left.«1».«0»
+v : Fin 5 → ℝ
+⊢ ![![v 0, v 2, v 3], ![v 2, v 1, v 4], ![v 3, v 4, -v 0 - v 1]]ᵀ 1 0 = v 2
+
+case left.«1».«1»
+v : Fin 5 → ℝ
+⊢ ![![v 0, v 2, v 3], ![v 2, v 1, v 4], ![v 3, v 4, -v 0 - v 1]]ᵀ 1 1 = v 1
+
+case left.«1».«2»
+v : Fin 5 → ℝ
+⊢ ![![v 0, v 2, v 3], ![v 2, v 1, v 4], ![v 3, v 4, -v 0 - v 1]]ᵀ 1 2 = v 4
+
+case left.«2».«0»
+v : Fin 5 → ℝ
+⊢ ![![v 0, v 2, v 3], ![v 2, v 1, v 4], ![v 3, v 4, -v 0 - v 1]]ᵀ 2 0 = v 3
+
+case left.«2».«1»
+v : Fin 5 → ℝ
+⊢ ![![v 0, v 2, v 3], ![v 2, v 1, v 4], ![v 3, v 4, -v 0 - v 1]]ᵀ 2 1 = v 4
+
+case left.«2».«2»
+v : Fin 5 → ℝ
+⊢ ![![v 0, v 2, v 3], ![v 2, v 1, v 4], ![v 3, v 4, -v 0 - v 1]]ᵀ 2 2 = -v 0 - v 1
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:79:2: error: unsolved goals
+case right
+v : Fin 5 → ℝ
+⊢ diag ![![v 0, v 2, v 3], ![v 2, v 1, v 4], ![v 3, v 4, -v 0 - v 1]] 0 +
+        diag ![![v 0, v 2, v 3], ![v 2, v 1, v 4], ![v 3, v 4, -v 0 - v 1]] 1 +
+      diag ![![v 0, v 2, v 3], ![v 2, v 1, v 4], ![v 3, v 4, -v 0 - v 1]] 2 =
+    0
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:115:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  Module.finrank ℝ (Fin 5 → ℝ)
+in the target expression
+  Module.finrank ℝ ↥stfSubspace = 5
+
+⊢ Module.finrank ℝ ↥stfSubspace = 5
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:191:32: warning: This simp argument is unused:
+  Matrix.mulVecLin_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.mem_ker, L, heig]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:211:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:228:26: warning: This simp argument is unused:
+  Fin.sum_univ_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.trace, hdiag]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

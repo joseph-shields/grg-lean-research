@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB02 - Typed input validation proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB02 — typed input validation</h1>
+<p><strong>Source:</strong> supplied <code>sources/PUB02/code/recovery.py</code>, <code>integer</code>, <code>validated_times</code>, <code>parameters</code>, <code>residue</code> and <code>recover_exact</code> at lines 22–44 and 106–113. The frozen <code>sources/PUB02/source/paper.tex</code> describes the undamaged inverse and full-reading check at line 396. The Lean file is <code>Continuance/ScheduledRecovery/RecoveryValidation.lean</code>.</p>
+<h2>What this layer accepts</h2>
+<p><code>SourceScalar</code> distinguishes an ordinary integer, a Boolean and another scalar value. This reflects the source's explicit rejection of <code>bool</code> even though Python treats it as a subclass of <code>int</code>. The input collections here are <strong>already materialized finite lists</strong>. The model does not execute arbitrary Python iteration, <code>len</code> methods, integer subclasses or other object protocols.</p>
+<p>The validator checks inputs in the source order:</p>
+<table>
+<thead>
+<tr>
+<th>Order</th>
+<th>Check</th>
+<th>Lean result on failure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>$q$ is an integer other than Boolean and $q\ge2$</td>
+<td><code>invalidModulus</code></td>
+</tr>
+<tr>
+<td>2</td>
+<td>$\kappa$ is an integer other than Boolean and $\kappa\ge1$</td>
+<td><code>invalidCoefficient</code></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Times are nonempty; scan each nonnegative integer time left to right; then require distinctness</td>
+<td><code>emptySchedule</code>, <code>invalidTime</code> or <code>repeatedTime</code></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Number of readings equals number of times</td>
+<td><code>valueCount</code></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Scan readings left to right; require ordinary integers and reduce each modulo $q$</td>
+<td><code>invalidReading</code></td>
+</tr>
+</tbody>
+</table>
+<p>The precedence theorems are <code>invalid_modulus_first</code>, <code>invalid_coefficient_second</code>, <code>empty_schedule_before_values</code>, <code>schedule_error_before_values</code>, <code>value_count_before_reading</code>, <code>reading_error_after_count</code> and <code>invalid_time_before_distinctness</code>. The two reading-prefix theorems show that a Boolean or other noninteger value after any valid integer prefix is the next rejected reading. Thus an invalid time is reported before a duplicate-time error, and a value-count mismatch before an invalid reading.</p>
+<h2>Successful request contract</h2>
+<p><code>validated_recovery_request_spec</code> proves that any successful result has $q\ge2$, $\kappa\ge1$, a nonempty distinct time list, exactly one parsed time per supplied time, exactly one normalized reading per supplied reading, equal schedule/reading lengths, and every normalized reading in $\{0,\ldots,q-1\}$. <code>normalize_reading_zmod</code> proves for every integer $y$ and positive $q$ that</p>
+<p>$$((y\bmod q)\text{ as a natural number})\pmod q = y\pmod q.$$</p>
+<p><code>validate_recovery_integer_lists</code> proves that an ordinary integer-list request satisfying the source's numerical and schedule premises returns those same times in the caller's order and exactly the coordinatewise normalized readings. <code>normalized_readings_zmod</code> identifies the resulting list with the original integer word in $\mathbb Z/q\mathbb Z$. These facts supply the typed front end for the separate three-outcome scheduled recovery and labelled replay proofs.</p>
+<p>The sorted labelled bridge now proves that the validated caller-order pairs become exactly the earliest-time/lag record consumed by <code>sourceScheduledOutcome</code>; its typed runner checks all three outcomes and caller-order replay. This remains a formal model of ordinary tagged finite-list inputs, not a verified interpreter for arbitrary Python objects or exact exception messages. The bounded source audit separately checks eleven actual validation-order controls and 2,140 source outcomes. Full Python semantics, distance/decoder software and independent review remain open.</p>
+<p>PUB02 package · Evidence map · Outcome contract</p></body></html>

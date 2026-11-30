@@ -1,0 +1,65 @@
+{
+  "edition": "PUB01 matched working paper and supplement 1.0c, 19 October 2026",
+  "status": "abstract_readability_and_obsidian_alignment_checked; numbered_statements_unchanged",
+  "working_sources": {
+    "sources/PUB01/source/paper.tex": "5004e5a83733125c378fdf1fd71ea3fe881033f90c2874b69b28015ee77e11cf",
+    "sources/PUB01/source/supplement.tex": "395b0efea5f6e7c9947562e193b5444c1b4b2017129f1eba687691bf34be25fc",
+    "sources/PUB01/source/preamble.tex": "05317619e057150358c5a54a4aaa9e172ee3bf5bb6da84d802e46e586dde18f8",
+    "sources/PUB01/source/references.tex": "5447680cdb4e22b81719d460235fc9989df778fc16d536f8fe189d9f23c9ef3d"
+  },
+  "reading_files": {
+    "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB01 - Number Ocean.md": "5dd39846da2d943dbf17913bb23c1048935205267ccdb6a3ba9853eda53b568d",
+    "/home/joe/Work/Continuance_Papers_Obsidian/Supplements/PUB01 - Verification Supplement.md": "cb40b9d84f1a35aea35a480e4c2a1b764a0603d5b7d92a1fb19a09a1eabd72fb",
+    "/home/joe/Work/Continuance_Papers_Obsidian/00 - Papers Index.md": "fe909b78acc6f679562e142e649281def0878687dae85b267f9ada03e4778f19"
+  },
+  "working_pdfs": {
+    "parent": {
+      "path": "docs/PUB01 - Working manuscript 2026-10-19 1.0c.pdf",
+      "sha256": "034411f0e0a53f79e922888397fa5b04def8cb71013083a4c076562b7f1c7d21",
+      "pages": 19
+    },
+    "supplement": {
+      "path": "docs/PUB01 - Working supplement 2026-10-19 1.0c.pdf",
+      "sha256": "73c0efabc2d29d1520ccab24e8dae47209ba23dfb5e14b1b4b26b2fbbbe24df0",
+      "pages": 7,
+      "printed_parent_sha256": "034411f0e0a53f79e922888397fa5b04def8cb71013083a4c076562b7f1c7d21"
+    }
+  },
+  "preserved_pdfs": {
+    "sources/PUB01/Number_Ocean_Independent_Paper_v1_0.pdf": "19a2366c6a98f22a0df69f3e7414fc295cc8bbbc380f0d07ba5344267a86f8b0",
+    "sources/PUB01/Number_Ocean_Verification_Supplement_v1_0.pdf": "8b3591456713cd64f1f83be20e675adb070092e255f7dd781eac1f3b60e37cd2",
+    "docs/PUB01 - Working manuscript 2026-10-17.pdf": "45e7f3c40533127ce9703101442f35384a3dc56a57bc3581df203cb706e246a8",
+    "docs/PUB01 - Working supplement 2026-10-17.pdf": "cf8b33956b88e9e729c2dbee2985906a6b8d67a401fdd9a6cc7060b6a1c51bfb",
+    "docs/PUB01 - Working manuscript 2026-10-19.pdf": "314a7a6b398e8184515e98f1bedefad7985cbb78c5f5720e19f45840583c666e",
+    "docs/PUB01 - Working supplement 2026-10-19.pdf": "1178a758755a3e6f2227eac56d7dc24fb337747cc8b577c84906949ef6dddaa8"
+  },
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "bibliography": "inline TeX references; no Biber used"
+  },
+  "build_command": "tectonic -C --keep-logs --keep-intermediates -o .. paper.tex; tectonic -C --keep-logs --keep-intermediates -o .. supplement.tex",
+  "checks": {
+    "source_abstract_matches_reading_abstract_exactly": true,
+    "source_and_reading_archive_labels_match": true,
+    "source_and_reading_edition_1_0c": true,
+    "supplement_printed_parent_hash_matches_pdf": true,
+    "paper_pages": 19,
+    "supplement_pages": 7,
+    "paper_pages_1_and_17_and_supplement_page_1_rendered_and_inspected": true,
+    "undefined_citations": false,
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "reading_abstract_standalone_chromium_screenshot_inspected": true,
+    "reading_abstract_mathjax_expressions": 4,
+    "reading_abstract_mathjax_ready": true,
+    "reading_abstract_mathjax_errors": 0,
+    "initial_dom_error_probe_false_positive": "A raw string search matched MathJax CSS selectors; an element-scoped DOM check passed."
+  },
+  "execution_scope": "The 64 methods and Fourier residual are archived delivered-source execution; none was rerun for this editorial PDF revision.",
+  "previous_historical_deviation": "The 17 October 1.0a paper-build-output.log was replaced during the preceding 1.0b batch; the 17 October PDF was restored exactly and the mismatch is recorded in verification/pdf-build/PUB01-working-2026-10-19/RECEIPT.json.",
+  "limitations": [
+    "Standalone rendered page inspection, not native Obsidian visual QA.",
+    "Independent mathematical review remains open."
+  ]
+}

@@ -1,0 +1,422 @@
+\documentclass[11pt]{article}
+\usepackage[folio]{tex/continuancepaper}
+\usepackage{tex/continuance-evidence}
+\usepackage[backend=biber,style=numeric-comp,sorting=none,maxbibnames=6,giveninits=true,doi=true,isbn=false,url=true]{biblatex}
+\addbibresource{source/references.bib}
+\setlength{\bibitemsep}{5pt}
+\renewcommand*{\bibfont}{\small}
+\renewcommand{\CPRunning}{Scheduled scalar recovery}
+\fancyfoot[L]{\sffamily\fontsize{8}{10}\selectfont\color{CPMuted}12 October 2026}
+\renewcommand{\CPEdition}{Working edition 12 October 2026}
+\hypersetup{pdftitle={Scheduled Scalar Recovery and Error Correction for Modular Recurrences},pdfauthor={Joseph Shields},pdfsubject={Exact recovery, arbitrary sampling schedules, composite moduli and symbol damage}}
+\newcommand{\Zq}{\mathbb Z/q\mathbb Z}
+\newcommand{\F}{\mathbb F}
+\newcommand{\T}{\mathcal T}
+\newcommand{\C}{\mathcal C}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\ee}{\varepsilon}
+\begin{document}
+\CPTitle{Exact mathematics / modular state recovery}{Scheduled Scalar Recovery and Error Correction for Modular Recurrences}{Fibre counts, acquisition design and sharp damage bounds}{Joseph Shields}{12 October 2026 \quad / \quad Private working edition}
+\begin{CPAbstract}
+A reversible two-coordinate recurrence need not be recoverable from an arbitrarily sampled scalar output. The analysis concerns the rule $(a,f)\mapsto(f,a+\kappa f)$ over $\mathbb Z/q\mathbb Z$, for every integer $\kappa\geq1$ and $q\geq2$. For a known finite acquisition schedule, the analysis gives the exact number of initial states compatible with an attained record and an explicit inverse when that number is one. The analysis then computes the minimum Hamming separation between records of distinct initial states. It depends only on the prime divisors of $q$ and the occupancy of sampling times modulo their recurrence ranks of apparition. Consecutive acquisition times attain the largest possible worst-case separation among schedules of the same cardinality for the fixed sensor. The resulting substitution-and-erasure guarantee is sharp. A modulo-30 example uses three readings that jointly recover all states although every pair is ambiguous; nine consecutive readings correct any two symbol substitutions. The classification also covers sensors whose missing information cannot be repaired by timing. The proofs combine classical congruence, observability and coding arguments into a schedule-specific classification, accompanied by exact reference software and reproducible checks.
+\end{CPAbstract}
+\noindent\textbf{Keywords:} modular recurrence; sampled observability; composite modulus; rank of apparition; Hamming distance; error correction.
+
+\section{Model and recovery problem}\label{sec:intro}
+A device keeps two integer registers. At each update it moves the second register into the first and replaces the second by the sum of the two old values, with all arithmetic reduced modulo 30. Only the first register is recorded. Starting from $(7,11)$, nine consecutive readings are
+\begin{equation}
+ (7,11,18,29,17,16,3,19,22).\label{eq:opening}
+\end{equation}
+Suppose the recorder instead returns
+\begin{equation}
+ (7,11,1,29,17,16,10,19,22).\label{eq:damaged}
+\end{equation}
+The third and seventh entries have changed. Given the update rule, the time labels and the promise of at most two substitutions, the original pair is still uniquely recoverable. The reason is not that these particular numbers look like a familiar sequence. Every two distinct starting pairs produce nine-reading records differing in at least six positions.
+
+A different acquisition schedule can fail even without corrupted data. Reading the same first register every five updates leaves five initial pairs compatible with every attainable record, however long that record becomes. One additional reading at time six removes the ambiguity. The question is therefore not just how long to record, but which state distinctions the selected times can separate.
+
+This paper answers that question for an invertible rank-two modular recurrence. The state count, the exact inverse and the damage tolerance will all be calculated from the same sampling rows. The analysis distinguishes a \emph{schedule defect}, which a changed acquisition time can repair, from a \emph{sensor defect}, which persists through the sensor's entire output history.
+
+\subsection{Relation to established work}\label{sec:prior}
+Observability over a commutative ring is formulated through injectivity of the observability map, rather than by treating every nonzero scalar as invertible \cite[Definition 3.1]{hermida2021}. Data-loss observability similarly retains the actual measurement schedule; Jungers, Heemels and Kundu study admissible dropout sequences and their sampled observability matrices \cite[Sections II--III]{jungers2016}. Here the state space is finite and the dynamics fixed. The analysis seeks exact fibre cardinalities and symbol-separation formulas for each supplied schedule, not a general dropout-automaton decision procedure.
+
+Fibonacci-based error-correcting codes also precede this work. Koroglu, Ozbek and Siap construct dimension-two cyclic codes from Fibonacci polynomials and calculate their distances and weight distributions in specified prime-field regimes \cite[Section 2]{koroglu2017}. Their complete-period cases overlap the construction; the correspondence is made explicit in Section~\ref{sec:period}. No priority claim is made for the use of Fibonacci recurrences in coding.
+
+The rank of apparition is classical modular-recurrence terminology \cite[p. 37]{vinson1963}, and the conversion from minimum Hamming distance to error-and-erasure correction is standard \cite[Proposition 1.4.1 and Exercise 1.8]{grs2014}. The contribution is an explicit joint classification for this recurrence family with arbitrary labelled schedules, composite moduli, state ambiguity and a fixed-sensor scheduling optimum. All mathematical steps needed for that classification are proved below. The intended claim is this construction and synthesis, not priority over the underlying observability or coding principles.
+
+The problem developed from the Number Ocean study of retained remainders and scalar readings \cite{shields2026ocean}, with the scheduled-recovery arguments first recorded in an unpublished research note \cite[Sections 2--4]{shields2026pass}. The present paper is self-contained. In particular, the measured symbols here are modular coordinates of a two-register state, not the quotient digits of long division.
+
+\section{Dynamics and exact scheduled recovery}\label{sec:fibres}
+Fix integers $q\geq2$ and $\kappa\geq1$. Write $R_q=\Zq$ and let
+\begin{equation}
+ x=\binom af\in R_q^2,\qquad
+ U=U_\kappa=\begin{pmatrix}0&1\\1&\kappa\end{pmatrix}.
+ \label{eq:update}
+\end{equation}
+The inverse exists over every admitted modulus because
+\begin{equation}
+ \det U=-1,\qquad U^{-1}=\begin{pmatrix}-\kappa&1\\1&0\end{pmatrix}.
+ \label{eq:inverseU}
+\end{equation}
+Thus the complete state has a unique predecessor. A scalar observation can nevertheless identify several states.
+
+The first-coordinate sensor is the row $e=(1,0)$. An acquisition schedule is a nonempty ordered list of distinct nonnegative integers
+\begin{equation}
+ \T=(t_0,\ldots,t_{m-1}),\qquad t_0<\cdots<t_{m-1}.
+\end{equation}
+Its record is
+\begin{equation}
+ \C_{\T}(x)=(eU^{t_0}x,\ldots,eU^{t_{m-1}}x)\in R_q^m.
+ \label{eq:record}
+\end{equation}
+The indices are known update counts. No duration in seconds is assigned to an update. A permutation of the list only permutes the output coordinates, so the increasing convention loses no information.
+
+Define the integer sequence
+\begin{equation}
+ A_0=0,\quad A_1=1,\quad A_{n+1}=\kappa A_n+A_{n-1}\quad(n\geq1).
+ \label{eq:sequence}
+\end{equation}
+At $\kappa=1$ this is the Fibonacci sequence. Integer gcds below use the unreduced $A_n$; implementations may reduce $A_n$ modulo $q$ before taking a gcd with $q$.
+
+\begin{lemma}[Recurrence and sampling identities]\label{lem:identities}
+For $n\geq1$,
+\begin{equation}
+ U^n=A_nU+A_{n-1}I
+ =\begin{pmatrix}A_{n-1}&A_n\\A_n&A_{n+1}\end{pmatrix}.
+ \label{eq:powers}
+\end{equation}
+For $j>i\geq0$,
+\begin{equation}
+ \det\begin{pmatrix}eU^i\\eU^j\end{pmatrix}=(-1)^iA_{j-i}.
+ \label{eq:determinant}
+\end{equation}
+The sequence is strongly divisible:
+\begin{equation}
+ \gcd(A_r,A_s)=A_{\gcd(r,s)}\qquad(r,s\geq0),
+ \label{eq:strong}
+\end{equation}
+where $\gcd(0,0)=0$.
+\end{lemma}
+\begin{proof}
+The identity $U^2=\kappa U+I$ and induction give \eqref{eq:powers}. Factoring $U^i$ from the right of the two-row matrix leaves first row $e$ and second row $eU^{j-i}$; their determinant is $A_{j-i}$. Multiplication by $\det U^i=(-1)^i$ proves \eqref{eq:determinant}, including $i=0$.
+
+Adjacent sequence terms are coprime, since
+$\gcd(A_{n+1},A_n)=\gcd(A_{n-1},A_n)$ and $\gcd(A_1,A_0)=1$.
+Matrix multiplication in \eqref{eq:powers} gives
+\begin{equation}
+ A_{r+s}=A_rA_{s+1}+A_{r-1}A_s\qquad(r,s\geq1).
+ \label{eq:addition}
+\end{equation}
+Consequently $\gcd(A_{r+s},A_s)=\gcd(A_r,A_s)$, because $A_{s+1}$ is coprime to $A_s$. The Euclidean algorithm on the indices now reduces the gcd to $\gcd(A_d,A_0)=A_d$, where $d=\gcd(r,s)$. The zero-index cases follow directly.
+\end{proof}
+
+The determinant answers the two-reading problem: the pair is invertible exactly when $\gcd(q,A_{j-i})=1$. Over a composite modulus, however, failure of every two-reading inverse does not imply failure of a larger joint record. The next result counts the common ambiguity directly.
+
+\begin{theorem}[Scheduled fibres and recovery]\label{thm:fibre}
+Put
+\begin{equation}
+ g_{\T}=\gcd\bigl(q,A_{t_1-t_0},\ldots,A_{t_{m-1}-t_0}\bigr),
+ \label{eq:fibregcd}
+\end{equation}
+with $g_{\T}=q$ when $m=1$. Every attained record has exactly $g_{\T}$ preimages in $R_q^2$, and
+\begin{equation}
+ |\operatorname{im}\C_{\T}|=q^2/g_{\T}.
+ \label{eq:imagecount}
+\end{equation}
+Thus the schedule recovers the full initial state if and only if $g_{\T}=1$. In that case the inverse is obtained by one integer B\'ezout combination followed by $U^{-t_0}$.
+\end{theorem}
+\begin{proof}
+Move the state to the earliest sample using the bijection $U^{t_0}$. Two states with equal first reading differ there by $(0,h)^T$. Equality at the later readings is therefore equivalent to
+\begin{equation}
+ A_{t_i-t_0}h=0\pmod q\quad(1\leq i<m).
+ \label{eq:kernelcongruences}
+\end{equation}
+B\'ezout's identity shows that these conditions are equivalent to $g_{\T} h=0\pmod q$. Since $g_{\T}$ divides $q$, the solutions are the $g_{\T}$ multiples of $q/g_{\T}$ in $R_q$. The record map is additive, so every nonempty fibre is a translate of this kernel. This proves both counts.
+
+For the inverse, set $h_i=t_i-t_0$ and write the earliest state as $(a_0,f_0)^T$. Its first coordinate is $a_0=y_{t_0}$. Equation~\eqref{eq:powers} gives
+\begin{equation}
+ b_i:=y_{t_i}-A_{h_i-1}a_0=A_{h_i}f_0\pmod q.
+ \label{eq:recoveryrhs}
+\end{equation}
+When $g_{\T}=1$, choose integers $c_0,c_1,\ldots,c_{m-1}$ satisfying
+\begin{equation}
+ c_0q+\sum_{i=1}^{m-1}c_iA_{h_i}=1.
+\end{equation}
+Then
+\begin{equation}
+ f_0=\sum_{i=1}^{m-1}c_i b_i\pmod q,\qquad
+ x=U^{-t_0}\binom{a_0}{f_0}.
+ \label{eq:bezoutinverse}
+\end{equation}
+Substitution in every recorded coordinate checks consistency. Injectivity guarantees uniqueness only for an attained record; it does not make every vector in $R_q^m$ attainable.
+\end{proof}
+
+\begin{corollary}[One lag controls the fibre]\label{cor:lag}
+For $m\geq2$, let $d=\gcd(t_1-t_0,\ldots,t_{m-1}-t_0)$. Then
+\begin{equation}
+ g_{\T}=\gcd(q,A_d).
+ \label{eq:lag}
+\end{equation}
+In particular, the uniform schedule $t_0,t_0+h,\ldots,t_0+(m-1)h$ has $\gcd(q,A_h)$ states in each attained fibre for every $m\geq2$.
+\end{corollary}
+\begin{proof}
+Apply \eqref{eq:strong} repeatedly to \eqref{eq:fibregcd}. In the uniform case the gcd of the positive lags is $h$.
+\end{proof}
+
+\subsection{Three readings with no invertible pair}\label{sec:triple}
+For $q=30$, $\kappa=1$ and $\T=(0,3,8)$,
+\begin{equation}
+ y_0=a,\qquad y_3=a+2f,\qquad y_8=13a+21f\pmod{30}.
+\end{equation}
+The two-reading lags are $3$, $8$ and $5$, giving kernel sizes $2$, $3$ and $5$. Their common kernel is nevertheless trivial, because $\gcd(30,2,21)=1$.
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lrr@{}}\toprule
+Times retained & States per attained record & Distinct records\\\midrule
+$0,3$ &2&450\\
+$0,8$ &3&300\\
+$3,8$ &5&180\\
+$0,3,8$ &1&900\\\bottomrule
+\end{tabular}
+\caption{Exact fibre counts for one two-register machine modulo 30. Each two-reading map is non-injective, but their combined record recovers every state.}\label{tab:triple}
+\end{table}
+Using $21-10\cdot2=1$ in \eqref{eq:bezoutinverse} yields
+\begin{equation}
+ \boxed{a=y_0,\qquad f=y_8-10y_3-3y_0\pmod{30}.}\label{eq:tripleinverse}
+\end{equation}
+The record $(7,29,22)$ gives $f=22-290-21\equiv11\pmod{30}$. The information is joint: no individual two-reading determinant is a unit, but the determinants have no shared prime obstruction.
+
+\subsection{A sampling plateau and its repair}
+Since $A_5=5$, a five-step schedule modulo 30 leaves five states unresolved. Appending time six makes the positive lag gcd equal to one, so the joint fibre has size $\gcd(30,A_1)=1$. Figure~\ref{fig:strobe} distinguishes additional samples of the same unresolved relation from a sample that removes it.
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{figures/sampling_ambiguity.pdf}
+\caption{Exact compatible-state counts. The first schedule reads at $0,5,10,\ldots$. The second begins at $0,5,6$ and then adds later multiples of five. Both counts are functions of the recorded indices, not noisy estimates. The changed third acquisition removes the five-state plateau.}\label{fig:strobe}
+\end{figure}
+
+\section{When the sensor itself is insufficient}\label{sec:sensors}
+A poor schedule is not the only way to lose the state. Let a general fixed sensor be $\ell=(u,v)$ over $R_q$, and consider all readings $\ell U^t x$. Its first two temporal rows form
+\begin{equation}
+ B_\ell=\begin{pmatrix}u&v\\v&u+\kappa v\end{pmatrix},\qquad
+ \Delta_\ell=\det B_\ell=u^2+\kappa uv-v^2.
+ \label{eq:sensor}
+\end{equation}
+
+\begin{proposition}[Sensor obstruction and coordinate equivalence]\label{prop:sensor}
+The full temporal output of $\ell$ distinguishes every state if and only if $\gcd(q,\Delta_\ell)=1$. When this condition holds, the coordinate change $x\mapsto B_\ell x$ converts the sensor's record into the first-coordinate record of the same recurrence. Every fibre and separation result in this paper therefore applies unchanged to such a sensor. When the condition fails, no acquisition schedule using that sensor alone recovers all states.
+\end{proposition}
+\begin{proof}
+Cayley--Hamilton, or \eqref{eq:powers}, puts every temporal row in the span of $\ell$ and $\ell U$. If $\Delta_\ell$ is a unit, their two readings give an inverse. Moreover $B_\ell=uI+vU$, so $B_\ell U=UB_\ell$ and its first row is $\ell$. Hence
+$eU^t B_\ell x=\ell U^t x$ for every $t$, proving the record equivalence.
+
+If $\Delta_\ell$ is not a unit, choose a prime $p$ dividing both $q$ and $\Delta_\ell$. The reduction of $B_\ell$ over $\F_p$ has a nonzero kernel vector $z$. Lift it to the nonzero vector $h=(q/p)z$ modulo $q$. Both $\ell h$ and $\ell Uh$ vanish modulo $q$, and so do all later readings. Thus $x$ and $x+h$ remain indistinguishable for every $x$.
+\end{proof}
+
+For example, modulo 89 the sensor $(1,10)$ has determinant $1+10-100=-89$. It is an eigen-reading: $\ell U=10\ell$. Every later value is determined by the first scalar value alone. The nonzero state difference $(79,1)$ is invisible at all times. Altering the waiting time cannot repair this sensor; a further independent reading is required.
+
+The change-of-coordinates statement is also useful positively. The schedule results do not depend on the first register having a privileged name. They depend on choosing a sensor whose two consecutive temporal rows form a basis over the actual residue ring.
+
+\section{Exact separation of complete records}\label{sec:distance}
+For $v\in R_q^m$, let $\wt(v)$ be the number of nonzero entries. The minimum separation between records of distinct states is
+\begin{equation}
+ d_{\T}=\min_{x\ne x'}\wt\bigl(\C_{\T}(x)-\C_{\T}(x')\bigr)
+       =\min_{h\ne0}\wt\bigl(\C_{\T}(h)\bigr).
+ \label{eq:statedistance}
+\end{equation}
+If the schedule is injective, this is the usual minimum Hamming distance of its code. If it is not, the convention is $d_{\T}=0$. Removing duplicate codewords before measuring distance would hide the failure to recover the original state.
+
+\subsection{The prime-field sampling classes}
+For a prime $p\mid q$, define
+\begin{equation}
+ z_\kappa(p)=\min\{n\geq1:A_n\equiv0\pmod p\}.
+ \label{eq:rank}
+\end{equation}
+This rank is a period of the \emph{projective sampling row}, not necessarily the period of the full state. The distinction is what makes the distance calculation short.
+
+\begin{lemma}[Sampling directions over a prime field]\label{lem:prime}
+The rank $z=z_\kappa(p)$ exists, satisfies $2\leq z\leq p+1$, and has the following properties:
+\begin{equation}
+ A_n=0\pmod p\quad\Longleftrightarrow\quad z\mid n,
+ \label{eq:zeroindices}
+\end{equation}
+and two nonzero rows $eU^i,eU^j$ are proportional over $\F_p$ exactly when $i\equiv j\pmod z$.
+\end{lemma}
+\begin{proof}
+Right multiplication by $U$ permutes the $p+1$ one-dimensional subspaces of $\F_p^2$. The line through $e$ therefore lies on a cycle of length at most $p+1$. By \eqref{eq:powers}, its first return occurs exactly when $A_n=0$ modulo $p$. It cannot occur at $n=1$, since $A_1=1$.
+
+At that first return, $U^z=A_{z-1}I$ modulo $p$, with nonzero scalar $A_{z-1}$. Thus reducing an index modulo $z$ preserves whether $A_n$ vanishes; minimality proves \eqref{eq:zeroindices}. Finally \eqref{eq:determinant} says that the two rows are dependent precisely when $A_{|j-i|}$ vanishes. Every row is nonzero because $U$ is invertible.
+\end{proof}
+
+For each residue class $r\bmod z_\kappa(p)$ let
+\begin{equation}
+ N_{p,r}(\T)=\#\{i:t_i\equiv r\pmod{z_\kappa(p)}\}.
+ \label{eq:buckets}
+\end{equation}
+These counts have a geometric interpretation. Over $\F_p$, a nonzero state difference has a one-dimensional annihilator among the sensor rows. It is invisible at all times in one sampling-direction class, and nowhere else among the classes that occur.
+
+\begin{lemma}[Reduction of minimum support to primes]\label{lem:socle}
+Let $M$ be any matrix over $R_q$. Then
+\begin{equation}
+ \min_{h\in R_q^2\setminus\{0\}}\wt(Mh)
+ =\min_{p\mid q}\ \min_{z\in\F_p^2\setminus\{0\}}\wt(M_pz),
+ \label{eq:primereduction}
+\end{equation}
+where $M_p$ is the reduction of $M$ modulo $p$.
+\end{lemma}
+\begin{proof}
+A nonzero $h\in R_q^2$ has additive order $N>1$, with $N\mid q$. Choose a prime $p\mid N$. Then $h'=(N/p)h$ is nonzero of order $p$. Multiplication cannot introduce a nonzero output coordinate where $Mh$ was zero, so $\wt(Mh')\leq\wt(Mh)$.
+
+Every order-$p$ vector in $R_q^2$ is $(q/p)z$ for a nonzero $z\in\F_p^2$. For an integer representative $a$, $q\mid(q/p)a$ holds precisely when $p\mid a$. The supports of $Mh'$ and $M_pz$ therefore agree. This proves that the left minimum is no smaller than the right one. Conversely each nonzero $z$ lifts in this manner to a nonzero $h'$, with identical support, proving the reverse inequality.
+\end{proof}
+
+\begin{theorem}[Schedule-dependent state separation]\label{thm:distance}
+For every admitted modulus and schedule,
+\begin{equation}
+ \boxed{d_{\T}=m-\max_{p\mid q}\ \max_{r\bmod z_\kappa(p)}N_{p,r}(\T).}
+ \label{eq:distanceformula}
+\end{equation}
+A nonzero state difference attaining this value can be constructed from any largest sampling class.
+\end{theorem}
+\begin{proof}
+First take $q=p$ prime. A nonzero column vector annihilates exactly one projective row direction. By Lemma~\ref{lem:prime}, that direction, if sampled, consists of one time-residue class modulo $z_\kappa(p)$. At most $\max_rN_{p,r}$ readings can vanish. A column perpendicular to a row in a largest class attains that count. Thus the prime-field minimum weight is $m-\max_rN_{p,r}$.
+
+For general $q$, apply Lemma~\ref{lem:socle} to the sampling matrix. Minimizing the prime-field weights gives \eqref{eq:distanceformula}. Explicitly choose a prime and class attaining the largest count, choose a time $t$ in that class, and write $eU^t=(u,v)$ modulo $p$. Then
+\begin{equation}
+ h=\frac qp\binom v{-u}\pmod q
+ \label{eq:witness}
+\end{equation}
+is nonzero and has exactly the required zero coordinates.
+\end{proof}
+
+This proof does not require the characteristic polynomial to split, have distinct roots, or be irreducible. Primes dividing $\kappa^2+4$, including the repeated-root Fibonacci prime 5, are covered directly.
+
+\begin{corollary}[Prime powers affect counts, not the weakest separation]\label{cor:radical}
+For a fixed $\kappa$ and schedule, $d_{\T}$ depends on $q$ only through its prime divisors. In particular,
+\begin{equation}
+ d_{\T}(q)=d_{\T}(\rad(q)),\qquad \rad(q)=\prod_{p\mid q}p.
+\end{equation}
+The fibre cardinality need not have this invariance.
+\end{corollary}
+\begin{proof}
+The distance statement follows from \eqref{eq:distanceformula}. For the count distinction, at $\kappa=1$ and times $(0,25)$ one has $A_{25}=75025$. The fibre sizes modulo 5 and 25 are respectively 5 and 25, although both state separations are zero.
+\end{proof}
+
+There is no conflict between the two theorems. The fibre asks \emph{how many} differences are invisible. The distance asks how few output coordinates can separate any nonzero difference from zero. Prime powers enlarge some invisible sets; an order-$p$ difference already attains the weakest support.
+
+\section{Acquisition design and sharp damage bounds}\label{sec:damage}
+Let $z_{\min}=\min_{p\mid q}z_\kappa(p)$. A schedule designer can choose time indices, but in this section cannot change the update, the modulus or the fixed scalar sensor. All schedules being compared have the same number $m$ of distinct readings.
+
+\begin{theorem}[Optimal worst-case schedule]\label{thm:optimal}
+Every such schedule satisfies
+\begin{equation}
+ d_{\T}\leq m-\left\lceil\frac{m}{z_{\min}}\right\rceil.
+ \label{eq:optimal}
+\end{equation}
+Any $m$ consecutive acquisition times attain equality.
+\end{theorem}
+\begin{proof}
+At a prime with rank $z_{\min}$, the $m$ indices occupy $z_{\min}$ residue classes. At least one class has $\lceil m/z_{\min}\rceil$ members. The distance theorem gives the upper bound.
+
+Consecutive integers place at most $\lceil m/z_\kappa(p)\rceil$ indices in any class for each prime $p$. The largest of these ceilings is $\lceil m/z_{\min}\rceil$. Substitution in \eqref{eq:distanceformula} proves attainment. A common time shift only relabels the classes.
+\end{proof}
+
+\begin{corollary}[Characterization of all optimal schedules]\label{cor:allschedules}
+A schedule attains \eqref{eq:optimal} if and only if
+\begin{equation}
+ N_{p,r}(\T)\leq\left\lceil\frac{m}{z_{\min}}\right\rceil
+ \quad\text{for every }p\mid q\text{ and every class }r.
+ \label{eq:alloptimal}
+\end{equation}
+\end{corollary}
+\begin{proof}
+The distance theorem gives sufficiency. At a prime of minimum rank the pigeonhole bound prevents the maximum occupancy from being smaller than the displayed ceiling, so equality of the distance forces every occupancy to be no larger.
+\end{proof}
+
+Consecutive sampling is therefore an optimum, not a uniquely selected schedule. The comparison is also narrower than optimization over all codes of length $m$ over an alphabet of size $q$. It concerns codes obtainable from this fixed dynamical sensor. For an injective schedule the record contains $q^2$ states, giving rate $2/m$ in base-$q$ symbols. Increasing $m$ increases robustness but not the amount of initial-state information.
+
+\subsection{From separation to correction}
+A substitution replaces a recorded residue by an arbitrary residue at an unknown position. An erasure removes a reading but retains its time label. Let $\ee\in\mathbb Z_{\geq0}$ be the maximum number of substitutions and $s\in\{0,\ldots,m\}$ the number of erasures. The standard coding bound now becomes an exact statement about initial-state reconstruction \cite[Proposition 1.4.1 and Exercise 1.8]{grs2014}.
+
+\begin{theorem}[Sharp substitution-and-erasure guarantee]\label{thm:damage}
+Uniform recovery of every initial state from every allowed damaged record is possible if and only if
+\begin{equation}
+ \boxed{2\ee+s<d_{\T}.}\label{eq:damage}
+\end{equation}
+When $d_{\T}=0$, uniform recovery is impossible even without damage.
+\end{theorem}
+\begin{proof}
+Suppose two distinct states both fit the received, non-erased positions with at most $\ee$ disagreements. Outside the erasures their records can differ in at most $2\ee$ positions, and the $s$ erased positions add at most $s$. Their total separation is at most $2\ee+s$, contrary to \eqref{eq:damage}.
+
+Conversely choose two states attaining separation $d_{\T}>0$. Erase $\min(s,d_{\T})$ of their differing positions and, if necessary, choose the remaining erasures among agreeing positions. At most $d_{\T}-s$ differences remain when $s<d_{\T}$, and none when $s\geq d_{\T}$. If $2\ee+s\geq d_{\T}$, split the remaining differing positions into two sets of at most $\ee$ each. Form a received word that takes one candidate's values on the first set and the other candidate's values on the second. It fits both candidates within budget. If $d_{\T}=0$, the two states already have the same record.
+\end{proof}
+
+For erasures at specified positions, one can do better than a worst-case count: remove those indices and apply Theorem~\ref{thm:fibre} to the surviving schedule. The uniform bound is sharp over \emph{all} locations; a particular pattern beyond that bound may still be recoverable.
+
+\subsection{The nine-reading modulo-30 example}\label{sec:nine}
+For $\kappa=1$ the prime ranks for $q=30$ are
+\begin{equation}
+ z_1(2)=3,\qquad z_1(3)=4,\qquad z_1(5)=5.
+\end{equation}
+Nine consecutive samples thus have
+\begin{equation}
+ d_{\T}=9-\lceil9/3\rceil=6.
+\end{equation}
+They recover every initial pair after any two substitutions, any five erasures, or one substitution and three erasures. In particular the damaged word \eqref{eq:damaged} uniquely recovers $(7,11)$; Figure~\ref{fig:damaged} shows the actual values.
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{figures/corrupted_record.pdf}
+\caption{The original first-register record and the received record in equations~\eqref{eq:opening}--\eqref{eq:damaged}. Open circles show the values regenerated from the uniquely recovered initial state. Time labels 2 and 6 contain the two substitutions. All values are exact residues modulo 30; lines only connect the discrete readings.}\label{fig:damaged}
+\end{figure}
+
+The guarantee cannot be strengthened uniformly to three substitutions. The difference state $(0,15)$ has the record
+\begin{equation}
+ (0,15,15,0,15,15,0,15,15),
+\end{equation}
+which differs from the zero record at exactly six positions. The received word
+\begin{equation}
+ (0,15,15,0,15,0,0,0,0)
+\end{equation}
+is three substitutions away from each of them. Erasing all six differing positions also makes the two initial states indistinguishable. These witnesses certify the failure boundary rather than merely showing that a particular decoder struggles there.
+
+\subsection{The complete-period prime-field overlap}\label{sec:period}
+At $\kappa=1$ and a prime modulus, taking a complete state period produces the familiar two-dimensional Fibonacci recurrence code. For $p=11$, the first two generator rows in this paper are exactly those displayed by Koroglu, Ozbek and Siap in their Example 2.13 \cite{koroglu2017}. Their examples at $p=7$ and $p=19$ likewise provide useful overlap checks. Table~\ref{tab:prior} records the direct finite reconstructions of those three codes.
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}rrrrl@{}}\toprule
+$p$ & Length & $z_1(p)$ & Distance & Nonzero weight counts\\\midrule
+7&16&8&14&48 words of weight 14\\
+11&10&10&9&100 of weight 9; 20 of weight 10\\
+19&18&18&17&324 of weight 17; 36 of weight 18\\\bottomrule
+\end{tabular}
+\caption{Recomputed classical complete-period cases. Each code also contains the zero word. These are predecessor comparisons, not additional claims of newly discovered codes.}\label{tab:prior}
+\end{table}
+The general schedule theorem does not require a complete period or a cyclic code, and it does not require $q$ to be prime. Those are the boundaries at which the present inverse problem goes beyond these particular comparison cases. Establishing such a scope difference does not by itself establish historical priority over all recurrence-code literature.
+
+\section{Reference algorithms and verification}\label{sec:algorithms}
+The undamaged inverse first uses extended Euclidean arithmetic to combine the available lags, then checks all supplied readings. For consecutive records, the inexpensive consistency equations are
+\begin{equation}
+ y_{j+2}-\kappa y_{j+1}-y_j=0\pmod q.
+ \label{eq:syndrome}
+\end{equation}
+They are sufficient as well as necessary: the first two entries select a state and the recurrence fixes every later entry. A failed equation detects inconsistency, but is not alone a substitute for the damaged-record decoder.
+
+For transparency, the reference damage decoder enumerates all $q^2$ initial pairs, counts mismatches at non-erased positions and returns a state only when it is the unique candidate within the requested budget. Its cost is $O(mq^2)$ modular operations after forming the sampling rows. An explicit state-count cap prevents unexpectedly large requests. This is a bounded verification algorithm, not a claim of efficient decoding for large moduli.
+
+The scalar recurrence terms are evaluated by exact fast doubling. For the distance formula, the software factors $q$ by trial division and finds each projective period by at most $p+1$ steps. Those methods are adequate for the supplied examples; no polynomial-time factoring claim is implied.
+
+The dedicated paper suite passes 26 named methods in ordinary and optimized Python. It compares the closed formulas with separately implemented direct iteration, enumerates all states in 621 small-modulus fibre systems, checks minimum support in 621 systems, and checks all candidate schedules in a stated bounded design family. It also verifies every five-erasure location pattern for four modulo-30 states, seeded substitution examples, sharp ambiguity witnesses, sensor failures and invalid-input controls. The supplement gives ranges, counts, commands, source hashes and the source-comparison record. Finite checks validate these implementations and examples; the general theorems rely on the proofs above.
+
+\section{Scope and conclusion}\label{sec:conclusion}
+The update, modulus, sensor and acquisition indices are inputs. An exact inverse within that task does not identify an unknown modulus, repair unlabelled timestamps or recover arbitrary decimal quotient digits. Substitutions are symbolic replacements; Hamming distance does not order their numerical sizes. Analogue noise, lossy quantization, changing sensors and constraints on acquisition cost define different problems.
+
+A unique in-budget candidate is guaranteed to be the true state only when the actual corruption respects the stated budget and the model is the correct one. Outside those conditions, a received word can agree with the record of a different state. The software's refusal of ambiguous or inconsistent requests is useful, but is not a universal test that the real process obeyed the model.
+
+Within the declared setting, the endpoint is exact. The gcd of the sampling lags determines the remaining fibre. A separate determinant decides whether timing can ever repair the chosen sensor. Prime-field sampling classes determine the smallest record separation, and balanced occupancy of those classes characterizes the best schedules. The ordinary error-and-erasure criterion then gives a sharp recovery guarantee for the full initial pair.
+
+The same finite record can therefore be inspected at three levels: what state ambiguity it leaves, how many changes could conceal a different state, and which additional readings remove that ambiguity most effectively. These are distinct questions answered by one explicit sampling construction.
+
+\section*{Reproducibility}
+Source editions, formal coverage and computational receipts are indexed in the accompanying proof package.
+
+\printbibliography
+\end{document}

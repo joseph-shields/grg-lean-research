@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Word arithmetic and reflection proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — word arithmetic, carries and reflection</h1>
+<p><strong>Source:</strong> unnumbered material around Proposition 1 in <code>PUB01/paper.tex</code>, lines 91–114. <strong>Status:</strong> the printed modulo-21 example, three word equations, retained-state addition and unit-base digitwise complement are Lean checked.</p>
+<h2>The modulo-21 carry calculation</h2>
+<p>Start from state 13. With multipliers 10 then 2, the states are <strong>13 → 4 → 8</strong>, and the quotients are 6 then 0. Reversing the multipliers gives <strong>13 → 5 → 8</strong>, with quotients 1 then 2. Lean checks each state and quotient directly and then checks the paper’s weighted equality</p>
+<p>$$2(6)+0=10(1)+2=12.$$</p>
+<p>This is one worked instance of Proposition 1’s general quotient-composition law; the example is now bound to its exact source numbers.</p>
+<h2>Concatenating words</h2>
+<p>Let $W_k(r)$ be the integer value of the next $k$ base-$\beta$ digits. Proposition 1’s quotient-composition identity, applied to the multipliers $\beta^k$ and $\beta^\ell$, gives</p>
+<p>$$W_{k+\ell}(r)=\beta^\ell W_k(r)+W_\ell(T_{\beta^k}(r)).$$</p>
+<p>The first block is shifted left by $\ell$ digit places. Lean proves this for every canonical state and widths, including width zero; the paper’s positive-width use is included.</p>
+<h2>Adding two states</h2>
+<p>Let $v=(r+s)\bmod q$, $h=\lfloor(r+s)/q\rfloor$, and let $c$ be the quotient when the two retained successors are added. Lean proves the exact source identity in an equivalent natural-number form:</p>
+<p>$$W_k(v)+\beta^k h=W_k(r)+W_k(s)+c.$$</p>
+<p>Moving the $\beta^k h$ term to the right in the integers gives the paper’s displayed equation. This form avoids silently truncating a negative intermediate result in natural-number subtraction. A second theorem proves the retained successor of $v$ is the sum of the two retained successors modulo $q$.</p>
+<h2>Reflecting a nonzero state</h2>
+<p>For $0&lt;r&lt;q$, the source compares the width-$k$ words of $r$ and $q-r$. Their values satisfy</p>
+<p>$$W_k(r)+W_k(q-r)=\beta^k-1+\mathbf 1_{q\mid\beta^k r}.$$</p>
+<p>Lean proves the boundary correction directly from the addition-wrap identity. When $\gcd(\beta,q)=1$, divisibility by $q$ would force $q\mid r$, impossible for a nonzero canonical state. The indicator then vanishes, so the two word values sum to the all-maximal width-$k$ word. Applying that identity at widths $j$ and $j+1$, then subtracting their common prefixes through the concatenation rule, proves that <strong>each pair of digits at position $j$ sums to $\beta-1$</strong>. Thus the paper’s digitwise-complement sentence is checked, not inferred only from one whole-word sum.</p>
+<h2>Exact Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Printed clause</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Modulo-21 state paths, individual quotients and weighted 12</td>
+<td><code>mod21_carry_paths</code>; <code>mod21_carry_quotient_values</code>; <code>mod21_carry_quotients</code></td>
+</tr>
+<tr>
+<td>Word concatenation</td>
+<td><code>word_concatenation</code></td>
+</tr>
+<tr>
+<td>Addition wrap and retained state</td>
+<td><code>word_addition_source</code>; <code>word_addition_successor</code></td>
+</tr>
+<tr>
+<td>Reflection with exact boundary indicator</td>
+<td><code>reflected_word_source</code></td>
+</tr>
+<tr>
+<td>Unit-base value and digitwise complements</td>
+<td><code>unit_base_no_reflection_boundary</code>; <code>reflected_word_unit_base</code>; <code>reflected_digits_unit_base</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/WordArithmetic.lean</code>. The general proofs use exact quotient–remainder balance; the modulo-21 calculation is closed by exact natural-number evaluation. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Supporting inventory · Proposition 1 · PUB01 result map · All packages</p></body></html>

@@ -1,0 +1,32 @@
+Continuance/OrbitalQuadrupole/EccentricAnomaly.lean:116:8: error: ring failed, ring expressions not equal
+e f : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hf0 : 0 < f
+hf1 : f < 2 * Real.pi
+hspos : 0 < Real.sin (f / 2)
+hp : 0 < 1 - e
+hd : 0 < 1 + e * Real.cos f
+hhalf : HasDerivAt (fun x => id x / 2) (1 / 2) f
+hy :
+  HasDerivAt (fun y => eccentricStretch e * ((fun x => Real.cos (id x / 2)) / fun x => Real.sin (id x / 2)) y)
+    (eccentricStretch e *
+      ((-Real.sin (id f / 2) * (1 / 2) * Real.sin (id f / 2) - Real.cos (id f / 2) * (Real.cos (id f / 2) * (1 / 2))) /
+        Real.sin (id f / 2) ^ 2))
+    f
+hE :
+  HasDerivAt
+    ((fun x => Real.pi) - fun y =>
+      2 * Real.arctan (eccentricStretch e * ((fun x => Real.cos (id x / 2)) / fun x => Real.sin (id x / 2)) y))
+    (0 -
+      2 *
+        (1 / (1 + (eccentricStretch e * ((fun x => Real.cos (id x / 2)) / fun x => Real.sin (id x / 2)) f) ^ 2) *
+          (eccentricStretch e *
+            ((-Real.sin (id f / 2) * (1 / 2) * Real.sin (id f / 2) -
+                Real.cos (id f / 2) * (Real.cos (id f / 2) * (1 / 2))) /
+              Real.sin (id f / 2) ^ 2))))
+    f
+hden : (1 - e) * (Real.sin (f / 2) ^ 2 + eccentricStretch e ^ 2 * Real.cos (f / 2) ^ 2) = 1 + e * Real.cos f
+hproduct : eccentricStretch e * (1 - e) = √(1 - e ^ 2)
+hDpos : 0 < Real.sin (f / 2) ^ 2 + eccentricStretch e ^ 2 * Real.cos (f / 2) ^ 2
+⊢ -eccentricStretch e + eccentricStretch e * Real.sin (f / 2) ^ 2 + eccentricStretch e * Real.cos (f / 2) ^ 2 = 0

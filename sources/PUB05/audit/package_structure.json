@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "claim_records": 11,
+  "numbered_results": 10,
+  "proofs": 10,
+  "figures": 4,
+  "manifest_checked": false,
+  "manifest_entries": 0,
+  "scope": "Structural consistency and byte checks only; not scientific approval"
+}

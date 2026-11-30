@@ -1,0 +1,104 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB02 - Prime powers and separation proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB02 — prime powers and separation proof</h1>
+<p><strong>Result:</strong> Corollary 4.4, “Prime powers affect counts, not the weakest separation”.</p>
+<h2>Claim in plain language</h2>
+<p>For a fixed recurrence and acquisition schedule, the weakest separation
+between records depends on <em>which</em> primes divide the modulus. Increasing
+the exponent of a prime factor leaves that minimum separation unchanged.
+The number of initial states compatible with a record can still change.</p>
+<h2>Exact assumptions and result</h2>
+<p>Let $q\ge2$, let $\kappa\ge1$, and use the paper's nonempty increasing
+schedule $\mathcal T$. Define</p>
+<p>$$\operatorname{rad}(q)=\prod_{p\mid q,\ p\text{ prime}}p.$$</p>
+<p>Then</p>
+<p>$$d_{\mathcal T}(q)=d_{\mathcal T}(\operatorname{rad}(q)).$$</p>
+<p>The Lean distance proof works for any natural $\kappa$ and any finite
+nonempty labelled schedule, including repeated times. These cases include
+the paper's assumptions. It retains the full state space over each modulus;
+the distance is zero when two distinct states have identical records.</p>
+<h2>Step 1 — compare the prime factors</h2>
+<p>The product defining $\operatorname{rad}(q)$ is at least two because a
+modulus $q\ge2$ has a prime factor. Mathlib's exact prime-factor theorem
+shows</p>
+<p>$$\{p:p\mid\operatorname{rad}(q),\ p\text{ prime}\}
+=\{p:p\mid q,\ p\text{ prime}\}.$$</p>
+<p>Lean proves a separate statement that any two moduli with the same prime
+factor set have the same largest acquisition-class count. The class count
+for a chosen prime depends on $p$, $\kappa$ and the schedule; it does not
+depend on the exponent of $p$ in the original modulus.</p>
+<h2>Step 2 — apply the separation theorem</h2>
+<p>Theorem 4.3 expresses each distance as the number of acquisitions minus
+the largest class count over its prime factors. Both moduli have the same
+number of acquisitions and, by Step 1, the same largest count. Their
+distances are equal. This is an unrestricted equality for every admitted
+modulus and schedule, rather than a conclusion drawn from finite examples.</p>
+<h2>Step 3 — show that fibre sizes can differ</h2>
+<p>Take $\kappa=1$ and times $(0,25)$. The exact recurrence term is
+$A_{25}=75025$, divisible by $25$. The established one-lag fibre theorem
+gives</p>
+<p>$$|C_{\mathcal T}^{-1}(C_{\mathcal T}(x))|
+=\gcd(q,A_{25}).$$</p>
+<table>
+<thead>
+<tr>
+<th>Modulus</th>
+<th style="text-align: right;">Separation</th>
+<th style="text-align: right;">States in every attained fibre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$5$</td>
+<td style="text-align: right;">$0$</td>
+<td style="text-align: right;">$5$</td>
+</tr>
+<tr>
+<td>$25$</td>
+<td style="text-align: right;">$0$</td>
+<td style="text-align: right;">$25$</td>
+</tr>
+</tbody>
+</table>
+<p>Lean checks $A_{25}=75025$, applies the general fibre theorem at both
+moduli, and proves the two finite gcd values. It also constructs a
+nonzero invisible state difference at times $(0,25)$ modulo five and uses
+the radical-distance theorem to prove zero separation modulo twenty-five.
+Thus the table's distance and count columns have separate exact proofs.</p>
+<h2>Exact Lean correspondence</h2>
+<p>All declarations below are in <code>Continuance.ScheduledRecovery</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Distinct-prime product and its admissibility</td>
+<td><code>radicalModulus</code>, <code>radical_modulus_admitted</code></td>
+</tr>
+<tr>
+<td>Same prime factors and same largest acquisition class</td>
+<td><code>radical_modulus_prime_factors</code>, <code>largest_prime_bucket_of_same_factors</code></td>
+</tr>
+<tr>
+<td>General radical invariance</td>
+<td><code>schedule_distance_radical</code></td>
+</tr>
+<tr>
+<td>Exact recurrence value and fibre counts</td>
+<td><code>coefficient_twenty_five</code>, <code>modulus_five_twentyfive_fibres</code></td>
+</tr>
+<tr>
+<td>Both zero-distance examples</td>
+<td><code>modulus_five_twentyfive_zero_distance</code></td>
+</tr>
+</tbody>
+</table>
+<p>Formal file: <code>Continuance/ScheduledRecovery/Radical.lean</code>.
+Dependencies: the verified separation formula in <code>Separation.lean</code> and
+the verified one-lag fibre formula in <code>LagReduction.lean</code>. A current build,
+complete transitive axiom audit and source correspondence review are
+recorded in the verification receipt. Independent mathematical review
+remains open.</p>
+<p>Separation theorem · One-lag fibre count · PUB02 index</p></body></html>

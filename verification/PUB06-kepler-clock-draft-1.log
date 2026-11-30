@@ -1,0 +1,346 @@
+Continuance/OrbitalQuadrupole/KeplerClock.lean:25:6: error: Application type mismatch: The argument
+  Eventually.filter_mono nhdsWithin_le_nhds
+    (lt_mem_nhds
+      (have this :=
+        mul_pos
+          (Mathlib.Meta.Positivity.pos_of_isNat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))
+            (Eq.refl (Nat.ble 1 2)))
+          Real.pi_pos;
+      this))
+has type
+  ∀ᶠ (x : ℝ) in 𝓝[?m.214] (2 * Real.pi), 0 < x
+but is expected to have type
+  ?m.188 ∈ 𝓝[>] 0
+in the application
+  mp_mem
+    (Eventually.filter_mono nhdsWithin_le_nhds
+      (lt_mem_nhds
+        (have this :=
+          mul_pos
+            (Mathlib.Meta.Positivity.pos_of_isNat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))
+              (Eq.refl (Nat.ble 1 2)))
+            Real.pi_pos;
+        this)))
+Continuance/OrbitalQuadrupole/KeplerClock.lean:43:2: error: Type mismatch: After simplification, term
+  h
+ has type
+  @Tendsto ℝ ℝ (fun f => Real.pi - 2 * Real.arctan (eccentricStretch e * Real.cos (f / 2) / Real.sin (f / 2))) (𝓝[>] 0)
+    (𝓝 0)
+but is expected to have type
+  @Tendsto ℝ ℝ (eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 0)
+Continuance/OrbitalQuadrupole/KeplerClock.lean:53:6: error: Application type mismatch: The argument
+  Eventually.filter_mono nhdsWithin_le_nhds
+    (gt_mem_nhds
+      (have this :=
+        mul_pos
+          (Mathlib.Meta.Positivity.pos_of_isNat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))
+            (Eq.refl (Nat.ble 1 2)))
+          Real.pi_pos;
+      this))
+has type
+  ∀ᶠ (x : ℝ) in 𝓝[?m.246] 0, x < 2 * Real.pi
+but is expected to have type
+  ?m.220 ∈ 𝓝[<] (2 * Real.pi)
+in the application
+  mp_mem
+    (Eventually.filter_mono nhdsWithin_le_nhds
+      (gt_mem_nhds
+        (have this :=
+          mul_pos
+            (Mathlib.Meta.Positivity.pos_of_isNat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))
+              (Eq.refl (Nat.ble 1 2)))
+            Real.pi_pos;
+        this)))
+Continuance/OrbitalQuadrupole/KeplerClock.lean:71:2: error: Type mismatch: After simplification, term
+  h
+ has type
+  @Tendsto ℝ ℝ (fun f => Real.pi - 2 * Real.arctan (eccentricStretch e * Real.cos (f / 2) / Real.sin (f / 2)))
+    (𝓝[<] (2 * Real.pi)) (𝓝 (2 * Real.pi))
+but is expected to have type
+  @Tendsto ℝ ℝ (eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (2 * Real.pi))
+Continuance/OrbitalQuadrupole/KeplerClock.lean:77:12: error: don't know how to synthesize implicit argument `b`
+  @Tendsto.mul ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instMul
+    instIsTopologicalRingReal.toContinuousMul ℝ (fun x => ?m.59)
+    (fun x => eccentricAnomalyInterior e x - ?m.84 * (Real.sin ∘ eccentricAnomalyInterior e) x) (𝓝[>] 0) ?m.59
+    (0 - ?m.84 * Real.sin 0) tendsto_const_nhds (Tendsto.sub hE (Tendsto.mul tendsto_const_nhds hs))
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 0)
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 (Real.sin 0))
+⊢ ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:77:12: error: don't know how to synthesize implicit argument `a`
+  @Tendsto.mul ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instMul
+    instIsTopologicalRingReal.toContinuousMul ℝ (fun x => ?m.59)
+    (fun x => eccentricAnomalyInterior e x - ?m.84 * (Real.sin ∘ eccentricAnomalyInterior e) x) (𝓝[>] 0) ?m.59
+    (0 - ?m.84 * Real.sin 0) tendsto_const_nhds (Tendsto.sub hE (Tendsto.mul tendsto_const_nhds hs))
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 0)
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 (Real.sin 0))
+⊢ ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:77:12: error: don't know how to synthesize implicit argument `g`
+  @Tendsto.mul ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instMul
+    instIsTopologicalRingReal.toContinuousMul ℝ (fun x => ?m.59)
+    (fun x => eccentricAnomalyInterior e x - ?m.84 * (Real.sin ∘ eccentricAnomalyInterior e) x) (𝓝[>] 0) ?m.59
+    (0 - ?m.84 * Real.sin 0) tendsto_const_nhds (Tendsto.sub hE (Tendsto.mul tendsto_const_nhds hs))
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 0)
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 (Real.sin 0))
+⊢ ℝ → ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:77:12: error: don't know how to synthesize implicit argument `f`
+  @Tendsto.mul ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instMul
+    instIsTopologicalRingReal.toContinuousMul ℝ (fun x => ?m.59)
+    (fun x => eccentricAnomalyInterior e x - ?m.84 * (Real.sin ∘ eccentricAnomalyInterior e) x) (𝓝[>] 0) ?m.59
+    (0 - ?m.84 * Real.sin 0) tendsto_const_nhds (Tendsto.sub hE (Tendsto.mul tendsto_const_nhds hs))
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 0)
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 (Real.sin 0))
+⊢ ℝ → ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:77:36: error: don't know how to synthesize implicit argument `b`
+  @Tendsto.sub ℝ ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instSub
+    IsTopologicalAddGroup.to_continuousSub (eccentricAnomalyInterior e)
+    (fun x => ?m.84 * (Real.sin ∘ eccentricAnomalyInterior e) x) (𝓝[>] 0) 0 (?m.84 * Real.sin 0) hE
+    (Tendsto.mul tendsto_const_nhds hs)
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 0)
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 (Real.sin 0))
+⊢ ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:77:36: error: don't know how to synthesize implicit argument `g`
+  @Tendsto.sub ℝ ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instSub
+    IsTopologicalAddGroup.to_continuousSub (eccentricAnomalyInterior e)
+    (fun x => ?m.84 * (Real.sin ∘ eccentricAnomalyInterior e) x) (𝓝[>] 0) 0 (?m.84 * Real.sin 0) hE
+    (Tendsto.mul tendsto_const_nhds hs)
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 0)
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 (Real.sin 0))
+⊢ ℝ → ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:77:44: error: don't know how to synthesize implicit argument `a`
+  @Tendsto.mul ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instMul
+    instIsTopologicalRingReal.toContinuousMul ℝ (fun x => ?m.84) (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[>] 0) ?m.84
+    (Real.sin 0) tendsto_const_nhds hs
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 0)
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 (Real.sin 0))
+⊢ ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:77:44: error: don't know how to synthesize implicit argument `f`
+  @Tendsto.mul ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instMul
+    instIsTopologicalRingReal.toContinuousMul ℝ (fun x => ?m.84) (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[>] 0) ?m.84
+    (Real.sin 0) tendsto_const_nhds hs
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 0)
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 (Real.sin 0))
+⊢ ℝ → ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:77:63: error: don't know how to synthesize placeholder
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 0)
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 (Real.sin 0))
+⊢ ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:77:31: error: don't know how to synthesize placeholder
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 0)
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 (Real.sin 0))
+⊢ ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:77:7: error: failed to infer `have` declaration type
+Continuance/OrbitalQuadrupole/KeplerClock.lean:74:65: error: unsolved goals
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 0)
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[>] 0) (𝓝 (Real.sin 0))
+⊢ Tendsto (keplerClockInterior mu a e) (𝓝[>] 0) (𝓝 0)
+Continuance/OrbitalQuadrupole/KeplerClock.lean:84:12: error: don't know how to synthesize implicit argument `b`
+  @Tendsto.mul ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instMul
+    instIsTopologicalRingReal.toContinuousMul ℝ (fun x => ?m.69)
+    (fun x => eccentricAnomalyInterior e x - ?m.94 * (Real.sin ∘ eccentricAnomalyInterior e) x) (𝓝[<] (2 * Real.pi))
+    ?m.69 (2 * Real.pi - ?m.94 * Real.sin (2 * Real.pi)) tendsto_const_nhds
+    (Tendsto.sub hE (Tendsto.mul tendsto_const_nhds hs))
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (2 * Real.pi))
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (Real.sin (2 * Real.pi)))
+⊢ ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:84:12: error: don't know how to synthesize implicit argument `a`
+  @Tendsto.mul ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instMul
+    instIsTopologicalRingReal.toContinuousMul ℝ (fun x => ?m.69)
+    (fun x => eccentricAnomalyInterior e x - ?m.94 * (Real.sin ∘ eccentricAnomalyInterior e) x) (𝓝[<] (2 * Real.pi))
+    ?m.69 (2 * Real.pi - ?m.94 * Real.sin (2 * Real.pi)) tendsto_const_nhds
+    (Tendsto.sub hE (Tendsto.mul tendsto_const_nhds hs))
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (2 * Real.pi))
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (Real.sin (2 * Real.pi)))
+⊢ ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:84:12: error: don't know how to synthesize implicit argument `g`
+  @Tendsto.mul ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instMul
+    instIsTopologicalRingReal.toContinuousMul ℝ (fun x => ?m.69)
+    (fun x => eccentricAnomalyInterior e x - ?m.94 * (Real.sin ∘ eccentricAnomalyInterior e) x) (𝓝[<] (2 * Real.pi))
+    ?m.69 (2 * Real.pi - ?m.94 * Real.sin (2 * Real.pi)) tendsto_const_nhds
+    (Tendsto.sub hE (Tendsto.mul tendsto_const_nhds hs))
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (2 * Real.pi))
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (Real.sin (2 * Real.pi)))
+⊢ ℝ → ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:84:12: error: don't know how to synthesize implicit argument `f`
+  @Tendsto.mul ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instMul
+    instIsTopologicalRingReal.toContinuousMul ℝ (fun x => ?m.69)
+    (fun x => eccentricAnomalyInterior e x - ?m.94 * (Real.sin ∘ eccentricAnomalyInterior e) x) (𝓝[<] (2 * Real.pi))
+    ?m.69 (2 * Real.pi - ?m.94 * Real.sin (2 * Real.pi)) tendsto_const_nhds
+    (Tendsto.sub hE (Tendsto.mul tendsto_const_nhds hs))
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (2 * Real.pi))
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (Real.sin (2 * Real.pi)))
+⊢ ℝ → ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:84:36: error: don't know how to synthesize implicit argument `b`
+  @Tendsto.sub ℝ ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instSub
+    IsTopologicalAddGroup.to_continuousSub (eccentricAnomalyInterior e)
+    (fun x => ?m.94 * (Real.sin ∘ eccentricAnomalyInterior e) x) (𝓝[<] (2 * Real.pi)) (2 * Real.pi)
+    (?m.94 * Real.sin (2 * Real.pi)) hE (Tendsto.mul tendsto_const_nhds hs)
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (2 * Real.pi))
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (Real.sin (2 * Real.pi)))
+⊢ ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:84:36: error: don't know how to synthesize implicit argument `g`
+  @Tendsto.sub ℝ ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instSub
+    IsTopologicalAddGroup.to_continuousSub (eccentricAnomalyInterior e)
+    (fun x => ?m.94 * (Real.sin ∘ eccentricAnomalyInterior e) x) (𝓝[<] (2 * Real.pi)) (2 * Real.pi)
+    (?m.94 * Real.sin (2 * Real.pi)) hE (Tendsto.mul tendsto_const_nhds hs)
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (2 * Real.pi))
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (Real.sin (2 * Real.pi)))
+⊢ ℝ → ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:84:44: error: don't know how to synthesize implicit argument `a`
+  @Tendsto.mul ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instMul
+    instIsTopologicalRingReal.toContinuousMul ℝ (fun x => ?m.94) (Real.sin ∘ eccentricAnomalyInterior e)
+    (𝓝[<] (2 * Real.pi)) ?m.94 (Real.sin (2 * Real.pi)) tendsto_const_nhds hs
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (2 * Real.pi))
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (Real.sin (2 * Real.pi)))
+⊢ ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:84:44: error: don't know how to synthesize implicit argument `f`
+  @Tendsto.mul ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace Real.instMul
+    instIsTopologicalRingReal.toContinuousMul ℝ (fun x => ?m.94) (Real.sin ∘ eccentricAnomalyInterior e)
+    (𝓝[<] (2 * Real.pi)) ?m.94 (Real.sin (2 * Real.pi)) tendsto_const_nhds hs
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (2 * Real.pi))
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (Real.sin (2 * Real.pi)))
+⊢ ℝ → ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:84:63: error: don't know how to synthesize placeholder
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (2 * Real.pi))
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (Real.sin (2 * Real.pi)))
+⊢ ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:84:31: error: don't know how to synthesize placeholder
+context:
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (2 * Real.pi))
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (Real.sin (2 * Real.pi)))
+⊢ ℝ
+Continuance/OrbitalQuadrupole/KeplerClock.lean:84:7: error: failed to infer `have` declaration type
+Continuance/OrbitalQuadrupole/KeplerClock.lean:81:88: error: unsolved goals
+mu a e : ℝ
+he0 : 0 ≤ e
+he1 : e < 1
+hE : Tendsto (eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (2 * Real.pi))
+hs : Tendsto (Real.sin ∘ eccentricAnomalyInterior e) (𝓝[<] (2 * Real.pi)) (𝓝 (Real.sin (2 * Real.pi)))
+⊢ Tendsto (keplerClockInterior mu a e) (𝓝[<] (2 * Real.pi)) (𝓝 (orbitPeriod mu a))
+Continuance/OrbitalQuadrupole/KeplerClock.lean:117:8: error: Application type mismatch: The argument
+  Eventually.filter_mono nhdsWithin_le_nhds
+    (lt_mem_nhds
+      (have this :=
+        mul_pos
+          (Mathlib.Meta.Positivity.pos_of_isNat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))
+            (Eq.refl (Nat.ble 1 2)))
+          Real.pi_pos;
+      this))
+has type
+  ∀ᶠ (x : ℝ) in 𝓝[?m.101] (2 * Real.pi), 0 < x
+but is expected to have type
+  ?m.75 ∈ 𝓝[>] 0
+in the application
+  mp_mem
+    (Eventually.filter_mono nhdsWithin_le_nhds
+      (lt_mem_nhds
+        (have this :=
+          mul_pos
+            (Mathlib.Meta.Positivity.pos_of_isNat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))
+              (Eq.refl (Nat.ble 1 2)))
+            Real.pi_pos;
+        this)))
+Continuance/OrbitalQuadrupole/KeplerClock.lean:129:8: error: Application type mismatch: The argument
+  Eventually.filter_mono nhdsWithin_le_nhds
+    (gt_mem_nhds
+      (have this :=
+        mul_pos
+          (Mathlib.Meta.Positivity.pos_of_isNat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))
+            (Eq.refl (Nat.ble 1 2)))
+          Real.pi_pos;
+      this))
+has type
+  ∀ᶠ (x : ℝ) in 𝓝[?m.245] 0, x < 2 * Real.pi
+but is expected to have type
+  ?m.219 ∈ 𝓝[<] (2 * Real.pi)
+in the application
+  mp_mem
+    (Eventually.filter_mono nhdsWithin_le_nhds
+      (gt_mem_nhds
+        (have this :=
+          mul_pos
+            (Mathlib.Meta.Positivity.pos_of_isNat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))
+              (Eq.refl (Nat.ble 1 2)))
+            Real.pi_pos;
+        this)))

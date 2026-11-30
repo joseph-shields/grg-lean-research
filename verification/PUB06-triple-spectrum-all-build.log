@@ -1,0 +1,245 @@
+⚠ [3190/3261] Replayed Continuance.OrbitalQuadrupole.TwoFullInformationCoordinates
+warning: Continuance/OrbitalQuadrupole/TwoFullInformationCoordinates.lean:68:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3194/3261] Replayed Continuance.OrbitalQuadrupole.TwoFullInformationEigenbasis
+info: Continuance/OrbitalQuadrupole/TwoFullInformationEigenbasis.lean:64:72: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: Continuance/OrbitalQuadrupole/TwoFullInformationEigenbasis.lean:64:77: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullInformationEigenbasis.lean:210:22: This simp argument is unused:
+  vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullUpperEigenvector, twoFullLowerEigenvector, Pi.add_apply, vecTail]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullInformationEigenbasis.lean:210:31: This simp argument is unused:
+  vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullUpperEigenvector, twoFullLowerEigenvector, Pi.add_apply, vecHead]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3196/3261] Replayed Continuance.OrbitalQuadrupole.TwoFullFrobeniusEquiv
+warning: Continuance/OrbitalQuadrupole/TwoFullFrobeniusEquiv.lean:29:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullFrobeniusEquiv.lean:41:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3197/3261] Replayed Continuance.OrbitalQuadrupole.TwoFullDiagonalFrame
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:100:38: This simp argument is unused:
+  dotProduct_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullPlusAxis, twoFullCrossAxis, smul_dotProduct, dotProduct_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:105:38: This simp argument is unused:
+  dotProduct_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullMinusAxis, twoFullCrossAxis, smul_dotProduct, dotProduct_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:130:6: This simp argument is unused:
+  dotProduct_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullDiagonalFrameRows, two_full_plus_axis_unit n m hn hm hc0, two_full_minus_axis_unit n m hn hm hc1,
+    two_full_cross_axis_unit n m hn hm hc0 hc1, two_full_plus_minus_axis_orthogonal n m hn hm,
+    two_full_plus_cross_axis_orthogonal n m, two_full_minus_cross_axis_orthogonal n m]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:196:10: This simp argument is unused:
+  Matrix.col
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullDiagonalNormalGram, Matrix.mul_diagonal, Pi.smul_apply, hc, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:196:37: This simp argument is unused:
+  hc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullDiagonalNormalGram, Matrix.mul_diagonal, Matrix.col, Pi.smul_apply, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:211:10: This simp argument is unused:
+  Matrix.col
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullDiagonalNormalGram, Matrix.mul_diagonal, Pi.smul_apply, hc, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:211:37: This simp argument is unused:
+  hc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullDiagonalNormalGram, Matrix.mul_diagonal, Matrix.col, Pi.smul_apply, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:261:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:304:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:359:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:397:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:432:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean:486:32: This simp argument is unused:
+  hE
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_assoc, hEEt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3198/3261] Replayed Continuance.OrbitalQuadrupole.TwoFullPhysicalCoordinates
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalCoordinates.lean:26:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalCoordinates.lean:56:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalCoordinates.lean:65:4: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullPhysicalCoordinateTensor, rotatePrintedTensor, two_full_frobenius_coordinates_smul,
+    stf_matrix_smul, Matrix.smul_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalCoordinates.lean:65:21: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twoFullPhysicalCoordinateTensor, rotatePrintedTensor, two_full_frobenius_coordinates_smul,
+    stf_matrix_smul, Matrix.mul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3199/3261] Replayed Continuance.OrbitalQuadrupole.TwoFullPhysicalInformation
+info: Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean:281:18: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean:281:14: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean:359:20: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean:359:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean:371:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean:449:21: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean:449:39: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3201/3261] Replayed Continuance.OrbitalQuadrupole.IcosahedralOptimality
+info: Continuance/OrbitalQuadrupole/IcosahedralOptimality.lean:85:46: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: Continuance/OrbitalQuadrupole/IcosahedralOptimality.lean:86:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3366/3369] Built Continuance.OrbitalQuadrupole.IcosahedralTripleSpectrum (4.9s)
+✔ [3367/3369] Built Continuance.OrbitalQuadrupole.IcosahedralTripleSpectrumSymmetry (44s)
+✔ [3368/3369] Built Continuance.OrbitalQuadrupole.IcosahedralTripleSpectrumTransport (1.7s)
+✖ [3369/3369] Building Continuance.OrbitalQuadrupole.IcosahedralTripleSpectrumAll (15s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.setup.json --json
+error: Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.lean:63:4: Type mismatch: After simplification, term
+  ico_cycle_triple_spectrum_certificate h234
+ has type
+  icoTripleSpectrumCertificate {4, 5, 0} (-1)
+but is expected to have type
+  icoTripleSpectrumCertificate {0, 4, 5} (-1)
+error: Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.lean:65:4: Type mismatch: After simplification, term
+  ico_flip_triple_spectrum_certificate h045
+ has type
+  icoTripleSpectrumCertificate {1, 5, 4} (-1)
+but is expected to have type
+  icoTripleSpectrumCertificate {1, 4, 5} (-1)
+error: Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.lean:69:4: Type mismatch: After simplification, term
+  ico_cycle_triple_spectrum_certificate h145
+ has type
+  icoTripleSpectrumCertificate {3, 0, 1} (-1)
+but is expected to have type
+  icoTripleSpectrumCertificate {0, 1, 3} (-1)
+error: Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.lean:71:4: Type mismatch: After simplification, term
+  ico_flip_triple_spectrum_certificate h014
+ has type
+  icoTripleSpectrumCertificate {1, 0, 5} 1
+but is expected to have type
+  icoTripleSpectrumCertificate {0, 1, 5} 1
+error: Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.lean:73:4: Type mismatch: After simplification, term
+  ico_cycle_triple_spectrum_certificate h014
+ has type
+  icoTripleSpectrumCertificate {2, 3, 0} 1
+but is expected to have type
+  icoTripleSpectrumCertificate {0, 2, 3} 1
+error: Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.lean:83:4: Type mismatch: After simplification, term
+  ico_cycle_triple_spectrum_certificate h125
+ has type
+  icoTripleSpectrumCertificate {3, 4, 1} 1
+but is expected to have type
+  icoTripleSpectrumCertificate {1, 3, 4} 1
+error: Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.lean:85:4: Type mismatch: After simplification, term
+  ico_cycle_triple_spectrum_certificate h134
+ has type
+  icoTripleSpectrumCertificate {3, 5, 0} 1
+but is expected to have type
+  icoTripleSpectrumCertificate {0, 3, 5} 1
+error: Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.lean:87:4: Type mismatch: After simplification, term
+  ico_cycle_triple_spectrum_certificate h025
+ has type
+  icoTripleSpectrumCertificate {2, 4, 1} (-1)
+but is expected to have type
+  icoTripleSpectrumCertificate {1, 2, 4} (-1)
+error: Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.lean:89:4: Type mismatch: After simplification, term
+  ico_cycle_triple_spectrum_certificate h124
+ has type
+  icoTripleSpectrumCertificate {3, 4, 0} (-1)
+but is expected to have type
+  icoTripleSpectrumCertificate {0, 3, 4} (-1)
+error: Continuance/OrbitalQuadrupole/IcosahedralTripleSpectrumAll.lean:47:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Some required targets logged failures:
+- Continuance.OrbitalQuadrupole.IcosahedralTripleSpectrumAll
+error: build failed

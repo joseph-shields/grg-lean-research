@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/home/joe/.elan/bin/lake",
+    "env",
+    "lean",
+    "experiments/PUB04-root-compact-row-populations.lean"
+  ],
+  "status": "completed",
+  "exit_code": 0,
+  "elapsed_seconds": 6.622561958000006,
+  "peak_child_rss_kib": 3987996,
+  "generated_file_sha256": "4b5fe8afaa01207cf87b24ebae18de5717710e594a89ad493facc7de4c73e0b1",
+  "source_csv_sha256": "fec9758f0acabc2bf822ebb253af71fbc4dad944890ef233ece63de905a4ecf6",
+  "stdout": "",
+  "stderr": ""
+}

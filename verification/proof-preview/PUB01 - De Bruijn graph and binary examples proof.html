@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - De Bruijn graph and binary examples proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — de Bruijn graph and binary examples</h1>
+<p><strong>Source:</strong> frozen <code>paper.tex</code>, lines 455–467. <strong>Status:</strong> the general graph, directed route, Euler circuit, cyclic digit reading and both printed binary examples are Lean checked.</p>
+<h2>The graph the source constructs</h2>
+<p>For base $\beta&gt;1$ and order $m=w+1$, let vertices be the $\beta^w$ padded words of width $w$ and edges the $\beta^{w+1}$ padded words of width $w+1$. The edge runs from its prefix (integer division by $\beta$) to its suffix (remainder modulo $\beta^w$). <code>debruijnPrefix</code>, <code>debruijnSuffix</code>, <code>debruijnOutgoing</code> and <code>debruijnIncoming</code> give these actual finite objects and both edge constructors. Explicit equivalences between each incident-edge fibre and the $\beta$ symbols prove <strong>exactly $\beta$ outgoing and $\beta$ incoming edges</strong> at every vertex.</p>
+<p>For any source and target vertices, <code>debruijn_target_route</code> pads the target to exactly $w$ base-$\beta$ digits and appends those symbols along actual outgoing edges. The endpoint is the target. Its proof uses Mathlib's padded base digits and an exact modular fold identity; <code>debruijnPath_val</code> connects that arithmetic to the graph edge constructors. <code>debruijn_path_has_walk</code> records the actual edge list, so reachability is a graph statement rather than only an arithmetic endpoint equation.</p>
+<p><code>finite_directed_euler_circuit</code> proves the finite directed Euler construction used in the manuscript. It represents a walk by its ordered edge list and proves its net outgoing flow at a vertex equals the start indicator minus the finish indicator. Among trails that never repeat an edge, it chooses one of maximum length. In a balanced graph the trail must close: if it ended elsewhere, its final vertex would have an unused outgoing edge, contradicting maximality. Removing any closed trail leaves a balanced residual graph. If the first circuit touches a vertex with an unused outgoing edge, a residual closed trail can be spliced there, making a longer trail without repeats. Reachability ensures an unused edge would be reachable from the start, so this splicing contradiction forces the maximal circuit to contain <strong>every edge</strong>. This argument also covers parallel directed edges and loops because edges have their own identities.</p>
+<p><code>debruijn_euler_circuit</code> applies that theorem to the padded-word graph for every $\beta&gt;1$ and every width $w\geq0$. It produces a closed sequence of distinct $m$-digit edge labels and proves every $m$-digit word appears in it. Consecutive labels overlap because the suffix of one edge is the prefix of the next, including the closing step.</p>
+<p>The digit string is the list of final base-$\beta$ digits of those ordered edges. For a circular window beginning at position $i$, <code>cyclicDigitWindowValue</code> rotates that list to $i$, takes $m=w+1$ digits and reads them with the first digit most significant. <code>debruijn_edge_step</code> shows that overlapping edges update the running window value by appending the next digit. <code>debruijn_walk_window_getElem</code> proves that any $m$ consecutive edge digits read as their final edge label. Rotating the closed walk handles windows crossing the end of the list. Precisely, <code>debruijn_circuit_window_eq_shifted_edge</code> identifies the window at $i$ with the circuit edge at position $(i+w)\bmod\beta^m$. This fixed rotation preserves distinctness and coverage. <code>debruijn_digit_cycle</code> therefore produces a <strong>single cyclic digit list of length $\beta^m$</strong> with every $m$-digit word occurring as a circular window exactly once, including order one.</p>
+<p>For the <strong>actual constructed digit list</strong>, <code>debruijn_digit_cycle_no_short_period</code> proves that no positive rotation shorter than its length preserves the list: such a rotation would repeat its circular windows, contradicting their injectivity. The earlier <code>complete_windows_length</code>, <code>complete_windows_no_short_shift</code> and <code>cyclic_windows_forbid_digit_shift</code> give conditional forms for other cycles. To realize the constructed list as a rational remainder stream, Lean excludes the all-maximal expansion: if its padded integer were $\beta^L-1$, digit representation uniqueness would make every digit $\beta-1$, hence every rotation would preserve the list. The checked shorter-period result rules that out. <code>debruijn_digit_cycle_rational_realization</code> therefore proves $W&lt;\beta^L-1$ for $L=\beta^m$ and applies <code>rational_word_realization</code> to the canonical starting remainder $W$. Its fraction is $W/(\beta^{\beta^m}-1)$, and the actual period-$L$ quotient word is $W$.</p>
+<h2>Order three: $23/255$</h2>
+<p>Lean checks that starting with remainder 23, doubling modulo 255 returns to 23 after eight distinct states and prints the padded digits <code>00010111</code>. Its eight circular three-bit windows, in source order, are</p>
+<p>$$000,001,010,101,011,111,110,100.$$</p>
+<p>They are exactly the eight binary words of width three, each once. <code>binary_order_three_cycle</code>, <code>binary_order_three_printed_word</code>, <code>binary_order_three_digits</code>, <code>binary_order_three_windows</code> and <code>binary_order_three_windows_complete</code> bind the figure to the actual remainder machine.</p>
+<h2>Order four: $2479/65535$</h2>
+<p>The same checks give the sixteen distinct states and the printed padded digits <code>0000100110101111</code>. Its sixteen four-bit windows have integer values</p>
+<p>$$0,1,2,4,9,3,6,13,10,5,11,7,15,14,12,8,$$</p>
+<p>which are every value from 0 through 15 exactly once. The order-four Lean declarations check the recurrence, word and windows.</p>
+<p><code>tools/pub01_debruijn_examples_exact.py</code> independently parses the frozen manuscript's two printed fractions and binary words, plus all eight figure window labels. It recomputes both quotient/remainder streams and all <strong>8 + 16</strong> cyclic windows with Python integers. The full verifier reruns the script and checks a receipt tied to the frozen manuscript SHA-256. These concrete examples also check that the paper's chosen cycles match their printed fractions and figure labels; the general existence theorem does not prescribe either displayed cycle.</p>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Evidence and status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Edge prefix/suffix and exact in/out-degree</td>
+<td><code>debruijnPrefix</code>, <code>debruijnSuffix</code>, <code>debruijn_outdegree</code>, <code>debruijn_indegree</code> — Lean checked</td>
+</tr>
+<tr>
+<td>Target-symbol route for every $\beta,m$</td>
+<td><code>append_target_digits_reaches</code>, <code>debruijn_target_route</code> — Lean checked</td>
+</tr>
+<tr>
+<td>Euler circuit for every $\beta,m$</td>
+<td><code>finite_directed_euler_circuit</code>, <code>debruijn_euler_circuit</code> — Lean checked</td>
+</tr>
+<tr>
+<td>Circular digit windows from the general circuit</td>
+<td><code>debruijn_circuit_window_eq_shifted_edge</code>, <code>debruijn_digit_cycle</code> — Lean checked, including wraparound</td>
+</tr>
+<tr>
+<td>Constructed cycle length and no shorter circular shift</td>
+<td><code>debruijn_digit_cycle</code>, <code>debruijn_digit_cycle_no_short_period</code> — Lean checked</td>
+</tr>
+<tr>
+<td>General de Bruijn rational realization</td>
+<td><code>debruijn_digit_cycle_rational_realization</code> — Lean checked for the constructed word and printed denominator</td>
+</tr>
+<tr>
+<td>Both printed binary streams and all windows</td>
+<td><code>binary_order_three_*</code>, <code>binary_order_four_*</code>, plus <code>PUB01-debruijn-examples-exact.json</code> — checked</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/DirectedEuler.lean</code> and <code>Continuance/NumberOcean/DeBruijnExamples.lean</code>. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Supporting inventory · Repeating-word fractions · PUB01 result map</p></body></html>

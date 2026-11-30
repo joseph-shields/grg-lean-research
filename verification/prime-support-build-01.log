@@ -1,0 +1,63 @@
+✖ [1908/1910] Building Continuance.ScheduledRecovery.PrimeSupport (1.2s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/PrimeSupport.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/PrimeSupport.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/PrimeSupport.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/PrimeSupport.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/PrimeSupport.setup.json --json
+error: Continuance/ScheduledRecovery/PrimeSupport.lean:24:6: 'change' tactic failed, pattern
+  ↑(modulus / divisor) * ↑divisor = 0
+is not definitionally equal to target
+  ((scalarReading ↑(modulus / divisor)).comp (Int.castAddHom (ZMod modulus))) ↑divisor = 0
+error: Continuance/ScheduledRecovery/PrimeSupport.lean:31:8: typeclass instance problem is stuck
+  AddGroup ?m.21
+
+Note: Lean will not try to resolve this typeclass instance problem because the type argument to `AddGroup` is a metavariable. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+error: Continuance/ScheduledRecovery/PrimeSupport.lean:46:51: Type mismatch: After simplification, term
+  zero
+ has type
+  ↑(modulus / divisor) * ↑integer = 0
+but is expected to have type
+  ↑(↑modulus / ↑divisor) * ↑integer = 0
+warning: Continuance/ScheduledRecovery/PrimeSupport.lean:42:6: declaration uses `sorry`
+error: Continuance/ScheduledRecovery/PrimeSupport.lean:77:8: Tactic `rewrite` failed: motive is not type correct:
+  fun _a => _a ∣ divisor * value.val
+Error: Application type mismatch: The argument
+  value
+has type
+  ZMod modulus
+but is expected to have type
+  ZMod _a
+in the application
+  value.val
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+case mpr
+modulus divisor : ℕ
+inst✝¹ : NeZero modulus
+inst✝ : NeZero divisor
+divides : divisor ∣ modulus
+value : ZMod modulus
+annihilated : ↑divisor * value = 0
+residue_divides : modulus ∣ divisor * value.val
+factorization : divisor * (modulus / divisor) = modulus
+⊢ ∃ original, (divisorLift divides) original = value
+error: Continuance/ScheduledRecovery/PrimeSupport.lean:107:4: Unknown identifier `addOrderOf_nsmul_addOrderOf_div`
+error: Continuance/ScheduledRecovery/PrimeSupport.lean:114:4: Type mismatch
+  addOrderOf_nsmul_eq_zero ?m.168
+has type
+  addOrderOf ?m.168 • ?m.168 = 0
+but is expected to have type
+  addOrderOf ((addOrderOf state / prime) • state) •
+      (addOrderOf state / addOrderOf ((addOrderOf state / prime) • state)) • state =
+    0
+warning: Continuance/ScheduledRecovery/PrimeSupport.lean:104:24: This simp argument is unused:
+  ZMod.natCast_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [nsmul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.PrimeSupport
+error: build failed

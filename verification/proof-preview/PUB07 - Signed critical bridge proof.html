@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB07 - Signed critical bridge proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB07 — signed critical reciprocal bridge</h1>
+<p><strong>Source:</strong> Section 4.1, “Both critical expanding branches,” of the tracked PUB07 working paper. The exact checked statements are in <code>Continuance/ReciprocalRadiation/CriticalReciprocalBridge.lean</code>.</p>
+<p><strong>Status:</strong> Lean checked for the displayed critical <code>tanh</code> field, its value and derivative at the crossover, each positive physical branch on its own conformal domain, the proper-time differentials, and the two source squared-radius formulas. This is a local branch exchange. It does not turn either critical branch into a full bang-to-future-infinity history.</p>
+<h2>Coordinates and domains</h2>
+<p>Write $H=\sqrt{\Lambda/3}&gt;0$, $E=3k/(2\Lambda)&gt;0$ and $\alpha=H\sqrt E$. The conformal coordinate is $\eta$, with the crossover at $\eta=0$. The old physical history uses $\eta&lt;0$; the next physical history uses $\eta&gt;0$. Their proper times are different functions of $\eta$.</p>
+<p>The signed field is</p>
+<p>$$
+s(\eta)=-\frac{\tanh(\alpha\eta)}{\sqrt E}.
+$$</p>
+<p>Lean proves $s(0)=0$ and, for every real $\eta$,</p>
+<p>$$
+\frac{ds}{d\eta}=-H(1-Es^2),\qquad s&#x27;(0)=-H.
+$$</p>
+<p>Thus the signed field has a finite first derivative at the crossover. The formula itself is defined for every real $\eta$; the checked derivative is the precise regularity claim made here.</p>
+<h2>Old side: the upper branch</h2>
+<p>For $\eta&lt;0$, $s(\eta)&gt;0$ and the physical old radius $a_-=1/s$ is positive. With one old proper-time origin chosen as</p>
+<p>$$
+t_-(\eta)=-H^{-1}\log[-\sinh(\alpha\eta)],
+$$</p>
+<p>Lean proves $dt_-/d\eta=a_-$ and eliminates $\eta$ to give</p>
+<p>$$
+a_-^2=E+E e^{2Ht_-}.
+$$</p>
+<p>This is exactly the printed upper critical family at $C=E$. Its printed arbitrary positive $C$ is already checked separately in the branch proof; the current bridge declaration binds the particular time origin above. A different old proper-time origin changes the coefficient.</p>
+<h2>Next side: the lower branch</h2>
+<p>For $\eta&gt;0$, the physical next radius and elapsed proper time are</p>
+<p>$$
+a_+=-Es=\sqrt E\tanh(\alpha\eta)&gt;0,
+\qquad
+t_+-t_B=H^{-1}\log\cosh(\alpha\eta)&gt;0.
+$$</p>
+<p>Lean proves $dt_+/d\eta=a_+$ and eliminates $\eta$ to give</p>
+<p>$$
+a_+^2=E\left(1-e^{-2H(t_+-t_B)}\right),
+$$</p>
+<p>exactly the printed lower critical formula at arbitrary bang time $t_B$. The separate branch theorem checks its physical Friedmann equations and divergent remaining conformal duration.</p>
+<p>On the <strong>old</strong> domain, Lean also proves the algebraic signed identity $(1/s)(-Es)=-E$. Here $-Es$ is the continuation of the next-side formula; it is negative on $\eta&lt;0$ and is not a second physical scale factor there. The two positive physical histories occupy opposite sides of the crossover.</p>
+<h2>Scope</h2>
+<p>The proof binds the source formulas using $H=\sqrt{\Lambda/3}$ and $E=3k/(2\Lambda)$ with $k,\Lambda&gt;0$. The critical fixed-point relation $m\Lambda=9k^2/4$ is supplied by the separate critical-branch package when applying the physical radiation equations. This local exchange does not prove uniqueness of every possible critical solution, a metric-level smooth extension, or a further future-infinity endpoint for the new history.</p>
+<p>PUB07 package · Working paper.</p></body></html>

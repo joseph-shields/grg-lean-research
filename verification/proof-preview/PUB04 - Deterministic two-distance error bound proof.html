@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB04 - Deterministic two-distance error bound proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB04 — deterministic two-distance error bound</h1>
+<p><strong>Result:</strong> Corollary 6.3.
+<strong>Formal status:</strong> Lean checked for the source's exact positive normalized signals, exact radii and separate relative-error budgets. The physical finite-source derivation of those exact signals remains partial under Theorem 6.2.</p>
+<h2>Error model and logarithms</h2>
+<p>At exact radii $R_1&lt;R_2$, let each measured normalized signal be $\widehat F_i=F_i(1+e_i)$, with $|e_i|\leq\delta_i&lt;1$ and $\delta_i\geq0$. Thus $1+e_i&gt;0$ and every logarithm is defined on a positive signal. The same positive amplitude is used at both radii, so $F_i=\mathcal A e^{-\kappa R_i}$ gives the exact slope $\kappa$.</p>
+<p>The difference between measured and exact slopes is</p>
+<p>$$\widehat\kappa-\kappa
+=\frac{\log(1+e_1)-\log(1+e_2)}{R_2-R_1}.$$</p>
+<p><code>measured_two_distance_rate_error_bound</code> proves this algebra for arbitrary positive exact signals, and <code>exponential_two_distance_error_bound</code> combines it with the fixed-amplitude exponential rate identity.</p>
+<h2>Sharp endpoint bounds</h2>
+<p>The logarithm increases on positive inputs. The largest positive numerator occurs at $e_1=\delta_1$, $e_2=-\delta_2$ and equals $\log((1+\delta_1)/(1-\delta_2))$. The most negative numerator occurs at $e_1=-\delta_1$, $e_2=\delta_2$ and equals $-\log((1+\delta_2)/(1-\delta_1))$. Lean checks both inequalities in <code>two_distance_log_error_bounds</code> and both endpoint equalities in <code>two_distance_lower_endpoint</code> and <code>two_distance_upper_endpoint</code>.</p>
+<p>Therefore <code>deterministic_two_distance_error_bound</code> proves</p>
+<p>$$|\widehat\kappa-\kappa|\leq
+\frac{1}{R_2-R_1}\max\left\{
+\log\frac{1+\delta_2}{1-\delta_1},
+\log\frac{1+\delta_1}{1-\delta_2}\right\}.$$</p>
+<p>The bound concerns positive normalized signals at exact distances. It does not incorporate distance uncertainty, separately varying calibration gains or a stochastic noise distribution. Those require separate assumptions.</p>
+<p>PUB04 package · Evidence labels</p></body></html>

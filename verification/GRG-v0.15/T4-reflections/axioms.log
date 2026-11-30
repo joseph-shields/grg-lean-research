@@ -1,0 +1,6 @@
+'Continuance.GRG.rationalDot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.GRG.rational_dot_self_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.GRG.rationalReflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.GRG.code_pair_sub_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.GRG.code_pair_reflection_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuance.GRG.code_pair_reflection_intertwines' depends on axioms: [propext, Classical.choice, Quot.sound]

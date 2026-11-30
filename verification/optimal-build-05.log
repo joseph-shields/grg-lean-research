@@ -1,0 +1,23 @@
+✖ [1916/1918] Building Continuance.ScheduledRecovery.Optimal (1.2s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Optimal.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Optimal.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Optimal.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Optimal.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Optimal.setup.json --json
+error: Continuance/ScheduledRecovery/Optimal.lean:124:77: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  quotient first
+in the target expression
+  ↑second % rank + rank * (↑first / rank) = ↑second % rank + rank * (↑second / rank)
+
+start count rank residue : ℕ
+rank_pos : 0 < rank
+selected : Finset (Fin count) := {index | consecutiveTimes start count index % rank = residue}
+quotient : Fin count → ℕ := fun index => ↑index / rank
+first : Fin count
+first_member : first ∈ ↑selected
+second : Fin count
+second_member : second ∈ ↑selected
+same_quotient : quotient first = quotient second
+first_residue : (start + ↑first) % rank = residue
+second_residue : (start + ↑second) % rank = residue
+same_mod : ↑first % rank = ↑second % rank
+⊢ ↑second % rank + rank * (↑first / rank) = ↑second % rank + rank * (↑second / rank)
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Optimal
+error: build failed

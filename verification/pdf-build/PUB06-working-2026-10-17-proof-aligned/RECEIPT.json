@@ -1,0 +1,62 @@
+{
+  "edition": "PUB06 matched proof-aligned working paper and supplement 0.1a, 17 October 2026",
+  "status": "rendered_with_resolved_bibliographies_and_visually_checked; mathematical_formal_status_bound_to_current_proof_receipt",
+  "tracked_working_sources": {
+    "sources/PUB06/source/paper.tex": "55678314f67570fe4292aaec03c7d9e032c43cf389fa4b4675fe4641c5217cc2",
+    "sources/PUB06/source/supplement.tex": "e0062fac4d53decf4bc1b634efc14c8b12da3afb80b4e7a72ad9cf02713dd814",
+    "sources/PUB06/source/parent_identity.tex": "21d1f5f40d46e836241261f2c8c12491f5c7629101723bc2eff9ef650814c902",
+    "sources/PUB06/source/references.bib": "24e91e023d0b1e61c2f9b589f10951f9af9bcdef3a7cd81c1a5729148177e1ee"
+  },
+  "working_pdfs": {
+    "parent": {
+      "path": "docs/PUB06 - Working manuscript 2026-10-17.pdf",
+      "sha256": "c6eba505a1f34712cc52b6b0330e6445a3d43b810229527c4c3330d38c0b9b91",
+      "pages": 11
+    },
+    "supplement": {
+      "path": "docs/PUB06 - Working supplement 2026-10-17.pdf",
+      "sha256": "3d0e73504c582b46958f642f8656299d4a45a5db52558cfa813b0953dc63d960",
+      "pages": 7,
+      "printed_parent_sha256": "c6eba505a1f34712cc52b6b0330e6445a3d43b810229527c4c3330d38c0b9b91"
+    }
+  },
+  "preserved_supplied_pdfs": {
+    "sources/PUB06/Orbital_Quadrupole_Recovery_v0.1.pdf": "9dfef8f06cad966b22818f2861265671e8b466b527efa45fa1daf9289a7b034b",
+    "sources/PUB06/Verification_Supplement_v0.1.pdf": "b7a3c0da1232eeb0e59884413851eefc5c62d7c23fa670c9c21fcaf7b0dc5244"
+  },
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17",
+    "biber_binary_sha256": "ff87e30fbc1958acf16a1772973d40eeb7635a9d5ea59f5162df549802c611df"
+  },
+  "build_command": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH tectonic -C --keep-logs --keep-intermediates -o .. {paper,supplement}.tex (separate workspaces)",
+  "checks": {
+    "source_staging_exact": true,
+    "supplement_parent_pdf_sha_matches": true,
+    "bibliography_entries_each": 7,
+    "unresolved_citations": false,
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "all_pages_contact_sheets_reviewed": true,
+    "detail_pages_reviewed": {
+      "parent": [
+        10
+      ],
+      "supplement": [
+        1,
+        7
+      ]
+    },
+    "release_scope_distinguishes_frozen_and_working_manifests": true
+  },
+  "failed_attempts": [
+    "The first two supplement Tectonic runs crashed with exit 139 during native-font lookup; original-source probe reproduced it. GDB backtrace starts find_native_font. A minimal-fontconfig run also crashed. The hash-printing \\nolinkurl macro was isolated; replacing it with \\texttt{\\ParentHash} produced the successful build. All failed logs and probes are retained in the isolated supplement workspace."
+  ],
+  "limitations": [
+    "Ten numbered results are Lean checked only within the explicit leading quadrupole model assumptions; the rendered PDFs do not certify observational inference or independent physical review.",
+    "The source code and cited scientific computations retain their separately recorded execution dates; this PDF build does not rerun them.",
+    "Full-page viewing inside native Obsidian remains open."
+  ],
+  "revision_note": "Final supplement release paragraph distinguishes the original XeLaTeX/Biber package manifest from this Tectonic/Biber working-pair manifest; pre-clarification successful PDF retained in the build directory."
+}

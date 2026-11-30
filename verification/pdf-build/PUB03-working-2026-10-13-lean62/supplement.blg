@@ -1,0 +1,15 @@
+[0] Config.pm:307> INFO - This is Biber 2.17
+[0] Config.pm:310> INFO - Logfile is 'supplement.blg'
+[51] biber:340> INFO - === Tue Oct 13, 2026, 12:18:07
+[59] Biber.pm:418> INFO - Reading 'supplement.bcf'
+[101] Biber.pm:972> INFO - Found 5 citekeys in bib section 0
+[109] Biber.pm:4383> INFO - Processing section 0
+[115] Biber.pm:4574> INFO - Looking for bibtex file 'source/references.bib' for section 0
+[115] bibtex.pm:1713> INFO - LaTeX decoding ...
+[119] bibtex.pm:1518> INFO - Found BibTeX data source 'source/references.bib'
+[153] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[153] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[153] Biber.pm:4203> INFO - Sorting list 'none/global//global/global' of type 'entry' with template 'none' and locale 'en-US'
+[153] Biber.pm:4209> INFO - No sort tailoring available for locale 'en-US'
+[155] bbl.pm:654> INFO - Writing 'supplement.bbl' with encoding 'UTF-8'
+[156] bbl.pm:757> INFO - Output to supplement.bbl

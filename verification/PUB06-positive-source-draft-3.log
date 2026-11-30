@@ -1,0 +1,8 @@
+Continuance/OrbitalQuadrupole/PositiveSource.lean:89:25: warning: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finiteSphereMoment, finiteSphereWeights, finiteSphereDirections, Fin.sum_univ_succ, smul_eq_mul, hsq,
+    h10, h20, h21]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

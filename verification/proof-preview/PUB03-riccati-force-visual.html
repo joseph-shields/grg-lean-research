@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB03 - Supporting claims and evidence</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h2>Riccati equation and the trace bound</h2>
+<p><strong>Source:</strong> Frozen PUB03 <code>paper.tex</code>, lines 190–195. <strong>Formal status:</strong> The kinematic identities and their Gram-data link are Lean checked; the historical citation and physical measurement premise remain separate.</p>
+<p>Let $X(t)$ be an invertible twice differentiable matrix of labelled separations, with $V=\dot X$ and $\ddot X=-\mathsf T X$. Define the velocity gradient $L=VX^{-1}$, its symmetric part $D=(L+L^T)/2$, and its skew part $\Omega=(L-L^T)/2$. Differentiating the actual inverse and product gives</p>
+<p>$$
+\dot L=\ddot X X^{-1}-L^2,\qquad \dot L+L^2+\mathsf T=0.
+$$</p>
+<p>The cross terms between $D$ and $\Omega$ have zero trace. Because $\Omega^T=-\Omega$, $\operatorname{tr}(\Omega^2)=-\|\Omega\|_F^2$. Consequently</p>
+<p>$$
+\operatorname{tr}\mathsf T=-\frac{d}{dt}\operatorname{tr}L-\operatorname{tr}(D^2)+\|\Omega\|_F^2.
+$$</p>
+<p>This also makes the “shape data” statement explicit. Put $G=X^TX$ and $H=X^TV+V^TX=\dot G$.</p>
+<p>The checked similarity identity $G^{-1}H=X^{-1}(L+L^T)X$ implies</p>
+<p>$$
+\operatorname{tr}L=\tfrac12\operatorname{tr}(G^{-1}H),\qquad
+\operatorname{tr}(D^2)=\tfrac14\operatorname{tr}\bigl((G^{-1}H)^2\bigr).
+$$</p>
+<p>Thus the observed Gram history fixes the first two terms when its required derivatives exist; the nonnegative rotation norm gives the sign of the trace difference. The separately checked pairing identity is $W=X^TV-V^TX=2X^T\Omega X$. These statements use actual invertible matrix motion and the Jacobi equation. They do not infer physical force attribution from the Gram data. Lean declarations are in <code>Continuance/TidalReconstruction/RiccatiTrace.lean</code>, including <code>velocity_gradient_hasDerivAt</code>, <code>velocity_gradient_trace_kinematics</code>, <code>gram_rate_fixes_velocity_trace</code>, and <code>gram_rate_fixes_symmetric_square</code>.</p>
+<h2>Force attribution and its physical premise</h2>
+<p><strong>Source:</strong> Frozen PUB03 <code>paper.tex</code>, line 274. <strong>Formal status:</strong> The linear force-gradient ambiguity is Lean checked; whether an apparatus is in free fall is an external physical premise.</p>
+<p>If a linear nongravitational force contributes $FX$ to acceleration, then $A=-\mathsf T X+FX$. For invertible $X$, interpreting the same acceleration as pure gravity gives $-AX^{-1}=\mathsf T-F$. If $\mathsf T$ and $F$ are symmetric, this apparent operator is also symmetric. For any symmetric shift $S$, replacing $(\mathsf T,F)$ by $(\mathsf T+S,F+S)$ leaves $A$ unchanged. The acceleration record therefore cannot identify the gravitational and force parts separately.</p>
+<p><code>Continuance/TidalReconstruction/ForceAttribution.lean</code> checks the apparent-operator formula, symmetry, and exact common-shift equality. Force calibration or a justified free-fall assumption must come from outside this inverse calculation; the proof makes no claim about a particular instrument.</p>
+</body></html>

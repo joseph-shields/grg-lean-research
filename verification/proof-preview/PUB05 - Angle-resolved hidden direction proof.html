@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Angle-resolved hidden direction proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 — angle-resolved hidden direction</h1>
+<p><strong>Result:</strong> Lemma 4.1.
+<strong>Formal status:</strong> Lean checked against all clauses of the numbered source lemma. The proof uses the explicit Rodrigues rotation for an arbitrary unit axis and checks that it is proper and fixes that axis.</p>
+<h2>Coordinate calculation</h2>
+<p>Write the symmetric correlation change as</p>
+<p>$$S=\begin{pmatrix}x&amp;y&amp;u\\y&amp;z&amp;v\\u&amp;v&amp;w\end{pmatrix},\qquad
+R_z(\theta)=\begin{pmatrix}\cos\theta&amp;-\sin\theta&amp;0\\
+\sin\theta&amp;\cos\theta&amp;0\\0&amp;0&amp;1\end{pmatrix}.$$</p>
+<p>The source defines $c(T)=\tfrac12(T_{zy}-T_{yz},T_{xz}-T_{zx},T_{yx}-T_{xy})$. <code>rotation_z_oriented_components</code> proves that $c(R_zS)$ is exactly</p>
+<p>$$\frac12\bigl(-\sin\theta\,u+(1-\cos\theta)v,\quad
+(\cos\theta-1)u-\sin\theta\,v,\quad
+\sin\theta(x+z)\bigr).$$</p>
+<p>Squaring the components and using $\sin^2\theta+(1-\cos\theta)^2=2(1-\cos\theta)$ gives the Lean theorem <code>rotation_z_angle_identity</code>:</p>
+<p>$$\|c(R_zS)\|^2=\frac{1-\cos\theta}{2}(u^2+v^2)
++\frac{\sin^2\theta}{4}(x+z)^2.$$</p>
+<p>Here $(u,v)$ are the two entries mixing the axis with its perpendicular plane, and $x+z$ is the plane trace. <code>rotation_axis_z_eq_rotation_z</code> checks that the general Rodrigues formula reduces to this matrix when $n=e_z$.</p>
+<h2>Arbitrary unit axis</h2>
+<p>For $\|n\|=1$, set $q=Sn$, $m=n^Tq$, $t=\operatorname{tr}S$, $s=\sin\theta$, and $d=1-\cos\theta$. Lean defines the active rotation by Rodrigues' formula</p>
+<p>$$R_n(\theta)=\cos\theta\,I_3+d\,nn^T+s[n]_\times,$$</p>
+<p>where $[n]_\times q=n\times q$. <code>rotation_about_orthogonal</code>, <code>rotation_about_det_one</code>, and <code>rotation_about_fixes_axis</code> prove $R_n^TR_n=I_3$, $\det R_n=1$, and $R_nn=n$. Thus this is a proper rotation about the stated unit axis in the source's orientation convention.</p>
+<p>The direct component identity <code>rotation_axis_oriented_formula</code> is</p>
+<p>$$c(R_nS)=\frac{s}{2}(tn-q)-\frac{d}{2}(n\times q).$$</p>
+<p>The cross product is perpendicular to both $n$ and $q$. With $m=n^Tq$ and $\|n\|=1$,</p>
+<p>$$\|n\times q\|^2=\|q-mn\|^2,\qquad
+\|tn-q\|^2=(t-m)^2+\|q-mn\|^2.$$</p>
+<p><code>angle_norm_algebra</code> checks the full polynomial identity behind these equalities. Substituting $s^2+d^2=2d$ gives <code>angle_resolved_norm</code>:</p>
+<p>$$\|c(R_nS)\|^2=\frac{1-\cos\theta}{2}\|(I_3-nn^T)Sn\|^2
++\frac{\sin^2\theta}{4}(\operatorname{tr}S-n^TSn)^2.$$</p>
+<p><code>axis_projection_mulVec</code> identifies the componentwise perpendicular vector with the displayed matrix expression, and <code>symmetric_correlation_coordinates</code> covers <strong>every</strong> symmetric real $3\times3$ matrix, not just a matrix already supplied as six coordinates.</p>
+<h2>Which changes stay hidden?</h2>
+<p>If $\sin\theta\ne0$, both coefficients in the general norm identity are positive. <code>angle_resolved_hidden_iff</code> proves $c(R_nS)=0$ exactly when $Sn=(\operatorname{tr}S)n$. The proof uses nonnegativity of squared lengths and checks the reverse implication too.</p>
+<p>For a half-turn ($\sin\theta=0$, $\cos\theta=-1$), <code>angle_resolved_half_turn</code> proves $c(R_nS)=0$ exactly when $Sn$ is parallel to $n$. For an identity angle ($\sin\theta=0$, $\cos\theta=1$), <code>angle_resolved_identity</code> proves every symmetric $S$ stays hidden. These statements cover the endpoint angles without dividing by $\sin\theta$.</p>
+<h2>Scope</h2>
+<p>The proof covers the mathematical statement of Lemma 4.1 for real symmetric $S$, a unit axis, and the explicit proper Rodrigues rotation through any real angle. It does not rely on a numerical sample or an assumed change-of-frame covariance rule. Independent specialist review, the rest of PUB05, physical validation, and a full impersonal-language audit remain separate work. Exact declaration bindings and the current Lean receipt are recorded in <code>claim-registry.json</code> and <code>verification/current-proof-receipt.json</code>.</p>
+<p>PUB05 package · Evidence labels</p></body></html>

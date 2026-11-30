@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-10-15T13:37:11.785941+11:00",
+  "scope": "PUB06 Proposition 4.2 Lean checked for every pair of unit normals under the exact full-vector Euclidean readout and Frobenius STF norm. The unique physical information operator is characterized by the actual bilinear readout pairing; the complete physical five-eigenvector basis, eigenvalue classification, attained least eigenvalue and perpendicular optimum are checked. Plain non-Git tree; verifier receipt has dependencies. Independent specialist and physical measurement review remain open.",
+  "files_sha256": {
+    "claim-registry.json": "6440b172dca316cb6037ee0790435718e93132da036b6f5bc40a91e32e2baf3f",
+    "Continuance.lean": "eb5a79c5d468cf6e0016507a8237b96e4600353c674c332543de47b57102853c",
+    "AxiomAudit.lean": "1283896e90a384f9b12976b240dd4991c7a3a1a2b98785a78feec3d9ab854df9",
+    "Continuance/OrbitalQuadrupole/TwoFullSensitivity.lean": "885c912101aad4ebede8a63f81e2d50948649350d5a83c401eb1cd0141e21950",
+    "Continuance/OrbitalQuadrupole/TwoFullSensitivityBounds.lean": "30a7f3c9c223a4ccf9ca499a006e30cc416fdfeea3ff45ec9e2c8d95ba3244ab",
+    "Continuance/OrbitalQuadrupole/TwoFullReadings.lean": "e788eb0e845c6371141ca0d50f508f70b4be87f46566c06ab133cff42b60a9a6",
+    "Continuance/OrbitalQuadrupole/TwoFullFrame.lean": "97e8a041e61da26d47cae65754d2ac8ba836435c28765b5628a564a3e3b263c5",
+    "docs/PUB06 - Two-orbit sensitivity proof.md": "d052f0f0152d75aaad09a0818adf344ec518e6430c457dcbe5b803c0738f6789",
+    "docs/PUB06 - Proof Package.md": "824d48543d519b74a120840dacb1d13e58c66adc208cad3332a15f3ad3c824f6",
+    "docs/00 - Proof Packages.md": "6b702388a9e89c20048942ec1c1947fa953d5fd46c33b0fb222e7f4fd55b183b",
+    "tools/render_indexes.py": "d58dc11602f4769ba03e27de7f3d30ac73b641ce24ec8fdd6bf0fc6af20d9166",
+    "verification/current-proof-receipt.json": "4691f9a1768e1726c04b2fe82c7d762d4c7e4adbbe7d624de8f83627907a73f0",
+    "verification/current-build.log": "d12fc7accb91b827566b89397e574cd0af565fd9f71198856f3cc3f73d76aca7",
+    "verification/current-axioms.log": "92d12d10105522aeacf5311b9a6276874eb178b79795879f612fe103f0b3efd1",
+    "verification/proof-preview/render-receipt.json": "617632c128eb626199f5ea8413faae88ed012cc854962a818dddca84a2bfad02",
+    "Continuance/OrbitalQuadrupole/TwoFullInformationCoordinates.lean": "051cbc5a5abbcd05d56dbfc0510937668d2961ed800a73a00da94347dca704c8",
+    "Continuance/OrbitalQuadrupole/TwoFullInformationEigenbasis.lean": "77d78d525bb863c578e46dc47bf365f748bcfa0b1abd12b2b30477c723184e83",
+    "Continuance/OrbitalQuadrupole/TwoFullInformationFrame.lean": "dcf1cf4f2594e37d7607efa93108586473b3a14c68b747846cc91a97a9e1aadf",
+    "Continuance/OrbitalQuadrupole/TwoFullFrobeniusEquiv.lean": "4b343f7bf21873af82e3fd3a28f4ecdc7a198c47daf25ae51da5d478f7dbad6f",
+    "Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean": "f486bc2c18c36a4360f0cf9caf6645d4d7f208766eba7284216cc1c3f1907119",
+    "Continuance/OrbitalQuadrupole/TwoFullPhysicalCoordinates.lean": "af1070197ded782792386ebf089564169d53a259e478e28490f7699f92923eea",
+    "Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean": "c71bc8ef428cbf087d4ec792746b6b1bfc1a52770f20235494edba588a4faa1e"
+  }
+}

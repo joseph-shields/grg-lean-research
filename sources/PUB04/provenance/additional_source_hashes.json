@@ -1,0 +1,17 @@
+[
+  {
+    "path": "provenance/pass04/audit_claims_unchanged.json",
+    "sha256": "3cceab9b28299f0e6de30e91e0e6651bbdc2bbf3517864343a389c3becf1e24d",
+    "role": "unaltered selected audit record or inherited style"
+  },
+  {
+    "path": "tex/continuancepaper.sty",
+    "sha256": "983a926dbe2a74cfa0fdd84409a3d6d36c47547576906c491f4f40b8312c3de5",
+    "role": "unaltered selected audit record or inherited style"
+  },
+  {
+    "path": "tex/continuance-evidence.sty",
+    "sha256": "1b69b520c7b8c60bc629ab7030988dd1f2b6969d2fd557fded8ec7597961e694",
+    "role": "unaltered selected audit record or inherited style"
+  }
+]

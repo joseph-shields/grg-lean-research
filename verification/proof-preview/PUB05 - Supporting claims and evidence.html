@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Supporting claims and evidence</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 — supporting claims and evidence</h1>
+<p><strong>Status:</strong> All ten numbered results are Lean checked. This expanded supporting inventory contains fourteen registered PUB05 claims: fourteen checked. The source-line inventory now marks both previously open exact printed instances checked; finite computations and external premises retain their own evidence labels. The dated companion 0.1d describes the eight claims registered when it was issued.</p>
+<p>Numbered result index · Physical preparation proof · Evidence labels.</p>
+<h2>Registered mathematical obligations</h2>
+<table>
+<thead>
+<tr>
+<th>Source location</th>
+<th>Supporting claim</th>
+<th>Current evidence</th>
+<th>Next obligation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paper after Theorem 5.1, line 209</td>
+<td>Fewer than fifteen scalar linear means cannot distinguish every physical state</td>
+<td>Lean checked: <code>PUB05/SCALAR-LOWER-BOUND</code>; positive physical neighborhood witnesses and arbitrary linear-map kernel</td>
+<td>Retain the model and linear-readout scope</td>
+</tr>
+<tr>
+<td>Paper line 55</td>
+<td>Singlet and triplet swap sectors have energies $-3A/4$ and $A/4$ under the specified exchange Hamiltonian</td>
+<td>Lean checked: <code>PUB05/SWAP-SECTOR-ENERGIES</code>; every swap eigenvector has the printed scalar Hamiltonian eigenvalue</td>
+<td>Effective physical $A$ remains an input</td>
+</tr>
+<tr>
+<td>Paper lines 24–39; Figure 1</td>
+<td>The exact $1/5$ mixed-state pair is physical, shares zero first-three histories and separates under the fourth preparation</td>
+<td>Lean checked: <code>PUB05/OPENING-MIXED-PAIR</code>; two positive trace-one matrices and all eight actual unitary-prepared vector histories; all 241 saved CSV rows pass finite formula check</td>
+<td>Read the source-bound proof and calculation scope</td>
+</tr>
+<tr>
+<td>Paper line 104</td>
+<td>The normalized $\lvert01\rangle\pm i\lvert10\rangle$ pair has equal marginals, energy and singlet/triplet populations but opposite readouts</td>
+<td>Lean checked: <code>PUB05/PURE-COMPLEX-PHASE-PAIR</code>; source kets, rank-one densities, $-A/4$, half sector populations, both physical first-spin histories and conserved total $z$</td>
+<td>Read the exact source instance</td>
+</tr>
+<tr>
+<td>Paper line 72</td>
+<td>Every nonzero traceless Hermitian $D$ has two distinct positive trace-one states $(I_4\pm\epsilon D)/4$ for $0&lt;\epsilon&lt;\|D\|_2^{-1}$</td>
+<td>Lean checked: <code>PUB05/HERMITIAN-POSITIVITY-RADIUS</code>; the norm is the Hilbert-space operator norm</td>
+<td>Read the exact radius and scope</td>
+</tr>
+<tr>
+<td>Paper line 148</td>
+<td>Identity plus coordinate $x,y,z$ half-turns leaves the diagonal correlation sector hidden and has rank twelve</td>
+<td>Lean checked: <code>PUB05/COORDINATE-HALF-TURN-RANK</code>; exact rotations, three-dimensional kernel, rank and full-history equivalence</td>
+<td>Read the source endpoint</td>
+</tr>
+<tr>
+<td>Paper lines 369–370</td>
+<td>Identical products lie in the triplet and their density is stationary under the source Hamiltonian</td>
+<td>Lean checked: <code>PUB05/PRODUCT-STATIONARITY</code>; exact swap vector/density identities, normalization and actual Hamiltonian exponential</td>
+<td>None for the registered statement</td>
+</tr>
+<tr>
+<td>Paper lines 254–258</td>
+<td>Opposite-phase prepared histories isolate the oriented correlation without marginal subtraction</td>
+<td>Lean checked: <code>PUB05/OPPOSITE-PHASE-CONTRAST</code>; exact all-component identity for the same preparation and input</td>
+<td>Retain the extra-copy and coherence-cost scope</td>
+</tr>
+<tr>
+<td>Paper lines 370–375</td>
+<td>Local z rotation gives the stated singlet overlap/weight, half-turn and golden specialization</td>
+<td>Lean checked: <code>PUB05/SINGLET-EXAMPLE</code>; actual physical density/projector, both formula forms and a rational decimal interval</td>
+<td>None for the registered mathematical example</td>
+</tr>
+<tr>
+<td>Paper lines 303–315; supplement bounded-outcome proof</td>
+<td>Fifteen independent means admit the stated simultaneous confidence bound and projected radius</td>
+<td>Lean checked: <code>PUB05/CONFIDENCE</code>; exact finite PMF/product measure, binary tails, union event and data-only projected radius</td>
+<td>Retain the ideal independent-shot and mathematical-projection scope</td>
+</tr>
+<tr>
+<td>Paper lines 290–301</td>
+<td>Projecting Hermitian eigenvalues onto the probability simplex implements the Frobenius-nearest physical projection</td>
+<td>Lean checked within the 0.1c declared contract: <code>PUB05/SPECTRAL-PROJECTION-ALGORITHM</code>; exact algorithm, universal checker, nine exact-Hermitian and three input-tolerance runtime certificates are Lean checked; failures retained</td>
+<td>Retain exact/quantitative scope; no unrestricted producer/backend success claim</td>
+</tr>
+<tr>
+<td>Paper line 364; supplement line 65</td>
+<td>A model-column shift can remain physical and evade the residual</td>
+<td>Lean checked: <code>PUB05/PHYSICAL-RESIDUAL-BLIND-SPOT</code>; explicit physical ball and all-interior neighborhood with distinct physical states/means and identical residuals</td>
+<td>Retain the ideal measurement-model scope</td>
+</tr>
+<tr>
+<td>Supplement result table, line 33</td>
+<td>Every deletion of one scalar row leaves rank fourteen</td>
+<td>Lean checked: <code>PUB05/ROW-DELETION-RANK</code>; right inverse for every labeled deletion, rank fourteen, kernel dimension one and physical noninjectivity</td>
+<td>None for the registered statement</td>
+</tr>
+<tr>
+<td>Supplement lines 109–124</td>
+<td>The displayed integer allocation totals 30,000 and has the printed risk comparison</td>
+<td>Lean checked: <code>PUB05/ALLOCATION-NUMERICS</code>; positive counts, exact total, exact integer/equal risk and certified continuous decimal intervals</td>
+<td>Retain raw quadratic-risk and continuous-relaxation scope; no exact integer-optimality claim</td>
+</tr>
+</tbody>
+</table>
+<h2>What is already covered by numbered proofs</h2>
+<p>The physical Pauli decoder, unitary quarter-turn histories, exact matrix inverse and determinant, sensitivity spectrum, error bounds, convex physical projection, independent-shot covariance, continuous allocation optimum and residual linear consistency all have source correspondence in the ten numbered proof packages.</p>
+<p>The general fifteen-scalar lower bound and the preparation example are additional mathematical claims. The confidence event and projected radius now have a complete finite-probability proof. The spectral proof establishes the unconditional mathematical nearest-state algorithm, including its sorting construction and exact source-operation model. The working edition states the checked certified-admission contract.</p>
+<h2>Confidence proof</h2>
+<p>The confidence claim requires equal positive integer shot counts, $0&lt;\delta&lt;1$, identical physical inputs, ideal controls and independent shots within and across configurations. The explicit binary product law supplies the probability space.</p>
+<p>The complete Lean proof derives the binary tails, fifteen-event union bound, exact source epsilon specialization and the projected radius. The genuine probability measure is bound to the existing finite shot masses and expectations. The chosen projection depends only on raw observed data; the checked exact spectral algorithm and numerical admission retain separate stated scopes.</p>
+<h2>Numerical and source evidence</h2>
+<p>The physical blind-spot proof gives a sufficient Euclidean radius $1/15$ around the maximally mixed state and the general interior-state theorem. Positivity is proved; the mean vectors differ while their residuals agree.</p>
+<p>The row-deletion proof constructs an exact right inverse for every retained fourteen-row map. Its rank is fourteen and distinct physical states can share all retained means.</p>
+<p>The supplied normal and optimized computational receipts live in <code>verification/computations/PUB05-opt0.json</code> and <code>PUB05-opt1.json</code>. Their input domains and methods remain part of their scope. The exact source-design/residual correspondence has a separate receipt, <code>PUB05-consistency-exact-binding.json</code>.</p>
+<p>The preparation decimal and allocation example now have kernel-checked rational intervals. The allocation certificate also proves the exact 30,000-shot total, connects the risks to the physical shot model, and certifies the 3.35% comparison. Its table transcription is checked against the frozen source and exact inverse CSV in the full verifier. A finite simulation does not discharge an unrestricted concentration theorem.</p>
+<p>The projection certificate preserves an observed exact trace-one failure of the numerical return while proving its Frobenius error below $10^{-15}$ for that specific input. The full verifier freshly binds the runtime values to the kernel-checked witness. The working numerical contract preserves that failure and states the certified bounds.</p>
+<p>The runtime certificates add a universally proved rational checker and nine kernel-checked source runs, including dense complex and boundary-rank cases. Each recorded original return has Frobenius error at most $10^{-6}$ and an exactly physical candidate. Fresh source recomputation matches the checked certificate files.</p>
+<p>The tolerance proof establishes the target for arbitrary complex input, exact Hermitian-part/input-defect binding and three further source-accepted runtime certificates. Source and certificate-budget rejections remain visible; the 0.1c working numerical wording now matches that contract.</p>
+<h2>Remaining paper review</h2>
+<p>This map tracks the presently registered mathematical obligations. The source-line inventory identifies printed instances not yet checked in Lean. Literature attributions, inherited provenance, independent review, physical validation and full-page Obsidian QA remain separate work. Original archives and the pre-edit checkpoint are preserved; <code>sources/PUB05/source/</code> contains the tracked working edition with recorded source correspondence.</p></body></html>

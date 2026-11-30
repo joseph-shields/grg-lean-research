@@ -1,0 +1,91 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{continuancepaper}[2026/10/10 v0.1 proposed reading-edition style]
+% Optional house style, not a replacement for scientificpaper.sty.
+% Do not load this package into a publisher's native class.
+\RequirePackage{iftex}
+\RequirePackage{mathtools,amsthm,amssymb}
+\RequirePackage{libertinus}
+\RequirePackage{microtype}
+\RequirePackage{geometry}
+\RequirePackage{xcolor}
+\definecolor{CPInk}{HTML}{182A35}
+\definecolor{CPAccent}{HTML}{24556B}
+\definecolor{CPMuted}{HTML}{52616A}
+\definecolor{CPRule}{HTML}{B6C2C7}
+\definecolor{CPTint}{HTML}{F0F4F4}
+\RequirePackage{booktabs,tabularx,longtable,array}
+\RequirePackage{graphicx}
+\RequirePackage{caption}
+\RequirePackage{enumitem}
+\RequirePackage{needspace}
+\RequirePackage{fancyhdr}
+\RequirePackage{titlesec}
+\RequirePackage[most]{tcolorbox}
+\RequirePackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\RequirePackage{siunitx}
+\RequirePackage{hyperref}
+\RequirePackage[nameinlink,noabbrev]{cleveref}
+\RequirePackage{etoolbox}
+\newcommand{\CPProfile}{folio}
+\DeclareOption{folio}{\renewcommand{\CPProfile}{folio}}
+\DeclareOption{research}{\renewcommand{\CPProfile}{research}}
+\DeclareOption{letter}{\renewcommand{\CPProfile}{letter}}
+\DeclareOption{evidence}{\renewcommand{\CPProfile}{evidence}}
+\ProcessOptions\relax
+\ifdefstring{\CPProfile}{folio}{\geometry{paperwidth=7in,paperheight=10in,left=.82in,right=.82in,top=.80in,bottom=.83in,headsep=15pt,footskip=26pt}}{}
+\ifdefstring{\CPProfile}{research}{\geometry{a4paper,left=27mm,right=27mm,top=25mm,bottom=25mm,headsep=15pt,footskip=27pt}}{}
+\ifdefstring{\CPProfile}{evidence}{\geometry{a4paper,left=23mm,right=23mm,top=23mm,bottom=24mm,headsep=14pt,footskip=26pt}}{}
+\ifdefstring{\CPProfile}{letter}{\geometry{a4paper,left=19mm,right=19mm,top=22mm,bottom=23mm,headsep=13pt,footskip=24pt}\setlength{\columnsep}{7mm}}{}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1.4em}
+\linespread{1.065}
+\widowpenalty=10000 \clubpenalty=10000
+\setlength{\headheight}{15pt}
+\newcommand{\CPRunning}{Continuance / Publication design}
+\newcommand{\CPEdition}{Template edition 0.1}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\fontsize{8}{10}\selectfont\color{CPMuted}\CPRunning}
+\fancyhead[R]{\sffamily\fontsize{8}{10}\selectfont\color{CPMuted}\CPEdition}
+\fancyfoot[L]{\sffamily\fontsize{8}{10}\selectfont\color{CPMuted}10 October 2026}
+\fancyfoot[R]{\sffamily\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[L]{\sffamily\fontsize{8}{10}\selectfont\color{CPMuted}\CPEdition}\fancyfoot[R]{\sffamily\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\titleformat{\section}{\normalfont\bfseries\Large\color{CPInk}}{\sffamily\small\color{CPAccent}\thesection}{.7em}{}
+\titleformat{\subsection}{\normalfont\bfseries\normalsize\color{CPInk}}{\thesubsection}{.6em}{}
+\titleformat{\subsubsection}{\normalfont\itshape\normalsize\color{CPInk}}{\thesubsubsection}{.6em}{}
+\titlespacing*{\section}{0pt}{1.35\baselineskip}{.42\baselineskip}
+\titlespacing*{\subsection}{0pt}{.95\baselineskip}{.3\baselineskip}
+\setcounter{secnumdepth}{2}
+\setlist{nosep,topsep=4pt,leftmargin=1.6em}
+\captionsetup{font=small,labelfont=bf,labelsep=period,skip=7pt}
+\hypersetup{colorlinks=true,linkcolor=CPAccent,citecolor=CPAccent,urlcolor=CPAccent,pdfauthor={Continuance publication design study},pdfsubject={Templates and proposed rules, not completed research}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Assumption}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\CPKicker}[1]{{\sffamily\fontsize{9}{12}\selectfont\bfseries\color{CPAccent}\MakeUppercase{#1}\par}}
+\newcommand{\CPTitle}[5]{%
+ \thispagestyle{plain}\CPKicker{#1}\vspace{10pt}
+ {\fontsize{29}{32}\selectfont\color{CPInk}\raggedright #2\par}\vspace{9pt}
+ {\large\itshape\color{CPMuted}#3\par}\vspace{12pt}
+ {\normalsize #4\par}\vspace{5pt}
+ {\sffamily\small\color{CPMuted}#5\par}\vspace{15pt}
+ {\color{CPRule}\hrule height .55pt}\vspace{13pt}}
+\newenvironment{CPAbstract}{\noindent\textbf{Abstract. }\ignorespaces}{\par\vspace{9pt}}
+\newtcolorbox{CPNote}[1]{enhanced,breakable,colback=CPTint,colframe=CPRule,boxrule=0pt,leftrule=1.2pt,sharp corners,left=9pt,right=9pt,top=7pt,bottom=7pt,title={#1},fonttitle=\sffamily\bfseries\small,coltitle=CPAccent,colbacktitle=CPTint,attach title to upper={\par\smallskip},before skip=10pt,after skip=10pt}
+\newcommand{\CPField}[2]{\par\smallskip\noindent\textbf{#1. }#2\par}
+\newcommand{\TODO}[1]{\textcolor{CPAccent}{\textbf{[TO COMPLETE:} #1\textbf{]}}}
+\newcommand{\CPPlaceholder}[2][35mm]{\begin{tcolorbox}[height=#1,colback=CPTint,colframe=CPRule,boxrule=.4pt,sharp corners,valign=center]\centering\sffamily\small\color{CPMuted}#2\end{tcolorbox}}
+\newcommand{\CPFigureNote}[1]{\par\smallskip{\footnotesize\sffamily\color{CPMuted}#1\par}}
+\newcommand{\CPRule}[3]{\Needspace{4\baselineskip}\par\medskip\noindent{\sffamily\small\bfseries\color{CPAccent}#1}\quad\textbf{#2}\par\smallskip\noindent #3\par}
+\newcommand{\CPPanel}[2]{\begin{CPNote}{#1}#2\end{CPNote}}
+\newcommand{\CPSupplement}{\renewcommand{\thesection}{S\arabic{section}}\renewcommand{\theequation}{S\arabic{equation}}\renewcommand{\thefigure}{S\arabic{figure}}\renewcommand{\thetable}{S\arabic{table}}}
+\AtBeginDocument{\color{CPInk}}

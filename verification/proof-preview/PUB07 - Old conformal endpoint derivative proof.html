@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB07 - Old conformal endpoint derivative proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB07 — old inverse-scale derivative at the conformal endpoint</h1>
+<p><strong>Source:</strong> Section 5's inverse-scale ODE for the chosen expanding radiation branch. The exact Lean statements are in <code>Continuance/ReciprocalRadiation/OldConformalEndpoint.lean</code>.</p>
+<p><strong>Status:</strong> Lean checks the explicit old branch's inverse radius reaches zero at its finite conformal future with the one-sided derivative $-\sqrt{\Lambda/3}$. The later backward uniqueness proof establishes equality with the independently constructed local signed solution on a short old-side interval.</p>
+<p>Let $E$ be the finite conformal endpoint and let $t(\eta)$ be the checked inverse for $0&lt;\eta&lt;E$. On that old physical domain, put $s_-(\eta)=1/a_-(t(\eta))&gt;0$, and assign $s_-(E)=0$. The assigned value agrees with the already checked limit $s_-(\eta)\to0$ as $\eta\uparrow E$.</p>
+<p>For every $0&lt;\eta&lt;E$, Lean has checked</p>
+<p>$$
+s_-&#x27;(\eta)=-\sqrt{P(s_-(\eta))},\qquad
+P(s)=\frac\Lambda3-ks^2+\frac m3s^4.
+$$</p>
+<p>The vector field is continuous at $s=0$, with value $-\sqrt{\Lambda/3}$. Lean applies a one-sided derivative-extension theorem to the continuous endpoint value and the interior derivative limit. The conclusion is</p>
+<p>$$
+\left.\frac{d s_-}{d\eta}\right|_{E^-}
+=-\sqrt{\Lambda/3}.
+$$</p>
+<p>This derivative belongs to the <strong>old-side extension</strong>; it does not by itself prove a two-sided physical scale factor. The later backward uniqueness theorem compares this extension with the local signed ODE solution at their common zero and proves coincidence on a short old-side interval. Metric and field crossover claims remain separate.</p>
+<p>Supporting-claim inventory · PUB07 package · Working paper.</p></body></html>

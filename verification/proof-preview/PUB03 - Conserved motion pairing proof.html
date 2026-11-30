@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB03 - Conserved motion pairing proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB03 — conserved relative-motion pairing</h1>
+<p><strong>Result:</strong> Lemma 3.1.
+<strong>Status:</strong> Lean checked under the stated Jacobi model. Independent mathematical
+review remains open.</p>
+<h2>Objects and assumptions</h2>
+<table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$I$</td>
+<td>A convex time interval, including any admitted endpoints</td>
+</tr>
+<tr>
+<td>$d$</td>
+<td>Number of independent connecting vectors</td>
+</tr>
+<tr>
+<td>$X(t)$</td>
+<td>Their $d\times d$ position matrix</td>
+</tr>
+<tr>
+<td>$V(t)$</td>
+<td>Their velocity matrix, $X&#x27;(t)$</td>
+</tr>
+<tr>
+<td>$\mathcal T(t)$</td>
+<td>Symmetric tidal operator, $\mathcal T(t)^T=\mathcal T(t)$</td>
+</tr>
+<tr>
+<td>$W(t)$</td>
+<td>$X(t)^TV(t)-V(t)^TX(t)$</td>
+</tr>
+</tbody>
+</table>
+<p>The derivative hypotheses state the Jacobi equation as $X&#x27;=V$ and
+$V&#x27;=-\mathcal T X$. They are entrywise within-interval derivatives. This
+form covers endpoints without extending the motion beyond the stated time
+interval. This lemma does not require $X$ to be invertible; the later inverse
+theorem does.</p>
+<h2>Why $W$ is constant</h2>
+<ol>
+<li>Transposition reverses the two products, so $W^T=-W$. This fixes the
+   record's sign convention.</li>
+<li>Differentiate each matrix entry. The two velocity products cancel:</li>
+</ol>
+<p>$$W&#x27;=V^TV+X^TV&#x27;-V&#x27;^TX-V^TV=X^TV&#x27;-V&#x27;^TX.$$</p>
+<ol>
+<li>Substitute $V&#x27;=-\mathcal T X$. Since $\mathcal T^T=\mathcal T$,</li>
+</ol>
+<p>$$W&#x27;=-X^T\mathcal T X+X^T\mathcal T^TX=0.$$</p>
+<ol>
+<li>A real-valued entry with zero derivative everywhere on a convex
+   interval is constant there by the mean-value inequality. Apply this to
+   every entry to obtain $W(t_1)=W(t_2)$ for any $t_1,t_2\in I$.</li>
+</ol>
+<h2>Exact Lean correspondence</h2>
+<p>All declarations are in <code>Continuance.TidalReconstruction</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Manuscript component</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Definition and sign convention of $W$</td>
+<td><code>relativeMotionPairing</code>, <code>relative_motion_pairing_skew</code></td>
+</tr>
+<tr>
+<td>Symmetric-tide cancellation</td>
+<td><code>jacobi_skew_acceleration_zero</code></td>
+</tr>
+<tr>
+<td>Entrywise product form</td>
+<td><code>relative_motion_pairing_entry</code></td>
+</tr>
+<tr>
+<td>Constancy throughout the interval</td>
+<td><code>relative_motion_pairing_conserved</code></td>
+</tr>
+</tbody>
+</table>
+<p>Formal file: <code>Continuance/TidalReconstruction/Wronskian.lean</code>.
+The Lean theorem assumes a convex set $I$, an entrywise derivative of $X$
+equal to $V$, an entrywise derivative of $V$ equal to $-\mathcal T X$, and
+symmetry of $\mathcal T$ at each time in $I$. These are exactly the
+analytic conditions used by the manuscript's $C^2$ Jacobi motion. The
+theorem concludes equality of the full matrices at any two times in $I$.
+The current build and axiom receipt provide formal verification; the
+supplied finite tests are separate implementation checks.</p>
+<p>PUB03 package · Evidence labels</p></body></html>

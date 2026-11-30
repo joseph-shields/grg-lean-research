@@ -1,0 +1,3 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:204:25: error: unsolved goals
+s : ℕ
+⊢ (s + 1) * s / 2 = s * (s + 1) / 2

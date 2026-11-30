@@ -1,0 +1,16 @@
+✖ [935/937] Building Continuance.NumberOcean.Carry (944ms)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/NumberOcean/Carry.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/NumberOcean/Carry.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/NumberOcean/Carry.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/NumberOcean/Carry.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/NumberOcean/Carry.setup.json --json
+error: Continuance/NumberOcean/Carry.lean:35:3: unknown tactic
+error: Continuance/NumberOcean/Carry.lean:30:72: unsolved goals
+modulus : ℤ
+degree : ℕ
+coefficient state : ℕ → ℤ
+n : ℕ
+integral_carry : modulus ∣ carryNumerator degree coefficient state n
+cancellation : carryNumerator degree coefficient state n / modulus * modulus = carryNumerator degree coefficient state n
+⊢ state (n + degree) =
+    ∑ j ∈ Finset.range degree, coefficient j * state (n + j) -
+      (∑ j ∈ Finset.range degree, coefficient j * state (n + j) - state (n + degree))
+Some required targets logged failures:
+- Continuance.NumberOcean.Carry
+error: build failed

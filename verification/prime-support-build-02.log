@@ -1,0 +1,18 @@
+✖ [1908/1910] Building Continuance.ScheduledRecovery.PrimeSupport (1.2s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/PrimeSupport.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/PrimeSupport.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/PrimeSupport.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/PrimeSupport.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/PrimeSupport.setup.json --json
+warning: Continuance/ScheduledRecovery/PrimeSupport.lean:29:0: automatically included section variable(s) unused in theorem `Continuance.ScheduledRecovery.divisor_lift_intCast`:
+  [NeZero modulus]
+  [NeZero divisor]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero modulus] [NeZero divisor] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+error: Continuance/ScheduledRecovery/PrimeSupport.lean:48:51: Type mismatch: After simplification, term
+  zero
+ has type
+  ↑(modulus / divisor) * ↑integer = 0
+but is expected to have type
+  ↑(↑modulus / ↑divisor) * ↑integer = 0
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.PrimeSupport
+error: build failed

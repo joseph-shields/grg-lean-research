@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB06 - Positive-source realization proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB06 — positive-source realization</h1>
+<p><strong>Lemma 2.2 is Lean checked for the manuscript's continuous spherical density.</strong> Lean proves strict positivity under the printed spectral-norm condition, fixed mass, zero dipole, and the exact quadrupole coefficient. A separate finite positive source gives an independent construction.</p>
+<p>Source lemma · Paper proof map.</p>
+<h2>Finite construction</h2>
+<p>Take nine unit directions: the three coordinate axes and, for each pair of axes, the two normalized sum and difference directions. Put equal masses at the two antipodal points of each direction on a sphere of radius $R&gt;0$. If the pair's total mass is $w_k$, each point has mass $w_k/2$.</p>
+<p>For a symmetric trace-free $A$, total mass $M&gt;0$, and amplitude $\epsilon$, set $K=2M\epsilon/15$. The three axis-pair weights are $M/9+K A_{ii}$. The two diagonal-pair weights for axes $i&lt;j$ are $M/9+K A_{ij}$ and $M/9-K A_{ij}$. The nine unperturbed weights $M/9$ have an isotropic second moment. The signed changes give the five entries of $A$ exactly.</p>
+<p>Lean proves each direction has unit length, hence each point lies at radius $R$. Antipodal equality cancels the dipole pair by pair. Trace freedom makes the total pair mass $M$. With</p>
+<p>$$Q=GR^2\sum_{k=1}^{9}w_k\left(d_kd_k^T-\frac I3\right),$$</p>
+<p>the exact finite sum is</p>
+<p>$$Q=GR^2 K A=\frac{2GMR^2\epsilon}{15}A.$$</p>
+<p>The Lean theorem <code>finite_positive_source_local</code> supplies an explicit open amplitude neighborhood. Writing $B=\sum_{i,j}|A_{ij}|$, it takes $\delta=1/[2(1+B)]&gt;0$. For every $|\epsilon|&lt;\delta$, all 18 point masses are strictly positive; the mass, dipole and moment identities hold. This is a concrete finite proof of the lemma's existential source claim when a positive mass distribution may be atomic.</p>
+<h2>Continuous spherical density</h2>
+<p>The manuscript chooses mass per solid angle,</p>
+<p>$$\sigma(n)=\frac{M}{4\pi}[1+\epsilon n^T A n],$$</p>
+<p>where $n=(\sin\theta\cos\phi,\sin\theta\sin\phi,\cos\theta)$ and $d\Omega=\sin\theta\,d\phi\,d\theta$ for $0\leq\theta\leq\pi$ and $0\leq\phi\leq2\pi$. Lean defines this two-dimensional coordinate integral directly. It proves that $n$ is a unit vector and that the total solid angle is $4\pi$.</p>
+<p>The exact coordinate integrals give</p>
+<p>$$\int n_i n_j\,d\Omega=\frac{4\pi}{3}\delta_{ij},\qquad
+\int n_i n_j n_k\,d\Omega=0,$$</p>
+<p>and the complete fourth-order identity</p>
+<p>$$\int n_i n_j n_k n_l\,d\Omega
+=\frac{4\pi}{15}(\delta_{ij}\delta_{kl}+\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk}).$$</p>
+<p>The fourth identity covers every choice of the four indices. Contracting it with a symmetric trace-free $A$ gives $\int(n^TAn)(n_i n_j-\delta_{ij}/3)\,d\Omega=(8\pi/15)A_{ij}$. Lean uses the same density as the manuscript to prove total mass $M$, zero dipole, and</p>
+<p>$$Q_{ij}=GR^2\int\sigma(n)(n_i n_j-\delta_{ij}/3)\,d\Omega
+=\frac{2GMR^2\epsilon}{15}A_{ij}.$$</p>
+<p>For every unit $n$, Lean proves $|n^TAn|\leq\lVert A\rVert_2$ using the Euclidean inner-product bound and the matrix operator norm. Hence the printed condition $|\epsilon|\lVert A\rVert_2&lt;1$ makes $\sigma(n)$ strictly positive when $M&gt;0$. The theorem <code>continuous_positive_source_local</code> gives the explicit sufficient neighborhood $|\epsilon|&lt;1/(1+\lVert A\rVert_2)$ for every symmetric trace-free $A$.</p>
+<p>The coordinate $d\Omega$ is explicit; equivalence to a separately defined spherical Haar measure is not asserted. The paper uses $d\Omega$ in its standard polar-coordinate sense, so this is the literal integral calculation needed here. The result constructs an exterior moment; it does not assert hydrostatic equilibrium or observational validation.</p>
+<h2>Lean evidence</h2>
+<p><code>Continuance/OrbitalQuadrupole/PositiveSource.lean</code> contains the finite construction. <code>ContinuousSphere.lean</code> contains the exact solid-angle moments. <code>ContinuousSource.lean</code> proves surface-integral linearity, the density's mass and dipole identities, fourth-moment contraction, the matrix operator-norm bound, and the assembled <code>continuous_positive_source_realization</code> and <code>continuous_positive_source_local</code> theorems. The build and transitive axiom audit are recorded in <code>verification/current-proof-receipt.json</code>.</p>
+<h2>Scope boundary</h2>
+<p>The proof establishes the source density and its exterior moment in the exact mathematical model. Material equilibrium, noisy measurements and independent physical review are separate work.</p></body></html>

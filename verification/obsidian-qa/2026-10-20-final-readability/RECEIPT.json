@@ -1,0 +1,36 @@
+{
+  "date_local": "2026-10-20",
+  "app": "Obsidian 1.14.4 on Hyprland",
+  "vault": "/home/joe/Obsidian/QVL and Lola Plans",
+  "selected_files": [
+    "Joe/Continuance Papers/Papers/PUB03 - Tidal Reconstruction from Distance Histories.md",
+    "Joe/Continuance Papers/Papers/PUB07 - A Global Consistency Test for Reciprocal Radiation Cosmologies.md",
+    "Joe/Continuance Papers/Supplements/PUB03 - Verification Supplement.md",
+    "Joe/Continuance Papers/Supplements/PUB04 - Verification Supplement.md",
+    "Joe/Continuance Papers/Supplements/PUB07 - Verification Supplement.md",
+    "Joe/Continuance Papers/Proof Packages/Seven-paper Reader's Guide.md",
+    "Joe/Continuance Papers/00 - Papers Index.md",
+    "Joe/Continuance Papers/Proof Packages/PUB04 - Proof Package.md",
+    "Joe/Continuance Papers/Proof Packages/PUB06 - Proof Package.md"
+  ],
+  "screenshots_sha256": {
+    "PUB07-paper.png": "aa4714c34556568581e2a16fac7de07c11aac02419034c52b0ab1929cbe1eb48",
+    "PUB03-paper.png": "8a20295e6954e3660d6adbbbc809815e6dd79d3cc7145ef4071a86998c8f1270",
+    "PUB07-supplement.png": "b02cb875a1865f5553821079458e50fa5e0a76e910885898cfbd77547f8fa6f2",
+    "PUB04-supplement.png": "e20fc640163f8489858bee37c1c23ad259e8a916e75c767056f1fef96d85ef91",
+    "PUB03-supplement.png": "862b5c7d75559e1af329f831e0470b09a4a23e9bc8475ea41b3e54630a7be33f",
+    "reader-guide.png": "060254d82e0cc81e929a960373760161e90287316a42dfda73d93b0173cfc60d",
+    "papers-index.png": "324a96955db5686a9fa96b0ca94300e0d70c503d9761937439f66a0471e906fd",
+    "PUB04-package.png": "886bef609f87c33db697834164bb01e72ee6f0693bc6e38bc8c7429c82e6e492",
+    "PUB06-figure-map.png": "90d262258dab58815b0f102208bde27be97f6664b55e7fb55aa50d2e2e52a7c1"
+  },
+  "observations": [
+    "Current edition metadata and linked navigation rendered for selected files.",
+    "PUB03 abstract equation and PUB07 supplement proof table render legibly.",
+    "PUB03, PUB04 and PUB07 current supplement edition labels render; PUB04 and PUB07 parent hashes are visible.",
+    "Reader guide and seven-paper index render with current 66/66 status.",
+    "Generated PUB04 package first screen shows 11 complete, zero partial, and the precise continuous-decay Green contract.",
+    "PUB06 figure evidence table renders four rows with saved CSVs and analytic proof links; the link aliases and table columns display correctly."
+  ],
+  "scope": "Selected visible first screens only, not full-paper mathematical review or complete native QA of all seven papers."
+}

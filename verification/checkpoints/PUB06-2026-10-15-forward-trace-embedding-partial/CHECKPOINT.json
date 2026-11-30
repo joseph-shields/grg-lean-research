@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-10-15T11:50:22.758480+11:00",
+  "scope": "PUB06 Theorem 3.1 partial: actual plane-observation kernel linearly embeds in trace-zero component/complement parameters, proving printed dimension expression as an upper bound for finite nonempty unit normals. Reverse surjectivity and equality pending. Plain non-Git tree; verifier receipt has full dependency identities.",
+  "files_sha256": {
+    "claim-registry.json": "235152a373c166f214a11aca12c2ea35eee2941dbd61f2230ccbf7ef4b903ec6",
+    "Continuance.lean": "3d835932067cff370daf5e28ea8ea0501f76328f44cbe48e65ba64dcde9a3e15",
+    "AxiomAudit.lean": "4c50a1c8566effb01c19abb3d0e30f4b0b58f4d53947a3b8fb131cbe8c2dc4fa",
+    "Continuance/OrbitalQuadrupole/PlaneKernel.lean": "f27ad09b549784ef05e4d59f857e054ad36c7a9e241d2389fe7bc7d3431e37c8",
+    "Continuance/OrbitalQuadrupole/Readout.lean": "1c164141b031153f32864ee09cee1595f0fc54c41c8fdfe62347169848edda58",
+    "docs/PUB06 - Plane-turn null space proof.md": "e1a84200aebbdd3e8c079c3ba99c8f833fb91066db2876ce0d522869d4525a1a",
+    "docs/PUB06 - Proof Package.md": "d04f2447c749be8d6fc1d5e084a3b4d446f8aadcfcc64ab118b99fa613810b86",
+    "docs/00 - Proof Packages.md": "60b832f0f8a3d123627cfc4c1e8cdf7c5afeec6532f5470b3b3c607b157979cb",
+    "tools/render_indexes.py": "b0f45484e96bd49c5d3aec32e10a3cb44255a8f138d0fa402fdc80c3f3c238cc",
+    "verification/current-proof-receipt.json": "a0d9cc518300a1e47a95110ab9ed113e89627e410f99dce0176f32849fecb0ea",
+    "verification/current-build.log": "8a31656666a200b6dcc63094163763e293a3901443252029b971c6afb6eeba18",
+    "verification/current-axioms.log": "3ec4088132c19b8c46d84454e42204963c039a8ca64b64b97379a1fe479a168d",
+    "verification/proof-preview/render-receipt.json": "0d682d4b7b0591aec22540606aa741fc2b81d3bda867f5c2df0a92cd12dd9758",
+    "verification/PUB06-forward-map-direct-final.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verification/PUB06-forward-map-verify.log": "220f8e8a263f9103578650af4a70b278cb9404a131e09813e9f0e08d162cb6f6",
+    "verification/PUB06-forward-map-verify-initial-failure.txt": "4d6e2e5f0d265341123609c1c4e80c7f6cb020af63fe066ada3b315cba07d1d7"
+  }
+}

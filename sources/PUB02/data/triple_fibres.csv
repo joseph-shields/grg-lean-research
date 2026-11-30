@@ -1,0 +1,5 @@
+times,states_per_record,distinct_records
+0 3,2,450
+0 8,3,300
+3 8,5,180
+0 3 8,1,900

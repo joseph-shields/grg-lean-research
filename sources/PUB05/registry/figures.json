@@ -1,0 +1,116 @@
+[
+  {
+    "id": "PUB05/FIG-1",
+    "stem": "fourth_preparation",
+    "evidence_kind": "calculated model output, not measurements",
+    "claims": [
+      "PUB05/MINIMUM"
+    ],
+    "data_file": "data/hidden_pair.csv",
+    "data_sha256": "af7690eb11bb3955dea8986b27386e854049a24d1048c1798f7daf850032ee49",
+    "generator": "code/make_figures.py",
+    "generator_sha256": "028714469959a7c263e76e790efdf08ba9a67f1558eb96fdd3c86d9e43a88a37",
+    "outputs": {
+      "pdf": {
+        "path": "figures/fourth_preparation.pdf",
+        "sha256": "0846773125e6e5f8bd4bac6c284b818a135548b9211d344910afc8fc41e535be"
+      },
+      "svg": {
+        "path": "figures/fourth_preparation.svg",
+        "sha256": "f06bfcce4a0191e377ff4320c2c89f5dec9e91e491fc02ddbf5cdf7cd3ac09c6"
+      },
+      "png": {
+        "path": "figures/fourth_preparation.png",
+        "sha256": "980c19f76517585995ef59db8da8e95d5e77da60f4e79882ac59240acdcee8b9"
+      }
+    },
+    "alt_text": "First three allowed preparations hide two physical mixed states; a fourth produces opposite signals.",
+    "caption_source": "source/paper.tex"
+  },
+  {
+    "id": "PUB05/FIG-2",
+    "stem": "angle_sensitivity",
+    "evidence_kind": "calculated model output, not measurements",
+    "claims": [
+      "PUB05/ANGLE-SPECTRUM",
+      "PUB05/ANGLE-OPTIMUM"
+    ],
+    "data_file": "data/angle_sensitivity.csv",
+    "data_sha256": "1bb3cda324ac4d65c5e5cd6ca36c597d3cf2aa0a646b580d10faa57cd9500c00",
+    "generator": "code/make_figures.py",
+    "generator_sha256": "028714469959a7c263e76e790efdf08ba9a67f1558eb96fdd3c86d9e43a88a37",
+    "outputs": {
+      "pdf": {
+        "path": "figures/angle_sensitivity.pdf",
+        "sha256": "04f836f3d88ac77191005148d1005bcdc16060086a60068f1b1ecbe729a32cb9"
+      },
+      "svg": {
+        "path": "figures/angle_sensitivity.svg",
+        "sha256": "5597fc44c4b39774b4163e0328309006a7a6d267f7a086fc68851916b5dc2ce8"
+      },
+      "png": {
+        "path": "figures/angle_sensitivity.png",
+        "sha256": "d8124c7c8591676c906b7ec57a6f2a176efc3ef4d5cf5d7266814d29c7b5a2fa"
+      }
+    },
+    "alt_text": "Three eigenvalue groups versus rotation angle; half-turns leave a blind subspace.",
+    "caption_source": "source/paper.tex"
+  },
+  {
+    "id": "PUB05/FIG-3",
+    "stem": "calibration_control",
+    "evidence_kind": "calculated model output, not measurements",
+    "claims": [
+      "PUB05/CONSISTENCY",
+      "PUB05/ERROR"
+    ],
+    "data_file": "data/calibration_control.csv",
+    "data_sha256": "8f3502a87a506fae105f052a01ac31dd81ee7d681ddf2bdf0d27e70da39ba893",
+    "generator": "code/make_figures.py",
+    "generator_sha256": "028714469959a7c263e76e790efdf08ba9a67f1558eb96fdd3c86d9e43a88a37",
+    "outputs": {
+      "pdf": {
+        "path": "figures/calibration_control.pdf",
+        "sha256": "f9c5a9cb16a9457dd5b9a9bdf88b741bccdef8aca040b9554dfc571ea5915e32"
+      },
+      "svg": {
+        "path": "figures/calibration_control.svg",
+        "sha256": "524e189fa04faf8c82b438421a928874f7a065e3e57847cb6b2c5ee58db8648d"
+      },
+      "png": {
+        "path": "figures/calibration_control.png",
+        "sha256": "5b722ba6458898a45537f4037c89aae4c053888c6d22f144ca79cf43cedc540f"
+      }
+    },
+    "alt_text": "A specified pulse/timing mismatch biases the nominal inverse and gives redundant-readout residuals.",
+    "caption_source": "source/paper.tex"
+  },
+  {
+    "id": "PUB05/FIG-4",
+    "stem": "shot_allocation",
+    "evidence_kind": "calculated model output, not measurements",
+    "claims": [
+      "PUB05/ALLOCATION"
+    ],
+    "data_file": "data/measurement_schedule.csv",
+    "data_sha256": "6f214f1862dae739d372945466a40001f1f5029c45d9190ced1f9c23dacc8bf5",
+    "generator": "code/make_figures.py",
+    "generator_sha256": "028714469959a7c263e76e790efdf08ba9a67f1558eb96fdd3c86d9e43a88a37",
+    "outputs": {
+      "pdf": {
+        "path": "figures/shot_allocation.pdf",
+        "sha256": "2fa8a1749f446a5faedd161a7ba7b4c88fd3b276d953bb985f21343a6884c8f8"
+      },
+      "svg": {
+        "path": "figures/shot_allocation.svg",
+        "sha256": "3b82637ebded4aaacb6e9dec2b9006dc67dd492a4ef6c54619157967416c8438"
+      },
+      "png": {
+        "path": "figures/shot_allocation.png",
+        "sha256": "1091da08f131b1287c101ff8b68b98069a6ff7f5bc8d155fa0fcb13ee2094fba"
+      }
+    },
+    "alt_text": "Continuous shot fractions for the fixed inverse versus equal allocation; a modest model-risk improvement.",
+    "caption_source": "source/supplement.tex"
+  }
+]

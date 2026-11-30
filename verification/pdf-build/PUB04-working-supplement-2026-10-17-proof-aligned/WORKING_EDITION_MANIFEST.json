@@ -1,0 +1,39 @@
+{
+  "edition": "PUB04 working supplement 0.1a matched to working parent 0.1d / 17 October 2026",
+  "inputs_sha256": {
+    "sources/PUB04/source/paper.tex": "76cf2e9b909770ca9e7db516fd9c53a81557c32d0bbf17d5ba4f0983b28c3e7a",
+    "sources/PUB04/source/supplement.tex": "7df7124381da7e6e472b90a9f7b810c2fc64ff5ebc4dad3b23e9a441f60aa4ff",
+    "sources/PUB04/source/parent_identity.tex": "9a58a11cd37e4abe51c8d7cb24da0a0180d65ea4aa21f8380c024d18bbbc7330",
+    "sources/PUB04/source/references.bib": "08aeaa1e8f30736875fc25d9c8015de7e4d25114bb078620aebd538e87fb7cef",
+    "sources/PUB04/tex/continuancepaper.sty": "983a926dbe2a74cfa0fdd84409a3d6d36c47547576906c491f4f40b8312c3de5",
+    "sources/PUB04/tex/continuance-evidence.sty": "1b69b520c7b8c60bc629ab7030988dd1f2b6969d2fd557fded8ec7597961e694",
+    "sources/PUB04/figures/source_drift.pdf": "bdbca00af86b339c7e8c2c84529dc3657631065c037c7530c98dd86c0c7ea486",
+    "sources/PUB04/figures/kinetic_residual.pdf": "ed44a2ede2eeef13667511637ee0ed29f901a5dac02316adb70caba9a5cbfd18",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/workspace/supplement.tex": "7df7124381da7e6e472b90a9f7b810c2fc64ff5ebc4dad3b23e9a441f60aa4ff"
+  },
+  "outputs_sha256": {
+    "docs/PUB04 - Working manuscript 2026-10-17.pdf": "059f7dac1f15456cc87592805ddbab77ac2d80581f598d2bb74f69bbcafe9734",
+    "docs/PUB04 - Working supplement 2026-10-17.pdf": "60ea723da05bb4cd93a71817cf89e25bedc561ca064539e0d788552c1527f087",
+    "docs/PUB04 - Working PDF and build evidence.md": "d171adf71d1dc44e03798cdca1aeed55a09bd1563db0356dcc4e9ec86346f154",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/supplement.pdf": "60ea723da05bb4cd93a71817cf89e25bedc561ca064539e0d788552c1527f087"
+  },
+  "receipts_and_patches_sha256": {
+    "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/RECEIPT.json": "7d5e05844a82cd9272ec5ea80d70b12ec56cebd61db23af75bed8e9c84b7d082",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/supplement.log": "b554a4bb2d801ebb86aff8a33832bdffa3563fd21870ae2d51cd1ff4abbd91b6",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/supplement.blg": "77bf4b8ef6db35d7d9e5094ea3cce59e75b9d046d930bbdd3af1d37a19b7bd63",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/supplement.bbl": "1e466b22afa3c3f4fc935680fbf7172ef9cebbe6ef48f0dbbdf1b510be3147c3",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/qa-contact-sheet.png": "b545c429aeec5a1903f9cb3d636ddadc3573e35926b4ff032949135c68db44ef",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/qa-parent-page.png": "b8fb249b0b579b0d773f830d5c9097c3e75fd549b954834281044886baf473ac",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/qa-references-page.png": "57d4c8a3e1330150f8b3138494de91c0c712d92f0446b0f636d517db6d0d9284",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/tectonic-final2.stdout": "d11c18e5dc9cef0a338b19d3cd3c66abd6299a50881500a7f78e93ef2f88fd1f",
+    "verification/pdf-build/PUB04-working-supplement-2026-10-17-proof-aligned/tectonic-final2.stderr": "a672a0189454d55841a2086b6c231fcb4b82fc11afc0bcf7d4217873666cd227"
+  },
+  "preserved_originals_sha256": {
+    "sources/PUB04/Source_Pair_Filtering_v0.1.pdf": "4fc4b8015510ab867302d12709c0c6bb63c2d85c4d5faff351112965465aa140",
+    "sources/PUB04/Verification_Supplement_v0.1.pdf": "cc4e18bd422d9b829f639513ad4f3ffe4b2e9f399e6676e11ed5582f4427b7d0"
+  },
+  "parent_pdf": "docs/PUB04 - Working manuscript 2026-10-17.pdf",
+  "parent_pdf_sha256": "059f7dac1f15456cc87592805ddbab77ac2d80581f598d2bb74f69bbcafe9734",
+  "supplement_pdf": "docs/PUB04 - Working supplement 2026-10-17.pdf",
+  "supplement_pdf_sha256": "60ea723da05bb4cd93a71817cf89e25bedc561ca064539e0d788552c1527f087"
+}

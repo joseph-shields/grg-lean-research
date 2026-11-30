@@ -1,0 +1,238 @@
+{
+  "manuscript_id": "PUB03",
+  "version": "0.1",
+  "count": 11,
+  "claims": [
+    {
+      "id": "PUB03/W-CONSERVATION",
+      "latex_label": "lem:W",
+      "printed_result": "3.1",
+      "title": "Conservation of the skew position–velocity pairing",
+      "classification": "Classical identity, independently derived in the paper",
+      "origin": "P05/G05-1",
+      "source": "source/paper.tex",
+      "proof": "Proof immediately following the numbered result",
+      "dedicated_methods": [
+        "test_03",
+        "test_04",
+        "test_18",
+        "test_19"
+      ],
+      "source_ids": [
+        "P1"
+      ],
+      "endpoint": "Exact within the written hypotheses",
+      "empirical_status": "No empirical comparison",
+      "formal_status": "Not proof-assistant certified"
+    },
+    {
+      "id": "PUB03/SHAPE-INVERSE",
+      "latex_label": "thm:inverse",
+      "printed_result": "3.2",
+      "title": "Complete Gram-history and constant-skew inverse up to fixed axes",
+      "classification": "Exact theorem within the admitted Jacobi data class",
+      "origin": "P05/G05-2",
+      "source": "source/paper.tex",
+      "proof": "Proof immediately following the numbered result",
+      "dedicated_methods": [
+        "test_04",
+        "test_15",
+        "test_16",
+        "test_17",
+        "test_30"
+      ],
+      "source_ids": [
+        "P1",
+        "P2",
+        "S1"
+      ],
+      "endpoint": "Exact within the written hypotheses",
+      "empirical_status": "No empirical comparison",
+      "formal_status": "Not proof-assistant certified"
+    },
+    {
+      "id": "PUB03/MOTION-FIBRE",
+      "latex_label": "cor:fibre",
+      "printed_result": "3.3",
+      "title": "All compatible motion classes correspond bijectively to constant skew records",
+      "classification": "Corollary about motions, not a count of all gravitational degrees of freedom",
+      "origin": "P05/G05-2",
+      "source": "source/paper.tex",
+      "proof": "Proof immediately following the numbered result",
+      "dedicated_methods": [
+        "test_02",
+        "test_13",
+        "test_16"
+      ],
+      "source_ids": [
+        "S1"
+      ],
+      "endpoint": "Exact within the written hypotheses",
+      "empirical_status": "No empirical comparison",
+      "formal_status": "Not proof-assistant certified"
+    },
+    {
+      "id": "PUB03/TIDAL-PENCIL",
+      "latex_label": "prop:pencil",
+      "printed_result": "4.1",
+      "title": "Material tidal form and its generalized eigenvalues",
+      "classification": "Exact pointwise algebraic recovery",
+      "origin": "P05/G05-3",
+      "source": "source/paper.tex",
+      "proof": "Proof immediately following the numbered result",
+      "dedicated_methods": [
+        "test_04",
+        "test_05",
+        "test_28"
+      ],
+      "source_ids": [
+        "S1"
+      ],
+      "endpoint": "Exact within the written hypotheses",
+      "empirical_status": "No empirical comparison",
+      "formal_status": "Not proof-assistant certified"
+    },
+    {
+      "id": "PUB03/CALIBRATION",
+      "latex_label": "prop:covariance",
+      "printed_result": "4.2",
+      "title": "Constant material basis, ruler and clock-unit covariance",
+      "classification": "Exact covariance; drift excluded",
+      "origin": "P05/Section4",
+      "source": "source/paper.tex",
+      "proof": "Proof immediately following the numbered result",
+      "dedicated_methods": [
+        "test_02",
+        "test_06",
+        "test_07",
+        "test_08"
+      ],
+      "source_ids": [
+        "S1"
+      ],
+      "endpoint": "Exact within the written hypotheses",
+      "empirical_status": "No empirical comparison",
+      "formal_status": "Not proof-assistant certified"
+    },
+    {
+      "id": "PUB03/TRACE-MINIMUM",
+      "latex_label": "thm:trace",
+      "printed_result": "5.1",
+      "title": "Sharp distance-only trace minimum and equality case",
+      "classification": "Exact reconstruction expression for classical rotation contribution",
+      "origin": "P05/Section5",
+      "source": "source/paper.tex",
+      "proof": "Proof immediately following the numbered result",
+      "dedicated_methods": [
+        "test_09",
+        "test_10",
+        "test_11"
+      ],
+      "source_ids": [
+        "P1",
+        "P4",
+        "S1"
+      ],
+      "endpoint": "Exact within the written hypotheses",
+      "empirical_status": "No empirical comparison",
+      "formal_status": "Not proof-assistant certified"
+    },
+    {
+      "id": "PUB03/SAME-SHAPE",
+      "latex_label": "prop:example",
+      "printed_result": "6.1",
+      "title": "Identical spherical shape histories with distinct tidal traces",
+      "classification": "Exact local Jacobi construction",
+      "origin": "P05/Section6",
+      "source": "source/paper.tex",
+      "proof": "Proof immediately following the numbered result",
+      "dedicated_methods": [
+        "test_12",
+        "test_13"
+      ],
+      "source_ids": [
+        "S1"
+      ],
+      "endpoint": "Exact within the written hypotheses",
+      "empirical_status": "No empirical comparison",
+      "formal_status": "Not proof-assistant certified"
+    },
+    {
+      "id": "PUB03/LOCAL-METRIC",
+      "latex_label": "prop:metric",
+      "printed_result": "6.2",
+      "title": "Local Lorentzian realization along the central geodesic",
+      "classification": "Exact local geometric realization; no prescribed matter source",
+      "origin": "P05/Section6",
+      "source": "source/paper.tex",
+      "proof": "Proof immediately following the numbered result",
+      "dedicated_methods": [
+        "test_14"
+      ],
+      "source_ids": [
+        "P3",
+        "S1"
+      ],
+      "endpoint": "Exact within the written hypotheses",
+      "empirical_status": "No empirical comparison",
+      "formal_status": "Not proof-assistant certified"
+    },
+    {
+      "id": "PUB03/SINGLE-ERRORS",
+      "latex_label": "prop:singleerrors",
+      "printed_result": "8.1",
+      "title": "Separate W and second-derivative error bounds",
+      "classification": "Deterministic bounds with prescribed budgets",
+      "origin": "P05/Section7",
+      "source": "source/paper.tex",
+      "proof": "Proof immediately following the numbered result",
+      "dedicated_methods": [
+        "test_22",
+        "test_23"
+      ],
+      "source_ids": [
+        "S1"
+      ],
+      "endpoint": "Exact within the written hypotheses",
+      "empirical_status": "No empirical comparison",
+      "formal_status": "Not proof-assistant certified"
+    },
+    {
+      "id": "PUB03/JOINT-ERRORS",
+      "latex_label": "thm:joint",
+      "printed_result": "8.2",
+      "title": "Simultaneous perturbation bound in all four data matrices",
+      "classification": "Added manuscript theorem; complete proof supplied",
+      "origin": "Added in PUB03",
+      "source": "source/paper.tex",
+      "proof": "Proof immediately following the numbered result",
+      "dedicated_methods": [
+        "test_24",
+        "test_25"
+      ],
+      "source_ids": [],
+      "endpoint": "Exact within the written hypotheses",
+      "empirical_status": "No empirical comparison",
+      "formal_status": "Not proof-assistant certified"
+    },
+    {
+      "id": "PUB03/FINITE-SAMPLES",
+      "latex_label": "prop:finite",
+      "printed_result": "9.1",
+      "title": "Finite-sample ambiguity and failure of uniform-distance stability",
+      "classification": "Added explicit obstruction and proof",
+      "origin": "Added in PUB03",
+      "source": "source/paper.tex",
+      "proof": "Proof immediately following the numbered result",
+      "dedicated_methods": [
+        "test_26",
+        "test_27"
+      ],
+      "source_ids": [],
+      "endpoint": "Exact within the written hypotheses",
+      "empirical_status": "No empirical comparison",
+      "formal_status": "Not proof-assistant certified"
+    }
+  ],
+  "note": "These semantic IDs identify this manuscript. Origin fields refer to file-qualified Pass05 statements, not an automatic global registry migration."
+}

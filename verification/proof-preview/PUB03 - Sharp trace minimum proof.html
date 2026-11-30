@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB03 - Sharp trace minimum proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB03 — sharp trace minimum</h1>
+<p><strong>Result:</strong> Theorem 5.1.
+<strong>Formal status:</strong> Lean checked for every clause of the numbered theorem under the manuscript's admitted model.</p>
+<h2>Statement and scope</h2>
+<p>Let $G$ be an entrywise $C^2$, positive-definite Gram history on the admitted non-singleton interval. Set $H=G&#x27;$ and $K=G&#x27;&#x27;$, with within-interval derivatives at included endpoints. For a compatible Jacobi motion, $G=X^TX$, $X&#x27;&#x27;=-TX$ with symmetric tide $T$, and the constant skew record is $W=X^TX&#x27;-X&#x27;^TX$. Define</p>
+<p>$$B_W=\tfrac14(H-W)G^{-1}(H+W)-\tfrac12K,\qquad B_0=B_W\big|_{W=0}.$$</p>
+<p>At each time the theorem states</p>
+<p>$$\operatorname{tr}T-\operatorname{tr}(G^{-1}B_0)
+=\tfrac14\lVert G^{-1/2}WG^{-1/2}\rVert_F^2\ge 0.$$</p>
+<p>Equality holds exactly for $W=0$. One compatible zero-skew motion attains this minimum <strong>at every time of the same interval</strong>. If the matrix dimension is at least two, the tidal trace has no finite upper bound across the compatible motions with the same $G$.</p>
+<h2>Checked proof</h2>
+<h3>1. Reduce the physical trace to the material trace</h3>
+<p>Proposition 4.1 gives $B_W=X^TTX$. Positive definiteness of $G=X^TX$ makes $X$ invertible and yields $XG^{-1}X^T=I$. Cyclicity of trace therefore gives $\operatorname{tr}T=\operatorname{tr}(G^{-1}B_W)$ for the actual compatible motion.</p>
+<h3>2. Cancel the terms linear in the skew record</h3>
+<p>Expanding $B_W-B_0$ produces $HG^{-1}W-WG^{-1}H-WG^{-1}W$, each multiplied by $1/4$. After left multiplication by $G^{-1}$, the first two terms have equal traces by cyclicity and cancel. Thus</p>
+<p>$$\operatorname{tr}T-\operatorname{tr}(G^{-1}B_0)
+=-\tfrac14\operatorname{tr}(G^{-1}WG^{-1}W).$$</p>
+<p>The Lean identity <code>material_trace_difference</code> checks this without assuming that $H$ commutes with $G$ or $W$.</p>
+<h3>3. Prove the sign and equality condition</h3>
+<p>The canonical positive inverse square root $R=G^{-1/2}$ has $R^T=R$, $R^2=G^{-1}$ and is invertible. Hence $J=RWR$ is skew-symmetric. Trace cyclicity converts the final term above to $-\operatorname{tr}(J^2)$. Since $J^T=-J$,</p>
+<p>$$-\operatorname{tr}(J^2)=\operatorname{tr}(J^TJ)
+=\sum_{i,j}J_{ij}^{,2}=\lVert J\rVert_F^2.$$</p>
+<p>The square is nonnegative and vanishes precisely when $J=0$. Invertibility of $R$ makes $J=0$ equivalent to $W=0$. Lean proves the trace identity, nonnegativity and this exact equality condition for every admitted motion and every admitted time, including included interval endpoints.</p>
+<h3>4. Show the minimum is attained throughout the interval</h3>
+<p>The checked complete inverse realizes <strong>every</strong> constant skew record under the source hypotheses. Applying it to $W=0$ constructs one compatible Jacobi motion. Its record remains zero throughout the interval, so the pointwise equality from Step 3 holds for the same motion at every time.</p>
+<h3>5. Show there is no pointwise upper bound in dimension at least two</h3>
+<p>A matrix of dimension at least two has a nonzero skew record $W_*$, constructed explicitly from one upper-triangular entry. For each scalar $c$, the complete inverse realizes $cW_*$. At a fixed time the Frobenius contribution is $c^2\lVert G^{-1/2}W_*G^{-1/2}\rVert_F^2/4$, whose coefficient is strictly positive. Lean proves that a suitable real $c$ exceeds any proposed finite trace bound and supplies the corresponding compatible motion. This is a pointwise statement about the admitted family; it assumes no Einstein–matter, energy or preparation constraint beyond the source model.</p>
+<h2>Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Manuscript clause</th>
+<th>Checked declarations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Material trace and cancellation</td>
+<td><code>trace_tide_eq_inverse_gram_material</code>, <code>material_trace_difference</code></td>
+</tr>
+<tr>
+<td>Canonical whitening and Frobenius sign</td>
+<td><code>whitened_skew_trace</code>, <code>frobenius_norm_squared_nonneg</code></td>
+</tr>
+<tr>
+<td>Equality iff zero skew</td>
+<td><code>whitened_skew_norm_zero_iff</code>, <code>compatible_motion_sharp_trace_pointwise</code></td>
+</tr>
+<tr>
+<td>One zero-skew motion on the interval</td>
+<td><code>zero_skew_motion_attains_trace_minimum</code></td>
+</tr>
+<tr>
+<td>No upper bound for dimension at least two</td>
+<td><code>nonzero_skew_record_of_two_le</code>, <code>frobenius_norm_squared_smul</code>, <code>positive_quadratic_unbounded</code>, <code>compatible_motion_trace_no_upper_bound</code></td>
+</tr>
+</tbody>
+</table>
+<p>All declarations are in <code>Continuance/TidalReconstruction/TraceMinimum.lean</code>; <code>verification/current-proof-receipt.json</code> records the full build, source-statement binding and transitive axiom audit. This proof establishes an exact mathematical result for the stated idealized model. Independent mathematical review, physical measurement validation and actual full-page Obsidian viewing remain open.</p>
+<p>PUB03 package · Working PDFs · Evidence labels</p></body></html>

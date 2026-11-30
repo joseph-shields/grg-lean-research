@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Modulo 89 carry example proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — modulo-89 state, digit and carry example</h1>
+<p><strong>Source:</strong> frozen <code>paper.tex</code>, lines 383–400, and its supplied <code>data/carry_89.csv</code>. <strong>Status:</strong> the printed state and digit vectors, recurrence, two displayed carry rows and every supplied CSV row have exact checks. The general transfer law is in Theorem 8 and the integer-sequence proof.</p>
+<h2>The actual remainder machine</h2>
+<p>Start with $r_0=1$, base $10$ and modulus $89$. At each step, integer division defines both values:</p>
+<p>$$10r_n=89d_n+r_{n+1},\qquad 0\le r_{n+1}&lt;89.$$</p>
+<p>Lean's <code>mod89Remainder</code> and <code>mod89Digit</code> use the actual iterated update and emitted quotient. <code>mod89_printed_remainders</code> checks the ten source states</p>
+<p>$$1,10,11,21,32,53,85,49,45,5,$$</p>
+<p>and <code>mod89_printed_digits</code> checks their ten digits</p>
+<p>$$0,1,1,2,3,5,9,5,5,0.$$</p>
+<p>The exact integer identity $10^2-10-1=89$ yields the stated modular Fibonacci recurrence. Lean proves it <strong>at every index of this actual trajectory</strong> (<code>mod89_actual_fibonacci_recurrence</code>), using the quotient balances to show the signed carry numerator is divisible by 89 (<code>mod89_recurrence_divisible</code>).</p>
+<h2>The two printed carry corrections</h2>
+<p>Here $C_n=(r_n+r_{n+1}-r_{n+2})/89$. The source rows are checked as full tuples of input digits, both carries, the digit residual and the carry residual:</p>
+<table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>Digits $(d_n,d_{n+1},d_{n+2})$</th>
+<th style="text-align: right;">$C_n$</th>
+<th style="text-align: right;">$C_{n+1}$</th>
+<th style="text-align: right;">$d_{n+2}-d_{n+1}-d_n$</th>
+<th style="text-align: right;">$C_{n+1}-10C_n$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>$(3,5,9)$</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>5</td>
+<td>$(5,9,5)$</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">−9</td>
+<td style="text-align: right;">−9</td>
+</tr>
+</tbody>
+</table>
+<p><code>mod89_source_table_row_four</code> and <code>mod89_source_table_row_five</code> prove these values by exact Lean evaluation. More strongly, <code>mod89_carry_transfer_all</code> proves the residual equality for <strong>every</strong> position on this trajectory, using the general carry theorem and the proven integrality at adjacent positions. The carry is computed from states before comparing it with the digit residual.</p>
+<h2>Supplied data cross-check</h2>
+<p><code>tools/pub01_carry_89_exact.py</code> independently recomputes the recurrence with Python integers. It parses the frozen manuscript's ten-state vector, ten-digit vector and both printed table rows, then checks all <strong>12 rows</strong> of <code>sources/PUB01/data/carry_89.csv</code>. Each row is compared across its position, three states, three digits, both integral carries and digit residual; the script also checks the residual against $C_{n+1}-10C_n$. The full verifier reruns it and records <code>verification/computations/PUB01-carry-89-exact.json</code> with both frozen-source hashes. This finite computation cross-checks the transcribed data; the all-index identity is the Lean theorem.</p>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Checked evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First ten states and digits</td>
+<td><code>mod89_printed_remainders</code>; <code>mod89_printed_digits</code></td>
+</tr>
+<tr>
+<td>Polynomial residual and all-index modular recurrence</td>
+<td><code>mod89_source_identity</code>; <code>mod89_actual_fibonacci_recurrence</code></td>
+</tr>
+<tr>
+<td>Both complete printed carry rows</td>
+<td><code>mod89_source_table_row_four</code>; <code>mod89_source_table_row_five</code></td>
+</tr>
+<tr>
+<td>All-index carry correction</td>
+<td><code>mod89_carry_transfer_all</code></td>
+</tr>
+<tr>
+<td>All twelve supplied CSV rows</td>
+<td><code>PUB01-carry-89-exact.json</code>, regenerated by the full verifier</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/Mod89CarryExample.lean</code>. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Supporting inventory · PUB01 result map</p></body></html>

@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "evidence_type": "saved numerical model illustration checked against exact trigonometric formula",
+  "frozen_source_sha256": "7009dd0f424bc2a0fc8f0b78f2d9fa90e4236a1289ed1984660ef1b185b82b11",
+  "csv_sha256": "a8ba8a2cbde0ef65df99f5ac08cec823c4d7227a3f214b2bfc07a1568f857727",
+  "data_generator_sha256": "15e94f14a6a016a423fba52ecd7b32eac776f0406dc3e981ae0e0d711946dd43",
+  "plot_generator_sha256": "55b716ccfa49a78653704138264c523e17ef866cb06d8b63c0d7318a57977baa",
+  "parameters_sha256": "43d9a783fdf2cfede642e804f9557715a2489fbaca2b414bbbb8cce9225afed6",
+  "figure_sha256": {
+    "pdf": "64634dc04232bde79eda082da3e2ce6a65000538279ed4653934c22835c4038b",
+    "svg": "2d1a44fece55a8be684fb96ccf6d28b50a7f7ea62cc9eb8008b723c3ecc82081",
+    "png": "b71f39adaa4ea6c5a60a8f6ebff3941992a1726eacc76f253c92a12fd9ecbd45"
+  },
+  "rows": 401,
+  "grid_interval": [
+    0,
+    4
+  ],
+  "grid_step": 0.01,
+  "integer_sample_rows": [
+    0,
+    100,
+    200,
+    300,
+    400
+  ],
+  "max_absolute_length_roundoff": 0.0,
+  "max_absolute_trace_roundoff": 0.0,
+  "limitation": "Saved floating-point model data and figure, not empirical observations. Exact sample-time identities are Lean checked separately; native Obsidian visual QA remains open."
+}

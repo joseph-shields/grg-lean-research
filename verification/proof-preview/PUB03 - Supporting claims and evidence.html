@@ -1,0 +1,217 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB03 - Supporting claims and evidence</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB03 — supporting claims and evidence</h1>
+<p>This working map tracks mathematical claims outside the eleven numbered results. The current 0.1r source-line sweep is recorded in the clause inventory; its Lean, finite-calculation and external-premise labels remain distinct.</p>
+<h2>Measurement interface and unit contract</h2>
+<p><strong>Source:</strong> Frozen PUB03 <code>paper.tex</code>, lines 32–68; working source <code>sources/PUB03/source/paper.tex</code>. <strong>Status:</strong> The mathematical input contract and the exact tangent-space polarization identity are reviewed and Lean checked where indicated below. Conversion from physical instrument records into those inputs remains an external measurement task.</p>
+<table>
+<thead>
+<tr>
+<th>Quantity supplied to the inverse</th>
+<th>Mathematical meaning and units</th>
+<th>Evidence boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$t$ and spatial frame</td>
+<td>One reference observer’s proper time, with a parallel-propagated orthonormal spatial frame; time unit $T$</td>
+<td>The frame and clock are model premises. Synchronization and frame calibration need physical evidence.</td>
+</tr>
+<tr>
+<td>Labelled $X(t)$ and distances</td>
+<td>Three independent infinitesimal connecting vectors in the $d=3$ physical case, measured in length $L$; the six exact tangent-space distances determine $G=X^TX$</td>
+<td>The exact polarization identity is Lean checked. Raw finite radar ranges require propagation, synchronization and finite-separation corrections before this identity applies.</td>
+</tr>
+<tr>
+<td>$G,H=\dot G,K=\ddot G$</td>
+<td>A positive-definite $C^2$ Gram history and its first two derivatives, with units $L^2$, $L^2/T$, $L^2/T^2$</td>
+<td>The inverse assumes the full differentiable history; finite snapshots or a chosen interpolator supply additional prior information. Finite samples alone do not fix the tide.</td>
+</tr>
+<tr>
+<td>Initial $W=X^T\dot X-\dot X^TX$</td>
+<td>A separate constant skew record, units $L^2/T$</td>
+<td>Conservation is Lean checked conditional on the symmetric Jacobi model. The value is not recovered from $G$ alone; its acquisition must be specified in an application.</td>
+</tr>
+<tr>
+<td>$\mathsf T$</td>
+<td>Symmetric tidal output, units $T^{-2}$; in the paper’s curvature convention $\mathsf T^i{}_j=c^2R^{\hat i}{}_{\hat0\hat j\hat0}$</td>
+<td>This identifies the electric tidal operator in the chosen frame. It is not the full spacetime Riemann tensor and does not certify a physical curvature instrument.</td>
+</tr>
+</tbody>
+</table>
+<p>The polarization proof and finite-sampling proof give the exact mathematical evidence referenced in the table. The <a href="https://link.springer.com/article/10.1140/epjc/s10052-018-6133-1">Jacobi equation and transverse split in Cariglia et al. (2018), Eqs. (3.4) and (3.11)</a> support the declared infinitesimal model. The <a href="https://journals.aps.org/prd/abstract/10.1103/PhysRevD.93.044073">Puetzfeld–Obukhov (2016) abstract</a> describes curvature determination with test-body deviation data; its full measurement conversion is not imported as a theorem here. A real-data application still needs a documented protocol for clock, ruler, probe labels, reference motion, propagation and force calibration, plus derivative/uncertainty controls. A PC simulation can test such a protocol against a stated synthetic model; it cannot establish those physical premises for an instrument.</p>
+<h2>Six labelled distances determine the Gram matrix</h2>
+<p><strong>Source:</strong> Frozen PUB03 <code>paper.tex</code>, lines 46–55, especially Equation (2.3) and the following sentence. The working source is <code>sources/PUB03/source/paper.tex</code>.
+<strong>Formal status:</strong> Lean checked for actual squared Euclidean separations in the declared tangent-space model. This is an unnumbered supporting claim. Current numbered coverage across the seven papers is 66/66 after PUB04 Proposition 2.1 was updated to its precise continuous-decay statement.</p>
+<p>Let $x_i$ be column $i$ of the three-dimensional coordinate matrix $X$. The three reference readings are $r_i=\lVert x_i\rVert^2$; the three pair readings are $p_{ij}=\lVert x_i-x_j\rVert^2$ for $(i,j)=(0,1),(0,2),(1,2)$. Expanding the square gives</p>
+<p>$$
+p_{ij}=r_i+r_j-2x_i\cdot x_j,
+\qquad G_{ij}=x_i\cdot x_j=\frac{r_i+r_j-p_{ij}}{2}.
+$$</p>
+<p>Lean proves this identity for every pair of labels in every finite dimension. In dimension three it also proves that two labelled coordinate matrices with the same six squared readings have <strong>the same complete Gram matrix</strong>. Diagonal pair readings are zero and reversing a pair changes nothing, so the listed six readings cover all nine matrix positions. The proof is in <code>Continuance/TidalReconstruction/DistancePolarization.lean</code>: <code>gram_entry_from_squared_distances</code>, <code>pair_distance_squared_comm</code>, and <code>gram_eq_of_six_squared_distances</code>, with two definitions of the actual squared readings. All five declarations are registered for the transitive axiom audit.</p>
+<p>This proves reconstruction of $G$ from exact tangent-space distances at one instant. It does not derive those distances from finite radar ranges, establish calibration or synchronization, recover $X$ uniquely, or recover a tide from one instant. The paper's separate caveat on raw ranges remains a physical input gate.</p>
+<h2>The trace bound is not matrix ordering</h2>
+<p><strong>Source:</strong> Frozen PUB03 <code>paper.tex</code>, lines 197–208, immediately after Theorem 5.1.
+<strong>Formal status:</strong> The explicit local counterexample is Lean checked. The general trace theorem is proved separately.</p>
+<p>Set $X(t)=\operatorname{diag}(1+t,1)$, so $G(t)=\operatorname{diag}((1+t)^2,1)$ and $G$ is positive definite near $t=0$. The diagonal lift is ballistic, has zero skew record and zero tide. Lean checks the actual Gram identity, derivatives $H(0)=K(0)=\operatorname{diag}(2,0)$, positivity for $t&gt;-1$, and the zero-skew material matrix. With the paper's constant skew choice,</p>
+<p>$$
+W=\begin{pmatrix}0&amp;-1\\1&amp;0\end{pmatrix},\qquad
+B_W(0)=\frac14(H-W)(H+W)-\frac12K
+=\begin{pmatrix}1/4&amp;-1/2\\-1/2&amp;1/4\end{pmatrix}.
+$$</p>
+<p>Lean derives this matrix from the <strong>actual material formula</strong>, not from a typed answer. Its characteristic polynomial factors as $(\lambda+1/4)(\lambda-3/4)$; the vectors $(1,1)$ and $(1,-1)$ have eigenvalues $-1/4$ and $3/4$. The trace rises from zero to $1/2$, yet the quadratic form is negative on $(1,1)$, so $B_W(0)$ is not positive semidefinite. At $t=0$, $X(0)=I$, hence material and physical tidal matrices agree at that instant. The general complete inverse separately guarantees compatible motions for admitted positive Gram histories and constant skew records.</p>
+<p>The checked declarations are in <code>Continuance/TidalReconstruction/NonLoewnerExample.lean</code>; <code>non_loewner_material_matrix</code>, <code>non_loewner_charpoly</code>, and <code>non_loewner_not_posSemidef</code> are the final calculation and order tests. This counterexample rules out upgrading the trace inequality to Loewner order or coordinatewise eigenvalue growth. It does not assert that every tide eigenvalue decreases.</p>
+<h2>Rotating camera and false tide</h2>
+<p><strong>Source:</strong> Frozen PUB03 <code>paper.tex</code>, lines 264–270, in “Frames, rulers and force attribution.”
+<strong>Formal status:</strong> The matrix derivative identity and the complete static-cloud example are Lean checked. This is a coordinate-frame warning, not a measurement-calibration certificate.</p>
+<p>For a differentiable orthogonal camera matrix $O(t)$ and physical connecting matrix $X(t)$, set $Y=OX$ and $\Omega_c=\dot O O^T$. Orthogonality gives $\dot O=\Omega_c O$. The checked product rule gives</p>
+<p>$$
+\dot Y=\Omega_cY+O\dot X,
+\qquad
+\ddot Y=O\ddot X+2\Omega_c\dot Y+(\dot\Omega_c-\Omega_c^2)Y.
+$$</p>
+<p>Rearranging yields the paper's correction $O\ddot X=\ddot Y-2\Omega_c\dot Y+(\Omega_c^2-\dot\Omega_c)Y$. Lean derives $\dot\Omega_c$ from the actual first and second derivatives of $O$; <code>rotating_camera_acceleration_identity</code> also proves that the named $\dot Y$ and $\ddot Y$ are the derivatives of the observed path. It does not simply assume the correction formula.</p>
+<p>For the source example, take a physically static $X=I_3$ and $O(t)=R_z(\omega t)$. Then $X&#x27;&#x27;=0$, so the physical tide is zero. Lean differentiates this exact rotation and proves</p>
+<p>$$
+-\ddot Y Y^{-1}=\operatorname{diag}(\omega^2,\omega^2,0),
+\qquad W_{\mathrm{naive}}=2\omega
+\begin{pmatrix}0&amp;-1&amp;0\\1&amp;0&amp;0\\0&amp;0&amp;0\end{pmatrix}.
+$$</p>
+<p>The apparent tide is nonzero when $\omega\ne0$, while the naively inferred skew record is constant. <code>rotating_camera_static_corrected_zero</code> applies the full camera correction and returns zero acceleration for the same path. These declarations and their derivative helpers are in <code>Continuance/TidalReconstruction/RotatingCamera.lean</code> and source-bound in the registry. Actual frame calibration and force attribution remain physical premises.</p>
+<h2>Time-dependent ruler and false tide</h2>
+<p><strong>Source:</strong> Frozen PUB03 <code>paper.tex</code>, lines 272–275, immediately after the rotating-camera example.
+<strong>Formal status:</strong> The general skew-scaling identity and exact exponential-ruler example are Lean checked.</p>
+<p>If the observed coordinates are $Y=s(t)X$, then $\dot Y=\dot sX+s\dot X$. Substitution into the same skew pairing cancels the two $s\dot sX^TX$ terms:</p>
+<p>$$
+W_Y=Y^T\dot Y-\dot Y^TY=s(t)^2\bigl(X^T\dot X-\dot X^TX\bigr)=s(t)^2W_X.
+$$</p>
+<p><code>ruler_observed_skew_scales</code> checks both the actual derivative of $Y$ and this identity for arbitrary differentiable real scales and square matrix paths, in every finite dimension. A time-varying scale therefore need not preserve a nonzero constant skew record.</p>
+<p>For the paper's warning case, $X=I_d$ and $s(t)=e^{ht}$. The physical acceleration and skew record are zero, but Lean differentiates the exact observed path twice and proves</p>
+<p>$$
+W_Y=0\quad\text{for all }t,
+\qquad -\ddot Y Y^{-1}=-h^2I_d.
+$$</p>
+<p>The inverse exists because $e^{ht}&gt;0$. Thus even a <strong>constant zero</strong> inferred skew record does not certify a fixed ruler; for $h\ne0$, the naive tide is false and nonzero. The checked declarations are in <code>Continuance/TidalReconstruction/RulerDrift.lean</code>. A common constant scale is covered by Proposition 4.2, while calibration of a physical ruler remains an external premise.</p>
+<h2>Whitened tidal representation</h2>
+<p><strong>Source:</strong> The paragraph immediately following Proposition 4.1 in <code>sources/PUB03/source/paper.tex</code>.
+<strong>Formal status:</strong> Lean checked under the stated positive-Gram, compatible-motion model. This is an unnumbered supporting claim; numbered coverage across the seven papers remains 65/66.</p>
+<p>The source states that</p>
+<p>$$C_W=G^{-1/2}B_WG^{-1/2}$$</p>
+<p>is orthogonally similar to $T$, with orthogonal factor $Q=XG^{-1/2}$.</p>
+<h2>Checked proof</h2>
+<ol>
+<li>For positive-definite $G$, define $S$ as the canonical positive square root of $G^{-1}$. Lean checks that $S$ is positive and symmetric, $S^2=G^{-1}$, $SGS=I$, and $S=(\sqrt G)^{-1}$. Thus $S$ is the manuscript's positive inverse square root.</li>
+<li>Set $Q=XS$. The actual Gram identity $X^TX=G$ gives $Q^TQ=S X^TX S=SGS=I$. Since $Q$ is square, $QQ^T=I$ too.</li>
+<li>Proposition 4.1 supplies the actual identity $B_W=X^TTX$. Hence $C_W=SB_WS=Q^TTQ$. This proves symmetry and exact equality of characteristic polynomials, so the ordinary eigenvalues agree with multiplicity.</li>
+</ol>
+<p>The source-level declaration <code>compatible_motion_whitened_tide</code> derives these identities for every time of an admitted compatible $C^2$ motion. Its helpers are <code>positiveGramInverseSqrt</code>, <code>positive_gram_inverse_sqrt_data</code>, <code>whitened_gram_factor_orthogonal</code>, and <code>whitened_material_tide_representation</code> in <code>Continuance/TidalReconstruction/Whitening.lean</code>. The registry binds the exact source paragraph and all five declarations to the transitive axiom audit in <code>verification/current-proof-receipt.json</code>. The manuscript's final sentence about implementation choices is numerical guidance; no numerical-performance claim follows from the algebraic theorem.</p>
+<p>Supplied numerical checks remain computational evidence with their recorded domains. They do not replace the general finite-dimensional proof.</p>
+<h2>Riccati equation and the trace bound</h2>
+<p><strong>Source:</strong> Frozen PUB03 <code>paper.tex</code>, lines 190–195. <strong>Formal status:</strong> The kinematic identities and their Gram-data link are Lean checked; the historical citation and physical measurement premise remain separate.</p>
+<p>Let $X(t)$ be an invertible twice differentiable matrix of labelled separations, with $V=\dot X$ and $\ddot X=-\mathsf T X$. Define the velocity gradient $L=VX^{-1}$, its symmetric part $D=(L+L^T)/2$, and its skew part $\Omega=(L-L^T)/2$. Differentiating the actual inverse and product gives</p>
+<p>$$
+\dot L=\ddot X X^{-1}-L^2,\qquad \dot L+L^2+\mathsf T=0.
+$$</p>
+<p>The cross terms between $D$ and $\Omega$ have zero trace. Because $\Omega^T=-\Omega$, $\operatorname{tr}(\Omega^2)=-\|\Omega\|_F^2$. Consequently</p>
+<p>$$
+\operatorname{tr}\mathsf T=-\frac{d}{dt}\operatorname{tr}L-\operatorname{tr}(D^2)+\|\Omega\|_F^2.
+$$</p>
+<p>This also makes the “shape data” statement explicit. Put $G=X^TX$ and $H=X^TV+V^TX=\dot G$.</p>
+<p>The checked similarity identity $G^{-1}H=X^{-1}(L+L^T)X$ implies</p>
+<p>$$
+\operatorname{tr}L=\tfrac12\operatorname{tr}(G^{-1}H),\qquad
+\operatorname{tr}(D^2)=\tfrac14\operatorname{tr}\bigl((G^{-1}H)^2\bigr).
+$$</p>
+<p>Thus the observed Gram history fixes the first two terms when its required derivatives exist; the nonnegative rotation norm gives the sign of the trace difference. The separately checked pairing identity is $W=X^TV-V^TX=2X^T\Omega X$. These statements use actual invertible matrix motion and the Jacobi equation. They do not infer physical force attribution from the Gram data. Lean declarations are in <code>Continuance/TidalReconstruction/RiccatiTrace.lean</code>, including <code>velocity_gradient_hasDerivAt</code>, <code>velocity_gradient_trace_kinematics</code>, <code>gram_rate_fixes_velocity_trace</code>, and <code>gram_rate_fixes_symmetric_square</code>.</p>
+<h2>Force attribution and its physical premise</h2>
+<p><strong>Source:</strong> Frozen PUB03 <code>paper.tex</code>, line 274. <strong>Formal status:</strong> The linear force-gradient ambiguity is Lean checked; whether an apparatus is in free fall is an external physical premise.</p>
+<p>If a linear nongravitational force contributes $FX$ to acceleration, then $A=-\mathsf T X+FX$. For invertible $X$, interpreting the same acceleration as pure gravity gives $-AX^{-1}=\mathsf T-F$. If $\mathsf T$ and $F$ are symmetric, this apparent operator is also symmetric. For any symmetric shift $S$, replacing $(\mathsf T,F)$ by $(\mathsf T+S,F+S)$ leaves $A$ unchanged. The acceleration record therefore cannot identify the gravitational and force parts separately.</p>
+<p><code>Continuance/TidalReconstruction/ForceAttribution.lean</code> checks the apparent-operator formula, symmetry, and exact common-shift equality. Force calibration or a justified free-fall assumption must come from outside this inverse calculation; the proof makes no claim about a particular instrument.</p>
+<h2>Flat caustic and the attained error bound</h2>
+<p><strong>Source:</strong> Frozen PUB03 <code>paper.tex</code>, lines 344–359; the exact bound is Proposition 8.1. <strong>Formal status:</strong> The local calculation and bound attainment are Lean checked. The 19 October working manuscript explicitly states the approach interval; the frozen original retains its unqualified wording.</p>
+<p>Let $s=1-t$ and $X(t)=\operatorname{diag}(s,1,1)$. Lean differentiates this actual position path: $\dot X=\operatorname{diag}(-1,0,0)$ and $\ddot X=0$ at every time, including $t=1$. Its skew record is zero. The Gram data are</p>
+<p>$$
+G=\operatorname{diag}(s^2,1,1),\qquad
+H=\operatorname{diag}(-2s,0,0),\qquad
+K=\operatorname{diag}(2,0,0).
+$$</p>
+<p>For $0\leq t&lt;1$, Lean proves that $G$ is positive definite and its actual least eigenvalue is $\mu=s^2$. At $t=1$, $\det X=0$ and the square inverse is unavailable, although the full twice differentiable Jacobi state continues with zero acceleration. The statement $\lambda_{\min}(G)=s^2$ is <strong>local to the approach interval</strong>: for example, at $t=3$ the Gram diagonal is $(4,1,1)$, so its minimum is $1$.</p>
+<p><strong>Working-manuscript correction completed:</strong> the 19 October PDF states “On the approach interval $0\leq t&lt;1$, its Gram matrix has minimum eigenvalue $(1-t)^2$.” The build note gives its source hash, matched supplement and build receipt. The frozen delivered source remains unchanged and must be read with this explicit interval.</p>
+<p>The unperturbed material tide is exactly zero for $t\ne1$. Perturbing only $K$ by $E=\epsilon\operatorname{diag}(1,0,0)$ changes the material matrix by $-E/2$. Converting it through the invertible diagonal position gives</p>
+<p>$$
+\Delta\mathsf T=\operatorname{diag}\!\left(-\frac{\epsilon}{2s^2},0,0\right).
+$$</p>
+<p>For $0\leq t&lt;1$ and $\epsilon\geq0$, Lean proves the <strong>operator-norm equality</strong> $\|\Delta\mathsf T\|=\|E\|/(2\mu)=\epsilon/(2s^2)$. Thus this example attains the checked one-channel bound, while the true tidal operator remains zero. The growth is conditioning of the chosen probe arrangement; it is no curvature singularity in this mathematical model. The proof is in <code>Continuance/TidalReconstruction/CausticExample.lean</code>, with the final declarations <code>caustic_least_gram_eigenvalue</code>, <code>caustic_physical_tidal_error</code>, and <code>caustic_error_norm_eq_bound</code>.</p>
+<p>The supplied <code>caustic_sensitivity.csv</code> has <strong>303 model rows</strong>: 101 positive scales from $0.002$ to $1$, each at errors $10^{-8}$, $10^{-6}$ and $10^{-4}$. The source-hashed <code>tools/check_pub03_caustic_figure.py</code> checks every row against $\epsilon/(2s^2)$, the CSV and figure hashes against <code>FIGURE_LEDGER.json</code>, and the exact frozen formula. The maximum relative difference in the saved floating-point spectral output is $5.05\times10^{-8}$; the saved analytic bound agrees at the recorded floating-point precision. The source PNG was visually inspected: the three legible log-log curves and markers show model calculations, not measured instrument noise. Receipt: <code>verification/computations/PUB03-caustic-figure.json</code>.</p>
+<h2>Same-shape three-curve figure audit</h2>
+<p><strong>Source:</strong> current working PUB03 <code>paper.tex</code>, lines 214–243, including the caption for <code>same_shape_tides</code>. The exact family and tidal formula are Lean checked as Proposition 6.1. The corrected conditional slowing and opposite-rotation clauses have separate Lean bindings. The figure is a separate saved calculation.</p>
+<p><code>tools/check_pub03_same_shape_figure.py</code> source-hashes the current working caption, the <strong>201-row</strong> CSV, the plotting script and all PDF/SVG/PNG outputs against <code>FIGURE_LEDGER.json</code>. For every saved time $t=0,0.025,\ldots,5$, it checks the common length factor $s=1+0.2t$ and each printed trace $2\omega^2/s^4$ for $\omega=0,0.2,0.5$. It also checks the first and last plotted values. The maximum absolute roundoff in the saved values is <strong>0</strong> under the same binary floating-point operations used for this comparison. The source PNG was visually inspected: all three curves, markers, axes and legend are legible and distinguished by line pattern and marker as well as color. Receipt: <code>verification/computations/PUB03-same-shape-figure.json</code>. These are calculated Jacobi-model curves, not observations.</p>
+<h2>Regular-grid finite-sample illustration</h2>
+<p><strong>Source:</strong> Frozen PUB03 <code>paper.tex</code>, lines 379–384, Figure <code>finite_samples</code> and its caption. <strong>Formal status:</strong> The exact path and sample-time ambiguity are Lean checked; the saved numerical figure is separately audited.</p>
+<p>The two specified scale histories are $s_0(t)=1$ and $s_1(t)=1+\frac1{25}\sin^2(\pi t)$. Lean differentiates the second path twice and proves $1\leq s_1(t)\leq26/25$ for every real $t$. Its velocity is $\frac{2\pi}{25}\sin(\pi t)\cos(\pi t)$ and its acceleration is $\frac{2\pi^2}{25}\cos(2\pi t)$. The isotropic position and velocity matrices $X=s_1I_3$ and $\dot X=s_1&#x27;I_3$ have $W=0$. The reconstructed tidal trace is therefore</p>
+<p>$$
+\operatorname{tr}\mathsf T_1(t)=-\frac{6\pi^2}{25}\,
+\frac{\cos(2\pi t)}{1+\frac1{25}\sin^2(\pi t)}.
+$$</p>
+<p>At <strong>every integer</strong> $n$, Lean proves $s_1(n)=s_0(n)=1$ and $s_1&#x27;(n)=s_0&#x27;(n)=0$, while $\operatorname{tr}\mathsf T_1(n)=-6\pi^2/25\ne0=\operatorname{tr}\mathsf T_0(n)$. This includes all five marked sample times $0,1,2,3,4$ and explains why equal snapshots, even with the same first derivatives, do not determine the tide. The general arbitrary-finite-set claim is separately proved in Proposition 9.1's proof; this sinusoidal curve is one readable illustration.</p>
+<p><code>Continuance/TidalReconstruction/RegularGridFigure.lean</code> contains the exact derivative, skew, trace and integer-sample proofs. The source-hashed <code>tools/check_pub03_finite_grid_figure.py</code> checks all <strong>401</strong> saved rows at step $0.01$ against the caption formula, confirms the five marked nodes and half-integer peaks, and matches the CSV, plotting script and PDF/SVG/PNG to <code>FIGURE_LEDGER.json</code>. The saved values agree with an independent Python formula evaluation at their stored floating-point precision. The working manuscript contains the source figure; its PNG was inspected and its dashed constant curve, orange ripple and green sample markers are legible. These are calculated model curves, not instrument observations. Receipt: <code>verification/computations/PUB03-finite-grid-figure.json</code>.</p>
+<h2>Reproduction and bounded literature comparison</h2>
+<p><strong>Source:</strong> Frozen PUB03 <code>paper.tex</code>, lines 387–394. <strong>Evidence status:</strong> The execution counts and source identities are checked against dated receipts; the three cited prior works support a bounded comparison. Neither a test count nor this reading establishes novelty or independent replication.</p>
+<table>
+<thead>
+<tr>
+<th>Source statement</th>
+<th>Dated evidence and limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thirty dedicated methods in normal and optimized modes</td>
+<td>The supplied <code>audit/execution.json</code> records both runs on <strong>10 October 2026</strong>, exit 0, with the same 30 named methods, zero failures and unchanged source hashes. Separate <code>verification/computations/PUB03-opt0.json</code> and <code>PUB03-opt1.json</code> record successful <strong>11 October</strong> reruns against matching source bytes. These are earlier executions, not runs performed by this audit.</td>
+</tr>
+<tr>
+<td>Fourteen selected inherited methods</td>
+<td><code>audit/inherited_selected.json</code> records 14 passing selected Pass05 methods on disposable copies, with before/after hashes equal. It explicitly excludes the rest of Pass05 and external replication. These methods overlap the dedicated scientific themes; the paper does not count them as 44 independent discoveries.</td>
+</tr>
+<tr>
+<td>72, 120, 240 and 301</td>
+<td>Both saved dedicated test modes record <strong>72</strong> exact rational states, <strong>120</strong> generalized-spectrum cases, <strong>240</strong> joint-perturbation cases and <strong>301</strong> forward/inverse times. These are finite implementation checks. The 301-time comparison uses separately specified forward and inverse differential equations in one declared runtime.</td>
+</tr>
+</tbody>
+</table>
+<p><code>tools/check_pub03_provenance.py</code> checks the frozen paragraph, saved stdout/stderr digests, mode and method sets, the four counts, inherited before/after source hashes, and the 11 October receipt-to-source hashes. Its current result is <code>verification/computations/PUB03-provenance-audit.json</code>. This reconciliation reads prior results; it does not rerun the 30 or 14 methods. The general inverse, trace, stability and bound claims rest on their Lean proof packages rather than these counts.</p>
+<p>The manuscript cites three distinct lines of prior work. <a href="https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/deliver/index/docId/57844/file/57844.pdf">Eschenburg and O’Sullivan (1980)</a>, Section 2, explicitly gives a parallel Jacobi-tensor Wronskian and the Riccati equation. <a href="https://link.springer.com/article/10.1140/epjc/s10052-018-6133-1">Cariglia et al. (2018)</a>, Section 4, use invariant Wronskians to construct conserved quantities and discuss integrability of the Jacobi system. <a href="https://journals.aps.org/prd/abstract/10.1103/PhysRevD.93.044073">Puetzfeld and Obukhov (2016)</a> describe curvature determination from test-body deviation data; the publisher abstract supports this broad description, while a clause-level comparison to the full methods still needs specialist review. The paper’s complete-positive-Gram-plus-initial-skew inverse is a <strong>specific formulation relative to these cited works</strong>. This three-source audit does not establish that no earlier equivalent inverse exists. The paper appropriately leaves a specialist comparison open before submission.</p>
+<h2>Inventory and review</h2>
+<p>The current working source-line map covers the remaining clauses outside the eleven checked numbered results and nine registered supporting claims. A source sentence may restate a proved theorem, but a separate example still needs its own evidence review. The historical frozen-source work candidates below remain as provenance, not as the current status count.</p>
+<table>
+<thead>
+<tr>
+<th>Frozen PUB03 location</th>
+<th>Claim or evidence to review</th>
+<th>Current gate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lines 37–55</td>
+<td>Physical units, curvature convention and conversion from raw radar ranges to tangent-space separations</td>
+<td>Exact input contract mapped above; physical calibration/conversion certificate remains open</td>
+</tr>
+<tr>
+<td>Line 274</td>
+<td>Free-fall and force calibration</td>
+<td>Mathematical gradient ambiguity checked; physical premise still needs external evidence</td>
+</tr>
+<tr>
+<td>Lines 344–359</td>
+<td>Caustic minimum-eigenvalue wording</td>
+<td>Exact local calculation, figure provenance and corrected working edition checked; frozen wording still needs the interval when cited</td>
+</tr>
+<tr>
+<td>Lines 387–399</td>
+<td>Literature comparison and contribution scope</td>
+<td>Three cited sources and computational receipts mapped above; broader prior-art and specialist review pending</td>
+</tr>
+</tbody>
+</table>
+<p>The inventory is a review map, not a completion claim. Independent specialist review, physical measurement validation, and full-page native Obsidian visual inspection remain open.</p>
+<p>Numbered result map · Evidence labels · All packages</p></body></html>

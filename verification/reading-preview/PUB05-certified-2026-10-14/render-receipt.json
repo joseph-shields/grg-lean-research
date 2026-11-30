@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "files": [
+    {
+      "source": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB05 - Two-Spin State Reconstruction from One-Spin Readout.md",
+      "source_sha256": "1c464bba8028fb5174919142ce19b3784ecabca897ecc2145b738a6e3020c3c8",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/reading-preview/PUB05-certified-2026-10-14/PUB05 - Two-Spin State Reconstruction from One-Spin Readout.html",
+      "math_expressions": 264,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/Continuance_Papers_Obsidian/Supplements/PUB05 - Verification Supplement.md",
+      "source_sha256": "7462fbc153047fc9df9f9ba48fd3f550507658d835cf463251d7390299f75a4e",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/reading-preview/PUB05-certified-2026-10-14/PUB05 - Verification Supplement.html",
+      "math_expressions": 102,
+      "math_ready": true,
+      "math_error_count": 0
+    }
+  ],
+  "scope": "Standalone Markdown/MathJax rendering; native Obsidian full-page QA separate."
+}

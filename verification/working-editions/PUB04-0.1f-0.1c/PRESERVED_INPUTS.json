@@ -1,0 +1,26 @@
+{
+  "paper.tex": {
+    "source": "/home/joe/Work/continuance-proof-packages/sources/PUB04/source/paper.tex",
+    "sha256": "2b8c329dcbe9e143a7cada3752801693391217233acb1abafde22a6592fe589b"
+  },
+  "supplement.tex": {
+    "source": "/home/joe/Work/continuance-proof-packages/sources/PUB04/source/supplement.tex",
+    "sha256": "a0c55173d7cc904df3786864440391a3470bac39384ab5b39d7594515446edd7"
+  },
+  "parent_identity.tex": {
+    "source": "/home/joe/Work/continuance-proof-packages/sources/PUB04/source/parent_identity.tex",
+    "sha256": "01600985bac7830795bef5462b79bfc28c89a06e96c89f7a3b0854747de171bc"
+  },
+  "paper.md": {
+    "source": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md",
+    "sha256": "23c96c600757e2ce089598d6ec2295411c492a0800fa15f635396dbc8c243169"
+  },
+  "parent.pdf": {
+    "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Working manuscript 2026-10-18-0.1f.pdf",
+    "sha256": "b98640b9e529c97bc4ad95e2a394e4dca6da4d7a9da632331f050f69e141b5a6"
+  },
+  "supplement.pdf": {
+    "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Working supplement 2026-10-20-0.1c.pdf",
+    "sha256": "b8f8fd9e3527fff3da9da02dd32c046529445e3dc345b7043308b85873abeda0"
+  }
+}

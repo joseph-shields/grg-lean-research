@@ -1,0 +1,27 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1186:8: error(lean.unknownIdentifier): Unknown identifier `planeBlockSpace`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1193:39: error(lean.unknownIdentifier): Unknown identifier `planeBlockSpace`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1202:12: error(lean.unknownIdentifier): Unknown identifier `planeBlockSpace`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1205:12: error(lean.unknownIdentifier): Unknown identifier `plane_block_spaces_iSup_eq_top`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1209:6: error: Type mismatch
+  htop Submodule.mem_top
+has type
+  v ∈ L.ker
+but is expected to have type
+  (L v).ofLp i✝ = (0 v).ofLp i✝
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1212:6: error: Type mismatch: After simplification, term
+  hL
+ has type
+  planeTensorEuclideanAction ↑↑Q = 0
+but is expected to have type
+  planeTensorEuclideanAction ↑↑Q = planeTensorEuclideanAction 0
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1216:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?f (?a - ?b)
+in the target expression
+  (planeKernelBlockParameters ell) (A - B) = 0
+
+ι : Type u_1
+ell : ι → Vector3
+zero_of_parameters : ∀ (Q : ↥(planeObservation ell).ker), (planeKernelBlockParameters ell) Q = 0 → Q = 0
+A B : ↥(planeObservation ell).ker
+h : (planeKernelBlockParameters ell) A = (planeKernelBlockParameters ell) B
+⊢ (planeKernelBlockParameters ell) (A - B) = 0

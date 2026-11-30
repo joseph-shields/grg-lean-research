@@ -1,0 +1,19 @@
+✔ [1897/1900] Built Continuance.NumberOcean.DualExamples (972ms)
+✖ [1898/1900] Building Continuance.NumberOcean.QuadraticQuotient (1.4s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/NumberOcean/QuadraticQuotient.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/NumberOcean/QuadraticQuotient.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/NumberOcean/QuadraticQuotient.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/NumberOcean/QuadraticQuotient.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/NumberOcean/QuadraticQuotient.setup.json --json
+error: Continuance/NumberOcean/QuadraticQuotient.lean:178:2: ring failed, ring expressions not equal
+R : Type u_1
+inst✝ : CommRing R
+coefficient : R
+relation :
+  AdjoinRoot.root (quadraticPolynomial coefficient) * AdjoinRoot.root (quadraticPolynomial coefficient) =
+    1 +
+      (algebraMap R (AdjoinRoot (quadraticPolynomial coefficient))) coefficient *
+        AdjoinRoot.root (quadraticPolynomial coefficient)
+⊢ -(AdjoinRoot.root (quadraticPolynomial coefficient) * (AdjoinRoot.of (quadraticPolynomial coefficient)) coefficient) +
+      AdjoinRoot.root (quadraticPolynomial coefficient) *
+        (algebraMap R (AdjoinRoot (quadraticPolynomial coefficient))) coefficient =
+    0
+Some required targets logged failures:
+- Continuance.NumberOcean.QuadraticQuotient
+error: build failed

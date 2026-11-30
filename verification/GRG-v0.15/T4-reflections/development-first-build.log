@@ -1,0 +1,17 @@
+✖ [3190/3190] Building Continuance.GRG.RootCarrier (25s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/GRG/RootCarrier.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/GRG/RootCarrier.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/GRG/RootCarrier.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/GRG/RootCarrier.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/GRG/RootCarrier.setup.json --json
+error: Continuance/GRG/RootCarrier.lean:222:9: Unknown constant `Finset.sum_mul_self_eq_zero_iff.mp`
+info: Continuance/GRG/RootCarrier.lean:244:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+error: Continuance/GRG/RootCarrier.lean:238:67: unsolved goals
+normal vector : Fin 8 → ℚ
+hn : normal ≠ 0
+hnorm : rationalDot normal normal ≠ 0
+⊢ rationalDot vector normal = (rationalDot normal normal * ∑ x, vector x * normal x) * (∑ x, normal x ^ 2)⁻¹
+Some required targets logged failures:
+- Continuance.GRG.RootCarrier
+error: build failed

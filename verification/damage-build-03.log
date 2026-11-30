@@ -1,0 +1,40 @@
+✖ [1918/1920] Building Continuance.ScheduledRecovery.Damage (1.2s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Damage.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Damage.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Damage.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Damage.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Damage.setup.json --json
+error: Continuance/ScheduledRecovery/Damage.lean:80:12: Unknown constant `Finset.sdiff_eq_empty.mpr`
+error: Continuance/ScheduledRecovery/Damage.lean:80:6: `simp` made no progress
+error: Continuance/ScheduledRecovery/Damage.lean:124:10: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  min budget remaining.card
+in the target expression
+  remaining.card - firstCount ≤ budget
+
+case neg
+Index : Type u_1
+Symbol : Type u_2
+inst✝² : Fintype Index
+inst✝¹ : DecidableEq Index
+inst✝ : DecidableEq Symbol
+left right : Index → Symbol
+budget erasureCount : ℕ
+erasure_admitted : erasureCount ≤ Fintype.card Index
+enough_damage : (differingPositions left right).card ≤ 2 * budget + erasureCount
+differences : Finset Index := differingPositions left right
+erased : Finset Index
+erased_card : erased.card = erasureCount
+remaining_bound : (differences \ erased).card ≤ 2 * budget
+remaining : Finset Index := differences \ erased
+firstCount : ℕ := min budget remaining.card
+firstPart : Finset Index
+first_subset : firstPart ⊆ remaining
+first_card : firstPart.card = firstCount
+received : Index → Symbol := fun index => if index ∈ firstPart then left index else right index
+first_not_erased : ∀ index ∈ firstPart, index ∉ erased
+right_errors_subset : substitutionPositions erased received right ⊆ firstPart
+left_errors_subset : substitutionPositions erased received left ⊆ remaining \ firstPart
+first_card_bound : firstPart.card ≤ budget
+remaining_card : remaining.card ≤ 2 * budget
+small : ¬remaining.card ≤ budget
+cap : min budget remaining.card = budget
+⊢ remaining.card - firstCount ≤ budget
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Damage
+error: build failed

@@ -1,0 +1,1 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1082:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Quotient.out', which is 'noncomputable'

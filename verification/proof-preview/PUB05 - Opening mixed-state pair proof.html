@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Opening mixed-state pair proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 — opening mixed-state pair</h1>
+<p><strong>Source:</strong> current working paper 0.1c, lines 24–39 and Figure 1. <strong>Status:</strong> Lean checked as supporting claim <code>PUB05/OPENING-MIXED-PAIR</code>; all 241 saved plotted rows pass a separate finite calculation check.</p>
+<p>Numbered proofs · Supporting claims · Source-line inventory</p>
+<h2>What the example says</h2>
+<p>The paper uses two states with the exact coefficient $\epsilon=1/5$:</p>
+<p>$$
+\rho_\pm=\tfrac14\bigl[I_4\pm\tfrac15(X\otimes X+Y\otimes Y-Z\otimes Z)\bigr].
+$$</p>
+<p>Both are positive with trace one and zero first- and second-spin Bloch vectors. They are distinct because their $T_{xx}$ correlations have opposite signs. The first three preparations (identity and positive quarter-turns about $x,y$) produce the <strong>zero full first-spin vector at every exchange phase</strong>. The $z$ quarter-turn gives</p>
+<p>$$
+a_{+}(\tau)=(0,0,\tfrac15\sin\tau),\qquad
+a_{-}(\tau)=(0,0,-\tfrac15\sin\tau).
+$$</p>
+<p>These statements concern separately prepared copies of the unknown state under the paper's specified exchange Hamiltonian and first-spin gates. They are theoretical ensemble means.</p>
+<h2>Why the states are physical</h2>
+<p><code>OpeningPair.lean</code> identifies both explicit Pauli expressions with their real Bloch-coordinate density matrices. It rewrites four times each state as a positive sum. For the plus state the sum is</p>
+<p>$$
+\tfrac25 I_4+\tfrac15(I_4+X\otimes X)
++\tfrac15(I_4+Y\otimes Y)+\tfrac15(I_4-Z\otimes Z).
+$$</p>
+<p>The minus state reverses the three Pauli-pair signs. Each $I_4\pm\sigma_i\otimes\sigma_i$ is positive semidefinite by the previously checked Pauli-pair projector theorem; all coefficients are nonnegative. Lean checks the exact matrix equality and both trace-one identities. The vanishing local Bloch coefficients give maximally mixed individual spins.</p>
+<h2>Why the histories have these values</h2>
+<p>Lean multiplies the two exact correlation matrices by each active quarter-turn rotation and evaluates the oriented antisymmetric correlation. The identity, $x$ and $y$ cases are zero; the $z$ cases are $(0,0,\pm1/5)$. The checked free-history equation multiplies those vectors by $\sin\tau$ because both marginal vectors vanish.</p>
+<p><code>opening_pair_physical_histories</code> then invokes the checked unitary preparation bridge for the identity and the three concrete two-by-two quarter-turn gates. It concludes all eight <strong>physical first-spin vector histories</strong>, rather than assuming the Bloch rotations are realizable. The theorem relies on the stated ideal unitary model; apparatus realization and calibration are separate physical inputs.</p>
+<h2>Figure 1 data</h2>
+<p>The source figure registry binds <code>data/hidden_pair.csv</code>, its generator and the rendered image hashes. <code>tools/check_pub05_opening_figure.py</code> checks all 241 saved phase rows against zero first-three norms and $\pm\sin(\tau)/5$. The largest absolute deviation is recorded in <code>verification/computations/PUB05-opening-pair-figure.json</code>, with tolerance $2\times10^{-15}$. This finite floating-point check ties the <strong>calculated illustration</strong> to the Lean-proved analytic formula; it is not observational validation.</p>
+<p><strong>Lean source:</strong> <code>Continuance/SpinReadout/OpeningPair.lean</code> · <strong>Full proof receipt:</strong> <code>verification/current-proof-receipt.json</code> · <strong>Figure receipt:</strong> <code>verification/computations/PUB05-opening-pair-figure.json</code>.</p></body></html>

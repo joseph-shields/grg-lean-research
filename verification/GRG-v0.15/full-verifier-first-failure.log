@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/joe/Work/continuance-proof-packages/tools/verify.py", line 832, in <module>
+    main()
+    ~~~~^^
+  File "/home/joe/Work/continuance-proof-packages/tools/verify.py", line 649, in main
+    projection_runtime = projection_runtime_certificate_check(verify_existing=True)
+  File "/home/joe/Work/continuance-proof-packages/tools/certify_pub05_projection.py", line 251, in run_check
+    raise RuntimeError("Fresh source certificates differ from the kernel witness file")
+RuntimeError: Fresh source certificates differ from the kernel witness file

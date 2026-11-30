@@ -1,0 +1,56 @@
+{
+  "edition": "PUB03 working manuscript and matched supplement 0.1p, 19 October 2026",
+  "source_identity": "Frozen delivered PUB03 original preserved; only working source corrected on 0<=t<1",
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17",
+    "biber_binary_sha256": "ff87e30fbc1958acf16a1772973d40eeb7635a9d5ea59f5162df549802c611df"
+  },
+  "build_command": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH tectonic -C --keep-logs --keep-intermediates -o .. paper.tex (then supplement.tex), from isolated workspace",
+  "build_exit_codes": {
+    "paper_final": 0,
+    "supplement_final": 0
+  },
+  "inputs_sha256": {
+    "sources/PUB03/source/paper.tex": "c26a93af0de5c2f0bfeb562151346b6793e2c29ac1168cc70e930cfa8c5242a8",
+    "sources/PUB03/source/supplement.tex": "b44383e1ec79f766c38f09a0c1b6c5641d0181eb9cdf211ff704eb966d9dbacd",
+    "sources/PUB03/source/parent_identity.tex": "9d926c3953cbe4ba730505d4e7cda20f198b8428710206be3b785cadca6c466b",
+    "sources/PUB03/source/references.bib": "09e4afea70d07fe720d215be039ad2eccfe833ec4754f12e9b7aac862701ac75",
+    "sources/PUB03/tex/continuancepaper.sty": "983a926dbe2a74cfa0fdd84409a3d6d36c47547576906c491f4f40b8312c3de5",
+    "sources/PUB03/tex/continuance-evidence.sty": "1b69b520c7b8c60bc629ab7030988dd1f2b6969d2fd557fded8ec7597961e694",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/workspace/paper.tex": "c26a93af0de5c2f0bfeb562151346b6793e2c29ac1168cc70e930cfa8c5242a8",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/workspace/supplement.tex": "b44383e1ec79f766c38f09a0c1b6c5641d0181eb9cdf211ff704eb966d9dbacd",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/workspace/source/parent_identity.tex": "9d926c3953cbe4ba730505d4e7cda20f198b8428710206be3b785cadca6c466b"
+  },
+  "outputs_sha256": {
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/paper.pdf": "49da49e45d8d13b24028ddede8591814a7dc50497e50d15edc0e223ea2cad837",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/supplement.pdf": "20f9443692bf45cddd8d52d121bb81e13e335097e068a8d8dfc04bc500545ca2",
+    "docs/PUB03 - Working manuscript 2026-10-19-caustic.pdf": "49da49e45d8d13b24028ddede8591814a7dc50497e50d15edc0e223ea2cad837",
+    "docs/PUB03 - Working supplement 2026-10-19-caustic.pdf": "20f9443692bf45cddd8d52d121bb81e13e335097e068a8d8dfc04bc500545ca2"
+  },
+  "final_log_scans": {
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/paper.log": {
+      "overfull": 0,
+      "undefined citation": 0,
+      "undefined reference": 0,
+      "missing character": 0
+    },
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/supplement.log": {
+      "overfull": 0,
+      "undefined citation": 0,
+      "undefined reference": 0,
+      "missing character": 0
+    }
+  },
+  "pdf_pages": {
+    "paper": 14,
+    "supplement": 7
+  },
+  "pdf_text_checks": {
+    "paper_page_11": "On the approach interval 0 <= t < 1, its Gram matrix has minimum eigenvalue (1-t)^2; checked by pdftotext -layout and visual inspection",
+    "supplement_page_2": "Parent PDF SHA-256 printed and matched; checked by pdftotext -layout and visual inspection"
+  },
+  "visual_qa": "Rendered and visually inspected paper page 11 and supplement pages 1-2 at 135 dpi; legible. Other pages and native Obsidian view not inspected for this edition.",
+  "earlier_attempts": "First paper wrapper used zsh read-only variable status and exited 1 although PDF was produced; exact Tectonic build rerun exited 0. Initial supplement had 0.78pt overfull box from parent filename in texttt; changed to path and rebuilt, final log clean.",
+  "limitations": "PDF build and source identity are distinct from proof. Lean/claim registry and full verifier recorded separately. Original computational experiments were not rerun for this edition."
+}

@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "evidence_type": "independent exact-rational and 80-digit Decimal calculation of the finite model example",
+  "source_sha256": "242338804c9928e2dd15d3d1d888f992042ae2791b030bccc105820ed1293e48",
+  "input_sha256": {
+    "data/roots_doubled.csv": "fec9758f0acabc2bf822ebb253af71fbc4dad944890ef233ece63de905a4ecf6",
+    "data/projector_class_table.csv": "db63dd73f215f4260cb2391f4b80616344fd0377eaa54a22b3f7dd92fe06c5aa",
+    "data/preparations_exact.json": "94023d08dabf96a6f329385e0dd2e2cdce7a963eb444140670f5635361ee0efb",
+    "data/endpoint_recovery.json": "aa8751700f1c2f4ea30434d82ac520136f173487e09e536d2cb02e808df07c8d"
+  },
+  "root_count": 240,
+  "class_population": [
+    1,
+    56,
+    126,
+    56,
+    1
+  ],
+  "decimal_precision": 80,
+  "parameters": {
+    "R": "1/5",
+    "mu": "1",
+    "eta": "1/20",
+    "depth_a": "10",
+    "depth_b": "10",
+    "radius_a": "1/20",
+    "radius_b": "1/20"
+  },
+  "balanced_coefficient": "2.2316543466268792397559440403779306502337802652949745470963406432040106371271303",
+  "optimal_coefficient": "0.037190464014294250567809189181596376125465672759859164229220043823691425072522944",
+  "ratio": "60.006090426006439382202705066831384844412715458981006802628925353404460237727983",
+  "max_saved_absolute_difference": "2.4602440559596220693497662197347050254529036593567959893628728697E-15",
+  "limitation": "Calculated finite-source model, not measured variance; Decimal transcendental evaluation is numerical, not a Lean proof or interval certificate."
+}

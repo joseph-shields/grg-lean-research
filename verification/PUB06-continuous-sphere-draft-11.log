@@ -1,0 +1,7 @@
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:163:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  Real.sin (Real.pi * 8)
+in the target expression
+  (2 * Real.pi - 0) / 8 - (Real.sin (4 * (2 * Real.pi)) - Real.sin (4 * 0)) / 32 = Real.pi / 4
+
+h8 : Real.sin (Real.pi * 8) = 0
+⊢ (2 * Real.pi - 0) / 8 - (Real.sin (4 * (2 * Real.pi)) - Real.sin (4 * 0)) / 32 = Real.pi / 4

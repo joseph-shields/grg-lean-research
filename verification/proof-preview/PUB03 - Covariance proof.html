@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB03 - Covariance proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB03 — constant basis, ruler and clock covariance</h1>
+<p><strong>Result:</strong> Proposition 4.2.
+<strong>Formal status:</strong> Lean checked under the stated mathematical model. The exact source statement and all clauses are bound in the claim registry.</p>
+<h2>Statement and data</h2>
+<p>Let $G$ be an entrywise $C^2$, positive-definite Gram history on the admitted non-singleton interval. A compatible Jacobi motion has $G=X^TX$, velocity $V=X&#x27;$, symmetric tide $T$, equation $V&#x27;=-TX$, and constant skew record $W=X^TV-V^TX$. Put $H=G&#x27;$ and $K=G&#x27;&#x27;$, with within-interval derivatives at included endpoints, and</p>
+<p>$$B_W=\tfrac14(H-W)G^{-1}(H+W)-\tfrac12K.$$</p>
+<p>The proposition concerns three <strong>constant</strong> conversions. An invertible material basis $S$ sends $X$ to $XS$. A positive ruler factor $\ell$ sends $X$ to $\ell X$. A positive clock factor $b$ writes the same history at $\tau=bt$. The last conversion changes tidal eigenvalues by $b^{-2}$.</p>
+<h2>Checked proof</h2>
+<h3>1. Constant material basis</h3>
+<p>Set $X_S=XS$, $V_S=VS$ and $G_S=S^TGS$. Because $S$ is constant, Lean derives $X_S&#x27;=V_S$ and $V_S&#x27;=-TX_S$ from the actual motion. Entrywise $C^2$ regularity, positive definiteness of $G_S$, and the compatible-motion fields are retained. The canonical derivatives and conserved record obey</p>
+<p>$$H_S=S^THS,\qquad K_S=S^TKS,\qquad W_S=S^TWS.$$</p>
+<p>The proof of $H_S$ and $K_S$ identifies the actual within-interval derivatives, including at admitted endpoints. It does not insert transformed derivatives as independent assumptions.</p>
+<h3>2. Material formula and complete spectrum</h3>
+<p>The nonsingular inverse of $S^TGS$ is $S^{-1}G^{-1}(S^T)^{-1}$. Substituting the transformed $G,H,K,W$ in the explicit material formula and cancelling these inverse factors gives</p>
+<p>$$B_{W,S}=S^TB_WS.$$</p>
+<p>The checked material identity from Proposition 4.1 identifies $B_W=X^TTX$. Thus $B_{W,S}=(XS)^TT(XS)$. Its generalized characteristic polynomial has the same roots as $\chi_T$, <strong>including algebraic multiplicities</strong>. The tide is the same physical matrix under this material coordinate change.</p>
+<p>A general $S$ is an algebraic change of connecting-vector coordinates. The proof does not require it to be a physically performed relabelling of probes.</p>
+<h3>3. Common ruler</h3>
+<p>Take $S=\ell I$ with $\ell&gt;0$. Lean proves this basis is invertible, and $S^TMS=\ell^2M$ for every material matrix $M$. Applying the complete basis result gives $G,H,K,W,B_W\mapsto\ell^2(G,H,K,W,B_W)$ while the full tidal root multiset stays fixed. The explicit material formula's ruler scaling is also checked directly.</p>
+<h3>4. Clock reparameterization</h3>
+<p>Define $I_b=\{\tau: \tau/b\in I\}$ and $s=\tau/b$. Lean checks that $I_b$ retains the non-singleton interval property and that the rescaled positive Gram history remains $C^2$. The rescaled compatible motion is</p>
+<p>$$X_b(\tau)=X(s),\qquad V_b(\tau)=b^{-1}V(s),\qquad T_b(\tau)=b^{-2}T(s).$$</p>
+<p>The within-interval chain rule gives $H_b(\tau)=b^{-1}H(s)$ and $K_b(\tau)=b^{-2}K(s)$, including included endpoints. Its actual constant skew record is $W_b=b^{-1}W$. Substitution into the explicit formula gives $B_{W,b}(\tau)=b^{-2}B_W(s)$.</p>
+<h3>5. Scale every eigenvalue with multiplicity</h3>
+<p>For any nonzero scalar $r$, Lean proves at the <strong>polynomial</strong> level that scaling the material matrix by $r$ while retaining $G$ rescales the generalized characteristic parameter. It then uses the polynomial root-multiset theorem to obtain</p>
+<p>$$\operatorname{roots}p_{rB_W,G}
+=\operatorname{map}(\lambda\mapsto r\lambda,\operatorname{roots}p_{B_W,G}),$$</p>
+<p>with multiplicity. Taking $r=b^{-2}$ and Proposition 4.1's exact root equality proves that every tidal eigenvalue of the clock-converted motion is $b^{-2}$ times its original value. This is an exact finite-dimensional result for the stated model.</p>
+<h2>Lean correspondence and limits</h2>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Checked declarations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Basis preserves the admitted model</td>
+<td><code>entrywise_C2_basis_congruence</code>, <code>positive_gram_basis_congruence</code>, <code>compatibleMotionInBasis</code>, <code>compatible_motion_basis_admitted</code></td>
+</tr>
+<tr>
+<td>Actual $G,H,K,W,B_W$ congruence and spectrum</td>
+<td><code>canonical_gram_derivatives_basis</code>, <code>relative_motion_pairing_basis</code>, <code>material_form_basis_covariance</code>, <code>compatible_motion_material_basis_covariance</code></td>
+</tr>
+<tr>
+<td>Ruler factor and unchanged spectrum</td>
+<td><code>ruler_basis_congruence</code>, <code>ruler_basis_isUnit</code>, <code>compatible_motion_ruler_covariance</code></td>
+</tr>
+<tr>
+<td>Clock interval, derivatives, record and compatible motion</td>
+<td><code>clock_interval_source_shape</code>, <code>canonical_gram_derivatives_clock</code>, <code>relative_motion_pairing_clock</code>, <code>compatibleMotionInClock</code>, <code>compatible_motion_clock_admitted</code></td>
+</tr>
+<tr>
+<td>Clock material and full spectral scaling</td>
+<td><code>material_form_clock_scale</code>, <code>material_pencil_uniform_scale</code>, <code>compatible_motion_clock_covariance</code></td>
+</tr>
+</tbody>
+</table>
+<p>All declarations are in <code>Continuance/TidalReconstruction/Covariance.lean</code>; <code>verification/current-proof-receipt.json</code> records the full build, statement binding and transitive axiom audit. This proof establishes mathematical covariance within the manuscript's idealized model. Independent mathematical review, physical measurement validation and actual full-page Obsidian viewing remain open.</p>
+<p>PUB03 package · Whitening support · Evidence labels</p></body></html>

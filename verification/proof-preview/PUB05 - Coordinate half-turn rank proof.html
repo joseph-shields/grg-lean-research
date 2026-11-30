@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Coordinate half-turn rank proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 — coordinate half-turn rank</h1>
+<p><strong>Source:</strong> current working paper 0.1c, line 148. <strong>Status:</strong> Lean checked as <code>PUB05/COORDINATE-HALF-TURN-RANK</code>.</p>
+<p>Numbered results · Supporting claims · Source-line map</p>
+<h2>The four preparations</h2>
+<p>The paper's concrete endpoint uses the identity followed by rotations through $\pi$ about the $x$, $y$ and $z$ axes. Lean evaluates their <strong>actual Rodrigues rotation matrices</strong>:</p>
+<p>$$
+R_x=\operatorname{diag}(1,-1,-1),\quad
+R_y=\operatorname{diag}(-1,1,-1),\quad
+R_z=\operatorname{diag}(-1,-1,1).
+$$</p>
+<p>These are half-turns, separate from the positive quarter-turn construction that reaches full rank fifteen.</p>
+<h2>Why the rank is twelve</h2>
+<p>The observation map takes all fifteen real Bloch coordinates to the two marginal vectors and the oriented correlation vector for each preparation. Lean proves that its kernel for these four settings is <strong>exactly</strong></p>
+<p>$$
+(a,b,T)=(0,0,\operatorname{diag}(d_x,d_y,d_z)),
+\qquad (d_x,d_y,d_z)\in\mathbb R^3.
+$$</p>
+<p>Every such diagonal perturbation is invisible because a diagonal half-turn times a diagonal correlation matrix is still diagonal. Conversely, the identity, $x$ half-turn and $y$ half-turn records force every off-diagonal entry to zero. The $z$ half-turn contributes no additional independent constraint. The kernel therefore has dimension three, so rank-nullity gives $15-3=12$.</p>
+<p>The existing prepared-history equivalence is specialized to these exact settings: equal finite records mean equal <strong>full exchange histories</strong> at every phase under the paper's model. Thus the twelve dimensions refer to the stated measurement contract, rather than only a sampled-time matrix.</p>
+<p><strong>Lean source:</strong> <code>Continuance/SpinReadout/HalfTurnRank.lean</code> · <strong>Verified claim record:</strong> <code>PUB05/COORDINATE-HALF-TURN-RANK</code> in <code>claim-registry.json</code> · <strong>Full proof receipt:</strong> <code>verification/current-proof-receipt.json</code>.</p></body></html>

@@ -1,0 +1,12 @@
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:121:14: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:130:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:134:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:152:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:220:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:298:4: warning: Unused tactic linter: `change
+  M / (4 * Real.pi) * solidAngleIntegral obs +
+      M / (4 * Real.pi) * epsilon * solidAngleIntegral (fun n => (n ⬝ᵥ (A *ᵥ n)) * obs n) =
+    _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:337:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead

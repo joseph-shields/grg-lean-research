@@ -1,0 +1,31 @@
+✖ [1900/1902] Building Continuance.ScheduledRecovery.Fibres (1.5s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Fibres.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Fibres.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Fibres.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Fibres.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Fibres.setup.json --json
+error: Continuance/ScheduledRecovery/Fibres.lean:347:43: Unknown constant `OrderIso.toEquiv_eq_coe`
+warning: Continuance/ScheduledRecovery/Fibres.lean:348:55: `Fin.coe_cast` has been deprecated: Use `Fin.val_cast` instead
+error: Continuance/ScheduledRecovery/Fibres.lean:336:76: unsolved goals
+case e_a
+modulus coefficient : ℕ
+lags : List ℕ
+modulusCoefficient : ℤ
+coefficients : Fin (lagWeights coefficient lags).length → ℤ
+original :
+  ↑(commonDivisor modulus (lagWeights coefficient lags)) =
+    modulusCoefficient * ↑modulus + ∑ index, coefficients index * ↑((lagWeights coefficient lags).get index)
+indexEquiv : Fin lags.length ≃ Fin (lagWeights coefficient lags).length := (Fin.castOrderIso ⋯).toEquiv
+index : Fin lags.length
+⊢ coefficients ({ toFun := Fin.cast ⋯, invFun := Fin.cast ⋯, left_inv := ⋯, right_inv := ⋯ } index) *
+      ↑(recurrenceCoefficient coefficient lags[↑index]) =
+    coefficients ({ toFun := Fin.cast ⋯, invFun := Fin.cast ⋯, left_inv := ⋯, right_inv := ⋯ } index) *
+      ↑(recurrenceCoefficient coefficient
+          lags[↑({ toFun := Fin.cast ⋯, invFun := Fin.cast ⋯, left_inv := ⋯, right_inv := ⋯ } index)])
+warning: Continuance/ScheduledRecovery/Fibres.lean:348:55: This simp argument is unused:
+  Fin.coe_cast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [indexEquiv, Fin.castOrderIso, OrderIso.toEquiv_eq_coe, lagWeights, List.get_eq_getElem,
+    List.getElem_map]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Fibres
+error: build failed

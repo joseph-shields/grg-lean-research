@@ -1,0 +1,43 @@
+✖ [1909/1911] Building Continuance.ScheduledRecovery.Separation (1.3s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Separation.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Separation.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Separation.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Separation.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Separation.setup.json --json
+error: Continuance/ScheduledRecovery/Separation.lean:309:12: typeclass instance problem is stuck
+  ZeroHomClass ?m.785 ?m.783 ?m.784
+
+Note: Lean will not try to resolve this typeclass instance problem because the first, fourth, fifth, and sixth type arguments to `ZeroHomClass` are metavariables. These arguments must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+error: Continuance/ScheduledRecovery/Separation.lean:310:6: Type mismatch
+  map_one ?m.798
+has type
+  ?m.798 1 = 1
+but is expected to have type
+  (updateMatrix ↑coefficient).map (⇑(ZMod.castHom divides (ZMod divisor))) ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩) =
+    updateMatrix (↑coefficient) ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩)
+error: Continuance/ScheduledRecovery/Separation.lean:311:6: Type mismatch
+  map_one ?m.806
+has type
+  ?m.806 1 = 1
+but is expected to have type
+  (updateMatrix ↑coefficient).map (⇑(ZMod.castHom divides (ZMod divisor))) ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨0, ⋯⟩) =
+    updateMatrix (↑coefficient) ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨0, ⋯⟩)
+error: Continuance/ScheduledRecovery/Separation.lean:312:6: Type mismatch
+  map_natCast ?m.814 ?m.815
+has type
+  ?m.814 ↑?m.815 = ↑?m.815
+but is expected to have type
+  (updateMatrix ↑coefficient).map (⇑(ZMod.castHom divides (ZMod divisor))) ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩) =
+    updateMatrix (↑coefficient) ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩)
+error: Continuance/ScheduledRecovery/Separation.lean:493:79: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑(largestPrimeAcquisitionBucket modulus coefficient times)
+ b := ↑(largestAcquisitionBucket (↑coefficient) times)
+ c := ↑(acquisitionBucket (↑coefficient) times ↑⟨times base % samplingRank ↑coefficient, ⋯⟩)
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Separation
+error: build failed

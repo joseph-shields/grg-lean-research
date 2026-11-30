@@ -1,0 +1,45 @@
+{
+  "edition": "PUB03 working manuscript and matched supplement 0.1p, 19 October 2026",
+  "inputs_sha256": {
+    "sources/PUB03/source/paper.tex": "c26a93af0de5c2f0bfeb562151346b6793e2c29ac1168cc70e930cfa8c5242a8",
+    "sources/PUB03/source/supplement.tex": "b44383e1ec79f766c38f09a0c1b6c5641d0181eb9cdf211ff704eb966d9dbacd",
+    "sources/PUB03/source/parent_identity.tex": "9d926c3953cbe4ba730505d4e7cda20f198b8428710206be3b785cadca6c466b",
+    "sources/PUB03/source/references.bib": "09e4afea70d07fe720d215be039ad2eccfe833ec4754f12e9b7aac862701ac75",
+    "sources/PUB03/tex/continuancepaper.sty": "983a926dbe2a74cfa0fdd84409a3d6d36c47547576906c491f4f40b8312c3de5",
+    "sources/PUB03/tex/continuance-evidence.sty": "1b69b520c7b8c60bc629ab7030988dd1f2b6969d2fd557fded8ec7597961e694",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/workspace/paper.tex": "c26a93af0de5c2f0bfeb562151346b6793e2c29ac1168cc70e930cfa8c5242a8",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/workspace/supplement.tex": "b44383e1ec79f766c38f09a0c1b6c5641d0181eb9cdf211ff704eb966d9dbacd",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/workspace/source/parent_identity.tex": "9d926c3953cbe4ba730505d4e7cda20f198b8428710206be3b785cadca6c466b"
+  },
+  "outputs_sha256": {
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/paper.pdf": "49da49e45d8d13b24028ddede8591814a7dc50497e50d15edc0e223ea2cad837",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/supplement.pdf": "20f9443692bf45cddd8d52d121bb81e13e335097e068a8d8dfc04bc500545ca2",
+    "docs/PUB03 - Working manuscript 2026-10-19-caustic.pdf": "49da49e45d8d13b24028ddede8591814a7dc50497e50d15edc0e223ea2cad837",
+    "docs/PUB03 - Working supplement 2026-10-19-caustic.pdf": "20f9443692bf45cddd8d52d121bb81e13e335097e068a8d8dfc04bc500545ca2"
+  },
+  "receipts_and_patches_sha256": {
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/RECEIPT.json": "9e797a04e7f51ecfa16247e7302b1550c0e8050e6d5a17897768234dd53bdc76",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/paper.log": "13b2d2cc046982b7e2196c9e9648a7e5bed81862ea539aaebafa16770b1335ca",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/paper.blg": "006980b85b909eb44ada25fdb3acf3d31ea5bcf5f29c63387b3c784105ef475a",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/paper.bbl": "49352664513d5d7d238850c1b4659892b2c78d6f021c4a7104a2dcdb98ce49d1",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/paper-build.stdout.log": "a2fae188d5bf75fd8937e27142fe32a50d65c9f7686dac57229915bdc3470d1b",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/paper-build.stderr.log": "e8290f19681e0565713591080171a0e0c6c78b8a7f48151a644d8fdf781546f8",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/supplement.log": "dc5d1ebea20139b21e2896783f7d88109a4266b1c403eff24ef7bf2b3d7709a8",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/supplement.blg": "4c7f78de61ad25c27397f3478b1b137ff3f41c8e2a1fa00d73cceeea2bdb701c",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/supplement.bbl": "bda4c01e695774f017d3744bfe40be7450055366d4d7e490cba8f7c0bb827cd5",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/supplement-build.stdout.log": "617e5648e7506d6a22b5baeb5bf176d3baac0a27ff85ab1f1bea5ddd1597a7dd",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/supplement-build.stderr.log": "8ca0d3ca3a60cb48a71379ce5d03dbeef38f82b683f87ad3a077ffdea47a2f61",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/qa/paper-page-11.png": "2efef688d69389a8147ac1d7a4e9a49f5fbfd064eddffc6268b5d9230581edf1",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/qa/supplement-1.png": "c6b2bce5065829e0bee8cfec12730fd0a4fa6a2800c74d464f55b639bf8cf865",
+    "verification/pdf-build/PUB03-working-2026-10-19-caustic/qa/supplement-2.png": "d6f4821ece660405c4cac8a71acb06b2e4bc71b6253d46d0dc1dd8206f069e69"
+  },
+  "preserved_originals_sha256": {
+    "docs/PUB03 - Working manuscript 2026-10-12.pdf": "ec8cec6aac57a1a765da7b96e422f91e4fbaf43a60cbc6985b641457e8d006d2",
+    "docs/PUB03 - Working supplement 2026-10-17-source-aligned.pdf": "bde2683eda7e958d20ca70e0fb1a0abc1b707089d2abda155ee52be2838a9779",
+    "sources/PUB03/Verification_Supplement_v0.1.pdf": "f688ec2a345fe240191dfed76ae3c05b6f4be51be0b4b989fe4c416736bf86e7"
+  },
+  "parent_pdf": "docs/PUB03 - Working manuscript 2026-10-19-caustic.pdf",
+  "parent_pdf_sha256": "49da49e45d8d13b24028ddede8591814a7dc50497e50d15edc0e223ea2cad837",
+  "supplement_pdf": "docs/PUB03 - Working supplement 2026-10-19-caustic.pdf",
+  "supplement_pdf_sha256": "20f9443692bf45cddd8d52d121bb81e13e335097e068a8d8dfc04bc500545ca2"
+}

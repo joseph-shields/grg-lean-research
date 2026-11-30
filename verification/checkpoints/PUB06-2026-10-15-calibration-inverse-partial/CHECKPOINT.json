@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-10-15T16:48:53.222620+11:00",
+  "scope": "PUB06 Theorem 7.2 partial: nominal and calibrated inverse-error bounds plus rank stability Lean checked under a lower singular-gain certificate; physical direction/gain block and stacked operator norm bound pending. Plain non-Git tree.",
+  "files_sha256": {
+    "claim-registry.json": "aa283a1228ee3dfcda6b85fa8a1d2fed462e1aac80395670479f1ef373511457",
+    "Continuance.lean": "a19b6560e1a7d3f4903f328315f851cf25b1e827c75715ec6472790c5a29e993",
+    "AxiomAudit.lean": "eed05e4f5cac9a382ff2bbf712364d6dfd87ebe4258823410ba691c74b8a16be",
+    "Continuance/OrbitalQuadrupole/CalibrationBounds.lean": "4bf77ef866df50062091a0e69afabd079ec0f925ff2e5ad662d2c128fed9b09e",
+    "Continuance/OrbitalQuadrupole/NuisanceLeastSquares.lean": "4840d1b9e50ec924c3a528f51ba15c7fb9a897851e3e194d09bf144a1df0e215",
+    "docs/PUB06 - Calibration and reconstruction error proof.md": "b2681e93ced891c6636aa306487fd5df83c703428caac538e8b2190634c2e636",
+    "docs/PUB06 - Proof Package.md": "f2586772a16745464fe4e82dc36cbb28ffc89ce107f6db1835028517d37bb49b",
+    "docs/00 - Proof Packages.md": "21cfbaf736b80cb99753ed5a708383a0ff8751de49d878f5326ee3b77bd66873",
+    "tools/render_indexes.py": "c514ac9b08ca26ca01e41cbe7113b9b26c28a9e42de91ab30d3bc0c810801945",
+    "verification/current-proof-receipt.json": "18405c4d78d1b0846486ba23b05e0958cad3a649303c97f04e540c2d6f882fe0",
+    "verification/current-build.log": "a7664a47990be9c22ff18e517dade73b47cc53c1a77246055826840251dd64e2",
+    "verification/current-axioms.log": "362e5de2d5b87b3d1da68736f9a63d6fc45b0c90db8553ca0b6783b29dbae60d",
+    "verification/proof-preview/render-receipt.json": "632493b95ebdfd6dc5a76dfdca46a18784639711b0133c447d03402ee2f460e1",
+    "verification/statement-bindings.json": "d170ae544cc5baa224229f96b267c93c60c21b8b2c5346c25877d8213a728259"
+  },
+  "source_sha256": "8581ae78fe0e42a0b581002460452aac37da553fe5681553622bbe959f0a8411"
+}

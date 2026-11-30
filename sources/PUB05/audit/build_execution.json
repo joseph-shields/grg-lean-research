@@ -1,0 +1,123 @@
+{
+  "successful": true,
+  "jobs": [
+    {
+      "document": "paper",
+      "step": 1,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/two-spin-build-juokaf0f/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-11T00:24:40.409406+00:00",
+      "finished_utc": "2026-10-11T00:24:43.221200+00:00",
+      "exit_code": 0,
+      "log_sha256": "daf7ac6a04f67025ec378fec4fcf7f63f94ae3157533a5685e2aa2fac6bacff8"
+    },
+    {
+      "document": "paper",
+      "step": 2,
+      "command": [
+        "biber",
+        "--input-directory=/tmp/two-spin-build-juokaf0f/paper",
+        "--output-directory=/tmp/two-spin-build-juokaf0f/paper",
+        "paper"
+      ],
+      "started_utc": "2026-10-11T00:24:43.221313+00:00",
+      "finished_utc": "2026-10-11T00:24:43.870202+00:00",
+      "exit_code": 0,
+      "log_sha256": "416f30d42f37f4bd6ba18f9a4d859d52100563c6a6949d307222485c5883604b"
+    },
+    {
+      "document": "paper",
+      "step": 3,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/two-spin-build-juokaf0f/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-11T00:24:43.870270+00:00",
+      "finished_utc": "2026-10-11T00:24:46.802520+00:00",
+      "exit_code": 0,
+      "log_sha256": "f6b3aa834bda31c5e6f34167f02ce64578418f4cfbe69e82c15415fbb13df0ab"
+    },
+    {
+      "document": "paper",
+      "step": 4,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/two-spin-build-juokaf0f/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-11T00:24:46.802596+00:00",
+      "finished_utc": "2026-10-11T00:24:49.595596+00:00",
+      "exit_code": 0,
+      "log_sha256": "6058fa80b1938c0a85a8dd57fe3c6924e4ecaa44b342a9e8294825c1eda06285"
+    },
+    {
+      "document": "supplement",
+      "step": 1,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/two-spin-build-juokaf0f/supplement",
+        "source/supplement.tex"
+      ],
+      "started_utc": "2026-10-11T00:24:49.596979+00:00",
+      "finished_utc": "2026-10-11T00:24:52.349674+00:00",
+      "exit_code": 0,
+      "log_sha256": "90fc70f216ce65207b5abc6889fc007ab6bed1e07f40f9c316bf8a231864e492"
+    },
+    {
+      "document": "supplement",
+      "step": 2,
+      "command": [
+        "biber",
+        "--input-directory=/tmp/two-spin-build-juokaf0f/supplement",
+        "--output-directory=/tmp/two-spin-build-juokaf0f/supplement",
+        "supplement"
+      ],
+      "started_utc": "2026-10-11T00:24:52.349769+00:00",
+      "finished_utc": "2026-10-11T00:24:52.957413+00:00",
+      "exit_code": 0,
+      "log_sha256": "9a9840cf8bc672b533fe3358f443fca9fd8da94d4ea1846b363bfcaa2dd60e5e"
+    },
+    {
+      "document": "supplement",
+      "step": 3,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/two-spin-build-juokaf0f/supplement",
+        "source/supplement.tex"
+      ],
+      "started_utc": "2026-10-11T00:24:52.957478+00:00",
+      "finished_utc": "2026-10-11T00:24:55.676246+00:00",
+      "exit_code": 0,
+      "log_sha256": "29c09b0f3155cfc3808e3a33a262d86d1096201466c970139658d9c0f67d534d"
+    },
+    {
+      "document": "supplement",
+      "step": 4,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/two-spin-build-juokaf0f/supplement",
+        "source/supplement.tex"
+      ],
+      "started_utc": "2026-10-11T00:24:55.676386+00:00",
+      "finished_utc": "2026-10-11T00:24:58.308375+00:00",
+      "exit_code": 0,
+      "log_sha256": "ffb9fb244abf9e4fbd17511e4b471acdfda8c483635cca93a5322b6a676721c8"
+    }
+  ]
+}

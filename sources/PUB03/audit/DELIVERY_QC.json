@@ -1,0 +1,64 @@
+{
+  "manuscript_id": "PUB03",
+  "version": "0.1",
+  "manuscript_date": "2026-10-11",
+  "qc_recorded_runtime_utc": "2026-10-10T15:14:49.531576+00:00",
+  "final_page_counts": {
+    "Tidal_Reconstruction_v0.1.pdf": 14,
+    "Verification_Supplement_v0.1.pdf": 6
+  },
+  "dedicated_methods": 30,
+  "normal_passed": true,
+  "optimized_passed": true,
+  "inherited_selected_methods": 14,
+  "inherited_passed": true,
+  "distinct_numbered_mathematical_results": 11,
+  "figures": 3,
+  "final_build_success": true,
+  "build_child_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "scientific_child_exit_codes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "source_code_unchanged_during_runs": true,
+  "final_tex_diagnostics": {
+    "paper": {
+      "Overfull \\hbox": 0,
+      "Overfull \\vbox": 0,
+      "Missing character:": 0,
+      "There were undefined references": 0,
+      "undefined citations": 0
+    },
+    "supplement": {
+      "Overfull \\hbox": 0,
+      "Overfull \\vbox": 0,
+      "Missing character:": 0,
+      "There were undefined references": 0,
+      "undefined citations": 0
+    }
+  },
+  "parent_pdf_hash_printed_correctly_in_supplement": true,
+  "pdf_render_review": "All 14 manuscript and 6 supplement final pages inspected; equations, proof tables, figures, legends, captions, conclusion and reference breaks checked.",
+  "renderer": "PDFium",
+  "out_of_page_or_replacement_text": 0,
+  "five_inherited_source_style_copies_byte_identical": true,
+  "README_example_passed": true,
+  "new_licence_assigned": false,
+  "empirical_measurement_performed": false,
+  "formally_verified": false,
+  "published": false,
+  "local_PC_run": false,
+  "tooling_note": "The combined run/build container orchestration reported a timeout after both runners had written success and printed completion. The four scientific and eight build child records each have exit code zero; final files and parent digest were checked afterward. Earlier two local TeX syntax/name failures are retained in separate attempt logs.",
+  "limits": "Structural and execution checks do not replace human content, specialist contribution, rights or publication review."
+}

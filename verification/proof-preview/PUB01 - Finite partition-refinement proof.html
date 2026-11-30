@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Finite partition-refinement proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — finite refinement reaches the exact future classes</h1>
+<p><strong>Source:</strong> the unnumbered paragraph immediately after Theorem 6, <code>PUB01/paper.tex</code>, line 312. <strong>Status:</strong> the class-count bound and stable-partition identity are Lean checked.</p>
+<h2>What the rounds do</h2>
+<p>Start by grouping states that have the same present value for <strong>every specified readout</strong>. Call this partition $P_0$, and let $C$ be its number of nonempty classes. Given $P_n$, keep two states together at the next round exactly when they are together in $P_n$ <strong>and</strong> their successors under every admitted action are together in $P_n$. The conjunction means a round can split classes but cannot merge them.</p>
+<p>This is a simultaneous version of the paper’s instruction to split whenever successors fall into different classes. It defines one mathematical refinement round even when several classes split at once.</p>
+<h2>Why the bound is exactly the printed one</h2>
+<p>A strict round separates a pair that was together before. Mapping each new class back to its old class is surjective and, for that pair, not injective. Lean therefore proves that the new quotient has <strong>strictly more classes</strong>. Any partition of $X$ has at most $|X|$ nonempty classes. Starting at $C$, there cannot be more than $|X|-C$ strict rounds before a stable round is reached. In particular, Lean gives some $n\leq |X|-C$ with $P_{n+1}=P_n$.</p>
+<p>The argument uses only finiteness of the state set. It does not require a finite action or observer type to state the mathematical partition. To execute the splitting test as a program, the admitted actions, specified readouts and their equality tests must be effectively available; this module is the abstract correctness and termination proof, not such an enumerator.</p>
+<h2>Why the stable classes are future classes</h2>
+<p>If $P_{n+1}=P_n$, any pair together in $P_n$ stays together after each action. Induction on a finite action word keeps the resulting pair in $P_n$. Since every $P_n$ refines present-readout agreement, the two states have the same readout after <strong>every</strong> word, including the empty word.</p>
+<p>Conversely, states whose readouts agree after every action word start in the same present class. Induction on the round shows their successors remain paired, so no refinement round can split them. These two directions prove that the stable partition equals the future-equivalence relation in Theorem 6.</p>
+<h2>Exact Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Present-readout classes and one simultaneous split</td>
+<td><code>presentSetoid</code>; <code>refineSetoid</code>; <code>refinement</code></td>
+</tr>
+<tr>
+<td>A strict split increases the class count</td>
+<td><code>strict_round_increases_classes</code></td>
+</tr>
+<tr>
+<td>At most $\lvert X\rvert-C$ strict rounds until stability</td>
+<td><code>finite_refinement_stabilizes_within_bound</code></td>
+</tr>
+<tr>
+<td>Stable classes agree after every word, and vice versa</td>
+<td><code>stable_refinement_iff_future_equivalence</code>; <code>finite_refinement_recovers_future</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/PartitionRefinement.lean</code>. The quotient class count is mathematical and uses classical decidability internally. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>PUB01 result map · Theorem 6 proof · Encoding descent · All proof packages</p></body></html>

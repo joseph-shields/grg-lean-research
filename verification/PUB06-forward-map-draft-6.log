@@ -1,0 +1,6 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1301:6: error: Type mismatch: After simplification, term
+  hv
+ has type
+  L v = 0
+but is expected to have type
+  (L v).ofLp i✝ = 0

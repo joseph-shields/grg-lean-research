@@ -1,0 +1,584 @@
+note: using only cached resource files
+note: Running TeX ...
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 19: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 20: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 23: invalid constant used : monospace
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 42: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 43: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 46: invalid constant used : sans-serif
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 68: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 69: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 72: invalid constant used : serif
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 88: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 89: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 92: invalid constant used : emoji
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 108: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 109: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 112: invalid constant used : math
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 120: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 121: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 124: invalid constant used : system-ui
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 132: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 133: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 136: invalid constant used : cursive
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 144: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 145: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 148: invalid constant used : fantasy
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 156: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 157: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 160: invalid constant used : ui-sans-serif
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 168: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 169: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 172: invalid constant used : ui-serif
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 180: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 181: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 184: invalid constant used : ui-monospace
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 192: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 193: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 196: invalid constant used : ui-rounded
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 204: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 205: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 208: invalid constant used : fangsong
+Fontconfig warning: "/etc/fonts/conf.d/48-spacing.conf", line 14: invalid constant used : monospace
+Fontconfig warning: "/etc/fonts/conf.d/49-sansserif.conf", line 10: invalid constant used : serif
+Fontconfig warning: "/etc/fonts/conf.d/49-sansserif.conf", line 18: invalid constant used : sans-serif
+Fontconfig warning: "/etc/fonts/conf.d/49-sansserif.conf", line 26: invalid constant used : monospace
+Fontconfig warning: "/etc/fonts/conf.d/49-sansserif.conf", line 34: invalid constant used : emoji
+Fontconfig warning: "/etc/fonts/conf.d/49-sansserif.conf", line 42: invalid constant used : math
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 19: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 20: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 23: invalid constant used : monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 42: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 43: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 46: invalid constant used : sans-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 68: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 69: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 72: invalid constant used : serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 88: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 89: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 92: invalid constant used : emoji
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 108: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 109: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 112: invalid constant used : math
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 120: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 121: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 124: invalid constant used : system-ui
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 132: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 133: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 136: invalid constant used : cursive
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 144: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 145: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 148: invalid constant used : fantasy
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 156: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 157: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 160: invalid constant used : ui-sans-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 168: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 169: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 172: invalid constant used : ui-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 180: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 181: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 184: invalid constant used : ui-monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 192: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 193: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 196: invalid constant used : ui-rounded
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 204: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 205: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 208: invalid constant used : fangsong
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-spacing.conf", line 14: invalid constant used : monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 10: invalid constant used : serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 18: invalid constant used : sans-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 26: invalid constant used : monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 34: invalid constant used : emoji
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 42: invalid constant used : math
+warning: libertinus-otf.sty:113: 
+Requested font "[LibertinusSerif-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Italic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-BoldItalic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: libertinus-otf.sty:133: Requested font "[LibertinusSerif-Semibold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:133: Requested font "[LibertinusSerif-SemiboldItalic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Italic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.95pt
+warning: libertinus-otf.sty:428: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: libertinus-otf.sty:430: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;embolden=3,;" at 10.95pt
+warning: libertinus-otf.sty:430: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;embolden=3,;'.
+warning: libertinus-otf.sty:438: Requested font "[LibertinusKeyboard-Regular.otf]" scaled 1000
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: hyperref.sty:4873: Requested font "pzdr" at 0.00002pt
+warning: hyperref.sty:4873:  -> pzdr
+warning: supplement.tex:13: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: supplement.tex:13: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 29.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSerif-Italic.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:16: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;" at 8.76pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.57pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:17: Requested font "cmmi10" at 10.95pt
+warning: supplement.tex:17:  -> cmmi10
+warning: supplement.tex:17: Requested font "cmmi8" at 8.76pt
+warning: supplement.tex:17:  -> cmmi8
+warning: supplement.tex:17: Requested font "cmmi6" at 6.57pt
+warning: supplement.tex:17:  -> cmmi6
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.95116pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;" at 8.76093pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.5707pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.94882pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;" at 8.75905pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.5693pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:17: 
+Requested font "msam10" at 10.95pt
+warning: supplement.tex:17:  -> msam10
+warning: supplement.tex:17: 
+Requested font "msam10" at 8.76pt
+warning: supplement.tex:17:  -> msam10
+warning: supplement.tex:17: Requested font "msam7" at 6.57pt
+warning: supplement.tex:17:  -> msam7
+warning: supplement.tex:17: 
+Requested font "msbm10" at 10.95pt
+warning: supplement.tex:17:  -> msbm10
+warning: supplement.tex:17: 
+Requested font "msbm10" at 8.76pt
+warning: supplement.tex:17:  -> msbm10
+warning: supplement.tex:17: Requested font "msbm7" at 6.57pt
+warning: supplement.tex:17:  -> msbm7
+warning: supplement.tex:19: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:19: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:19: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:27: Requested font "[LibertinusMono-Regular.otf]/OT:script=latn;language=dflt;extend=0.9;+tnum; +lnum;" at 9.49pt
+warning: supplement.tex:28: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:28: Requested font "[LibertinusMono-Regular.otf]/OT:script=latn;language=dflt;extend=0.9;+tnum; +lnum;" at 8.66669pt
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.0pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 7.0pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 5.0pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.00107pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 7.00075pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 5.00053pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 9.99893pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.99925pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 4.99947pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "msam10" at 10.0pt
+warning: supplement.tex:28:  -> msam10
+warning: supplement.tex:28: Requested font "msam7" at 7.0pt
+warning: supplement.tex:28:  -> msam7
+warning: supplement.tex:28: Requested font "msam5" at 5.0pt
+warning: supplement.tex:28:  -> msam5
+warning: supplement.tex:28: Requested font "msbm10" at 10.0pt
+warning: supplement.tex:28:  -> msbm10
+warning: supplement.tex:28: Requested font "msbm7" at 7.0pt
+warning: supplement.tex:28:  -> msbm7
+warning: supplement.tex:28: Requested font "msbm5" at 5.0pt
+warning: supplement.tex:28:  -> msbm5
+warning: supplement.tex:30: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: supplement.tex:52: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+note: Running external tool biber ...
+note: Rerunning TeX because biber was run ...
+warning: libertinus-otf.sty:113: 
+Requested font "[LibertinusSerif-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Italic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-BoldItalic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: libertinus-otf.sty:133: Requested font "[LibertinusSerif-Semibold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:133: Requested font "[LibertinusSerif-SemiboldItalic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Italic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.95pt
+warning: libertinus-otf.sty:428: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: libertinus-otf.sty:430: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;embolden=3,;" at 10.95pt
+warning: libertinus-otf.sty:430: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;embolden=3,;'.
+warning: libertinus-otf.sty:438: Requested font "[LibertinusKeyboard-Regular.otf]" scaled 1000
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: hyperref.sty:4873: Requested font "pzdr" at 0.00002pt
+warning: hyperref.sty:4873:  -> pzdr
+warning: supplement.tex:13: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: supplement.tex:13: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 29.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSerif-Italic.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:16: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;" at 8.76pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.57pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:17: Requested font "cmmi10" at 10.95pt
+warning: supplement.tex:17:  -> cmmi10
+warning: supplement.tex:17: Requested font "cmmi8" at 8.76pt
+warning: supplement.tex:17:  -> cmmi8
+warning: supplement.tex:17: Requested font "cmmi6" at 6.57pt
+warning: supplement.tex:17:  -> cmmi6
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.95116pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;" at 8.76093pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.5707pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.94882pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;" at 8.75905pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.5693pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:17: 
+Requested font "msam10" at 10.95pt
+warning: supplement.tex:17:  -> msam10
+warning: supplement.tex:17: 
+Requested font "msam10" at 8.76pt
+warning: supplement.tex:17:  -> msam10
+warning: supplement.tex:17: Requested font "msam7" at 6.57pt
+warning: supplement.tex:17:  -> msam7
+warning: supplement.tex:17: 
+Requested font "msbm10" at 10.95pt
+warning: supplement.tex:17:  -> msbm10
+warning: supplement.tex:17: 
+Requested font "msbm10" at 8.76pt
+warning: supplement.tex:17:  -> msbm10
+warning: supplement.tex:17: Requested font "msbm7" at 6.57pt
+warning: supplement.tex:17:  -> msbm7
+warning: supplement.tex:19: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:19: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:19: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:27: Requested font "[LibertinusMono-Regular.otf]/OT:script=latn;language=dflt;extend=0.9;+tnum; +lnum;" at 9.49pt
+warning: supplement.tex:28: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:28: Requested font "[LibertinusMono-Regular.otf]/OT:script=latn;language=dflt;extend=0.9;+tnum; +lnum;" at 8.66669pt
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.0pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 7.0pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 5.0pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.00107pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 7.00075pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 5.00053pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 9.99893pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.99925pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 4.99947pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "msam10" at 10.0pt
+warning: supplement.tex:28:  -> msam10
+warning: supplement.tex:28: Requested font "msam7" at 7.0pt
+warning: supplement.tex:28:  -> msam7
+warning: supplement.tex:28: Requested font "msam5" at 5.0pt
+warning: supplement.tex:28:  -> msam5
+warning: supplement.tex:28: Requested font "msbm10" at 10.0pt
+warning: supplement.tex:28:  -> msbm10
+warning: supplement.tex:28: Requested font "msbm7" at 7.0pt
+warning: supplement.tex:28:  -> msbm7
+warning: supplement.tex:28: Requested font "msbm5" at 5.0pt
+warning: supplement.tex:28:  -> msbm5
+warning: supplement.tex:30: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: supplement.tex:52: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:118: Requested font "[LibertinusSerif-Italic.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: supplement.tex:118: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;+smcp;mapping=tex-text;" at 10.95pt
+note: Rerunning TeX because "supplement.run.xml" changed ...
+warning: libertinus-otf.sty:113: 
+Requested font "[LibertinusSerif-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Italic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-BoldItalic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: libertinus-otf.sty:133: Requested font "[LibertinusSerif-Semibold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:133: Requested font "[LibertinusSerif-SemiboldItalic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Italic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.95pt
+warning: libertinus-otf.sty:428: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: libertinus-otf.sty:430: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;embolden=3,;" at 10.95pt
+warning: libertinus-otf.sty:430: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;embolden=3,;'.
+warning: libertinus-otf.sty:438: Requested font "[LibertinusKeyboard-Regular.otf]" scaled 1000
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: hyperref.sty:4873: Requested font "pzdr" at 0.00002pt
+warning: hyperref.sty:4873:  -> pzdr
+warning: supplement.tex:13: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: supplement.tex:13: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 29.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSerif-Italic.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:16: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;" at 8.76pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.57pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:17: Requested font "cmmi10" at 10.95pt
+warning: supplement.tex:17:  -> cmmi10
+warning: supplement.tex:17: Requested font "cmmi8" at 8.76pt
+warning: supplement.tex:17:  -> cmmi8
+warning: supplement.tex:17: Requested font "cmmi6" at 6.57pt
+warning: supplement.tex:17:  -> cmmi6
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.95116pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;" at 8.76093pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.5707pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.94882pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;" at 8.75905pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.5693pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:17: 
+Requested font "msam10" at 10.95pt
+warning: supplement.tex:17:  -> msam10
+warning: supplement.tex:17: 
+Requested font "msam10" at 8.76pt
+warning: supplement.tex:17:  -> msam10
+warning: supplement.tex:17: Requested font "msam7" at 6.57pt
+warning: supplement.tex:17:  -> msam7
+warning: supplement.tex:17: 
+Requested font "msbm10" at 10.95pt
+warning: supplement.tex:17:  -> msbm10
+warning: supplement.tex:17: 
+Requested font "msbm10" at 8.76pt
+warning: supplement.tex:17:  -> msbm10
+warning: supplement.tex:17: Requested font "msbm7" at 6.57pt
+warning: supplement.tex:17:  -> msbm7
+warning: supplement.tex:19: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:19: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:19: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:27: Requested font "[LibertinusMono-Regular.otf]/OT:script=latn;language=dflt;extend=0.9;+tnum; +lnum;" at 9.49pt
+warning: supplement.tex:28: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:28: Requested font "[LibertinusMono-Regular.otf]/OT:script=latn;language=dflt;extend=0.9;+tnum; +lnum;" at 8.66669pt
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.0pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 7.0pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 5.0pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.00107pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 7.00075pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 5.00053pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 9.99893pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.99925pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 4.99947pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "msam10" at 10.0pt
+warning: supplement.tex:28:  -> msam10
+warning: supplement.tex:28: Requested font "msam7" at 7.0pt
+warning: supplement.tex:28:  -> msam7
+warning: supplement.tex:28: Requested font "msam5" at 5.0pt
+warning: supplement.tex:28:  -> msam5
+warning: supplement.tex:28: Requested font "msbm10" at 10.0pt
+warning: supplement.tex:28:  -> msbm10
+warning: supplement.tex:28: Requested font "msbm7" at 7.0pt
+warning: supplement.tex:28:  -> msbm7
+warning: supplement.tex:28: Requested font "msbm5" at 5.0pt
+warning: supplement.tex:28:  -> msbm5
+warning: supplement.tex:30: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: supplement.tex:52: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:118: Requested font "[LibertinusSerif-Italic.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: supplement.tex:118: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;+smcp;mapping=tex-text;" at 10.95pt
+note: Rerunning TeX because "supplement.run.xml" changed ...
+warning: libertinus-otf.sty:113: 
+Requested font "[LibertinusSerif-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Italic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-BoldItalic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: libertinus-otf.sty:133: Requested font "[LibertinusSerif-Semibold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:133: Requested font "[LibertinusSerif-SemiboldItalic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Italic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.95pt
+warning: libertinus-otf.sty:428: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: libertinus-otf.sty:430: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;embolden=3,;" at 10.95pt
+warning: libertinus-otf.sty:430: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;embolden=3,;'.
+warning: libertinus-otf.sty:438: Requested font "[LibertinusKeyboard-Regular.otf]" scaled 1000
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: hyperref.sty:4873: Requested font "pzdr" at 0.00002pt
+warning: hyperref.sty:4873:  -> pzdr
+warning: supplement.tex:13: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: supplement.tex:13: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 29.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSerif-Italic.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: supplement.tex:13: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:16: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;" at 8.76pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.57pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:17: Requested font "cmmi10" at 10.95pt
+warning: supplement.tex:17:  -> cmmi10
+warning: supplement.tex:17: Requested font "cmmi8" at 8.76pt
+warning: supplement.tex:17:  -> cmmi8
+warning: supplement.tex:17: Requested font "cmmi6" at 6.57pt
+warning: supplement.tex:17:  -> cmmi6
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.95116pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;" at 8.76093pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.5707pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.94882pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;" at 8.75905pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;'.
+warning: supplement.tex:17: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.5693pt
+warning: supplement.tex:17: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:17: 
+Requested font "msam10" at 10.95pt
+warning: supplement.tex:17:  -> msam10
+warning: supplement.tex:17: 
+Requested font "msam10" at 8.76pt
+warning: supplement.tex:17:  -> msam10
+warning: supplement.tex:17: Requested font "msam7" at 6.57pt
+warning: supplement.tex:17:  -> msam7
+warning: supplement.tex:17: 
+Requested font "msbm10" at 10.95pt
+warning: supplement.tex:17:  -> msbm10
+warning: supplement.tex:17: 
+Requested font "msbm10" at 8.76pt
+warning: supplement.tex:17:  -> msbm10
+warning: supplement.tex:17: Requested font "msbm7" at 6.57pt
+warning: supplement.tex:17:  -> msbm7
+warning: supplement.tex:19: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:19: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:19: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:27: Requested font "[LibertinusMono-Regular.otf]/OT:script=latn;language=dflt;extend=0.9;+tnum; +lnum;" at 9.49pt
+warning: supplement.tex:28: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:28: Requested font "[LibertinusMono-Regular.otf]/OT:script=latn;language=dflt;extend=0.9;+tnum; +lnum;" at 8.66669pt
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.0pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 7.0pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 5.0pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.00107pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 7.00075pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 5.00053pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 9.99893pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.99925pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 4.99947pt
+warning: supplement.tex:28: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:28: Requested font "msam10" at 10.0pt
+warning: supplement.tex:28:  -> msam10
+warning: supplement.tex:28: Requested font "msam7" at 7.0pt
+warning: supplement.tex:28:  -> msam7
+warning: supplement.tex:28: Requested font "msam5" at 5.0pt
+warning: supplement.tex:28:  -> msam5
+warning: supplement.tex:28: Requested font "msbm10" at 10.0pt
+warning: supplement.tex:28:  -> msbm10
+warning: supplement.tex:28: Requested font "msbm7" at 7.0pt
+warning: supplement.tex:28:  -> msbm7
+warning: supplement.tex:28: Requested font "msbm5" at 5.0pt
+warning: supplement.tex:28:  -> msbm5
+warning: supplement.tex:30: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: supplement.tex:52: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:118: Requested font "[LibertinusSerif-Italic.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: supplement.tex:118: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;+smcp;mapping=tex-text;" at 10.95pt
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `../supplement.blg` (1.0634765625 KiB)
+note: Writing `../supplement.run.xml` (2.373046875 KiB)
+note: Writing `../supplement.log` (110.822265625 KiB)
+note: Writing `../supplement.bcf` (104.3359375 KiB)
+note: Writing `../supplement.bbl` (7.1962890625 KiB)
+note: Writing `../supplement.aux` (3.078125 KiB)
+note: Writing `../supplement.out` (2.1494140625 KiB)
+note: Writing `../supplement.pdf` (69.7197265625 KiB)

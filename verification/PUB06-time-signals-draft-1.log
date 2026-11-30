@@ -1,0 +1,41 @@
+Continuance/OrbitalQuadrupole/TimeSignals.lean:38:58: warning: `ContinuousOn.restrict` has been deprecated: Use `ContinuousOn.domRestrict` instead
+Continuance/OrbitalQuadrupole/TimeSignals.lean:90:6: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+Continuance/OrbitalQuadrupole/TimeSignals.lean:102:6: warning: `continuousOn_iff_continuous_restrict` has been deprecated: Use `continuousOn_iff_continuous_domRestrict` instead
+Continuance/OrbitalQuadrupole/TimeSignals.lean:108:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  fun t => orbitTimeSignal mu a e hmu ha he0 he1 observable ↑t
+in the target expression
+  Continuous ((Icc 0 (orbitPeriod mu a)).domRestrict (orbitTimeSignal mu a e hmu ha he0 he1 observable))
+
+mu a e : ℝ
+hmu : 0 < mu
+ha : 0 < a
+he0 : 0 ≤ e
+he1 : e < 1
+observable : ℝ → ℝ
+ho : Continuous observable
+heq :
+  (fun t => orbitTimeSignal mu a e hmu ha he0 he1 observable ↑t) = fun t =>
+    observable ↑((clockIntervalHomeomorph mu a e hmu ha he0 he1).symm t)
+⊢ Continuous ((Icc 0 (orbitPeriod mu a)).domRestrict (orbitTimeSignal mu a e hmu ha he0 he1 observable))
+Continuance/OrbitalQuadrupole/TimeSignals.lean:124:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  orbitTimeSignal mu a e hmu ha he0 he1 observable (keplerClock mu a e f)
+in the target expression
+  (fun x =>
+        orbitTimeSignal mu a e hmu ha he0 he1 observable (keplerClock mu a e x) *
+          (orbitRadius a e x ^ 2 / orbitMomentum mu a e))
+      f =
+    (fun x => observable x * (orbitRadius a e x ^ 2 / orbitMomentum mu a e)) f
+
+mu a e : ℝ
+hmu : 0 < mu
+ha : 0 < a
+he0 : 0 ≤ e
+he1 : e < 1
+observable : ℝ → ℝ
+f : ℝ
+hf : f ∈ Icc 0 (2 * Real.pi)
+⊢ (fun x =>
+        orbitTimeSignal mu a e hmu ha he0 he1 observable (keplerClock mu a e x) *
+          (orbitRadius a e x ^ 2 / orbitMomentum mu a e))
+      f =
+    (fun x => observable x * (orbitRadius a e x ^ 2 / orbitMomentum mu a e)) f

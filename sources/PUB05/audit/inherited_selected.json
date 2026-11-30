@@ -1,0 +1,89 @@
+{
+  "started_utc": "2026-10-11T00:29:39.783035+00:00",
+  "finished_utc": "2026-10-11T00:29:40.528075+00:00",
+  "duration_s": 0.7450397240004349,
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "code/replay_inherited.py"
+  ],
+  "passed": true,
+  "selected_methods": 18,
+  "method_names": [
+    "test_01_swap_hyperfine_identity",
+    "test_02_exchange_unitary",
+    "test_03_local_formula",
+    "test_04_same_marginals_energy_opposite_readout",
+    "test_05_uncontrolled_rank",
+    "test_06_positive_hidden_state_witness",
+    "test_07_exact_rank_ladder",
+    "test_08_two_axes_obstruction",
+    "test_09_three_axes_complete",
+    "test_10_minimal_measurement_matrix",
+    "test_11_all_mixed_and_pure_states",
+    "test_12_fifteen_real_parameter_necessity",
+    "test_13_noise_bound",
+    "test_14_shot_covariance",
+    "test_15_nonideal_control_detected",
+    "test_17_golden_identical_spin_state_stationary",
+    "test_18_local_pulse_selects_singlet_weight",
+    "test_19_golden_local_pulse_phase_response"
+  ],
+  "source_hashes_before": {
+    "verify_quantum.py": "bbb14a738882d68584264571815195530c8ed50e778e105e59a23acffabbee44",
+    "quantum_model.py": "ca2ca4f43674196eb09e2c47de7378ccf9a77e431078382603c237390253a57a"
+  },
+  "source_hashes_after": {
+    "verify_quantum.py": "bbb14a738882d68584264571815195530c8ed50e778e105e59a23acffabbee44",
+    "quantum_model.py": "ca2ca4f43674196eb09e2c47de7378ccf9a77e431078382603c237390253a57a"
+  },
+  "unchanged": true,
+  "metrics": {
+    "local_formula_400_comparisons_max_error": 2.220446049250313e-16,
+    "observable_rank_ladder": [
+      {
+        "settings": [
+          "I"
+        ],
+        "rank": 9
+      },
+      {
+        "settings": [
+          "I",
+          "Rx"
+        ],
+        "rank": 12
+      },
+      {
+        "settings": [
+          "I",
+          "Rx",
+          "Ry"
+        ],
+        "rank": 14
+      },
+      {
+        "settings": [
+          "I",
+          "Rx",
+          "Ry",
+          "Rz"
+        ],
+        "rank": 15
+      }
+    ],
+    "two_axis_obstruction_pairs": 48,
+    "measurement_determinant": "-1/128",
+    "inverse_frobenius_squared": "131/2",
+    "measurement_condition_number": 9.319103128533357,
+    "measurement_smallest_singular_value": 0.19138983439796745,
+    "density_reconstructions": 160,
+    "density_max_entry_error": 2.1138016631127878e-16,
+    "row_deletion_controls": 15,
+    "bounded_noise_trials": 100,
+    "shot_covariance_relative_error": 0.01899236782596434,
+    "shot_covariance_independent_batches": 12000,
+    "uncorrected_pulse_timing_control_error": 0.01751311183424567,
+    "singlet_preparation_cases": 95
+  },
+  "scope": "18 unchanged Pass06 methods; overlap with dedicated checks is explicit. No atomic 216-check, environmental, or orbital suite replay implied."
+}

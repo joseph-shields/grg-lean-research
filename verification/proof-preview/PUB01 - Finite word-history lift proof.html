@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Finite word-history lift proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — finite word-history lift</h1>
+<p><strong>Source:</strong> the unnumbered recurrence <code>eq:lift</code> and the realization claim in <code>PUB01/paper.tex</code>, lines 313–322. <strong>Status:</strong> the exact recurrence, compatible-chain equivalence and invariant-set scope are Lean checked.</p>
+<h2>The test in plain language</h2>
+<p>Let $S$ be a set of canonical remainder states. A width-$k$ block prints $W_k(r)$ and moves the state to $T^k(r)$. Assume $T^k(S)\subseteq S$, as in the paper. For requested blocks $w_0,\ldots,w_n$, keep only states in $S$ printing $w_0$. Then repeatedly move <strong>each surviving state</strong> through the actual $k$-step update and retain the successors printing the next requested block:</p>
+<p>$$S_0=\{r\in S:W_k(r)=w_0\},\qquad
+S_{j+1}=\{T^k(r):r\in S_j,\ W_k(T^k(r))=w_{j+1}\}.$$</p>
+<p>Lean's <code>wordHistoryCandidates</code> implements exactly this image-then-filter recurrence. It never chooses a new hidden state merely because that state prints the same visible block.</p>
+<h2>Why nonempty means realizable</h2>
+<p><code>compatibleWordTail</code> describes one starting state and its successive updates, checking each requested block along that single chain. Lean proves a stronger endpoint statement: a state lies in the final candidate set <strong>if and only if</strong> it is the endpoint of such a chain starting in $S$ and printing the entire request. Taking an existential over endpoints gives the source result: the proposed history is realizable exactly when the final set is nonempty.</p>
+<p>The invariant-set premise is checked separately. It keeps every candidate and every intermediate state in $S$. The Lean equivalence also works without invariance if one only asks whether the deterministic update chain matches the words; the source's within-$S$ interpretation uses the explicit invariant premise.</p>
+<h2>The paper’s zero-word example</h2>
+<p>For the nonzero states modulo 1553, Lean proves the set is invariant under multiplication by ten. The request <code>000</code> has a surviving chain starting at state 1 and ending at state 100. The request <code>0000</code> leaves the candidate set empty. This is the precise lift test behind the local graph counterexample: the graph has a $0\to0$ edge, but it cannot reuse that edge while silently changing the hidden state.</p>
+<h2>Exact Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Initial set $S_0$ and step $S_{j+1}$</td>
+<td><code>wordHistoryCandidates</code>; <code>word_history_initial_candidates</code>; <code>word_history_next_candidates</code></td>
+</tr>
+<tr>
+<td>Actual width-$k$ successor and word</td>
+<td><code>wordHistoryStep</code>; previously checked <code>word_successor_is_iterate</code></td>
+</tr>
+<tr>
+<td>One full predecessor chain for each survivor</td>
+<td><code>compatibleWordTail</code>; <code>word_history_candidates_mem_iff</code></td>
+</tr>
+<tr>
+<td>Nonempty exactly when realizable</td>
+<td><code>wordHistoryRealizable</code>; <code>word_history_nonempty_iff_realizable</code>; <code>word_history_lift_exact</code></td>
+</tr>
+<tr>
+<td>Invariant carrier and within-$S$ histories</td>
+<td><code>wordHistoryInvariant</code>; <code>word_history_candidates_subset_allowed</code>; <code>compatible_word_tail_finish_allowed</code></td>
+</tr>
+<tr>
+<td>Modulo-1553 <code>000</code> survives and <code>0000</code> fails</td>
+<td><code>mod1553_nonzero_states_invariant</code>; <code>mod1553_three_zero_lift_nonempty</code>; <code>mod1553_four_zero_lift_empty</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/WordHistoryLift.lean</code>. A requested history is nonempty, as in the source's $w_0,\ldots,w_n$ notation. The implementation assigns the empty request its initial set $S$ only as a convenient fold base. The result is exact finite-state logic; it is not an empirical test or an independent review.</p>
+<p>PUB01 result map · Modulo-1553 example · All proof packages</p></body></html>

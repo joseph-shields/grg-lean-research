@@ -1,0 +1,145 @@
+[
+  {
+    "id": "PUB04/FIG/positive_preparations",
+    "evidence_type": "exact_probability_construction",
+    "claims": [
+      "PUB04/SHARP-CONTRAST"
+    ],
+    "alt_text": "The maximum-contrast level-58 preparations use class weights (1/3,0,0,2/3,0) and (0,2/3,0,0,1/3). Both keep uniform individual label distributions.",
+    "data": "data/preparations_exact.json",
+    "data_sha256": "94023d08dabf96a6f329385e0dd2e2cdce7a963eb444140670f5635361ee0efb",
+    "generator": "code/make_figures.py",
+    "generator_sha256": "7e16b8a66c14d9027aeca78526c02ac3c899c10ec7d710528a83ec5567a07f57",
+    "outputs": {
+      "pdf": {
+        "path": "figures/positive_preparations.pdf",
+        "sha256": "fb0c5749f9fecb121efa23275bdbd869d2b8958031e51786b284b371b4968172"
+      },
+      "svg": {
+        "path": "figures/positive_preparations.svg",
+        "sha256": "d51c15b104eaec3846c06fa03d4f3ae91f0d41d04df09b41f8c9594b503026aa"
+      },
+      "png": {
+        "path": "figures/positive_preparations.png",
+        "sha256": "8148298812c3cdae1bd1e0586acfdcf7ced63b4288fab68e3a7d6181c3434c1e"
+      }
+    },
+    "measured_data": false,
+    "caption_source": "source/paper.tex"
+  },
+  {
+    "id": "PUB04/FIG/isolated_modes",
+    "evidence_type": "calculated_static_model",
+    "claims": [
+      "PUB04/FINITE-SOURCE"
+    ],
+    "alt_text": "Four separated positive responses decrease exponentially with centre separation in model units. The two highest graph levels have close but distinct assigned slopes.",
+    "data": "data/isolated_modes.csv",
+    "data_sha256": "3fb097b5e969b2d16840902563cbf3e42d923be95af3d21ec8d3274ebaae941b",
+    "generator": "code/make_figures.py",
+    "generator_sha256": "7e16b8a66c14d9027aeca78526c02ac3c899c10ec7d710528a83ec5567a07f57",
+    "outputs": {
+      "pdf": {
+        "path": "figures/isolated_modes.pdf",
+        "sha256": "873fd53fef19ad16ade9cf2d51764fd2f3415fa5162105fb202231fbcbe0cbc8"
+      },
+      "svg": {
+        "path": "figures/isolated_modes.svg",
+        "sha256": "a7c0da7ca272ca9649361d660daf91fcd30ca49ef4f8d73021c080d4f8a0eb26"
+      },
+      "png": {
+        "path": "figures/isolated_modes.png",
+        "sha256": "1b2558f414833402c0d8b1dfa7b67d7c7410da19494f31a0425ff7dca0e0c076"
+      }
+    },
+    "measured_data": false,
+    "caption_source": "source/paper.tex"
+  },
+  {
+    "id": "PUB04/FIG/contrast_limits",
+    "evidence_type": "exact_design_comparison",
+    "claims": [
+      "PUB04/BALANCED",
+      "PUB04/PURE-INTERVAL",
+      "PUB04/SHARP-CONTRAST"
+    ],
+    "alt_text": "Grouped bars compare balanced, individually pure and general cancelling contrasts at four levels. The general cancelling values are 240/29, 40/3, 80 and 30.",
+    "data": "data/contrast_comparison.csv",
+    "data_sha256": "a471a596acb736f2747cb686886fe52e761144cfd216cbae5a6db220a8ac4219",
+    "generator": "code/make_figures.py",
+    "generator_sha256": "7e16b8a66c14d9027aeca78526c02ac3c899c10ec7d710528a83ec5567a07f57",
+    "outputs": {
+      "pdf": {
+        "path": "figures/contrast_limits.pdf",
+        "sha256": "4d216ece30b2779c3faf2b14f954fcc3ea59d038edf7b9940ebc18106221ad24"
+      },
+      "svg": {
+        "path": "figures/contrast_limits.svg",
+        "sha256": "2c842083cac11163cb1f555ff711bbc1aa1b5edffb337b34ec31efa06837b290"
+      },
+      "png": {
+        "path": "figures/contrast_limits.png",
+        "sha256": "d3223e14f6a9ee755f0bac00a99c81d622aab88653127de696618dcc9b733637"
+      }
+    },
+    "measured_data": false,
+    "caption_source": "source/paper.tex"
+  },
+  {
+    "id": "PUB04/FIG/source_drift",
+    "evidence_type": "calculated_failure_control",
+    "claims": [
+      "PUB04/FINITE-SOURCE",
+      "PUB04/RATE-ERROR"
+    ],
+    "alt_text": "Changing source pinning between two radii moves the apparent inferred rate while the true field rate remains constant. The agreement returns when both depths match.",
+    "data": "data/pinning_drift.csv",
+    "data_sha256": "07dcff6576a99321f65717c906a507dc07508eb6a975b6611e976323101f8e3a",
+    "generator": "code/make_figures.py",
+    "generator_sha256": "7e16b8a66c14d9027aeca78526c02ac3c899c10ec7d710528a83ec5567a07f57",
+    "outputs": {
+      "pdf": {
+        "path": "figures/source_drift.pdf",
+        "sha256": "bdbca00af86b339c7e8c2c84529dc3657631065c037c7530c98dd86c0c7ea486"
+      },
+      "svg": {
+        "path": "figures/source_drift.svg",
+        "sha256": "4ecef00a99e807b4c6fc0027723903df2bd5b6b4d8f29f0919d15b992792e427"
+      },
+      "png": {
+        "path": "figures/source_drift.png",
+        "sha256": "857a4a68c36c3e88fc96be3c5ed2d6a521f64066a3428e845c629caaec28d7c0"
+      }
+    },
+    "measured_data": false,
+    "caption_source": "source/supplement.tex"
+  },
+  {
+    "id": "PUB04/FIG/kinetic_residual",
+    "evidence_type": "calculated_model_extension",
+    "claims": [
+      "PUB04/RANGE-NULLS"
+    ],
+    "alt_text": "Two range-law residuals increase linearly with an added kinetic coefficient, with slopes 150 and 10 at unit mu.",
+    "data": "data/kinetic_residual.csv",
+    "data_sha256": "7ef4fdb005662f7e33e943ef56864d9fe417ede5790edecbe4f2e4733105b495",
+    "generator": "code/make_figures.py",
+    "generator_sha256": "7e16b8a66c14d9027aeca78526c02ac3c899c10ec7d710528a83ec5567a07f57",
+    "outputs": {
+      "pdf": {
+        "path": "figures/kinetic_residual.pdf",
+        "sha256": "ed44a2ede2eeef13667511637ee0ed29f901a5dac02316adb70caba9a5cbfd18"
+      },
+      "svg": {
+        "path": "figures/kinetic_residual.svg",
+        "sha256": "38c494c27a2f0e55b829cdd23e3ed7392ec71961f106d8f1f3367b7fefc6599a"
+      },
+      "png": {
+        "path": "figures/kinetic_residual.png",
+        "sha256": "9a85b929c906b6a3cfaa9ce5030b66f0f51547f260d1b90bc636315ea2b9c30b"
+      }
+    },
+    "measured_data": false,
+    "caption_source": "source/supplement.tex"
+  }
+]

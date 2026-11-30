@@ -1,0 +1,22 @@
+--- sources/PUB02/source/paper.tex
++++ verification/pdf-build/PUB02-working-2026-10-12/workspace/paper.tex
+@@ -6,8 +6,8 @@
+ \setlength{\bibitemsep}{5pt}
+ \renewcommand*{\bibfont}{\small}
+ \renewcommand{\CPRunning}{Scheduled scalar recovery}
+-\fancyfoot[L]{\sffamily\fontsize{8}{10}\selectfont\color{CPMuted}11 October 2026}
+-\renewcommand{\CPEdition}{Author-review draft 0.1}
++\fancyfoot[L]{\sffamily\fontsize{8}{10}\selectfont\color{CPMuted}12 October 2026}
++\renewcommand{\CPEdition}{Working edition 12 October 2026}
+ \hypersetup{pdftitle={Scheduled Scalar Recovery and Error Correction for Modular Recurrences},pdfauthor={Joseph Shields},pdfsubject={Exact recovery, arbitrary sampling schedules, composite moduli and symbol damage}}
+ \newcommand{\Zq}{\mathbb Z/q\mathbb Z}
+ \newcommand{\F}{\mathbb F}
+@@ -18,7 +18,7 @@
+ \newcommand{\supp}{\operatorname{supp}}
+ \newcommand{\ee}{\varepsilon}
+ \begin{document}
+-\CPTitle{Exact mathematics / modular state recovery}{Scheduled Scalar Recovery and Error Correction for Modular Recurrences}{Fibre counts, acquisition design and sharp damage bounds}{Joseph Shields}{11 October 2026 \quad / \quad Author-review manuscript, version 0.1}
++\CPTitle{Exact mathematics / modular state recovery}{Scheduled Scalar Recovery and Error Correction for Modular Recurrences}{Fibre counts, acquisition design and sharp damage bounds}{Joseph Shields}{12 October 2026 \quad / \quad Private working edition}
+ \begin{CPAbstract}
+ A reversible two-coordinate recurrence need not be recoverable from an arbitrarily sampled scalar output. The analysis concerns the rule $(a,f)\mapsto(f,a+\kappa f)$ over $\mathbb Z/q\mathbb Z$, for every integer $\kappa\geq1$ and $q\geq2$. For a known finite acquisition schedule, the analysis gives the exact number of initial states compatible with an attained record and an explicit inverse when that number is one. The analysis then computes the minimum Hamming separation between records of distinct initial states. It depends only on the prime divisors of $q$ and the occupancy of sampling times modulo their recurrence ranks of apparition. Consecutive acquisition times attain the largest possible worst-case separation among schedules of the same cardinality for the fixed sensor. The resulting substitution-and-erasure guarantee is sharp. A modulo-30 example uses three readings that jointly recover all states although every pair is ambiguous; nine consecutive readings correct any two symbol substitutions. The classification also covers sensors whose missing information cannot be repaired by timing. The proofs combine classical congruence, observability and coding arguments into a schedule-specific classification, accompanied by exact reference software and reproducible checks.
+ \end{CPAbstract}

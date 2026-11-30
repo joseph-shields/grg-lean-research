@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "evidence_type": "read-only reconciliation of dated saved execution and current source identities",
+  "frozen_source_sha256": "7009dd0f424bc2a0fc8f0b78f2d9fa90e4236a1289ed1984660ef1b185b82b11",
+  "archived_execution_sha256": "95dea99175cf2e65b6c9d2314b56003c8aa0fe5b29dd8d908787e4b6f7511f10",
+  "archived_runs_utc": {
+    "normal": [
+      "2026-10-10T15:09:15.128797+00:00",
+      "2026-10-10T15:09:19.958760+00:00"
+    ],
+    "optimized": [
+      "2026-10-10T15:09:19.959597+00:00",
+      "2026-10-10T15:09:24.683446+00:00"
+    ],
+    "inherited": [
+      "2026-10-10T15:09:24.684184+00:00",
+      "2026-10-10T15:09:27.368056+00:00"
+    ],
+    "data": [
+      "2026-10-10T15:09:27.368851+00:00",
+      "2026-10-10T15:09:29.176875+00:00"
+    ]
+  },
+  "archived_method_count_each_mode": 30,
+  "archived_selected_inherited_methods": 14,
+  "archived_counts_each_mode": {
+    "exact_states": 72,
+    "spectrum_cases": 120,
+    "joint_error_cases": 240,
+    "forward_inverse_times": 301
+  },
+  "later_supplied_suite_runs_utc": {
+    "0": [
+      "2026-10-11T15:18:00.117990+00:00",
+      "2026-10-11T15:18:04.585759+00:00"
+    ],
+    "1": [
+      "2026-10-11T15:25:49.059775+00:00",
+      "2026-10-11T15:25:53.515600+00:00"
+    ]
+  },
+  "later_supplied_receipt_sha256": {
+    "0": "c6d314cd024a70cfe02fac0f975564ed5496940f7063ac997d0d26cdf47a3dd4",
+    "1": "4fa2ec21c8855441eeba13daaa48eb3302c64579440f6f700f408a056553dcf4"
+  },
+  "source_identity_checked": true,
+  "limitation": "Reconciles archived and 11 October rerun records; does not rerun the 30/14 methods in this audit. Overlap, independence, mathematical generality and empirical validity are separate questions."
+}

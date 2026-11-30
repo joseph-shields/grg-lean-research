@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "evidence_type": "saved calculated model curves checked against the printed exact-formula trace",
+  "source_sha256": "04b82961345ba742d5bf46e4bc903b5d6cac944851ea147abbeafee0298cf9b7",
+  "csv_sha256": "2cb9c20615a61b79ecc2606e8a2bc33c5df799cc596dc8c2aeb3dc2eac19943c",
+  "generator_sha256": "55b716ccfa49a78653704138264c523e17ef866cb06d8b63c0d7318a57977baa",
+  "figure_sha256": {
+    "pdf": "8ff0b297545f0efd34f59052b18ac4f50c73e95a9c309b6061d9a8d6dea63c88",
+    "svg": "ad648571bb2110daded6b040d188b737edf3f3a22c6729e762317dc62c98a2de",
+    "png": "6beaddd568a0d8639ad6881e4d959bbba9989e993ef1abebc04435bf90e3738b"
+  },
+  "rows": 201,
+  "omega_values": [
+    0,
+    0.2,
+    0.5
+  ],
+  "time_interval": [
+    0,
+    5
+  ],
+  "maximum_absolute_roundoff": 0.0,
+  "limitation": "Finite saved model calculations; no physical instrument observation or independent replication."
+}

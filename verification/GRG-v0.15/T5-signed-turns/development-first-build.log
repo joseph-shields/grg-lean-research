@@ -1,0 +1,97 @@
+✖ [1188/1188] Building Continuance.GRG.RetainedOccurrence (1.2s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/GRG/RetainedOccurrence.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/GRG/RetainedOccurrence.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/GRG/RetainedOccurrence.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/GRG/RetainedOccurrence.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/GRG/RetainedOccurrence.setup.json --json
+error: Continuance/GRG/RetainedOccurrence.lean:100:62: unsolved goals
+case «0».«0»
+state : ℤ × ℤ
+⊢ (if 0 = 0 then if 0 = 0 then state else (-state.1, -state.2)
+    else (-(if 0 = 0 then state else (-state.1, -state.2)).1, -(if 0 = 0 then state else (-state.1, -state.2)).2)) =
+    if 0 + 0 = 0 then state else (-state.1, -state.2)
+
+case «0».«1»
+state : ℤ × ℤ
+⊢ (if 0 = 0 then if 1 = 0 then state else (-state.1, -state.2)
+    else (-(if 1 = 0 then state else (-state.1, -state.2)).1, -(if 1 = 0 then state else (-state.1, -state.2)).2)) =
+    if 0 + 1 = 0 then state else (-state.1, -state.2)
+
+case «1».«0»
+state : ℤ × ℤ
+⊢ (if 1 = 0 then if 0 = 0 then state else (-state.1, -state.2)
+    else (-(if 0 = 0 then state else (-state.1, -state.2)).1, -(if 0 = 0 then state else (-state.1, -state.2)).2)) =
+    if 1 + 0 = 0 then state else (-state.1, -state.2)
+
+case «1».«1»
+state : ℤ × ℤ
+⊢ (if 1 = 0 then if 1 = 0 then state else (-state.1, -state.2)
+    else (-(if 1 = 0 then state else (-state.1, -state.2)).1, -(if 1 = 0 then state else (-state.1, -state.2)).2)) =
+    if 1 + 1 = 0 then state else (-state.1, -state.2)
+error: Continuance/GRG/RetainedOccurrence.lean:113:75: unsolved goals
+case «0»
+state : ℤ × ℤ
+⊢ (-(if 0 = 0 then state else (-state.1, -state.2)).2, (if 0 = 0 then state else (-state.1, -state.2)).1) =
+    if 0 = 0 then (-state.2, state.1) else (state.2, -state.1)
+
+case «1»
+state : ℤ × ℤ
+⊢ (-(if 1 = 0 then state else (-state.1, -state.2)).2, (if 1 = 0 then state else (-state.1, -state.2)).1) =
+    if 1 = 0 then (-state.2, state.1) else (state.2, -state.1)
+error: Continuance/GRG/RetainedOccurrence.lean:117:70: unsolved goals
+case «0»
+state : ℤ × ℤ
+⊢ (if 0 = 0 then (-state.2, state.1) else (state.2, -state.1)) =
+    (-(if 0 = 0 then state else (-state.1, -state.2)).2, (if 0 = 0 then state else (-state.1, -state.2)).1)
+
+case «1»
+state : ℤ × ℤ
+⊢ (if 1 = 0 then (-state.2, state.1) else (state.2, -state.1)) =
+    (-(if 1 = 0 then state else (-state.1, -state.2)).2, (if 1 = 0 then state else (-state.1, -state.2)).1)
+error: Continuance/GRG/RetainedOccurrence.lean:133:21: unsolved goals
+case cons
+bit : ZMod 2
+rest : List (ZMod 2)
+ih : ∀ (state : ℤ × ℤ), run signedQuarterTurn rest state = turnSign rest.sum (quarterTurn^[rest.length] state)
+state : ℤ × ℤ
+⊢ turnSign (bit + rest.sum) (quarterTurn^[rest.length] (quarterTurn state)) =
+    turnSign (bit + rest.sum) (quarterTurn^[1 + rest.length] state)
+warning: Continuance/GRG/RetainedOccurrence.lean:136:12: This simp argument is unused:
+  Function.iterate_succ_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: Continuance/GRG/RetainedOccurrence.lean:152:58: unsolved goals
+case «0».«0»
+state : ℤ × ℤ
+hs : ¬state = (0, 0)
+hdistinct : ¬state = (-state.1, -state.2)
+⊢ 0 = 0
+
+case «0».«1»
+state : ℤ × ℤ
+hs : ¬state = (0, 0)
+hdistinct : ¬state = (-state.1, -state.2)
+h : (if 0 = 0 then state else (-state.1, -state.2)) = if 1 = 0 then state else (-state.1, -state.2)
+⊢ 0 = 1
+
+case «1».«0»
+state : ℤ × ℤ
+hs : ¬state = (0, 0)
+hdistinct : ¬state = (-state.1, -state.2)
+h : (if 1 = 0 then state else (-state.1, -state.2)) = if 0 = 0 then state else (-state.1, -state.2)
+⊢ 1 = 0
+
+case «1».«1»
+state : ℤ × ℤ
+hs : ¬state = (0, 0)
+hdistinct : ¬state = (-state.1, -state.2)
+⊢ 1 = 1
+warning: Continuance/GRG/RetainedOccurrence.lean:160:54: This simp argument is unused:
+  Ne.symm hdistinct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [turnSign]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Some required targets logged failures:
+- Continuance.GRG.RetainedOccurrence
+error: build failed

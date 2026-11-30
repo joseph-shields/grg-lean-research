@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Signed carry and shift operator proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — signed carry and forward shift</h1>
+<p><strong>Source:</strong> frozen <code>paper.tex</code>, lines 359–381. <strong>Status:</strong> the unnumbered signed-carry definition and forward-shift equations are Lean checked. The two local carry-to-digit equations in Theorem 8 have their separate numbered proof.</p>
+<h2>From a modular recurrence to an integer carry</h2>
+<p>Let $r_n$ be ordinary integer representatives, let $q&gt;0$, and set</p>
+<p>$$P(x)=x^D-\sum_{j=0}^{D-1}c_jx^j.$$</p>
+<p>At position $n$, the statement that $P(T)$ vanishes modulo $q$ is precisely</p>
+<p>$$r_{n+D}\equiv\sum_{j=0}^{D-1}c_jr_{n+j}\pmod q.$$</p>
+<p><code>carry_integral_iff_modular_recurrence</code> proves this is equivalent to $q$ dividing the <strong>signed</strong> numerator $\sum c_jr_{n+j}-r_{n+D}$. The earlier checked <code>signedWrapCarry</code> therefore gives an integer</p>
+<p>$$C_n=\frac{\sum_{j=0}^{D-1}c_jr_{n+j}-r_{n+D}}q.$$</p>
+<p>This is an equality of ordinary integers; reducing the recurrence modulo $q$ alone loses the value of $C_n$.</p>
+<h2>What the shift notation means</h2>
+<p>The forward shift acts on integer sequences by $(Ef)_n=f_{n+1}$. Lean defines <code>forwardSequenceShift</code> and proves $(E^jf)_n=f_{n+j}$ for every $j,n$. It then defines <code>polynomialShiftAction</code> from the exact printed coefficients and proves</p>
+<p>$$(P(E)f)_n=f_{n+D}-\sum_{j=0}^{D-1}c_jf_{n+j}.$$</p>
+<p><code>baseMinusShift</code> and <code>shiftMinusBase</code> are the explicit pointwise operators $\beta-E$ and $E-\beta$. With integral carries at all required positions, the checked identities are</p>
+<p>$$P(E)r=-qC,\qquad qd=(\beta-E)r,\qquad P(E)d=(E-\beta)C.$$</p>
+<p><code>polynomial_shift_state_eq_neg_carry</code> proves the first equation. <code>polynomial_shift_digit_eq_shift_carry</code> derives the third from the existing local carry-to-digit theorem, using the ordinary integer quotient balance.</p>
+<h2>Binding to the actual remainder machine</h2>
+<p><code>actualRemainderSequence</code> iterates the source update $r\mapsto\beta r\bmod q$, and <code>actualDigitSequence</code> emits its integer quotient at each step. For a canonical starting state, <code>actual_remainder_canonical</code> keeps every representative in $[0,q)$. <code>actual_digit_balance</code> proves $qd_n=\beta r_n-r_{n+1}$ directly from the quotient-remainder identity.</p>
+<p><code>actual_recurrence_carry_shift_system</code> assembles the three displayed operator equations on these <strong>actual</strong> trajectories when the modular polynomial recurrence holds at every position. Theorem 8 remains the local version requiring integrality only at $n$ and $n+1$. Neither theorem assumes that a congruence is already an equality of chosen integer representatives.</p>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Checked Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Modular recurrence exactly gives an integral signed carry</td>
+<td><code>carry_integral_iff_modular_recurrence</code>; <code>signedWrapCarry</code></td>
+</tr>
+<tr>
+<td>Forward shift and powers use $f_{n+j}$</td>
+<td><code>forward_sequence_shift_iterate</code></td>
+</tr>
+<tr>
+<td>The printed monic $P(E)$ expands with the stated sign</td>
+<td><code>polynomial_shift_action_apply</code></td>
+</tr>
+<tr>
+<td>State and digit operator equations</td>
+<td><code>polynomial_shift_state_eq_neg_carry</code>; <code>polynomial_shift_digit_eq_shift_carry</code></td>
+</tr>
+<tr>
+<td>Actual remainder/digit path and all-position assembly</td>
+<td><code>actual_digit_balance</code>; <code>actual_recurrence_carry_shift_system</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/CarryOperator.lean</code>, using the numbered result in <code>Carry.lean</code>. The proof is exact integer algebra; simulation is unnecessary. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Supporting inventory · PUB01 result map</p></body></html>

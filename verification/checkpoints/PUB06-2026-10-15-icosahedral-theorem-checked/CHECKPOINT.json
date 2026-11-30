@@ -1,0 +1,32 @@
+{
+  "created_at": "2026-10-15T14:09:54.700756+11:00",
+  "scope": "PUB06 Theorem 5.1 Lean checked: printed six axes and moments, actual 6/5 tight frame, printed 5/6 inverse, isotropic tangent-noise covariance transport and universal six-plane E-optimality. Plain non-Git tree; verifier receipt captures dependencies. Independent specialist and physical validation remain open.",
+  "files_sha256": {
+    "claim-registry.json": "5688ce4b3a14775d1cf76dcf34a77287fba4985348b157bdb3e9007a2c536cec",
+    "Continuance.lean": "a2bbd0b5249e4a4df02c2bd6b7bf1b25235efe7ee05734c2c756debaf52e941d",
+    "AxiomAudit.lean": "f3625d774c7c96f689083f85ba6b6d33465f6db185ec65b5427a9d387f61757c",
+    "Continuance/OrbitalQuadrupole/TwoFullSensitivity.lean": "885c912101aad4ebede8a63f81e2d50948649350d5a83c401eb1cd0141e21950",
+    "Continuance/OrbitalQuadrupole/TwoFullSensitivityBounds.lean": "30a7f3c9c223a4ccf9ca499a006e30cc416fdfeea3ff45ec9e2c8d95ba3244ab",
+    "Continuance/OrbitalQuadrupole/TwoFullReadings.lean": "e788eb0e845c6371141ca0d50f508f70b4be87f46566c06ab133cff42b60a9a6",
+    "Continuance/OrbitalQuadrupole/TwoFullFrame.lean": "97e8a041e61da26d47cae65754d2ac8ba836435c28765b5628a564a3e3b263c5",
+    "docs/PUB06 - Two-orbit sensitivity proof.md": "d052f0f0152d75aaad09a0818adf344ec518e6430c457dcbe5b803c0738f6789",
+    "docs/PUB06 - Proof Package.md": "80400d23ac048fbd5a995a6d41e4aa362a443b131252ae24079a1713954da079",
+    "docs/00 - Proof Packages.md": "17d2a1eb02e7ea63e2d3d60847b04dc7a07254c4311ed1b2dc91dbc208bff806",
+    "tools/render_indexes.py": "d58dc11602f4769ba03e27de7f3d30ac73b641ce24ec8fdd6bf0fc6af20d9166",
+    "verification/current-proof-receipt.json": "972baf4c0ad8dd07e0936bfb3bb8061e0bd951fcdf2f55fa64f26bd09b0209e0",
+    "verification/current-build.log": "52309ff540f8166d38e77869b8248a2d38e5bdb9c2c3a883000005dca7695691",
+    "verification/current-axioms.log": "150411d5304b6fe7c4d421b7f8733b82aaf2b06c66904cbf60fa68e1c5be9505",
+    "verification/proof-preview/render-receipt.json": "f45590b335689cc5dad643647c98d11f7674c6f11249f09557384f25addf4ca2",
+    "Continuance/OrbitalQuadrupole/TwoFullInformationCoordinates.lean": "051cbc5a5abbcd05d56dbfc0510937668d2961ed800a73a00da94347dca704c8",
+    "Continuance/OrbitalQuadrupole/TwoFullInformationEigenbasis.lean": "77d78d525bb863c578e46dc47bf365f748bcfa0b1abd12b2b30477c723184e83",
+    "Continuance/OrbitalQuadrupole/TwoFullInformationFrame.lean": "dcf1cf4f2594e37d7607efa93108586473b3a14c68b747846cc91a97a9e1aadf",
+    "Continuance/OrbitalQuadrupole/TwoFullFrobeniusEquiv.lean": "4b343f7bf21873af82e3fd3a28f4ecdc7a198c47daf25ae51da5d478f7dbad6f",
+    "Continuance/OrbitalQuadrupole/TwoFullDiagonalFrame.lean": "f486bc2c18c36a4360f0cf9caf6645d4d7f208766eba7284216cc1c3f1907119",
+    "Continuance/OrbitalQuadrupole/TwoFullPhysicalCoordinates.lean": "af1070197ded782792386ebf089564169d53a259e478e28490f7699f92923eea",
+    "Continuance/OrbitalQuadrupole/TwoFullPhysicalInformation.lean": "c71bc8ef428cbf087d4ec792746b6b1bfc1a52770f20235494edba588a4faa1e",
+    "Continuance/OrbitalQuadrupole/IcosahedralMoments.lean": "dee4c1d0f1daf745ef97cf04258d1de1ed0f7c3ee24ca53f4029c78f05ffd587",
+    "docs/PUB06 - Isotropic plane-turn reconstruction proof.md": "b8c2f6dff50fcec23d213cb7f6632bfb875b276dd0a45bdf91561943254d7797",
+    "Continuance/OrbitalQuadrupole/IcosahedralCovariance.lean": "d964526f6d3b10333083fc76dbea52fa03ad6fc4ff095022fc765a7efef31d82",
+    "Continuance/OrbitalQuadrupole/IcosahedralOptimality.lean": "3abcf8c5d39c630301770977681d98a88d4b7d07402101a01b6a4e203709119a"
+  }
+}

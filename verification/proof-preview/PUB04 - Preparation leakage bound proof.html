@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB04 - Preparation leakage bound proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB04 — preparation leakage bound</h1>
+<p><strong>Result:</strong> Proposition 8.1.
+<strong>Formal status:</strong> Lean checked under normalized actual and nominal class laws, positive contrast and a nominal design that isolates the selected sector. The exact class-response range appears in the bound.</p>
+<h2>One signed preparation error</h2>
+<p>Let $e_s$ be a signed class-law error with $\sum_s e_s=0$. Define its total variation as $\epsilon=\tfrac12\sum_s|e_s|$. Let $Y_s$ lie between a lower and an upper response value. <code>zero_mass_readout_range_bound</code> proves</p>
+<p>$$\left|\sum_s e_sY_s\right|\leq\epsilon(\text{upper}-\text{lower}).$$</p>
+<p>The proof subtracts the midpoint of the response interval from every $Y_s$. Because the error has zero total mass, this leaves $\sum_s e_sY_s$ unchanged. Every centered $Y_s$ has magnitude at most half the interval width; the triangle inequality then gives the result. <code>preparation_leakage_max_min_bound</code> takes the actual maximum and minimum of the finite class table, exactly as in the manuscript.</p>
+<h2>Two preparations and the measured sector</h2>
+<p>If actual and nominal plus/minus class laws each sum to one, <code>normalized_preparation_error_zero_mass</code> proves both errors have zero total mass. <code>normalized_preparation_leakage_bound</code> combines their contributions and divides by the positive design contrast $D_l$:</p>
+<p>$$|\widehat F_l-F_l|\leq
+\frac{\epsilon_++\epsilon_-}{D_l}
+\left(\max_sY_s-\min_sY_s\right).$$</p>
+<p><code>preparation_leakage_sector_bound</code> states the same inequality for a nominal design whose ideal normalized contrast is the selected sector value. This isolation premise is supplied by the earlier preparation result; the concrete 240-root graph binding remains an open task under Proposition 4.1.</p>
+<p>The readout range is the actual finite class-response range, or an independent bound on it. Uniform marginals alone do not control the joint preparation error. This deterministic inequality does not assign a variance or a physical error rate.</p>
+<p>PUB04 package · Evidence labels</p></body></html>

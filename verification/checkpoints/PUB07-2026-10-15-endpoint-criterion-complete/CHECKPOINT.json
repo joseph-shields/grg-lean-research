@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-10-15T18:41:33.835633+11:00",
+  "scope": "PUB07 Proposition 4.1 and Corollary 4.2 both Lean checked in exact homogeneous radiation model. First and second Friedmann equations, finite bang, strict expansion, unbounded future proper time and finite remaining conformal duration included. Plain non-Git tree.",
+  "files_sha256": {
+    "Continuance.lean": "bdeb4989490629cd5942a229abe288c0de05e880ccbf35a2403e741bb64c4a11",
+    "AxiomAudit.lean": "96b8cb3b727bbb91808e1650a1538e4d66f0ff8ad44f08bd19aa60fae100ce33",
+    "claim-registry.json": "ab01f87f7139474df3b5f6391ed82c7281886ebd3a2ddad0e63d5b015183783b",
+    "Continuance/ReciprocalRadiation/EndpointAlgebra.lean": "71f7ee0edd0440a0c14ae7e9ebd687023b857b66d2385130fe38bb728fa5b5c5",
+    "Continuance/ReciprocalRadiation/EndpointNecessity.lean": "d403d225576f419a2f48fe27ecdb913608a74a1d6bb47e044a78d7509c905975",
+    "Continuance/ReciprocalRadiation/ReciprocalObstruction.lean": "02d834c0046be78b03a638ef1715c3210d74bfb09f51a2819d32ce13e2ff1371",
+    "Continuance/ReciprocalRadiation/SupercriticalBranch.lean": "acd12c9482ec7f62a3cbfe5db93460c09ac90481f2dcaebbd96733364f80f823",
+    "Continuance/ReciprocalRadiation/ConformalFuture.lean": "7f792c85aa3c35ca371b075df658523c0cd90ead63592aaf9d30cf9beb77f267",
+    "Continuance/ReciprocalRadiation/Acceleration.lean": "ca942a6905ec877b3a567c7c65b32ffa429846690c2a59883f380eaedc53ba3a",
+    "docs/PUB07 - Endpoint criterion proof.md": "62245c90fa1603bff1fb21608d229772d485b2b2738988c31770ee212db2924c",
+    "docs/PUB07 - Conditional incompatibility proof.md": "c180bed30a4b72166782bd9d55157863c41eb9b1be931609298bdcc1a9144517",
+    "docs/PUB07 - Proof Package.md": "1a409db472b789d783885a2a5940585651725a1ebf5c497e919de8f5c53bf13b",
+    "docs/00 - Proof Packages.md": "236f6f8a991eff35080c6b2aad4efe3ef533c5f488e134520584cfeb5d793ea8",
+    "tools/render_indexes.py": "b8483df3fca5191e736e97ed1cb0da616316659fda160f6b066f61fa325226fb",
+    "verification/current-proof-receipt.json": "2c80a18b6a85e0520e2f4102c89b755b8ea33ea799b984af0c7feea3865b79f3",
+    "verification/current-build.log": "f5b16958abf1de4817a76b7a858ce11d50d724ba27216b8514032cba03fd3222",
+    "verification/current-axioms.log": "37964b07c3f839702468bb30167e8bb3e087861ad4711da2a1cf9ff63a4d8102",
+    "verification/proof-preview/render-receipt.json": "2c74f59bd622abe604117934c902b06cc36c87eec633d0156c24eccbad51f16c",
+    "verification/computations/PUB07/verification_results.json": "1e81da3b99cb6b3b2c5c579eb8aa98a2c48ac18d41f91c95ac5f8039642932df"
+  },
+  "source_snapshot_sha256": "2710ad9b68070470d29ee615a537e4d8cba23d82eb4e9c6230326b1177f30d97"
+}

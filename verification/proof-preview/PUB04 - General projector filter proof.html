@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB04 - General projector filter proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB04 — fixed-marginal filter without a constant diagonal</h1>
+<p><strong>Source:</strong> current working PUB04 paper, lines 134–135. <strong>Status:</strong> Lean checked as <code>PUB04/GENERAL-PROJECTOR-FILTER</code>.</p>
+<p>Numbered results · Constant-diagonal theorem · Coverage and remaining gates</p>
+<h2>Statement and hypotheses</h2>
+<p>Let $P$ be a real symmetric projector on $N&gt;0$ labels. Assume $P\mathbf1=0$. Let $m&gt;0$ bound every diagonal entry of $P$; the source takes $m=m_P$, the maximum diagonal. For $0\leq\varepsilon\leq1/(Nm)$, set</p>
+<p>$$
+\Pi^\pm_{ij}=N^{-2}\pm\frac{\varepsilon}{N}P_{ij}.
+$$</p>
+<p>Lean proves that both arrays are nonnegative probability distributions, each source label has uniform marginal $1/N$, and their total probability is one. For a kernel $K=\sum_sF_sP_s$ built from pairwise orthogonal symmetric projectors, the difference of normalized mean responses is</p>
+<p>$$
+\overline Y_+-\overline Y_-=2\varepsilon\operatorname{tr}(P)F_P.
+$$</p>
+<p>The result removes the equal-diagonal hypothesis from the source's existence construction. It does not claim that a physical source actuator can prepare either distribution.</p>
+<h2>Why the bound is enough</h2>
+<p>A symmetric idempotent matrix is positive semidefinite: $P=P^\mathsf{T}P$. Applying its quadratic-form inequality to $e_i+e_j$ and $e_i-e_j$ gives</p>
+<p>$$
+|P_{ij}|\leq\frac{P_{ii}+P_{jj}}2\leq m.
+$$</p>
+<p>The permitted $\varepsilon$ therefore satisfies $\varepsilon|P_{ij}|/N\leq N^{-2}$, so neither sign can make an entry negative. The identity $P\mathbf1=0$ says every row sum is zero; symmetry gives the column sums. The uniform term then contributes exactly $1/N$ to each marginal.</p>
+<p>The two preparations differ by $2\varepsilon P/N$. With the paper's response normalization $Y_{ij}=NK_{ij}$, their mean difference is $2\varepsilon\sum_{ij}P_{ij}K_{ij}$. Pairwise projector orthogonality makes this pairing $\operatorname{tr}(P)F_P$.</p>
+<h2>Formal and source links</h2>
+<p><code>Continuance/SourcePairFiltering/GeneralProjectorFilter.lean</code> checks the entry bound, probability properties, zero-sum bridge, mean difference and spectral coefficient. The source-bound registry entry lists the exact declarations. The printed graph with its constant diagonal remains covered by Theorem 3.1; this page checks the separate unnumbered generalization.</p></body></html>

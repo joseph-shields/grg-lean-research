@@ -1,0 +1,28 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:760:7: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  SupSet Type
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:788:35: warning: Possibly looping simp theorem: `Submodule.map_span`
+
+Note: Possibly caused by: `Submodule.span_image`
+
+Hint: You can disable a simp theorem from the default simp set by passing `- theoremName` to `simp`.
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:788:2: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:803:8: warning: declaration uses `sorry`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:810:2: warning: Unused tactic linter: `exact planeVectorEuclideanEquiv.finrank_map_eq _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:810:2: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:820:2: error: Type mismatch: After simplification, term
+  hdim
+ has type
+  Module.finrank ℝ ↥(Submodule.span ℝ (Set.range ell)) +
+      Module.finrank ℝ ↥(Submodule.map (↑planeVectorEuclideanEquiv) (Submodule.span ℝ (Set.range ell)))ᗮ =
+    3
+but is expected to have type
+  Module.finrank ℝ ↥(Submodule.span ℝ (Set.range ell)) + Module.finrank ℝ ↥(planeSampledEuclideanSpan ell)ᗮ = 3

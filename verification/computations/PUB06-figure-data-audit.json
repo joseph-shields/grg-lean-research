@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "scope": "Saved calculated-model CSV audit; no figure regeneration, observation, or universal numerical proof",
+  "tolerance_absolute": 5e-12,
+  "source_paper_sha256": "55678314f67570fe4292aaec03c7d9e032c43cf389fa4b4675fe4641c5217cc2",
+  "figure_registry_sha256": "c3c1a5d3dd0dfc2a929a536318803d8c3c24b4ccbfeab7525e0e642a5b6766c8",
+  "data_sha256": {
+    "two_full_angle.csv": "c855ba878c0b7a32e8f2c1479ca6e02971da34a4fc426a572a190a1b43edf658",
+    "information_spectra.csv": "5cafa09e762e7006c2e07d9e6910b3d118c4c72e946c3d7732f851262954ff05",
+    "erasure_spectra.csv": "5c6b4549cac455c2012bfb82bfbdd7bdfd12a9ea9da79f42188ed8cc214a6a73",
+    "reversed_pair_control.csv": "2f37ee7c2648976d28ce72fa090c8ac67646894445299d647f38cca269de5393"
+  },
+  "two_full_angle_rows": 180,
+  "plane_information_rows": 15,
+  "erasure_subset_rows": 63,
+  "reversal_control_rows": 81,
+  "erasure_worst_minimum_by_retained": {
+    "1": -5.366145979990945e-17,
+    "2": -8.598525694871413e-17,
+    "3": 0.15278640450004197,
+    "4": 0.39999999999999986,
+    "5": 0.6999999999999998,
+    "6": 1.1999999999999995
+  },
+  "paired_error_max": 4.706186817419514e-17,
+  "rotation_recovery_error_max": 2.5962963631595152e-17
+}

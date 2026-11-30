@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Swap-sector energies proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 — exchange energies of the swap sectors</h1>
+<p><strong>Source:</strong> working paper line 55. <strong>Formal status:</strong> Lean checked as <code>PUB05/SWAP-SECTOR-ENERGIES</code>.</p>
+<p>The source Hamiltonian is</p>
+<p>$$
+H=\frac A2\mathsf S-\frac A4 I.
+$$</p>
+<p>The symmetric two-spin sector has swap eigenvalue $+1$, so every vector in it has energy $A/4$. The antisymmetric sector has swap eigenvalue $-1$, so every vector in it has energy $-3A/4$. In the spin-$1/2$ terminology used by the paper, these are the triplet and singlet sectors.</p>
+<p><code>Continuance/SpinReadout/EnergySectors.lean</code> proves both scalar identities for <strong>every</strong> vector satisfying the relevant swap eigenrelation. It uses the checked Pauli-to-swap Hamiltonian identity and exact matrix-vector algebra. The paper assumes $A&gt;0$; the algebraic identities themselves hold for every real $A$.</p>
+<p>This result fixes model eigenvalues once $A$ is supplied. It does not measure or derive the effective hydrogen coupling, construct a selective pulse apparatus, or claim laboratory validation.</p>
+<p>Source-line inventory · PUB05 package</p></body></html>

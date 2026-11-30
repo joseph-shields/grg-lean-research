@@ -1,0 +1,19 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1589:6: error: Type mismatch: After simplification, term
+  hsym
+ has type
+  ⟪↑((planeParameterBlockOperator ell p b) ⟨x, hx⟩), y⟫_ℝ = ⟪x, ↑((planeParameterBlockOperator ell p b) ⟨y, hy⟩)⟫_ℝ
+but is expected to have type
+  ⟪(planeParameterEuclideanOperator ell p) x, y⟫_ℝ = ⟪x, (planeParameterEuclideanOperator ell p) y⟫_ℝ
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1600:6: error: Type mismatch
+  Eq.trans hleft (Eq.symm hright)
+has type
+  ⟪y, T x⟫_ℝ = ⟪T y, x⟫_ℝ
+but is expected to have type
+  ⟪T x, y⟫_ℝ = ⟪x, T y⟫_ℝ
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1606:4: error: Invalid target:
+  hx
+has type
+  x ∈ ⨆ b, planeBlockSpace ell b
+of sort `Prop` but is expected to have type
+  EuclideanSpace ℝ (Fin 3)
+of sort `Type`

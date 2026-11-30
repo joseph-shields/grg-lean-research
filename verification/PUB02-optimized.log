@@ -1,0 +1,31 @@
+test_01_rows_against_iteration (supplied_checks.Checks.test_01_rows_against_iteration) ... ok
+test_02_integer_determinants (supplied_checks.Checks.test_02_integer_determinants) ... ok
+test_03_strong_divisibility (supplied_checks.Checks.test_03_strong_divisibility) ... ok
+test_04_fibres_by_enumeration (supplied_checks.Checks.test_04_fibres_by_enumeration) ... ok
+test_05_general_irregular_inverse (supplied_checks.Checks.test_05_general_irregular_inverse) ... ok
+test_06_triple_all_states (supplied_checks.Checks.test_06_triple_all_states) ... ok
+test_07_pairwise_ambiguity (supplied_checks.Checks.test_07_pairwise_ambiguity) ... ok
+test_08_strobe_and_repair (supplied_checks.Checks.test_08_strobe_and_repair) ... ok
+test_09_sensor_criterion (supplied_checks.Checks.test_09_sensor_criterion) ... ok
+test_10_sensor_conjugacy (supplied_checks.Checks.test_10_sensor_conjugacy) ... ok
+test_11_prime_projective_periods (supplied_checks.Checks.test_11_prime_projective_periods) ... ok
+test_12_distance_by_enumeration (supplied_checks.Checks.test_12_distance_by_enumeration) ... ok
+test_13_distance_attainers (supplied_checks.Checks.test_13_distance_attainers) ... ok
+test_14_optimality_all_schedules (supplied_checks.Checks.test_14_optimality_all_schedules) ... ok
+test_15_radical_invariance (supplied_checks.Checks.test_15_radical_invariance) ... ok
+test_16_prime_power_fibres (supplied_checks.Checks.test_16_prime_power_fibres) ... ok
+test_17_all_five_erasure_positions (supplied_checks.Checks.test_17_all_five_erasure_positions) ... ok
+test_18_two_errors (supplied_checks.Checks.test_18_two_errors) ... ok
+test_19_mixed_damage (supplied_checks.Checks.test_19_mixed_damage) ... ok
+test_20_sharp_ambiguity (supplied_checks.Checks.test_20_sharp_ambiguity) ... ok
+test_21_inconsistent_record (supplied_checks.Checks.test_21_inconsistent_record) ... ok
+test_22_work_limit (supplied_checks.Checks.test_22_work_limit) ... ok
+test_23_eigen_sensor (supplied_checks.Checks.test_23_eigen_sensor) ... ok
+test_24_reject_invalid_requests (supplied_checks.Checks.test_24_reject_invalid_requests) ... ok
+test_25_published_prime_period_examples (supplied_checks.Checks.test_25_published_prime_period_examples) ... ok
+test_26_consecutive_syndrome (supplied_checks.Checks.test_26_consecutive_syndrome) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.762s
+
+OK

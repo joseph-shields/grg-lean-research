@@ -1,0 +1,287 @@
+[
+  {
+    "id": "P08/A08-CARRIER",
+    "pass": "P08",
+    "title": "Exact quadratic carrier",
+    "statement": "U(a,f)=(f,a+kappa*f) mod q, det U=-1; powers from recurrence A_n.",
+    "premises": "Integer kappa>=1, q>=2; two coordinates; scalar residue readings are not quotient digits.",
+    "scope": "Integer kappa>=1, q>=2; two coordinates; scalar residue readings are not quotient digits.",
+    "source_status": "inherited",
+    "report": "source_snapshots/P08/ARITHMETIC_RESULTS.md",
+    "source_id": "SOURCE/P08/REPORT",
+    "line_start": 30,
+    "line_end": 75,
+    "section": "2. One machine, one scalar readout",
+    "original_id": "A08-CARRIER",
+    "original_record": {
+      "id": "A08-CARRIER",
+      "title": "Exact quadratic carrier",
+      "kind": "inherited",
+      "parents": [
+        "S1"
+      ],
+      "statement": "U(a,f)=(f,a+kappa*f) mod q, det U=-1; powers from recurrence A_n.",
+      "scope": "Integer kappa>=1, q>=2; two coordinates; scalar residue readings are not quotient digits.",
+      "verification": [
+        "test_01",
+        "test_02"
+      ]
+    },
+    "alias_requires_file_namespace": false,
+    "implementation_evidence": "audit/replays/P08/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review."
+  },
+  {
+    "id": "P08/A08-FIBRE",
+    "pass": "P08",
+    "title": "Scheduled scalar state recovery",
+    "statement": "g=gcd(q,A_lag1,...); exactly g states per attained record.",
+    "premises": "Distinct known nonnegative times; scalar first-coordinate sensor.",
+    "scope": "Distinct known nonnegative times; scalar first-coordinate sensor.",
+    "source_status": "proved_in_pass",
+    "report": "source_snapshots/P08/ARITHMETIC_RESULTS.md",
+    "source_id": "SOURCE/P08/REPORT",
+    "line_start": 76,
+    "line_end": 153,
+    "section": "3. Exact recovery from any finite schedule",
+    "original_id": "A08-FIBRE",
+    "original_record": {
+      "id": "A08-FIBRE",
+      "title": "Scheduled scalar state recovery",
+      "kind": "proved_in_pass",
+      "parents": [
+        "A08-CARRIER"
+      ],
+      "statement": "g=gcd(q,A_lag1,...); exactly g states per attained record.",
+      "scope": "Distinct known nonnegative times; scalar first-coordinate sensor.",
+      "verification": [
+        "test_03",
+        "test_04",
+        "test_05"
+      ]
+    },
+    "alias_requires_file_namespace": false,
+    "implementation_evidence": "audit/replays/P08/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review."
+  },
+  {
+    "id": "P08/A08-TRIPLE",
+    "pass": "P08",
+    "title": "Three necessary joint readings",
+    "statement": "q30 times0,3,8 recover900pairs; every pair leaves2,3,5 states.",
+    "premises": "Kappa1; inverse f=y8-10*y3-3*y0 mod30.",
+    "scope": "Kappa1; inverse f=y8-10*y3-3*y0 mod30.",
+    "source_status": "worked_example",
+    "report": "source_snapshots/P08/ARITHMETIC_RESULTS.md",
+    "source_id": "SOURCE/P08/REPORT",
+    "line_start": 76,
+    "line_end": 153,
+    "section": "3. Exact recovery from any finite schedule",
+    "original_id": "A08-TRIPLE",
+    "original_record": {
+      "id": "A08-TRIPLE",
+      "title": "Three necessary joint readings",
+      "kind": "worked_example",
+      "parents": [
+        "A08-FIBRE"
+      ],
+      "statement": "q30 times0,3,8 recover900pairs; every pair leaves2,3,5 states.",
+      "scope": "Kappa1; inverse f=y8-10*y3-3*y0 mod30.",
+      "verification": [
+        "test_06"
+      ]
+    },
+    "alias_requires_file_namespace": false,
+    "implementation_evidence": "audit/replays/P08/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review."
+  },
+  {
+    "id": "P08/A08-STROBE",
+    "pass": "P08",
+    "title": "Uniform-sampling blindness and one-time repair",
+    "statement": "A lag-h strobe leaves gcd(q,A_h) states forever.",
+    "premises": "Fibre count; no additional sensor admitted.",
+    "scope": "Fibre count; no additional sensor admitted.",
+    "source_status": "proved_application",
+    "report": "source_snapshots/P08/ARITHMETIC_RESULTS.md",
+    "source_id": "SOURCE/P08/REPORT",
+    "line_start": 76,
+    "line_end": 153,
+    "section": "3. Exact recovery from any finite schedule",
+    "original_id": "A08-STROBE",
+    "original_record": {
+      "id": "A08-STROBE",
+      "title": "Uniform-sampling blindness and one-time repair",
+      "kind": "proved_application",
+      "parents": [
+        "A08-FIBRE"
+      ],
+      "statement": "A lag-h strobe leaves gcd(q,A_h) states forever.",
+      "scope": "Fibre count; no additional sensor admitted.",
+      "verification": [
+        "test_07"
+      ]
+    },
+    "alias_requires_file_namespace": false,
+    "implementation_evidence": "audit/replays/P08/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review."
+  },
+  {
+    "id": "P08/A08-SENSOR",
+    "pass": "P08",
+    "title": "Whole-history sensor criterion",
+    "statement": "Full temporal recovery iff gcd(q,u^2+kappa*u*v-v^2)=1.",
+    "premises": "Fixed linear sensor; no claim every sensor repairable by timing.",
+    "scope": "Fixed linear sensor; no claim every sensor repairable by timing.",
+    "source_status": "proved_in_pass",
+    "report": "source_snapshots/P08/ARITHMETIC_RESULTS.md",
+    "source_id": "SOURCE/P08/REPORT",
+    "line_start": 76,
+    "line_end": 153,
+    "section": "3. Exact recovery from any finite schedule",
+    "original_id": "A08-SENSOR",
+    "original_record": {
+      "id": "A08-SENSOR",
+      "title": "Whole-history sensor criterion",
+      "kind": "proved_in_pass",
+      "parents": [
+        "A08-CARRIER"
+      ],
+      "statement": "Full temporal recovery iff gcd(q,u^2+kappa*u*v-v^2)=1.",
+      "scope": "Fixed linear sensor; no claim every sensor repairable by timing.",
+      "verification": [
+        "test_08",
+        "test_09"
+      ]
+    },
+    "alias_requires_file_namespace": false,
+    "implementation_evidence": "audit/replays/P08/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review."
+  },
+  {
+    "id": "P08/A08-DISTANCE",
+    "pass": "P08",
+    "title": "Exact composite-modulus separation",
+    "statement": "d*=m-largest prime rank-of-apparition time bucket.",
+    "premises": "Zero for a non-injective acquisition map; coordinate Hamming metric.",
+    "scope": "Zero for a non-injective acquisition map; coordinate Hamming metric.",
+    "source_status": "proved_in_pass",
+    "report": "source_snapshots/P08/ARITHMETIC_RESULTS.md",
+    "source_id": "SOURCE/P08/REPORT",
+    "line_start": 154,
+    "line_end": 215,
+    "section": "4. Exactly how much damage can the record tolerate?",
+    "original_id": "A08-DISTANCE",
+    "original_record": {
+      "id": "A08-DISTANCE",
+      "title": "Exact composite-modulus separation",
+      "kind": "proved_in_pass",
+      "parents": [
+        "A08-CARRIER",
+        "P1"
+      ],
+      "statement": "d*=m-largest prime rank-of-apparition time bucket.",
+      "scope": "Zero for a non-injective acquisition map; coordinate Hamming metric.",
+      "verification": [
+        "test_10",
+        "test_11",
+        "test_12",
+        "test_13"
+      ]
+    },
+    "alias_requires_file_namespace": false,
+    "implementation_evidence": "audit/replays/P08/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review."
+  },
+  {
+    "id": "P08/A08-OPTIMAL",
+    "pass": "P08",
+    "title": "Consecutive-time optimality",
+    "statement": "Maximum d*=m-ceil(m/zmin), attained by consecutive times.",
+    "premises": "Fixed scalar sensor and number of samples; not analogue cost/noise optimization.",
+    "scope": "Fixed scalar sensor and number of samples; not analogue cost/noise optimization.",
+    "source_status": "proved_in_pass",
+    "report": "source_snapshots/P08/ARITHMETIC_RESULTS.md",
+    "source_id": "SOURCE/P08/REPORT",
+    "line_start": 154,
+    "line_end": 215,
+    "section": "4. Exactly how much damage can the record tolerate?",
+    "original_id": "A08-OPTIMAL",
+    "original_record": {
+      "id": "A08-OPTIMAL",
+      "title": "Consecutive-time optimality",
+      "kind": "proved_in_pass",
+      "parents": [
+        "A08-DISTANCE"
+      ],
+      "statement": "Maximum d*=m-ceil(m/zmin), attained by consecutive times.",
+      "scope": "Fixed scalar sensor and number of samples; not analogue cost/noise optimization.",
+      "verification": [
+        "test_35"
+      ]
+    },
+    "alias_requires_file_namespace": false,
+    "implementation_evidence": "audit/replays/P08/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review."
+  },
+  {
+    "id": "P08/A08-DAMAGE",
+    "pass": "P08",
+    "title": "Error and erasure budget",
+    "statement": "Unique decode whenever2e+s<d*. q30,m9 givesd6.",
+    "premises": "Known erasure positions; exact symbol substitutions; bounded reference decoder.",
+    "scope": "Known erasure positions; exact symbol substitutions; bounded reference decoder.",
+    "source_status": "classical_rule_applied",
+    "report": "source_snapshots/P08/ARITHMETIC_RESULTS.md",
+    "source_id": "SOURCE/P08/REPORT",
+    "line_start": 154,
+    "line_end": 215,
+    "section": "4. Exactly how much damage can the record tolerate?",
+    "original_id": "A08-DAMAGE",
+    "original_record": {
+      "id": "A08-DAMAGE",
+      "title": "Error and erasure budget",
+      "kind": "classical_rule_applied",
+      "parents": [
+        "A08-DISTANCE",
+        "P2"
+      ],
+      "statement": "Unique decode whenever2e+s<d*. q30,m9 givesd6.",
+      "scope": "Known erasure positions; exact symbol substitutions; bounded reference decoder.",
+      "verification": [
+        "test_14",
+        "test_15",
+        "test_16",
+        "test_17",
+        "test_18"
+      ]
+    },
+    "alias_requires_file_namespace": false,
+    "implementation_evidence": "audit/replays/P08/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review."
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "path": "provenance/pass08/arithmetic.py",
+    "sha256": "66fc2759ca2f9b2436e9957098b247d129df12a431e2bde451700693c99c1678",
+    "source_archive": "Continuance_Arithmetic_Pass08_v0.1.zip",
+    "source_member": "Continuance_Arithmetic_Pass08_v0.1/src/arithmetic.py",
+    "changed": false
+  },
+  {
+    "path": "provenance/pass08/test_arithmetic.py",
+    "sha256": "6e5bfadf49532229a252b2954ca3c3b80a48ac1e597f08bb6885cef4cb7d3cbc",
+    "source_archive": "Continuance_Arithmetic_Pass08_v0.1.zip",
+    "source_member": "Continuance_Arithmetic_Pass08_v0.1/src/test_arithmetic.py",
+    "changed": false
+  },
+  {
+    "path": "tex/continuancepaper.sty",
+    "sha256": "983a926dbe2a74cfa0fdd84409a3d6d36c47547576906c491f4f40b8312c3de5",
+    "source_archive": "Continuance_Publication_Design_System_v0.1.zip",
+    "source_member": "Continuance_Publication_Design_System_v0.1/tex/continuancepaper.sty",
+    "changed": false
+  },
+  {
+    "path": "tex/continuance-evidence.sty",
+    "sha256": "1b69b520c7b8c60bc629ab7030988dd1f2b6969d2fd557fded8ec7597961e694",
+    "source_archive": "Continuance_Publication_Design_System_v0.1.zip",
+    "source_member": "Continuance_Publication_Design_System_v0.1/tex/continuance-evidence.sty",
+    "changed": false
+  }
+]

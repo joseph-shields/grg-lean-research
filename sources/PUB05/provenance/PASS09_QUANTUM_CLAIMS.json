@@ -1,0 +1,346 @@
+[
+  {
+    "id": "P06/FREE-READOUT",
+    "pass": "P06",
+    "title": "Free exchange electron readout retains exactly a,b,c (nine real combinations)",
+    "statement": "Free exchange electron readout retains exactly a,b,c (nine real combinations)",
+    "premises": "Arbitrary two-spin density matrix, fixed effective nS Hamiltonian, free electron vector expectations",
+    "scope": "Arbitrary two-spin density matrix, fixed effective nS Hamiltonian, free electron vector expectations",
+    "source_status": "Exact derivation; independently checked",
+    "report": "source_snapshots/P06/QUANTUM_RESULTS.md",
+    "source_id": "SOURCE/P06/REPORT",
+    "line_start": 64,
+    "line_end": 124,
+    "section": "3. What the atomic interaction can read without extra controls",
+    "original_id": "Q06-1",
+    "original_record": {
+      "id": "Q06-1",
+      "result": "Free exchange electron readout retains exactly a,b,c (nine real combinations)",
+      "parents": [
+        "S1 hyperfine Hamiltonian",
+        "P2 partial swap",
+        "Pauli identities"
+      ],
+      "domain": "Arbitrary two-spin density matrix, fixed effective nS Hamiltonian, free electron vector expectations",
+      "proof": "Section3",
+      "status": "Exact derivation; independently checked",
+      "test_methods": [
+        "test_01_swap_hyperfine_identity",
+        "test_02_exchange_unitary",
+        "test_03_local_formula",
+        "test_04_same_marginals_energy_opposite_readout",
+        "test_05_uncontrolled_rank",
+        "test_06_positive_hidden_state_witness"
+      ]
+    },
+    "alias_requires_file_namespace": false,
+    "implementation_evidence": "audit/replays/P06/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review."
+  },
+  {
+    "id": "P06/PREPARATION-MINIMUM",
+    "pass": "P06",
+    "title": "Four fixed electron-only preparations are necessary and sufficient; rank ladder9,12,14,15",
+    "statement": "Four fixed electron-only preparations are necessary and sufficient; rank ladder9,12,14,15",
+    "premises": "Fixed pre-rotation followed by free exchange only; arbitrary mixed state; fresh copies",
+    "scope": "Fixed pre-rotation followed by free exchange only; arbitrary mixed state; fresh copies",
+    "source_status": "Exact restricted-class minimum; positive-state obstruction",
+    "report": "source_snapshots/P06/QUANTUM_RESULTS.md",
+    "source_id": "SOURCE/P06/REPORT",
+    "line_start": 125,
+    "line_end": 211,
+    "section": "4. Local preparation makes the missing correlations readable",
+    "original_id": "Q06-2",
+    "original_record": {
+      "id": "Q06-2",
+      "result": "Four fixed electron-only preparations are necessary and sufficient; rank ladder9,12,14,15",
+      "parents": [
+        "Q06-1",
+        "SO(3) local rotation law"
+      ],
+      "domain": "Fixed pre-rotation followed by free exchange only; arbitrary mixed state; fresh copies",
+      "proof": "Section4",
+      "status": "Exact restricted-class minimum; positive-state obstruction",
+      "test_methods": [
+        "test_07_exact_rank_ladder",
+        "test_08_two_axes_obstruction",
+        "test_09_three_axes_complete"
+      ]
+    },
+    "alias_requires_file_namespace": false,
+    "implementation_evidence": "audit/replays/P06/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review."
+  },
+  {
+    "id": "P06/STATE-INVERSE",
+    "pass": "P06",
+    "title": "Fifteen scalar means recover all two-spin coefficients; determinant -1/128",
+    "statement": "Fifteen scalar means recover all two-spin coefficients; determinant -1/128",
+    "premises": "Known quarter-turn axes and exchange phase; no joint detector",
+    "scope": "Known quarter-turn axes and exchange phase; no joint detector",
+    "source_status": "Exact inverse plus statistical and calibration analysis",
+    "report": "source_snapshots/P06/QUANTUM_RESULTS.md",
+    "source_id": "SOURCE/P06/REPORT",
+    "line_start": 125,
+    "line_end": 211,
+    "section": "4. Local preparation makes the missing correlations readable",
+    "original_id": "Q06-3",
+    "original_record": {
+      "id": "Q06-3",
+      "result": "Fifteen scalar means recover all two-spin coefficients; determinant -1/128",
+      "parents": [
+        "Q06-2"
+      ],
+      "domain": "Known quarter-turn axes and exchange phase; no joint detector",
+      "proof": "Sections4\u20135",
+      "status": "Exact inverse plus statistical and calibration analysis",
+      "test_methods": [
+        "test_10_minimal_measurement_matrix",
+        "test_11_all_mixed_and_pure_states",
+        "test_12_fifteen_real_parameter_necessity",
+        "test_13_noise_bound",
+        "test_14_shot_covariance",
+        "test_15_nonideal_control_detected"
+      ]
+    },
+    "alias_requires_file_namespace": true,
+    "implementation_evidence": "audit/replays/P06/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review.",
+    "correction": "Original ledger identifier/section cannot be joined to report theorem number without this map."
+  },
+  {
+    "id": "P06/DETUNED-SECTOR",
+    "pass": "P06",
+    "title": "Detuning makes the full restricted mF=0 state recoverable from z derivatives",
+    "statement": "Detuning makes the full restricted mF=0 state recoverable from z derivatives",
+    "premises": "Restricted two-dimensional manifold; nonzero exchange and detuning",
+    "scope": "Restricted two-dimensional manifold; nonzero exchange and detuning",
+    "source_status": "Exact restricted model; resonance control",
+    "report": "source_snapshots/P06/QUANTUM_RESULTS.md",
+    "source_id": "SOURCE/P06/REPORT",
+    "line_start": 288,
+    "line_end": 312,
+    "section": "7. A smaller controlled sector makes state sufficiency explicit",
+    "original_id": "Q06-4",
+    "original_record": {
+      "id": "Q06-4",
+      "result": "Detuning makes the full restricted mF=0 state recoverable from z derivatives",
+      "parents": [
+        "S1 spin Hamiltonian",
+        "controlled differential Zeeman term"
+      ],
+      "domain": "Restricted two-dimensional manifold; nonzero exchange and detuning",
+      "proof": "Section6",
+      "status": "Exact restricted model; resonance control",
+      "test_methods": [
+        "test_16_detuned_minimal_readout"
+      ]
+    },
+    "alias_requires_file_namespace": true,
+    "implementation_evidence": "audit/replays/P06/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review.",
+    "correction": "Original ledger identifier/section cannot be joined to report theorem number without this map."
+  },
+  {
+    "id": "P06/GOLDEN-PREPARATION",
+    "pass": "P06",
+    "title": "A local half-turn prepares singlet probability 2ur from identical input spinors",
+    "statement": "A local half-turn prepares singlet probability 2ur from identical input spinors",
+    "premises": "Specified coherent product input and ideal relative rotation; coupling remains supplied",
+    "scope": "Specified coherent product input and ideal relative rotation; coupling remains supplied",
+    "source_status": "Exact preparation identity and response",
+    "report": "source_snapshots/P06/QUANTUM_RESULTS.md",
+    "source_id": "SOURCE/P06/REPORT",
+    "line_start": 237,
+    "line_end": 287,
+    "section": "6. The golden spin preparation: what already occupies the atom",
+    "original_id": "Q06-5",
+    "original_record": {
+      "id": "Q06-5",
+      "result": "A local half-turn prepares singlet probability 2ur from identical input spinors",
+      "parents": [
+        "S5 symmetric-square weights",
+        "S1 singlet-triplet interaction"
+      ],
+      "domain": "Specified coherent product input and ideal relative rotation; coupling remains supplied",
+      "proof": "Section7",
+      "status": "Exact preparation identity and response",
+      "test_methods": [
+        "test_17_golden_identical_spin_state_stationary",
+        "test_18_local_pulse_selects_singlet_weight",
+        "test_19_golden_local_pulse_phase_response"
+      ]
+    },
+    "alias_requires_file_namespace": true,
+    "implementation_evidence": "audit/replays/P06/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review.",
+    "correction": "Original ledger identifier/section cannot be joined to report theorem number without this map."
+  },
+  {
+    "id": "P06/ENVIRONMENT-CONTINUATION",
+    "pass": "P06",
+    "title": "Fresh and retained environments share first-step channel but differ later",
+    "statement": "Fresh and retained environments share first-step channel but differ later",
+    "premises": "Supplied environment initial state and interaction; nonzero initial system coherence for normalized readout",
+    "scope": "Supplied environment initial state and interaction; nonzero initial system coherence for normalized readout",
+    "source_status": "Exact constructive counterexample to one-step process determination",
+    "report": "source_snapshots/P06/QUANTUM_RESULTS.md",
+    "source_id": "SOURCE/P06/REPORT",
+    "line_start": 313,
+    "line_end": 344,
+    "section": "8. The copy channel and the environment it does not show",
+    "original_id": "Q06-6",
+    "original_record": {
+      "id": "Q06-6",
+      "result": "Fresh and retained environments share first-step channel but differ later",
+      "parents": [
+        "S1 dephasing instrument",
+        "S4 clock channel",
+        "explicit two-qubit unitary extension"
+      ],
+      "domain": "Supplied environment initial state and interaction; nonzero initial system coherence for normalized readout",
+      "proof": "Section8",
+      "status": "Exact constructive counterexample to one-step process determination",
+      "test_methods": [
+        "test_20_environment_unitarity_and_instrument",
+        "test_21_reset_and_reuse",
+        "test_28_conditional_instrument_odds"
+      ]
+    },
+    "alias_requires_file_namespace": false,
+    "implementation_evidence": "audit/replays/P06/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review."
+  },
+  {
+    "id": "P06/RESET-RECURRENCE",
+    "pass": "P06",
+    "title": "Partial reset yields two-component recurrence and third-tick consistency identity",
+    "statement": "Partial reset yields two-component recurrence and third-tick consistency identity",
+    "premises": "Real channel multiplier |lambda|<1, p in[0,1]; stated reset map",
+    "scope": "Real channel multiplier |lambda|<1, p in[0,1]; stated reset map",
+    "source_status": "Exact recurrence, minimal order and parameter elimination; variable-reset control",
+    "report": "source_snapshots/P06/QUANTUM_RESULTS.md",
+    "source_id": "SOURCE/P06/REPORT",
+    "line_start": 345,
+    "line_end": 413,
+    "section": "9. Partial environmental reset: an exact retained-state law",
+    "original_id": "Q06-7",
+    "original_record": {
+      "id": "Q06-7",
+      "result": "Partial reset yields two-component recurrence and third-tick consistency identity",
+      "parents": [
+        "Q06-6",
+        "specified constant reset probability"
+      ],
+      "domain": "Real channel multiplier |lambda|<1, p in[0,1]; stated reset map",
+      "proof": "Section9",
+      "status": "Exact recurrence, minimal order and parameter elimination; variable-reset control",
+      "test_methods": [
+        "test_22_general_partial_reset",
+        "test_23_symbolic_reset_recurrence",
+        "test_24_reset_identification_and_third_tick",
+        "test_25_reset_endpoint_unidentifiability",
+        "test_26_variable_reset_counterexample",
+        "test_27_complete_positivity_samples"
+      ]
+    },
+    "alias_requires_file_namespace": false,
+    "implementation_evidence": "audit/replays/P06/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review."
+  },
+  {
+    "id": "P06/FUTURE-SPACE",
+    "pass": "P06",
+    "title": "Finite Hermitian observable span supplies quantum future-sufficiency criterion",
+    "statement": "Finite Hermitian observable span supplies quantum future-sufficiency criterion",
+    "premises": "Finite-dimensional supplied quantum instrument/effect family",
+    "scope": "Finite-dimensional supplied quantum instrument/effect family",
+    "source_status": "Established linear principle derived in task notation",
+    "report": "source_snapshots/P06/QUANTUM_RESULTS.md",
+    "source_id": "SOURCE/P06/REPORT",
+    "line_start": 414,
+    "line_end": 423,
+    "section": "10. Quantum future sufficiency is finite in the declared finite model",
+    "original_id": "Q06-8",
+    "original_record": {
+      "id": "Q06-8",
+      "result": "Finite Hermitian observable span supplies quantum future-sufficiency criterion",
+      "parents": [
+        "trace pairing",
+        "adjoints of admitted operations",
+        "P3 tomography"
+      ],
+      "domain": "Finite-dimensional supplied quantum instrument/effect family",
+      "proof": "Section10",
+      "status": "Established linear principle derived in task notation",
+      "test_methods": [
+        "test_31_future_observable_space"
+      ]
+    },
+    "alias_requires_file_namespace": false,
+    "implementation_evidence": "audit/replays/P06/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review."
+  },
+  {
+    "id": "P06/ORBITAL-SAMPLING",
+    "pass": "P06",
+    "title": "Independent S3 addition-kernel reproducer restores archived D4/H4 sampling outputs",
+    "statement": "Independent S3 addition-kernel reproducer restores archived D4/H4 sampling outputs",
+    "premises": "Archived node sets normalized to unit sphere; n1\u20269; explicit numerical tolerances",
+    "scope": "Archived node sets normalized to unit sphere; n1\u20269; explicit numerical tolerances",
+    "source_status": "Independent reconstruction of18 original finite cases, not original-script replay",
+    "report": "source_snapshots/P06/QUANTUM_RESULTS.md",
+    "source_id": "SOURCE/P06/REPORT",
+    "line_start": 424,
+    "line_end": 445,
+    "section": "11. Restoring an executable orbital result",
+    "original_id": "Q06-9",
+    "original_record": {
+      "id": "Q06-9",
+      "result": "Independent S3 addition-kernel reproducer restores archived D4/H4 sampling outputs",
+      "parents": [
+        "S2",
+        "S3",
+        "P5 addition kernel"
+      ],
+      "domain": "Archived node sets normalized to unit sphere; n1\u20269; explicit numerical tolerances",
+      "proof": "Section11",
+      "status": "Independent reconstruction of18 original finite cases, not original-script replay",
+      "test_methods": [
+        "test_29_harmonic_kernel_reconstruction",
+        "test_30_low_mode_kernel_addition",
+        "test_32_preserved_sources_and_placeholder"
+      ]
+    },
+    "alias_requires_file_namespace": false,
+    "implementation_evidence": "audit/replays/P06/normal.report.json",
+    "replay_scope": "Suite-level replay; not each source assertion or every predecessor suite rerun.",
+    "formal_lean_status": "NOT_CERTIFIED_IN_THIS_AUDIT",
+    "empirical_status": "NO_NEW_MEASUREMENTS_IN_THIS_PASS_SERIES",
+    "review_scope": "Read associated report, reconcile source claims and replay suite; not independent external peer review."
+  }
+]

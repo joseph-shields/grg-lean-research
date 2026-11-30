@@ -1,0 +1,37 @@
+[
+  {
+    "path": "provenance/PUB04_BRIEF.md",
+    "sha256": "8715294fa3043e0d2eec34e17acf663116b29a1904021d2a20f92ce2fdcdba90",
+    "role": "unchanged inherited source, not fresh execution"
+  },
+  {
+    "path": "provenance/preceding_manuscript_board.md",
+    "sha256": "891644921563d8a83070cd5d8f98b9eb612e70c3939984694d3e5d1bac8e5cef",
+    "role": "unchanged inherited source, not fresh execution"
+  },
+  {
+    "path": "provenance/pass04/FIELDS_RESULTS.md",
+    "sha256": "ffd0395560501bac6c52611eee4ee389577b0523002fa0c8d29ee6fb86b5a874",
+    "role": "unchanged inherited source, not fresh execution"
+  },
+  {
+    "path": "provenance/pass04/field_filters.py",
+    "sha256": "cab2f490cce347c09825bd81b088affc749947977ef35cdd3706959cedcdcb6c",
+    "role": "unchanged inherited source, not fresh execution"
+  },
+  {
+    "path": "provenance/pass04/verify_pass04.py",
+    "sha256": "6a920586a95bd10dfdc158818321c0431b9252196adb6b43a9518ce7244ba9e7",
+    "role": "unchanged inherited source, not fresh execution"
+  },
+  {
+    "path": "provenance/sources/E8_Gauge_Theory.md",
+    "sha256": "f3a306879852d6bba0bf0afa78a00122a376382a81695fff130c38cce9df1d84",
+    "role": "unchanged inherited source, not fresh execution"
+  },
+  {
+    "path": "provenance/sources/E8_Source_Response.md",
+    "sha256": "532bfd2b65c0eea80e169961c48ccc5b174891cf65823625dcdda409eb8c69cf",
+    "role": "unchanged inherited source, not fresh execution"
+  }
+]

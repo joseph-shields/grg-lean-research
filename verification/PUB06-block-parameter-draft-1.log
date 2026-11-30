@@ -1,0 +1,44 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:217:15: error: unsolved goals
+C : Type u_1
+inst✝ : Fintype C
+width : C → ℝ
+s : ℕ
+a : ℝ
+p : (C → ℝ) × ↥(symmetricMatrixSubspace (Fin s))
+⊢ ∑ x, width x * (a * p.1 x) = ∑ i, a * (width i * p.1 i)
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:219:54: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.trace_smul, Finset.mul_sum, mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:227:9: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidableEq C
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:228:30: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidableEq C
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:228:42: error: Application type mismatch: The argument
+  1
+has type
+  ℝ
+but is expected to have type
+  ?m.47 c
+in the application
+  Pi.single c 1
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:241:25: error(lean.invalidField): Invalid field `finrank_ker_add_one_of_ne_zero`: The environment does not contain `Function.finrank_ker_add_one_of_ne_zero`, so it is not possible to project the field `finrank_ker_add_one_of_ne_zero` from an expression
+  hnonzero
+of type
+  planeBlockParameterTrace width s = 0 → False
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:239:46: error: unsolved goals
+C : Type u_1
+inst✝ : Fintype C
+width : C → ℝ
+s : ℕ
+c : C
+hc : width c ≠ 0
+hnonzero : planeBlockParameterTrace width s ≠ 0
+⊢ Module.finrank ℝ ↥(planeBlockParameterTrace width s).ker = Fintype.card C + s * (s + 1) / 2 - 1

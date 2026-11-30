@@ -1,0 +1,53 @@
+{
+  "edition": "PUB02 matched working paper and supplement 0.1b / 20 October 2026",
+  "status": "readable_abstract_and_obsidian_alignment_checked; numbered_statements_unchanged",
+  "working_sources": {
+    "sources/PUB02/source/paper.tex": "ff17714066daab4dcb7da941c19698a95deac071faf3b43d0daabcb054be4f59",
+    "sources/PUB02/source/parent_identity.tex": "a8965391ac45a5edeebbb5380a88ea7843ccd26e2782327fe4e0c1bff7c84c25",
+    "sources/PUB02/source/supplement.tex": "67176561ff2d309d6d58c10088b349484d89a5004ac3801b2369ba6fb66b6eb6",
+    "sources/PUB02/source/references.bib": "e85ed93e595c650758b571eb044ecf6fe7ca9a5760a4f27e0e9e11456653da7b"
+  },
+  "reading_files": {
+    "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB02 - Scheduled Scalar Recovery and Error Correction for Modular Recurrences.md": "33cf98e756a11d666657287b4e5501b2b543f513bd86baf900fcbb0d10f4daed",
+    "/home/joe/Work/Continuance_Papers_Obsidian/Supplements/PUB02 - Verification Supplement.md": "7af8b8da30e8b2e4f99dd57a261a037facc122a553dbcb60f66d077a54172791",
+    "/home/joe/Work/Continuance_Papers_Obsidian/00 - Papers Index.md": "25ddb37cc97e16bde5dbe13436cce4db5068c28aa49af1aea5ce38cfa098a176"
+  },
+  "working_pdfs": {
+    "parent": {
+      "path": "docs/PUB02 - Working manuscript 2026-10-20-0.1b.pdf",
+      "sha256": "c566a9801b0f9b4f0f903359694791dd59acbfa32a03cfb487275d0dd359bc42",
+      "pages": 14
+    },
+    "supplement": {
+      "path": "docs/PUB02 - Working supplement 2026-10-20-0.1b.pdf",
+      "sha256": "fa9b9cea7d72697f5288dc5e8ca1108521ec35211e6f230864bde4c3f9008cdb",
+      "pages": 6,
+      "printed_parent_sha256": "c566a9801b0f9b4f0f903359694791dd59acbfa32a03cfb487275d0dd359bc42"
+    }
+  },
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17"
+  },
+  "build_command": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH tectonic -C --keep-logs --keep-intermediates -o .. paper.tex; same for supplement.tex",
+  "checks": {
+    "tex_markdown_abstract_alignment": true,
+    "source_reading_edition_alignment": true,
+    "parent_pdf_hash_printed": true,
+    "paper_pages": 14,
+    "supplement_pages": 6,
+    "paper_and_supplement_page_1_rendered_and_inspected": true,
+    "undefined_citations": false,
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "reading_abstract_mathjax_rendered_and_inspected": true,
+    "reading_abstract_mathjax_expression_count": 5,
+    "reading_abstract_mathjax_render_errors": 0
+  },
+  "execution_scope": "No scientific method or simulation rerun for this editorial PDF build. Prior execution remains source-era evidence.",
+  "limitations": [
+    "Independent mathematical review and native Obsidian visual inspection remain open.",
+    "Unrestricted Python decoder refinement remains open."
+  ]
+}

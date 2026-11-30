@@ -1,0 +1,40 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{relationalpaper}[2026/10/05 Neutral relational-analysis presentation v1.1]
+\RequirePackage{scientificpaper}
+\RequirePackage{needspace}
+\definecolor{AnalysisCool}{HTML}{E9EFF3}
+\definecolor{AnalysisWarm}{HTML}{ECE8DF}
+\definecolor{AnalysisGreen}{HTML}{EAF0EA}
+\definecolor{AnalysisRed}{HTML}{F3EBE9}
+\newtcolorbox{physicalsummary}[1][]{smtinted,colback=AnalysisCool,colbacktitle=AnalysisCool,title={Physical mechanism},#1}
+\newtcolorbox{limitation}[1][]{smtinted,colback=AnalysisWarm,colbacktitle=AnalysisWarm,title={Scope and required input},#1}
+\newtcolorbox{counterexamplebox}[1][]{smtinted,colback=AnalysisRed,colbacktitle=AnalysisRed,title={Counterexample},#1}
+\newtcolorbox{comparisonbox}[1][]{smtinted,colback=AnalysisGreen,colbacktitle=AnalysisGreen,title={Comparative geometry discrimination},#1}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+\theoremstyle{plain}
+\newtheorem{proposition}[definition]{Proposition}
+\newtheorem{corollary}[definition]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[definition]{Remark}
+\newcommand{\Riem}{\operatorname{Riem}}
+\newcommand{\sym}{\operatorname{sym}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\MGHD}{\operatorname{MGHD}}
+\newcommand{\Id}{\operatorname{id}}
+\newcommand{\gphys}{g_{\mathrm{phys}}}
+\newcommand{\oldg}{\widehat g}
+\newcommand{\newg}{\check g}
+\newcommand{\surf}{\mathcal C}
+\newcommand{\LL}{\mathsf L}
+\newcommand{\GG}{\mathsf G}
+\newcommand{\KK}{\mathsf K}
+\newcommand{\EE}{\mathsf E}
+\newcommand{\SSS}{\mathsf S}
+\newcommand{\WW}{\mathsf W}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\expr}{\mathfrak E}
+\setcounter{tocdepth}{1}
+\hypersetup{bookmarksnumbered=true}
+\endinput

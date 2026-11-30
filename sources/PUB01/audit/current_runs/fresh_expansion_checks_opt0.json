@@ -1,0 +1,49 @@
+{
+  "signed_count_cases": 2401,
+  "finite_two_update_systems": 5896,
+  "task_and_coupling_witnesses": 2,
+  "exact_error_envelope_cases": 105,
+  "quadratic_associativity_cases": 5103,
+  "modular_bridge_systems": 265,
+  "modular_pair_states": 256389,
+  "dual_reading_invertible_systems": 141,
+  "dual_reading_singular_systems": 124,
+  "mod89_dual_recovery_states": 7921,
+  "mod5_triangular_states": 25,
+  "Clifford_associativity_basis_triples": 512,
+  "Clifford_reversion_basis_pairs": 64,
+  "eight_component_roundtrips": 256,
+  "general_two_slot_basis_maps": 648,
+  "symbolic_pendulum_certificates": [
+    "both Euler-Lagrange rows",
+    "positive inertia determinant",
+    "energy derivative equals velocity dot EL"
+  ],
+  "pendulum_scale_cases": 144,
+  "pendulum_max_relative_error": 2.2550727086906695e-16,
+  "pendulum_worked_example": {
+    "angular_acceleration": [
+      -13.225380159083539,
+      19.627267694123578
+    ],
+    "M": [
+      1.3342563807926083e-09,
+      -6.671281903963041e-10
+    ],
+    "C": [
+      -2.2057559832081466e-08,
+      2.6187807158409005e-08
+    ]
+  },
+  "position_only_counterexamples": 2,
+  "delayed_flow_balance_cases": 1086,
+  "joint_readout_witnesses": 2,
+  "ordered_transport_and_history_witnesses": 2,
+  "test_methods": 16,
+  "failures": 0,
+  "errors": 0,
+  "seconds": 2.219455962999973,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "optimization": 0
+}

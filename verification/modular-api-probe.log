@@ -1,0 +1,23 @@
+AddSubgroup.mem_zmultiples_iff.{u_1} {G : Type u_1} [AddGroup G] {g h : G} :
+  h ∈ AddSubgroup.zmultiples g ↔ ∃ k, k • g = h
+verification/ModularProbe.lean:5:7: error(lean.unknownIdentifier): Unknown constant `AddSubgroup.mem_zmultiples_iff_exists_int`
+verification/ModularProbe.lean:6:7: error(lean.unknownIdentifier): Unknown constant `Nat.card_zmultiples`
+QuotientAddGroup.quotientKerEquivRange.{u, v} {G : Type u} [AddGroup G] {H : Type v} [AddGroup H] (φ : G →+ H) :
+  G ⧸ φ.ker ≃+ ↥φ.range
+AddSubgroup.card_eq_card_quotient_mul_card_addSubgroup.{u_1} {α : Type u_1} [AddGroup α] (s : AddSubgroup α) :
+  Nat.card α = Nat.card (α ⧸ s) * Nat.card ↥s
+AddMonoidHom.fiberEquivKer.{u_1, u_2} {α : Type u_1} [AddGroup α] {H : Type u_2} [AddGroup H] (f : α →+ H) (a : α) :
+  ↑(⇑f ⁻¹' {f a}) ≃ ↥f.ker
+verification/ModularProbe.lean:10:7: error(lean.unknownIdentifier): Unknown constant `AddMonoidHom.injective_iff`
+AddMonoidHom.ker_eq_bot.{u_1, u_6} {G : Type u_1} [AddGroup G] {M : Type u_6} [AddZeroClass M] (f : G →+ M)
+  (hf : Function.Injective ⇑f) : f.ker = ⊥
+AddSubgroup.card_eq_one.{u_1} {G : Type u_1} [AddGroup G] {H : AddSubgroup G} : Nat.card ↥H = 1 ↔ H = ⊥
+Nat.eq_of_mul_eq_mul_left {m k n : ℕ} (hn : 0 < n) (h : n * m = n * k) : m = k
+Nat.mul_div_cancel' {n m : ℕ} (H : n ∣ m) : n * (m / n) = m
+Nat.div_pos {b a : ℕ} (hba : b ≤ a) (hb : 0 < b) : 0 < a / b
+ZMod.card (n : ℕ) [Fintype (ZMod n)] : Fintype.card (ZMod n) = n
+ZMod.natCast_zmod_val {n : ℕ} [NeZero n] (a : ZMod n) : ↑a.val = a
+IsUnit.mul_right_injective.{u_1} {M : Type u_1} [Monoid M] {a : M} (h : IsUnit a) : Function.Injective fun x => a * x
+IsUnit.mul_left_injective.{u_1} {M : Type u_1} [Monoid M] {b : M} (h : IsUnit b) : Function.Injective fun x => x * b
+ZMod.mul_inv_of_unit {n : ℕ} (a : ZMod n) (h : IsUnit a) : a * a⁻¹ = 1
+ZMod.inv_mul_of_unit {n : ℕ} (a : ZMod n) (h : IsUnit a) : a⁻¹ * a = 1

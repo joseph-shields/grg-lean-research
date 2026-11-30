@@ -1,0 +1,35 @@
+test_01_distance_polarization (__main__.TidalTests.test_01_distance_polarization) ... ok
+test_02_fixed_orthogonal_ambiguity (__main__.TidalTests.test_02_fixed_orthogonal_ambiguity) ... ok
+test_03_wronskian_conservation (__main__.TidalTests.test_03_wronskian_conservation) ... ok
+test_04_exact_gram_tide_and_rate (__main__.TidalTests.test_04_exact_gram_tide_and_rate) ... ok
+test_05_generalized_eigenvalues (__main__.TidalTests.test_05_generalized_eigenvalues) ... ok
+test_06_material_basis_covariance (__main__.TidalTests.test_06_material_basis_covariance) ... ok
+test_07_constant_ruler (__main__.TidalTests.test_07_constant_ruler) ... ok
+test_08_clock_units (__main__.TidalTests.test_08_clock_units) ... ok
+test_09_trace_identity (__main__.TidalTests.test_09_trace_identity) ... ok
+test_10_trace_sharpness_and_growth (__main__.TidalTests.test_10_trace_sharpness_and_growth) ... ok
+test_11_no_matrix_order (__main__.TidalTests.test_11_no_matrix_order) ... ok
+test_12_isotropic_family_exact (__main__.TidalTests.test_12_isotropic_family_exact) ... ok
+test_13_distinct_motion_same_spectral_tide (__main__.TidalTests.test_13_distinct_motion_same_spectral_tide) ... ok
+test_14_local_metric_curvature (__main__.TidalTests.test_14_local_metric_curvature) ... ok
+test_15_forward_inverse_noncommuting (__main__.TidalTests.test_15_forward_inverse_noncommuting) ... ok
+test_16_initial_factor_gauge (__main__.TidalTests.test_16_initial_factor_gauge) ... ok
+test_17_determinant_identity (__main__.TidalTests.test_17_determinant_identity) ... ok
+test_18_nonconstant_W_control (__main__.TidalTests.test_18_nonconstant_W_control) ... ok
+test_19_rotating_camera (__main__.TidalTests.test_19_rotating_camera) ... ok
+test_20_drifting_ruler (__main__.TidalTests.test_20_drifting_ruler) ... ok
+test_21_flat_caustic (__main__.TidalTests.test_21_flat_caustic) ... ok
+test_22_Gdd_bound_attained (__main__.TidalTests.test_22_Gdd_bound_attained) ... ok
+test_23_W_error_bound (__main__.TidalTests.test_23_W_error_bound) ... ok
+test_24_joint_error_bound (__main__.TidalTests.test_24_joint_error_bound) ... ok
+test_25_bound_budget_guard (__main__.TidalTests.test_25_bound_budget_guard) ... ok
+test_26_finite_sample_ambiguity (__main__.TidalTests.test_26_finite_sample_ambiguity) ... ok
+test_27_no_C0_stability (__main__.TidalTests.test_27_no_C0_stability) ... ok
+test_28_scalar_case (__main__.TidalTests.test_28_scalar_case) ... ok
+test_29_validation (__main__.TidalTests.test_29_validation) ... ok
+test_30_noncommuting_algebraic_compatibility (__main__.TidalTests.test_30_noncommuting_algebraic_compatibility) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 3.285s
+
+OK

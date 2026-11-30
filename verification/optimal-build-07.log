@@ -1,0 +1,34 @@
+✖ [1916/1918] Building Continuance.ScheduledRecovery.Optimal (1.2s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Optimal.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Optimal.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Optimal.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Optimal.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Optimal.setup.json --json
+error: Continuance/ScheduledRecovery/Optimal.lean:158:7: unexpected token 'local'; expected '(', ':=', '|' or term
+error: Continuance/ScheduledRecovery/Optimal.lean:158:7: Missing cases:
+error: Continuance/ScheduledRecovery/Optimal.lean:156:65: unsolved goals
+Index : Type u_1
+inst✝ : Fintype Index
+modulus coefficient : ℕ
+times : Index → ℕ
+admitted : 2 ≤ modulus
+factor : SchedulePrimeFactor modulus
+minimum : primeFieldRank coefficient factor = leastPrimeSamplingRank modulus coefficient
+⊢ Fintype.card Index ⌈/⌉ leastPrimeSamplingRank modulus coefficient ≤
+    largestPrimeAcquisitionBucket modulus coefficient times
+error: Continuance/ScheduledRecovery/Optimal.lean:158:12: unexpected token ':'; expected 'add_aesop_rules', 'binder_predicate', 'builtin_cbv_simproc', 'builtin_dsimproc', 'builtin_simproc', 'cbv_simproc', 'def_eval_config_item', 'dsimproc', 'elab', 'elab_rules', 'grind_pattern', 'infix', 'infixl', 'infixr', 'instance', 'macro', 'macro_rules', 'notation', 'notation3', 'postfix', 'prefix', 'simproc', 'syntax' or 'unif_hint'
+error: Continuance/ScheduledRecovery/Optimal.lean:162:23: unexpected identifier; expected 'add_aesop_rules', 'binder_predicate', 'builtin_cbv_simproc', 'builtin_dsimproc', 'builtin_simproc', 'cbv_simproc', 'def_eval_config_item', 'dsimproc', 'elab', 'elab_rules', 'grind_pattern', 'infix', 'infixl', 'infixr', 'instance', 'macro', 'macro_rules', 'notation', 'notation3', 'postfix', 'prefix', 'simproc', 'syntax' or 'unif_hint'
+error: Continuance/ScheduledRecovery/Optimal.lean:214:65: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  c - e ≤ -1
+  b ≥ 2
+  a ≥ 1
+where
+ a := ↑count
+ b := ↑modulus
+ c := ↑(largestPrimeAcquisitionBucket modulus coefficient (consecutiveTimes start count))
+ d := ↑(Fintype.card (Fin count) ⌈/⌉ leastPrimeSamplingRank modulus coefficient)
+ e := ↑(count ⌈/⌉ leastPrimeSamplingRank modulus coefficient)
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Optimal
+error: build failed

@@ -1,0 +1,823 @@
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 19: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 20: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 23: invalid constant used : monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 42: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 43: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 46: invalid constant used : sans-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 68: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 69: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 72: invalid constant used : serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 88: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 89: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 92: invalid constant used : emoji
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 108: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 109: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 112: invalid constant used : math
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 120: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 121: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 124: invalid constant used : system-ui
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 132: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 133: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 136: invalid constant used : cursive
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 144: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 145: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 148: invalid constant used : fantasy
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 156: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 157: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 160: invalid constant used : ui-sans-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 168: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 169: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 172: invalid constant used : ui-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 180: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 181: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 184: invalid constant used : ui-monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 192: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 193: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 196: invalid constant used : ui-rounded
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 204: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 205: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 208: invalid constant used : fangsong
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-spacing.conf", line 14: invalid constant used : monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 10: invalid constant used : serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 18: invalid constant used : sans-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 26: invalid constant used : monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 34: invalid constant used : emoji
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 42: invalid constant used : math
+warning: libertinus-otf.sty:113: 
+Requested font "[LibertinusSerif-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Italic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-BoldItalic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: libertinus-otf.sty:133: Requested font "[LibertinusSerif-Semibold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:133: Requested font "[LibertinusSerif-SemiboldItalic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Italic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.95pt
+warning: libertinus-otf.sty:428: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: libertinus-otf.sty:430: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;embolden=3,;" at 10.95pt
+warning: libertinus-otf.sty:430: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;embolden=3,;'.
+warning: libertinus-otf.sty:438: Requested font "[LibertinusKeyboard-Regular.otf]" scaled 1000
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: hyperref.sty:4873: Requested font "pzdr" at 0.00002pt
+warning: hyperref.sty:4873:  -> pzdr
+warning: supplement.tex:19: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: supplement.tex:19: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: supplement.tex:19: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: supplement.tex:19: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 29.0pt
+warning: supplement.tex:19: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: supplement.tex:19: Requested font "[LibertinusSerif-Italic.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: supplement.tex:19: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:21: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: supplement.tex:21: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:21: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:21: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:22: Requested font "[LibertinusSerif-Italic.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: supplement.tex:23: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: supplement.tex:23: Requested font "[LibertinusMono-Regular.otf]/OT:script=latn;language=dflt;extend=0.9;+tnum; +lnum;" at 7.80002pt
+warning: supplement.tex:23: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;" at 9.0pt
+warning: supplement.tex:23: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=0;'.
+warning: supplement.tex:23: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 6.0pt
+warning: supplement.tex:23: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:23: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;" at 5.0pt
+warning: supplement.tex:23: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;+ssty=1;'.
+warning: supplement.tex:23: Requested font "cmmi9" at 9.0pt
+warning: accessing absolute path `/usr/share/fonts/noto/NotoRashiHebrew-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGeorgian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTeluguUI-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifMalayalam-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCherokee-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansYi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifMakasar-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifEthiopic-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSyriacWestern-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifHebrew-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTelugu-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoKufiArabic-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-MediumItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSyriac-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThaana-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSinhala-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansHebrew-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGujarati-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSans-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSunuwar-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGurmukhi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCherokee-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/liberation/LiberationMono-BoldItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKhmer-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMalayalamUI-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifHentaigana-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMalayalam-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBalinese-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansPhagsPa-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/P052-Italic.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKannada-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMeeteiMayek-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMeeteiMayek-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKannada-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/Rubik%5Bwght%5D.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBassaVah-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/Adwaita/AdwaitaSans-Italic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMono-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLao-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTibetan-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMyanmar-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBrahmi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusSans-Italic.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSans-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTest-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThaana-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoNaskhArabic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTamil-MediumItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifBengali-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMono-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTelugu-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThaiLooped-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/D050000L.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-Italic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGurmukhi-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTangut-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGujarati-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTibetan-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifToto-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTest-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLepcha-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGeorgian-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLaoLooped-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifKhmer-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKannadaUI-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGeorgian-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/liberation/LiberationMono-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMedefaidrin-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGurmukhi-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/ttf-readex-pro/ReadexPro-ExtraLight.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-ExtraLightItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSymbols-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/Z003-MediumItalic.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansModi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoNaskhArabic-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGujaratiUI-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMeeteiMayek-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansInscriptionalPahlavi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifOriya-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThaana-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansEthiopic-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOsmanya-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-BoldItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTamilUI-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArabic-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSyriacWestern-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansEgyptianHieroglyphs-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCuneiform-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansDevanagariUI-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGujarati-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerif-BlackItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSans-BlackItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerif-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/ttf-material-symbols-variable/MaterialSymbolsOutlined[FILL,GRAD,opsz,wght].ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifArmenian-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansHanunoo-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansChakma-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSymbols-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerif-ThinItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansDevanagari-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTamil-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusSans-Bold.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBengali-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCanadianAboriginal-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTamil-BoldItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansHebrew-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSinhalaUI-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArabicUI-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTelugu-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/Adwaita/AdwaitaMono-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTelugu-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThaana-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBamum-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLao-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSans-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTelugu-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansEthiopic-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansPahawhHmong-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansAdlamUnjoined-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLisu-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGunjalaGondi-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDisplay-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifMyanmar-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGurmukhiUI-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSyriacEastern-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTamil-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDevanagari-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSundanese-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTifinaghHawad-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLinearA-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifKannada-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDevanagari-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifHentaigana-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-SemiBold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArabicUI-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifKhmer-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/C059-Roman.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/URWBookman-LightItalic.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansChorasmian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansEthiopic-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/google-sans-flex/GoogleSansFlex-VariableFont_GRAD,ROND,opsz,slnt,wdth,wght.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusMonoPS-Regular.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThaiLooped-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSoraSompeng-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSymbols-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-SemiBold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTakri-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKharoshthi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArabic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSinhalaUI-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTifinaghAir-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMeeteiMayek-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansVai-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoRashiHebrew-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKhmer-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKayahLi-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMalayalam-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOlChiki-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifMyanmar-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGujaratiUI-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKhmer-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTamil-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOldPersian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerif-MediumItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifThai-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/URWGothic-Demi.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThai-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOriya-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGurmukhi-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/ttf-readex-pro/ReadexPro-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSoraSompeng-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBamum-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/C059-Bold.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/liberation/LiberationSerif-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansVithkuqi-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTangsa-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTelugu-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSyriacWestern-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMalayalamUI-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMedefaidrin-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/URWBookman-DemiItalic.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMono-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMalayalam-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSinhalaUI-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTamilUI-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArabic-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSinhala-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansWarangCiti-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifKhmer-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/C059-Italic.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansNKoUnjoined-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKannadaUI-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTangsa-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDogra-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGurmukhiUI-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThaana-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDisplay-BoldItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusSansNarrow-Oblique.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/ttf-readex-pro/ReadexPro-bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoKufiArabic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCham-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansDuployan-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTifinagh-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLydian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOldItalic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-LightItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSans-Italic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKhojki-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArabicUI-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSyriac-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBalinese-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/liberation/LiberationSans-Italic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGujarati-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTamilUI-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/Rubik-Italic%5Bwght%5D.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoNaskhArabicUI-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTaiLe-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansDevanagariUI-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTamil-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBuhid-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSans-MediumItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDevanagari-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifSinhala-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMeeteiMayek-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusMonoPS-Italic.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/URWGothic-BookOblique.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerif-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMedefaidrin-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusSansNarrow-BoldOblique.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThaiLooped-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLaoLooped-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerif-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/ttf-material-symbols-variable/MaterialSymbolsSharp[FILL,GRAD,opsz,wght].ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansElbasan-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGothic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGeorgian-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansEthiopic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTamil-ThinItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSundanese-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusSansNarrow-Regular.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLimbu-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoTraditionalNushu-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansAnatolianHieroglyphs-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifKannada-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMeeteiMayek-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusSans-Regular.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansShavian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCanadianAboriginal-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKannadaUI-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/Adwaita/AdwaitaMono-Italic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDisplay-BlackItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBengaliUI-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifOldUyghur-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMalayalam-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerif-Italic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLisu-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifVithkuqi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThai-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOriya-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOldPermic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTagalog-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGurmukhi-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTeluguUI-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKaithi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansJavanese-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSyriacEastern-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-MediumItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoFangsongKSSVertical-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifSinhala-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoNastaliqUrdu-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansHatran-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSinhalaUI-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGurmukhiUI-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLinearB-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKhmer-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGeorgian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/ttf-material-symbols-variable/MaterialSymbolsRounded[FILL,GRAD,opsz,wght].ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArmenian-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifEthiopic-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSogdian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/URWGothic-Book.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArmenian-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDisplay-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansHanifiRohingya-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifSinhala-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCypriot-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGujarati-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansHebrew-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifMalayalam-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThaiLooped-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoKufiArabic-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansDevanagari-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBengaliUI-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKayahLi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMalayalamUI-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGurmukhiUI-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-ExtraLight.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMarchen-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTamil-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGurmukhi-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSinhala-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTibetan-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifArmenian-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKhmer-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/liberation/LiberationSans-BoldItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifMalayalam-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSymbols2-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCoptic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifOriya-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTamil-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOldSouthArabian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansDuployan-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTelugu-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCherokee-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTirhuta-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifHentaigana-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoFangsongKSSRotated-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTibetan-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/OTF/SpaceGrotesk-Medium.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTeluguUI-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifThai-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansHebrew-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTifinaghRhissaIxa-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansNewTaiLue-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTifinaghAzawagh-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifBengali-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansAvestan-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansNabataean-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDisplay-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerif-LightItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifHebrew-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-SemiBoldItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoTraditionalNushu-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCanadianAboriginal-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTaiTham-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/ttf-readex-pro/ReadexPro-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTifinaghAdrar-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKannada-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLaoLooped-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansDevanagariUI-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansAdlam-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoKufiArabic-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifSinhala-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTamil-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMyanmar-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoNaskhArabicUI-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDivesAkuru-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKannadaUI-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSans-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArmenian-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGujarati-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/liberation/LiberationSerif-BoldItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansZanabazarSquare-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTelugu-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansNKoUnjoined-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMayanNumerals-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSinhala-ThinCondensed.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusRoman-Regular.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifHentaigana-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBatak-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusMonoPS-BoldItalic.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMyanmar-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDevanagari-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansImperialAramaic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLaoLooped-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLao-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansWancho-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifMalayalam-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/SymbolsNerdFontMono-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/liberation/LiberationSans-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-LightItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSaurashtra-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifKhitanSmallScript-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTelugu-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThai-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGujaratiUI-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifHebrew-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTamil-Italic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoZnamennyMusicalNotation-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifEthiopic-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-ThinItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/liberation/LiberationMono-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-ExtraLightItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansNagMundari-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThai-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/URWGothic-DemiOblique.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGujarati-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBamum-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGujarati-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/OTF/SpaceGrotesk-Regular.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifHebrew-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifSinhala-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansAdlamUnjoined-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCarian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGunjalaGondi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSamaritan-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGeorgian-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTifinaghSIL-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMyanmar-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGurmukhi-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifThai-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansDeseret-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBengali-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArabic-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMono-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansVithkuqi-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifMyanmar-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGeorgian-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMalayalamUI-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSinhala-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTagbanwa-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSymbols-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThaiLooped-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLisu-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTibetan-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTamil-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGeorgian-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSinhala-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTeluguUI-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-ThinItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansAdlam-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCham-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifBengali-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDevanagari-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifMyanmar-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMendeKikakui-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLycian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBassaVah-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/P052-Roman.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-ExtraBoldItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifKhojki-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOgham-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGeorgian-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifArmenian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansNagMundari-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifBengali-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBengali-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDisplay-MediumItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSiddham-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOriya-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifLao-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansInscriptionalParthian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoKufiArabic-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMono-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOldSogdian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMeroitic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArmenian-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCham-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerif-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGrantha-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArabicUI-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDisplay-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansHanifiRohingya-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKannadaUI-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTifinaghGhat-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGlagolitic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansManichaean-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansDevanagariUI-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifBengali-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansDevanagari-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMalayalamUI-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBengali-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerif-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOldNorthArabian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifEthiopic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifNPHmong-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/liberation/LiberationMono-Italic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLaoLooped-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSans-LightItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDisplay-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArabicUI-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBengaliUI-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifArmenian-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifKannada-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifKhmer-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCaucasianAlbanian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMongolian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/P052-Bold.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/liberation/LiberationSans-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifLao-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansPalmyrene-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGujarati-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKannada-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifArmenian-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifThai-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTamilSupplement-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTaiTham-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThaana-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/Adwaita/AdwaitaMono-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifKannada-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBassaVah-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGurmukhiUI-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifToto-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTamilUI-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSinhalaUI-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifNPHmong-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGujarati-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSundanese-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerif-BoldItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDevanagari-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/URWBookman-Light.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBalinese-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifToto-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansDevanagari-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThai-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTifinaghTawellemmet-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifNPHmong-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansPsalterPahlavi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTaiTham-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifLao-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTelugu-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTifinaghAhaggar-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifHentaigana-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCham-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDisplay-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusMonoPS-Bold.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTeluguUI-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGeorgian-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusRoman-BoldItalic.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifLao-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifThai-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMono-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansNewTaiLue-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifHebrew-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansDevanagariUI-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBhaiksuki-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGujaratiUI-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifAhom-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoRashiHebrew-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-ExtraBold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGrantha-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifHebrew-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSans-ThinItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTifinaghAgrawImazighen-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-ExtraBoldItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLaoLooped-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCham-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThai-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansRunic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansHebrew-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBengaliUI-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCherokee-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansEthiopic-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDisplay-Italic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOlChiki-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLao-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMultani-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTodhri-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusRoman-Italic.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTaiViet-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-ExtraLight.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifKhmer-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansDevanagari-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBengaliUI-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansElymaic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMahajani-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansUgaritic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/liberation/LiberationSerif-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusRoman-Bold.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansNewTaiLue-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKawi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArabic-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoRashiHebrew-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGurmukhi-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerif-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCanadianAboriginal-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKhmer-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoRashiHebrew-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCanadianAboriginal-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansIndicSiyaqNumbers-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArmenian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifYezidi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGurmukhiUI-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoMusic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLao-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTest-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTamilUI-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifArmenian-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansNandinagari-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifOriya-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansEthiopic-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKannada-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifSinhala-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKhudawadi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifEthiopic-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifVithkuqi-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTelugu-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/OTF/SpaceGrotesk-Light.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGujaratiUI-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSoyombo-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/Adwaita/AdwaitaMono-BoldItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/StandardSymbolsPS.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMyanmar-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDisplay-ThinItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansDevanagari-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMalayalam-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCherokee-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSinhala-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoNaskhArabicUI-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTamilUI-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoNaskhArabic-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSinhalaUI-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifKhojki-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSignWriting-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSyriac-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKannadaUI-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSyriacEastern-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifMalayalam-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansJavanese-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifKannada-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCanadianAboriginal-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-SemiBoldItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansDevanagariUI-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansNewa-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/C059-BdIta.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTangsa-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMyanmar-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBengali-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBuginese-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGujarati-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGujaratiUI-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTeluguUI-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTelugu-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansVithkuqi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTamil-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/OTF/SpaceGrotesk-Bold.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifYezidi-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMasaramGondi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifThai-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCham-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifBengali-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoTraditionalNushu-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansLao-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifVithkuqi-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOlChiki-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOldTurkic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansPhoenician-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSans-BoldItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGeorgian-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGurmukhi-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifOttomanSiyaq-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBengali-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifLao-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusSans-BoldItalic.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTibetan-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifLao-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifYezidi-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSharada-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifKhmer-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMro-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKawi-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOldHungarian-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansBengaliUI-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGunjalaGondi-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTamil-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSymbols-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansHebrew-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCherokee-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSans-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansPauCinHau-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoNastaliqUrdu-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArabicUI-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGurmukhi-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-BoldItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSoraSompeng-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansNKo-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/ttf-readex-pro/ReadexPro-SemiBold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifBalinese-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSymbols-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMalayalam-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTamil-BlackItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTamil-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansRejang-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansNushu-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansThaiLooped-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMiao-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTamil-LightItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGujarati-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKannada-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSinhala-BlackCondensed.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansHanifiRohingya-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoRashiHebrew-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifMalayalam-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-ExtraBold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansKayahLi-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifEthiopic-Black.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansCyproMinoan-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/liberation/LiberationSerif-Italic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/URWBookman-Demi.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifKannada-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/ttf-readex-pro/ReadexPro-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansTifinaghAPT-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMath-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifGurmukhi-Thin.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/P052-BoldItalic.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/gsfonts/NimbusSansNarrow-Bold.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifTamil-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGurmukhi-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOsage-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMono-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifDisplay-LightItalic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansSylotiNagri-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoKufiArabic-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansGeorgian-Medium.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/TTF/JetBrainsMonoNL-Italic.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifMyanmar-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSans-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArmenian-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMandaic-Regular.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSerifMyanmar-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansOriya-Bold.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansArabic-Light.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `/usr/share/fonts/noto/NotoSansMalayalamUI-Bold.ttf`; build may not be reproducible in other environments

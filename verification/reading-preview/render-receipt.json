@@ -1,0 +1,81 @@
+{
+  "files": [
+    {
+      "preview": "PUB01-carry.html",
+      "dom_sha256": "adb8ac4361d4eb02bcc9f1cfb798886152bba5ed3028b42f550d97b22f1f5a8b",
+      "exit_code": 0,
+      "math_ready": true,
+      "math_error_count": 0,
+      "error_details": []
+    },
+    {
+      "preview": "PUB01-future.html",
+      "dom_sha256": "22de3a1f61733b163065a028724b249cc5b0ce39be167224096ab5ddcf1bfe86",
+      "exit_code": 0,
+      "math_ready": true,
+      "math_error_count": 0,
+      "error_details": []
+    },
+    {
+      "preview": "PUB01-paper.html",
+      "dom_sha256": "d5d10f716a83191f75f12f1584abe727ec52e34a56d99db445a0db28c28a5e5f",
+      "exit_code": 0,
+      "math_ready": true,
+      "math_error_count": 0,
+      "error_details": []
+    },
+    {
+      "preview": "PUB02-paper.html",
+      "dom_sha256": "416300db4074ceecaee831e43165008233d1023d6b1b0b72b9be39bb2914ff4f",
+      "exit_code": 0,
+      "math_ready": true,
+      "math_error_count": 0,
+      "error_details": []
+    },
+    {
+      "preview": "PUB03-paper.html",
+      "dom_sha256": "0d321d01d3c2aa770878208e4e8e62d8fdd4f0611318412d4013ca9d7adda2fd",
+      "exit_code": 0,
+      "math_ready": true,
+      "math_error_count": 0,
+      "error_details": []
+    },
+    {
+      "preview": "PUB04-paper.html",
+      "dom_sha256": "7b97876108f6afe4560a9ca078dd74974de87c60930f3f62e6a13bd271bb026e",
+      "exit_code": 0,
+      "math_ready": true,
+      "math_error_count": 0,
+      "error_details": []
+    },
+    {
+      "preview": "PUB05-paper.html",
+      "dom_sha256": "4b878704503006d2a880083e61dfeeb68d46c7b2b7e36b265b25aba58515b234",
+      "exit_code": 0,
+      "math_ready": true,
+      "math_error_count": 0,
+      "error_details": []
+    },
+    {
+      "preview": "PUB06-paper.html",
+      "dom_sha256": "9cb01ed799f712f924bc4ae412d020e75e41e55623b39be9c57b68b4b9d45890",
+      "exit_code": 0,
+      "math_ready": true,
+      "math_error_count": 0,
+      "error_details": []
+    },
+    {
+      "preview": "PUB07-paper.html",
+      "dom_sha256": "99a7ee0be5b1d42a36e5c5357a91c3f5c501da43e6426911e45fbe02250060ed",
+      "exit_code": 0,
+      "math_ready": true,
+      "math_error_count": 0,
+      "error_details": []
+    }
+  ],
+  "scope": "Standalone MathJax preview, not actual Obsidian rendering.",
+  "visually_inspected": [
+    "carry-desktop.png"
+  ],
+  "success": true
+}

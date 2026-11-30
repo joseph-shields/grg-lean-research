@@ -1,0 +1,13 @@
+Continuance/OrbitalQuadrupole/ContinuousSphere.lean:69:11: error: `simp` made no progress
+p q r : ℕ
+hpoint :
+  ∀ (theta phi : ℝ),
+    Real.sin theta * ((Real.sin theta * Real.cos phi) ^ p * (Real.sin theta * Real.sin phi) ^ q * Real.cos theta ^ r) =
+      Real.sin theta ^ (p + q + 1) * Real.cos theta ^ r * (Real.cos phi ^ p * Real.sin phi ^ q)
+⊢ ∫ (theta : ℝ) in 0..Real.pi,
+      ∫ (phi : ℝ) in 0..2 * Real.pi,
+        Real.sin theta *
+          ((Real.sin theta * Real.cos phi) ^ p * (Real.sin theta * Real.sin phi) ^ q *
+            vecHead (vecTail ![Real.sin theta * Real.sin phi, Real.cos theta]) ^ r) =
+    (∫ (theta : ℝ) in 0..Real.pi, Real.sin theta ^ (p + q + 1) * Real.cos theta ^ r) *
+      ∫ (phi : ℝ) in 0..2 * Real.pi, Real.cos phi ^ p * Real.sin phi ^ q

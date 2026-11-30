@@ -1,0 +1,64 @@
+{
+  "edition": "PUB01 matched working paper and supplement 1.0a, 17 October 2026",
+  "status": "rendered_with_resolved_references_and_visually_checked; tracked_source_and_reading_aligned",
+  "working_sources": {
+    "sources/PUB01/source/paper.tex": "0d37003a7483eda93ddd74829d055ccc6975c2f5acdc8bab3e20e1a4537c45c0",
+    "sources/PUB01/source/supplement.tex": "828293e848a620834cb6d6a67de353706472002ed4373587338908c7c855d57c",
+    "sources/PUB01/source/preamble.tex": "5300a27d4470d49de653ba43b761b303a3c8829439e0103dc90ccafa7d865bfd",
+    "sources/PUB01/source/references.tex": "5447680cdb4e22b81719d460235fc9989df778fc16d536f8fe189d9f23c9ef3d"
+  },
+  "working_pdfs": {
+    "parent": {
+      "path": "docs/PUB01 - Working manuscript 2026-10-17.pdf",
+      "sha256": "45e7f3c40533127ce9703101442f35384a3dc56a57bc3581df203cb706e246a8",
+      "pages": 19
+    },
+    "supplement": {
+      "path": "docs/PUB01 - Working supplement 2026-10-17.pdf",
+      "sha256": "cf8b33956b88e9e729c2dbee2985906a6b8d67a401fdd9a6cc7060b6a1c51bfb",
+      "pages": 7,
+      "printed_parent_sha256": "45e7f3c40533127ce9703101442f35384a3dc56a57bc3581df203cb706e246a8"
+    }
+  },
+  "preserved_pdfs": {
+    "sources/PUB01/Number_Ocean_Independent_Paper_v1_0.pdf": "19a2366c6a98f22a0df69f3e7414fc295cc8bbbc380f0d07ba5344267a86f8b0",
+    "sources/PUB01/Number_Ocean_Verification_Supplement_v1_0.pdf": "8b3591456713cd64f1f83be20e675adb070092e255f7dd781eac1f3b60e37cd2"
+  },
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "bibliography": "inline TeX references; no Biber used",
+    "fonts": "Bundled Libertinus Serif, Sans, Mono and Math replace unavailable delivered-edition font names"
+  },
+  "build_workspace": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB01-working-2026-10-17/workspace",
+  "build_command": "tectonic -C --keep-logs --keep-intermediates -o .. paper.tex; tectonic -C --keep-logs --keep-intermediates -o .. supplement.tex",
+  "checks": {
+    "tracked_source_staging_exact": true,
+    "parent_pdf_hash_printed": true,
+    "undefined_citations": false,
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "all_19_paper_pages_contact_sheet_reviewed": true,
+    "all_7_supplement_pages_contact_sheet_reviewed": true,
+    "paper_detail_pages_reviewed": [
+      1,
+      17,
+      19
+    ],
+    "supplement_detail_pages_reviewed": [
+      1,
+      7
+    ]
+  },
+  "prior_feasibility_failures": [
+    "Missing delivered font names in local environment; substituted available bundled Libertinus in working source.",
+    "Offline Tectonic initially lacked colortbl.sty, multirow.sty and pgfplots.sty; first two unused dependencies removed and PGFPlots fetched into bundle.",
+    "First online build then failed because data CSV files were absent from isolated workspace; staged exact source data fixed it."
+  ],
+  "formal_scope": "All eleven numbered PUB01 results Lean checked within declared finite-state and algebraic models; intermediate individual singular-value equality not separately formalized.",
+  "limitations": [
+    "Archived 64-method execution not rerun for these PDFs.",
+    "Original author-review PDFs and source release manifest remain historical.",
+    "Native full-page Obsidian viewing and independent review remain open."
+  ]
+}

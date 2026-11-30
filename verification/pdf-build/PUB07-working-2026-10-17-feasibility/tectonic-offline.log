@@ -1,0 +1,20 @@
+note: using only cached resource files
+note: Running TeX ...
+error: Reciprocal_Radiation_Consistency_v1_4_1.tex:3: ! LaTeX Error: File `scrartcl.cls' not found.
+note: Writing `Reciprocal_Radiation_Consistency_v1_4_1.log` (547 B)
+error: something bad happened inside XeTeX; its output follows:
+
+===============================================================================
+(Reciprocal_Radiation_Consistency_v1_4_1.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (fix-cm.sty (ts1enc.def))
+! ! LaTeX Error: File `scrartcl.cls' not found..
+\@missingfileerror ...or: File `#1.#2' not found.}
+                                                  
+l.3 \usepackage
+               {scientificpaper}
+No pages of output.
+Transcript written on Reciprocal_Radiation_Consistency_v1_4_1.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified

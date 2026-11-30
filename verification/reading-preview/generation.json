@@ -1,0 +1,63 @@
+{
+  "renderer": "Python Markdown 3.11",
+  "mathjax_version": "3.2.2",
+  "mathjax_sha256": "d4295dc33744836935c1399feece5159577b34c5c8ffb9f1c6324cd82e03a882",
+  "limitation": "Standalone preview, not the actual Obsidian renderer.",
+  "files": [
+    {
+      "source": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB01 - Number Ocean.md",
+      "source_sha256": "d2220b5419a54419cedcbd34af3cb254457885c1b8bcb88c068079c64686d6c8",
+      "html": "/home/joe/Work/continuance-proof-packages/verification/reading-preview/PUB01-paper.html",
+      "math_expressions": 399
+    },
+    {
+      "source": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB02 - Scheduled Scalar Recovery and Error Correction for Modular Recurrences.md",
+      "source_sha256": "a0572f90b4d8accb2326ef7dd378d270659206cf4c5799bed1d411dd9818d20b",
+      "html": "/home/joe/Work/continuance-proof-packages/verification/reading-preview/PUB02-paper.html",
+      "math_expressions": 264
+    },
+    {
+      "source": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB03 - Tidal Reconstruction from Distance Histories.md",
+      "source_sha256": "438d31d19e12e2bc713f42e08074622fbd1f1e8322ebc92e8406fad74ac423b2",
+      "html": "/home/joe/Work/continuance-proof-packages/verification/reading-preview/PUB03-paper.html",
+      "math_expressions": 253
+    },
+    {
+      "source": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md",
+      "source_sha256": "b09713f9c95adca135542a11f89c47c4b1174b9a761d7b3d6179f35dd7cc4466",
+      "html": "/home/joe/Work/continuance-proof-packages/verification/reading-preview/PUB04-paper.html",
+      "math_expressions": 233
+    },
+    {
+      "source": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB05 - Two-Spin State Reconstruction from One-Spin Readout.md",
+      "source_sha256": "db0334541986afc36e65c7ed235f4ce160902e1f8c85e79ef411b96171d66b32",
+      "html": "/home/joe/Work/continuance-proof-packages/verification/reading-preview/PUB05-paper.html",
+      "math_expressions": 251
+    },
+    {
+      "source": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB06 - Quadrupole Recovery from Orbital Precession.md",
+      "source_sha256": "ccd1533ced1a767612fb802252f1f97332ff3aa746f2d71e073721511c73aa7d",
+      "html": "/home/joe/Work/continuance-proof-packages/verification/reading-preview/PUB06-paper.html",
+      "math_expressions": 188
+    },
+    {
+      "source": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB07 - A Global Consistency Test for Reciprocal Radiation Cosmologies.md",
+      "source_sha256": "016b44e90bb771f4ff3d439ab3d85ed83a9a0ed597481281727b32ae6e217dd1",
+      "html": "/home/joe/Work/continuance-proof-packages/verification/reading-preview/PUB07-paper.html",
+      "math_expressions": 158
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Carry transfer proof.md",
+      "source_sha256": "116baa06438d3362fe7171b76e0b68ee06cd65c63a43468de131dd6e13fc58ed",
+      "html": "/home/joe/Work/continuance-proof-packages/verification/reading-preview/PUB01-carry.html",
+      "math_expressions": 26
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Future equivalence proof.md",
+      "source_sha256": "4ab9c001c4a75e4665579f1a4f269afc3ce00a057b93d01aeb9ca260e7e0cd99",
+      "html": "/home/joe/Work/continuance-proof-packages/verification/reading-preview/PUB01-future.html",
+      "math_expressions": 18
+    }
+  ],
+  "repairs": "PUB03 converter-fused lambda/ell and I_d repaired from original source expansion; local boldsymbol extension supplied to preview renderer."
+}

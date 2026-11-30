@@ -1,0 +1,29 @@
+test_additive_carry (test_number_ocean_laws.TestLawBook.test_additive_carry) ... ok
+test_affine_centralizer (test_number_ocean_laws.TestLawBook.test_affine_centralizer) ... ok
+test_all_bin_counts (test_number_ocean_laws.TestLawBook.test_all_bin_counts) ... ok
+test_all_consecutive_word_merging (test_number_ocean_laws.TestLawBook.test_all_consecutive_word_merging) ... ok
+test_all_possible_periodic_word_to_fraction (test_number_ocean_laws.TestLawBook.test_all_possible_periodic_word_to_fraction) ... ok
+test_base_commutation_and_digit_carries (test_number_ocean_laws.TestLawBook.test_base_commutation_and_digit_carries) ... ok
+test_base_power_decimation (test_number_ocean_laws.TestLawBook.test_base_power_decimation) ... ok
+test_base_shear_and_cycle_preservation (test_number_ocean_laws.TestLawBook.test_base_shear_and_cycle_preservation) ... ok
+test_composition (test_number_ocean_laws.TestLawBook.test_composition) ... ok
+test_continued_fraction (test_number_ocean_laws.TestLawBook.test_continued_fraction) ... ok
+test_copy_projection (test_number_ocean_laws.TestLawBook.test_copy_projection) ... ok
+test_cross_denominator_invariance (test_number_ocean_laws.TestLawBook.test_cross_denominator_invariance) ... ok
+test_cycle_mirror (test_number_ocean_laws.TestLawBook.test_cycle_mirror) ... ok
+test_cycle_shell (test_number_ocean_laws.TestLawBook.test_cycle_shell) ... ok
+test_debruijn_family (test_number_ocean_laws.TestLawBook.test_debruijn_family) ... ok
+test_digit_mirror_balance (test_number_ocean_laws.TestLawBook.test_digit_mirror_balance) ... ok
+test_division_and_concatenation (test_number_ocean_laws.TestLawBook.test_division_and_concatenation) ... ok
+test_image_merge_absorption (test_number_ocean_laws.TestLawBook.test_image_merge_absorption) ... ok
+test_mirror_exception (test_number_ocean_laws.TestLawBook.test_mirror_exception) ... ok
+test_neighborhood_laws (test_number_ocean_laws.TestLawBook.test_neighborhood_laws) ... ok
+test_polynomial_recurrence (test_number_ocean_laws.TestLawBook.test_polynomial_recurrence) ... ok
+test_quotient_factor_projection (test_number_ocean_laws.TestLawBook.test_quotient_factor_projection) ... ok
+test_resonance (test_number_ocean_laws.TestLawBook.test_resonance) ... ok
+test_unimodular_and_cross_determinant (test_number_ocean_laws.TestLawBook.test_unimodular_and_cross_determinant) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 2.990s
+
+OK

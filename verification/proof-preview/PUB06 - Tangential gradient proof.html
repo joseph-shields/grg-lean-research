@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB06 - Tangential gradient proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB06 — tangential gradient of the quadrupole form</h1>
+<p><strong>Source:</strong> current working PUB06 paper, line 35. <strong>Status:</strong> the tangential-gradient clause is Lean checked as <code>PUB06/TANGENTIAL-GRADIENT</code>.</p>
+<p>Numbered results · Actual plane readout · Source-line map</p>
+<h2>Exact directional statement</h2>
+<p>Let $Q$ be a real symmetric source tensor, $n$ a unit normal, and $v$ any tangent direction with $n\cdot v=0$. Define the quadratic form $q(n)=n^TQn$ and the paper's normalized plane reading $y_n=(I-nn^T)Qn$. Lean proves</p>
+<p>$$
+\lim_{t\to0,\,t\ne0}\frac{q(n+tv)-q(n)}{t}
+=2v\cdot y_n.
+$$</p>
+<p>Since this equality holds for every tangent $v$, $y_n$ is half the tangential gradient of $q$ at the unit normal. The proof expands the quadratic exactly, uses symmetry to combine the two cross terms, and checks that the remaining term is $tq(v)$ after division by $t$. It then takes the punctured limit. <code>Continuance/OrbitalQuadrupole/TangentialGradient.lean</code> uses the same <code>planeReadout</code> as Proposition 2.1.</p>
+<h2>Degree-four norm products</h2>
+<p>The adjacent source clause is now checked as <code>PUB06/QUARTIC-NORM-PRODUCT</code>. For any two tensors $Q,R$ and every unit normal $n$, Lean constructs a polynomial $P_{Q,R}(n)$ of total degree at most four with</p>
+<p>$$
+y_Q(n)\cdot y_R(n)=P_{Q,R}(n)
+=(Qn)\cdot(Rn)-(n^TQn)(n^TRn).
+$$</p>
+<p>The last equality uses $n\cdot n=1$. Each $Qn$ component is linear and each quadratic form is degree at most two, so the polynomial has degree at most four. Taking $R=Q$ gives the squared norm of the actual plane-turn reading. <code>Continuance/OrbitalQuadrupole/QuarticNormProduct.lean</code> checks the polynomial construction, total-degree bound, evaluation identity, unit-sphere pairing and squared-norm specialization. The bound concerns polynomial functions restricted to unit normals; the raw Cartesian expression for $y_Q(n)\cdot y_R(n)$ away from the sphere need not have degree four. Spherical-design provenance and observational channel separation remain separate.</p></body></html>

@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-10-14T17:16:29+11:00",
+  "scope": "PUB06 partial direct force-to-secular averages checkpoint; all ten orbital modules copied. Other dependency identities remain hash-bound in the full receipt, not duplicated into this small snapshot.",
+  "files_sha256": {
+    "verification/current-proof-receipt.json": "5ae3883f68885cf6bcdc2b35f0783320825083d5db349f4771b1180b9726aa4f",
+    "verification/current-build.log": "96cb3970d3dd49793d55a4aa750b4358b06c3161bb68c8c8c00c3363af0c9220",
+    "verification/current-axioms.log": "e39ae658203965b02cc94f091f24824bafe4a48c6ee8e034924176637c66d46f",
+    "verification/proof-preview/render-receipt.json": "836ec81b6b759821c3050c6a2799aac471c54259936cf247e6b09a503a59c6cc",
+    "claim-registry.json": "d976013496ffa01c28569383fe5ab8957f3bc25e90d142c2b53df9baba03610b",
+    "Continuance.lean": "67df9375d324baba78d8e8699e65314189ab246a7198fd3dd63cb015bcd23111",
+    "AxiomAudit.lean": "bb25e7bf862eed59f333c4ee275a4c93930a7ccbbe031fba8d608723d52468b1",
+    "docs/PUB06 - Normalized secular channels proof.md": "6b06e0121f49cdcaa54ccbc1ebc1370238ccc37fa62314aa6471416dd45e8aa9",
+    "docs/PUB06 - Proof Package.md": "eae8d0b065d960d9c36c7857005d98c075bb0e16b8256d541e2ee90fce87f05e",
+    "Continuance/OrbitalQuadrupole/ApsidalAngularIntegral.lean": "73c6be0e0994bd7ee4d0336ce12a2084640a3336d127bf11a8b75f02a39b3cf1",
+    "Continuance/OrbitalQuadrupole/ApsidalForce.lean": "8fefc831b968a82b663b787b6f7cbb2d57e613fc45aef86c0873c16b8b111b66",
+    "Continuance/OrbitalQuadrupole/AveragedHamiltonian.lean": "68909354677069b5cb6c0d2430635faeb606b89ce4d5efd280dd39d6fd54f994",
+    "Continuance/OrbitalQuadrupole/KeplerAverage.lean": "027491759bcea8d6ec5f208830239ddc491a9bf6e300718c94a5654633ba692a",
+    "Continuance/OrbitalQuadrupole/KeplerKinematics.lean": "8c89f9c50e1e814587a82ec8c572ad24dc2373b5f79edb72d99e4a41fdc0b4db",
+    "Continuance/OrbitalQuadrupole/OrbitAverage.lean": "871259fd71b5bd16c167cf101c6d49875f660ddfcfbb0a73839f86f198860832",
+    "Continuance/OrbitalQuadrupole/OrbitalKinematics.lean": "277eef6cc1180b9ccd9976358cccd3d4992c312b00c5fd4b987c3f37e1f2005d",
+    "Continuance/OrbitalQuadrupole/QuadrupoleForce.lean": "2be67224d18163a1c4fa6e32d5e02369231a5a2845d317c98ef1526ead6bdf4e",
+    "Continuance/OrbitalQuadrupole/Readout.lean": "1c164141b031153f32864ee09cee1595f0fc54c41c8fdfe62347169848edda58",
+    "Continuance/OrbitalQuadrupole/SecularPlane.lean": "fe69dbb62ce947275fc92e4f443235aa0af888ec20fb6253fb7e11d01670bbe6"
+  }
+}

@@ -1,0 +1,94 @@
+import Continuance.NumberOcean.FutureState
+import Mathlib.Data.Fintype.Pi
+import Mathlib.Data.ZMod.Basic
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Tactic.Ring
+
+/-! # GRG T5: returned endpoints retain positive occurrence
+
+Source: condensed construction v0.15, T5; atlas T5a–c.
+The path executor is the existing NumberOcean.run. A parity fibre below
+formalizes the binary-word counting step separately from physical time.
+-/
+
+namespace Continuance.GRG
+
+open scoped BigOperators
+open Continuance.NumberOcean
+
+variable {State Action : Type*}
+
+def retainedContinuation (update : Action → State → State)
+    (actions : List Action) (state : State × ℕ) : State × ℕ :=
+  (run update actions state.1, state.2 + actions.length)
+
+theorem retained_endpoint (update : Action → State → State)
+    (actions : List Action) (state : State × ℕ) :
+    (retainedContinuation update actions state).1 = run update actions state.1 := rfl
+
+theorem retained_grade (update : Action → State → State)
+    (actions : List Action) (state : State × ℕ) :
+    (retainedContinuation update actions state).2 = state.2 + actions.length := rfl
+
+theorem nonempty_return_changes_retained_state (update : Action → State → State)
+    (actions : List Action) (state : State × ℕ) (hne : actions ≠ [])
+    (hreturn : run update actions state.1 = state.1) :
+    (retainedContinuation update actions state).1 = state.1 ∧
+      retainedContinuation update actions state ≠ state := by
+  refine ⟨hreturn, ?_⟩
+  intro heq
+  have hgrade := congrArg Prod.snd heq
+  have hlen : actions.length ≠ 0 := by simpa using hne
+  change state.2 + actions.length = state.2 at hgrade
+  omega
+
+def quarterTurn (state : ℤ × ℤ) : ℤ × ℤ := (-state.2, state.1)
+
+theorem four_quarter_turns_return (state : ℤ × ℤ) :
+    quarterTurn (quarterTurn (quarterTurn (quarterTurn state))) = state := by
+  simp [quarterTurn]
+
+theorem four_turns_retain_four (state : ℤ × ℤ) :
+    retainedContinuation (fun _ : Unit => quarterTurn) [(), (), (), ()] (state, 0) =
+      (state, 4) := by
+  simp [retainedContinuation, run, quarterTurn]
+
+/-- A parity-constrained (n+1)-bit word is freely specified by n bits.
+The first bit is uniquely determined by the target parity and the tail. -/
+def parityFibreEquiv (n : ℕ) (target : ZMod 2) :
+    {word : Fin (n + 1) → ZMod 2 // ∑ i, word i = target} ≃ (Fin n → ZMod 2) where
+  toFun word := fun i => word.val i.succ
+  invFun tail := ⟨Fin.cons (target - ∑ i, tail i) tail, by simp [Fin.sum_univ_succ]⟩
+  left_inv := by
+    intro word
+    apply Subtype.ext
+    funext i
+    refine Fin.cases ?_ (fun j => rfl) i
+    have h := word.property
+    rw [Fin.sum_univ_succ] at h
+    simp only [Fin.cons_zero]
+    exact sub_eq_iff_eq_add.mpr (by simpa [add_comm] using h.symm)
+  right_inv := by intro tail; rfl
+
+theorem parity_fibre_card (n : ℕ) (target : ZMod 2) :
+    Fintype.card {word : Fin (n + 1) → ZMod 2 // ∑ i, word i = target} = 2 ^ n := by
+  rw [Fintype.card_congr (parityFibreEquiv n target)]
+  simp
+
+/-- Any fixed-length binary encoding must have enough distinct codewords. -/
+theorem fixed_length_encoding_bound {Classes : Type*} [Fintype Classes]
+    (bits : ℕ) (encode : Classes → (Fin bits → ZMod 2))
+    (hinjective : Function.Injective encode) :
+    Fintype.card Classes ≤ 2 ^ bits := by
+  simpa using Fintype.card_le_of_injective encode hinjective
+
+/-- The parity-fibre representation attains the bound with exactly n bits. -/
+theorem parity_fibre_encoding_optimal (n bits : ℕ) (target : ZMod 2)
+    (encode : {word : Fin (n + 1) → ZMod 2 // ∑ i, word i = target} →
+      (Fin bits → ZMod 2)) (hinjective : Function.Injective encode) :
+    n ≤ bits := by
+  have h := fixed_length_encoding_bound bits encode hinjective
+  rw [parity_fibre_card] at h
+  exact (Nat.pow_le_pow_iff_right (by decide : 1 < 2)).mp h
+
+end Continuance.GRG

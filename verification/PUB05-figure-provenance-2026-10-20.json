@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "scope": "Four calculated-model figures; 20 registered data/generator/PDF/SVG/PNG hash checks and caption inclusion. No regeneration, measured data or new mathematical proof claimed.",
+  "figure_ids": [
+    "PUB05/FIG-1",
+    "PUB05/FIG-2",
+    "PUB05/FIG-3",
+    "PUB05/FIG-4"
+  ],
+  "registry_path": "sources/PUB05/registry/figures.json",
+  "registry_sha256": "740e62fffdca6f034a27a7de71496af43be9d267005576af261ea4c1aba5f591",
+  "checked_file_hashes": 20,
+  "unique_files": 17
+}

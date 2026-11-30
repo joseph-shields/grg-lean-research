@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-10-15T16:18:45.138713+11:00",
+  "scope": "PUB06 Proposition 7.1 partial: exact whitened nuisance rank-five identifiability criterion, arbitrary data-only left inverse and overlap counterexample Lean checked. Source orthogonal projector, pseudoinverse, covariance and Gaussian residual law pending. Plain non-Git proof tree.",
+  "files_sha256": {
+    "claim-registry.json": "a57c71c65a3affa9c8a74053c72902f498befe1f7c22a05b5f81e41cc8ac5b12",
+    "Continuance.lean": "4bdfffb1eeec80c1b68b5ca5985120c4574c266a6356f94727b8a21e0de1b671",
+    "AxiomAudit.lean": "724a0ec7e0b3ee517f90ae055a05c2fb36e62afa9743f8052928bc45d600b8eb",
+    "Continuance/OrbitalQuadrupole/NuisanceIdentifiability.lean": "a8dc383c782c77d6efae815c320d3163141910ff0e65b2a70f4c0d12f99b8417",
+    "docs/PUB06 - Nuisance removal and rank proof.md": "c855bcd6c2cfcd7963a0f34d1efd46ba1a71a985c5d337006a9e6f7b29d8ce69",
+    "docs/PUB06 - Proof Package.md": "d03e0a5157699f88af8f2b03ad2add40034acafa236643747e38da39aeb69fd8",
+    "docs/00 - Proof Packages.md": "70c5d6d32234af5f007d3781b8df24e3cd43c671d6657f0da81eafa9a5ffdd2b",
+    "tools/render_indexes.py": "61aae2993839fd54b10b2e660a5c6abe329cfe8295317edf347398762d022815",
+    "verification/current-proof-receipt.json": "f57307299e803b73d2dbb3149614a9bef509f91520ccdd21c05faafe172747f5",
+    "verification/current-build.log": "d63c020de3229a12db3dd2481669d0bb31ecfee26fbea41c3fdae207db90915b",
+    "verification/current-axioms.log": "e935206033600bb7c912830cfeaae4aa6ecdc6263168727782f9fa2e272629f3",
+    "verification/proof-preview/render-receipt.json": "cd2877f86aa5df73eea17fe51011505456ec3e986fd82918a71a804a4686eb8b",
+    "verification/statement-bindings.json": "d170ae544cc5baa224229f96b267c93c60c21b8b2c5346c25877d8213a728259"
+  },
+  "source_sha256": "c351d93a6c3a1db1aef506b4ca9dc64b6666cd8e73f419a58e319592f8443ecd"
+}

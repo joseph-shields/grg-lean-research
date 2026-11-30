@@ -1,0 +1,37 @@
+'Continuance.NumberOcean.successor' does not depend on any axioms
+'Continuance.NumberOcean.emittedQuotient' does not depend on any axioms
+'Continuance.NumberOcean.quotient_remainder_balance' depends on axioms: [propext]
+'Continuance.NumberOcean.successor_is_valid' does not depend on any axioms
+'Continuance.NumberOcean.successor_composition' depends on axioms: [propext]
+'Continuance.NumberOcean.successor_commutation' depends on axioms: [propext]
+'Continuance.NumberOcean.emitted_quotient_composition' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.emitted_quotient_composition_reversed' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.run' does not depend on any axioms
+'Continuance.NumberOcean.FutureEquivalent' does not depend on any axioms
+'Continuance.NumberOcean.futureSetoid' does not depend on any axioms
+'Continuance.NumberOcean.future_equivalence_preserved_by_update' does not depend on any axioms
+'Continuance.NumberOcean.quotientUpdate' depends on axioms: [Quot.sound]
+'Continuance.NumberOcean.quotientRead' does not depend on any axioms
+'Continuance.NumberOcean.quotient_preserves_update' depends on axioms: [Quot.sound]
+'Continuance.NumberOcean.quotient_preserves_readout' does not depend on any axioms
+'Continuance.NumberOcean.quotient_equality_iff_future_equivalence' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.encoding_preserves_sequences' depends on axioms: [propext]
+'Continuance.NumberOcean.exact_encoding_implies_future_equivalence' depends on axioms: [propext]
+'Continuance.NumberOcean.advance' does not depend on any axioms
+'Continuance.NumberOcean.reverse' does not depend on any axioms
+'Continuance.NumberOcean.reverse_after_continue' depends on axioms: [propext]
+'Continuance.NumberOcean.continue_after_reverse' depends on axioms: [propext]
+'Continuance.NumberOcean.orientedArea' does not depend on any axioms
+'Continuance.NumberOcean.oriented_area_changes_sign' depends on axioms: [propext]
+'Continuance.NumberOcean.recurrenceCoefficient' does not depend on any axioms
+'Continuance.NumberOcean.repeated_continuation' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.successor_determinant' depends on axioms: [propext]
+'Continuance.NumberOcean.complementary_root' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.complementary_roots_product' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.retainedCoordinates' does not depend on any axioms
+'Continuance.NumberOcean.restoreCoordinates' does not depend on any axioms
+'Continuance.NumberOcean.restore_retained_coordinates' depends on axioms: [propext]
+'Continuance.NumberOcean.retain_restored_coordinates' depends on axioms: [propext]
+'Continuance.NumberOcean.retained_update_is_triangular' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.dual_readings_recover_second' depends on axioms: [propext, Quot.sound]
+'Continuance.NumberOcean.dual_readings_recover_first' depends on axioms: [propext, Quot.sound]

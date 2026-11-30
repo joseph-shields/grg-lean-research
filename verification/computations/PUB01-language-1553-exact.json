@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "method": "Independent Python standard-library exact integer orbit and word-set recomputation",
+  "source_tex_sha256": "5004e5a83733125c378fdf1fd71ea3fe881033f90c2874b69b28015ee77e11cf",
+  "source_csv_sha256": "2372e4ffee962ebd28f5655a21471323e3e5f6cf8ae565d718c0fb6ffe9d6542",
+  "base": 10,
+  "modulus": 1553,
+  "start_state": 1,
+  "cycle_states": 1552,
+  "cycle_returns_to": 1,
+  "rows": [
+    {
+      "width": 1,
+      "distinct_words": 10
+    },
+    {
+      "width": 2,
+      "distinct_words": 100
+    },
+    {
+      "width": 3,
+      "distinct_words": 1000
+    },
+    {
+      "width": 4,
+      "distinct_words": 1552
+    },
+    {
+      "width": 5,
+      "distinct_words": 1552
+    },
+    {
+      "width": 6,
+      "distinct_words": 1552
+    },
+    {
+      "width": 7,
+      "distinct_words": 1552
+    },
+    {
+      "width": 8,
+      "distinct_words": 1552
+    }
+  ],
+  "zero_word_examples": {
+    "width_3_from_state_1": 0,
+    "width_4_from_state_1": 6,
+    "one_digit_state_1": 0,
+    "one_digit_state_10": 0
+  },
+  "scope": "Exact finite cross-check of supplied figure widths 1\u20138; all-width theorem is Lean proof."
+}

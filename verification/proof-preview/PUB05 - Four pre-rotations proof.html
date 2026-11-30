@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Four pre-rotations proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 — four pre-rotations</h1>
+<p><strong>Result:</strong> Theorem 4.2.
+<strong>Formal status:</strong> Lean checked within the manuscript's stated model of first-spin unitaries represented by $SO(3)$ rotations. This includes universal zero- through three-setting physical obstructions, generic four-setting sufficiency, explicit identity and $x,y,z$ quarter-turn gates, and exact observation ranks $9,12,14,15$.</p>
+<h2>Measurement contract</h2>
+<p><code>preparedHistory R a b T</code> is the source's vector history after a fixed first-spin pre-rotation: it feeds $Ra$, $b$, and $RT$ into the already checked free-history formula. <code>prepared_history_equal_iff</code> states exactly what a complete vector history at one setting determines. The identity setting determines both marginals and the skew correlation record, so any remaining correlation difference is symmetric.</p>
+<p><code>PreparationUnitary.lean</code> defines the physical preparation $\rho\mapsto(V\otimes I)\rho(V^\dagger\otimes I)$. Its <code>PauliRepresents V R</code> hypothesis is the explicit matrix equation $V^\dagger\sigma_iV=\sum_jR_{ij}\sigma_j$, in the source's active rotation convention. Lean proves from this equation that the first marginal becomes $Ra$ and the correlation matrix becomes $RT$. Under $V^\dagger V=I$, it also proves that the second marginal stays $b$, positivity and unit trace are preserved, the prepared density equals the source Bloch expansion with coefficients $(Ra,b,RT)$, and every swap-evolved first-spin matrix trace equals <code>preparedHistory</code>. The source defines an allowed preparation as a unitary represented by $R\in SO(3)$; the unitarity, Pauli representation and proper rotation properties appear as explicit Lean hypotheses for arbitrary allowed settings.</p>
+<p><code>QuarterUnitary.lean</code> supplies the four concrete gates needed for existence: the identity and $V_x,V_y,V_z$ for positive $\pi/2$ turns. Lean checks $V_j^\dagger V_j=I$ and all three Pauli conjugation equations for each gate against the exact <code>rotationAbout</code> matrices. The three axes are proved unit and linearly independent. <code>four_unitary_physical_histories_injective</code> then concludes equality of arbitrary positive trace-one two-spin states from equality of the actual four matrix-trace histories.</p>
+<h2>Why four settings suffice in this model</h2>
+<p>For each of three unit axes $n_j$ and angles with $\sin\theta_j\ne0$, Lemma 4.1 makes an invisible symmetric difference satisfy</p>
+<p>$$Sn_j=(\operatorname{tr}S)n_j.$$</p>
+<p><code>three_independent_axes_force_zero</code> proves that if these axes are linearly independent, then $S=0$. It puts them in the columns of a matrix, uses its nonzero determinant to conclude $S=(\operatorname{tr}S)I_3$, and traces this equality to force $\operatorname{tr}S=0$. <code>four_prepared_histories_injective</code> combines this with the identity free-history classification. <code>four_prepared_physical_states_injective</code> then uses the Pauli-product Bloch expansion to prove equality of arbitrary positive unit-trace two-spin density matrices from equality of all four prepared histories.</p>
+<h2>Why three arbitrary proper settings fail</h2>
+<p><code>exists_nonzero_common_normal</code> uses rank-nullity to choose a nonzero vector $k$ perpendicular to two relative rotation axes, even if the axes coincide. The manuscript uses $I_3-2kk^T$ for unit $k$. Lean avoids a normalization step and constructs the equivalent scaled direction</p>
+<p>$$S=\|k\|^2I_3-2kk^T.$$</p>
+<p><code>two_axis_witness_symmetric</code>, <code>two_axis_witness_trace</code>, and <code>two_axis_witness_nonzero</code> establish that this is a nonzero symmetric matrix with trace $\|k\|^2$. For either axis $n_j$, $Sn_j=(\operatorname{tr}S)n_j$. <code>angle_hidden_of_trace_axis</code> applies Lemma 4.1 at every angle, including identity and half-turn endpoints. Thus <code>two_axis_hidden_obstruction</code> gives a nonzero difference hidden by identity and both rotations.</p>
+<p><code>three_relative_preparations_noninjective_physical</code> first proved this when the relative rotations were supplied in Rodrigues form. The unconditional <code>three_preparations_noninjective_physical</code> now proves it for <strong>any</strong> three proper rotations. It does not need an angle for either relative rotation.</p>
+<p><code>three_unitary_preparations_noninjective_physical</code> transfers this obstruction to the actual first-spin unitary operations and matrix-trace histories for any three allowed represented gates. The one- and two-setting physical gate variants are checked as well; zero settings need no readout relation. The physical transfer uses the exact Pauli representation premise and no numerical approximation.</p>
+<p>For each relative rotation $Q_j=R_jR_0^T$, <code>proper_rotation_exists_unit_axis</code> gives a fixed unit axis $n_j$. <code>exists_nonzero_common_normal</code> gives nonzero $k$ perpendicular to both. Put $q=\|k\|^2$ and $S=qI_3-2kk^T$. To show $\operatorname{cvec}(Q_jS)=0$ for an arbitrary proper $Q_j$, <code>RotationFrame.lean</code> uses the invertible frame $F=(n_j,k,n_j\times k)$. Lean proves</p>
+<p>$$\det F=q,\qquad F^TF=\operatorname{diag}(1,q,q),\qquad SF=F\operatorname{diag}(q,-q,q).$$</p>
+<p>The matrix $\widehat Q_j=F^{-1}Q_jF$ fixes the first basis vector, preserves this diagonal Gram matrix and has determinant one. Its last two coordinates therefore form a proper planar rotation with rows $(a,-b)$ and $(b,a)$. The weighted product $F^TQ_jSF$ is symmetric by direct multiplication, and invertibility of $F$ gives $(Q_jS)^T=Q_jS$. By <code>oriented_correlation_zero_iff_symmetric</code>, the prepared history cannot see $S$ at either additional setting. Transporting it back through $R_0^T$ and applying the checked positive-state construction gives two <strong>distinct positive, unit-trace density matrices</strong> with the same complete histories at all three settings.</p>
+<h2>Zero, one and two settings</h2>
+<p><code>proper_rotation_sub_one_det_zero</code> proves that every proper real $3\times3$ rotation has eigenvalue $1$: orthogonality and determinant one make $\det(R-I_3)$ equal to its own negative in odd dimension. <code>proper_rotation_exists_unit_axis</code> then extracts and normalizes a nonzero fixed vector. The same argument applies to the relative rotation $R_1R_0^T$ of two proper preparations.</p>
+<p>For one setting, a transported nonzero symmetric correlation matrix is invisible. For two settings, let $n$ be the relative rotation's fixed unit axis and put $S=nn^T$. The matrix is nonzero and symmetric, and $(R_1R_0^T)S=S$. Transporting $S$ back through $R_0^T$ gives a nonzero correlation difference invisible at both settings. <code>one_preparation_noninjective_physical</code> and <code>two_preparations_noninjective_physical</code> turn these differences into distinct positive trace-one states with identical complete histories. <code>zero_preparations_noninjective_physical</code> records the immediate no-measurement case. The two-setting theorem needs no axis-angle representation.</p>
+<h2>Quarter-turn coordinate ladder</h2>
+<p>For the source's order $x,y,z$ and quarter-turn angle, Lean checks the hidden symmetric normal forms. Unlisted mixed entries vanish:</p>
+<table>
+<thead>
+<tr>
+<th>Settings after identity</th>
+<th>Hidden symmetric matrix</th>
+<th style="text-align: right;">Free parameters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>None</td>
+<td>Arbitrary symmetric $3\times3$ matrix</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>$x$</td>
+<td>$S_{xx}=t,\ S_{yy}=p,\ S_{zz}=-p,\ S_{yz}=q$</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>$x,y$</td>
+<td>$\operatorname{diag}(t,t,-t)$</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>$x,y,z$</td>
+<td>$0$</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p><code>x_quarter_turn_hidden_normal_form</code>, <code>xy_quarter_turns_hidden_normal_form</code>, and <code>xyz_quarter_turns_hidden_zero</code> prove these shapes; the one-axis and two-axis parameter maps are injective. The new <code>observationMap</code> is a linear map on all fifteen real Bloch coefficients. It records both three-component marginals and one oriented correlation vector for each selected preparation. <code>observation_eq_iff_prepared_histories</code> proves that, when the list starts with identity, equality of these finite records is exactly equality of the complete vector history at every setting.</p>
+<p><code>observation_rank_of_kernel_parameters</code> turns each explicit kernel parameterization into a finrank equation by a linear equivalence and rank–nullity. <code>identity_observation_finrank</code>, <code>identity_x_observation_finrank</code>, <code>identity_xy_observation_finrank</code>, and <code>identity_xyz_observation_finrank</code> prove the source's successive identifiable dimensions <strong>$9,12,14,15$</strong>, respectively. The first three have kernel dimensions $6,3,1$; the fourth has zero kernel and full rank $15$. These are statements about the full fifteen-coordinate observation maps, not counts inferred from a table.</p>
+<h2>Scope and further review</h2>
+<p>The manuscript quantifies over <strong>every</strong> collection of at most three allowed $SO(3)$ represented preparations. Lean checks each cardinality from zero through three for actual physical readouts and proves four-setting sufficiency for arbitrary supplied independent nondegenerate represented gates. The explicit quarter-turn gates witness that four such settings exist. A converse classification of unconstrained two-by-two unitaries is outside the manuscript's allowed-setting definition. Independent specialist review and actual full-page Obsidian visual QA remain open as separate evidence gates.</p>
+<p>The source statement, bound declarations, and remaining subclaims are recorded in <code>claim-registry.json</code>. The current full verification receipt is in <code>verification/current-proof-receipt.json</code>.</p>
+<p>PUB05 package · Evidence labels</p></body></html>

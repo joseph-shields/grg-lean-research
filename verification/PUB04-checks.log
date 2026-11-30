@@ -1,0 +1,37 @@
+test_01_root_geometry (supplied_checks.FilteringTests.test_01_root_geometry) ... ok
+test_02_exact_projectors (supplied_checks.FilteringTests.test_02_exact_projectors) ... ok
+test_03_table_derived_not_assumed (supplied_checks.FilteringTests.test_03_table_derived_not_assumed) ... ok
+test_04_exact_class_inverse (supplied_checks.FilteringTests.test_04_exact_class_inverse) ... ok
+test_05_balanced_positive_marginals (supplied_checks.FilteringTests.test_05_balanced_positive_marginals) ... ok
+test_06_balanced_exact_isolation (supplied_checks.FilteringTests.test_06_balanced_exact_isolation) ... ok
+test_07_nonuniform_projector_bound (supplied_checks.FilteringTests.test_07_nonuniform_projector_bound) ... ok
+test_08_optimal_pairs_exact (supplied_checks.FilteringTests.test_08_optimal_pairs_exact) ... ok
+test_09_optimal_pair_uniform_marginals (supplied_checks.FilteringTests.test_09_optimal_pair_uniform_marginals) ... ok
+test_10_optimality_independent_linear_program (supplied_checks.FilteringTests.test_10_optimality_independent_linear_program) ... ok
+test_11_contrast_bound_boundary (supplied_checks.FilteringTests.test_11_contrast_bound_boundary) ... ok
+test_12_general_response_tables (supplied_checks.FilteringTests.test_12_general_response_tables) ... ok
+test_13_individually_pure_intervals (supplied_checks.FilteringTests.test_13_individually_pure_intervals) ... ok
+test_14_level58_explicit_example (supplied_checks.FilteringTests.test_14_level58_explicit_example) ... ok
+test_15_five_class_numeric_recovery (supplied_checks.FilteringTests.test_15_five_class_numeric_recovery) ... ok
+test_16_orthogonal_coordinates (supplied_checks.FilteringTests.test_16_orthogonal_coordinates) ... ok
+test_17_finite_pinning_exact (supplied_checks.FilteringTests.test_17_finite_pinning_exact) ... ok
+test_18_pinning_direct_inverse (supplied_checks.FilteringTests.test_18_pinning_direct_inverse) ... ok
+test_19_pinning_source_eigenstate (supplied_checks.FilteringTests.test_19_pinning_source_eigenstate) ... ok
+test_20_finite_source_full_pair_sum (supplied_checks.FilteringTests.test_20_finite_source_full_pair_sum) ... ok
+test_21_spherical_source_angular_identity (supplied_checks.FilteringTests.test_21_spherical_source_angular_identity) ... ok
+test_22_uniform_ball_factor (supplied_checks.FilteringTests.test_22_uniform_ball_factor) ... ok
+test_23_two_distance_inversion (supplied_checks.FilteringTests.test_23_two_distance_inversion) ... ok
+test_24_relative_error_bound_and_endpoints (supplied_checks.FilteringTests.test_24_relative_error_bound_and_endpoints) ... ok
+test_25_preparation_leakage_bound (supplied_checks.FilteringTests.test_25_preparation_leakage_bound) ... ok
+test_26_source_drift_control (supplied_checks.FilteringTests.test_26_source_drift_control) ... ok
+test_27_population_covariance (supplied_checks.FilteringTests.test_27_population_covariance) ... ok
+test_28_optimal_allocation_exact_inequality (supplied_checks.FilteringTests.test_28_optimal_allocation_exact_inequality) ... ok
+test_29_monte_carlo_covariance (supplied_checks.FilteringTests.test_29_monte_carlo_covariance) ... ok
+test_30_range_law_and_mutation (supplied_checks.FilteringTests.test_30_range_law_and_mutation) ... ok
+test_31_force_and_nonlinear_phase_control (supplied_checks.FilteringTests.test_31_force_and_nonlinear_phase_control) ... ok
+test_32_unavailable_controls_and_validation (supplied_checks.FilteringTests.test_32_unavailable_controls_and_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 2.197s
+
+OK

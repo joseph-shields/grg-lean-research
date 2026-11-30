@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-10-15T12:05:00.121899+11:00",
+  "scope": "PUB06 Theorem 3.1 checked for finite nonempty unit-normal families and exact plane-turn readings: actual observation kernel linearly equivalent to trace-zero component/complement parameters; exact dimension equality c+s(s+1)/2-1 and full-recovery iff connected full span. Plain non-Git tree; verifier receipt has full dependency identities.",
+  "files_sha256": {
+    "claim-registry.json": "d87d0fc05eacc537d3645ba15028a7676b3d4ee42abdfaeba6ee3af1ad707245",
+    "Continuance.lean": "3d835932067cff370daf5e28ea8ea0501f76328f44cbe48e65ba64dcde9a3e15",
+    "AxiomAudit.lean": "ecb6b9df59988c4b32d7cf1d581ddb67ae79f6d88f7252d854a61d4f9668ef87",
+    "Continuance/OrbitalQuadrupole/PlaneKernel.lean": "ecb9882cdf1da670114b03659fd2971e3c8fb4e9d4141ab314a79ca10bd4d8a8",
+    "Continuance/OrbitalQuadrupole/Readout.lean": "1c164141b031153f32864ee09cee1595f0fc54c41c8fdfe62347169848edda58",
+    "docs/PUB06 - Plane-turn null space proof.md": "3a3f43187c8fc92ded614ff71042795a4688f9915b977c916db27195c8be4f32",
+    "docs/PUB06 - Proof Package.md": "d16d54ed238b829de7f8b354c02744af9b5e23bd37df46da78818f1a8ed15f16",
+    "docs/00 - Proof Packages.md": "d8352d76115f9e6b6d0a75f9739c54e102a56999664786c765d240e038131d62",
+    "tools/render_indexes.py": "b0f45484e96bd49c5d3aec32e10a3cb44255a8f138d0fa402fdc80c3f3c238cc",
+    "verification/current-proof-receipt.json": "59995b37bd3cca3975d341d89799cb78a51b0e7e8d17a770d48f200c003d20f8",
+    "verification/current-build.log": "69c0a51ad91e65965767620fa1eabda4b0d62bbd52493c3c06b41d81f002a15c",
+    "verification/current-axioms.log": "ec91bdb4fbdadffcd909f0144a4c4799631ee443f9db27e62b4959282d4bd12a",
+    "verification/proof-preview/render-receipt.json": "5dab2b78c6b17130bc39e6b26d4a2b6baf17b38dfea78805284982d586a11791",
+    "verification/PUB06-kernel-equality-direct-final.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verification/PUB06-kernel-equality-verify.log": "2becf918ab0cf1ff1f5d2061055ccef6d9c8e2feb67a752fb9474b699be0c3e8",
+    "verification/PUB06-kernel-equality-previews.log": "701070793c458fa3d0f1de9d3afb2c890d7956b18fa7013a8f29110b103cceb2",
+    "verification/PUB06-kernel-equality-declarations.log": "446f0a87fdf6dace36acae25a8623ae7889f5875d0553a2ece1897a6091ae1b2",
+    "verification/PUB06-kernel-equality-indexes.log": "12fc3f9f23925ac27611500c9866726a08743464901c62dda68057603e5a87cd"
+  }
+}

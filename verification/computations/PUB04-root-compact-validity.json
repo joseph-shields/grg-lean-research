@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/home/joe/.elan/bin/lake",
+    "env",
+    "lean",
+    "experiments/PUB04-root-compact-validity.lean"
+  ],
+  "status": "completed",
+  "exit_code": 0,
+  "elapsed_seconds": 9.131189601000187,
+  "peak_child_rss_kib": 4266484,
+  "generated_file_sha256": "8b86fedd5c807e0c0615719dc33b991c36d9218f0ab5e3fbe69934dc2d2c0e87",
+  "source_csv_sha256": "fec9758f0acabc2bf822ebb253af71fbc4dad944890ef233ece63de905a4ecf6",
+  "stdout": "",
+  "stderr": ""
+}

@@ -1,0 +1,266 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB02 - Decoder contract proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB02 — decoder outcome contract</h1>
+<p><strong>Scope:</strong> The mathematical three-outcome decoder and a source-shaped typed
+validation, row, observation, cap and search path are Lean checked for finite
+lists of ordinary tagged scalars. The unchanged Python implementation is
+compared with an independent oracle over an explicit finite domain. Python
+semantics on arbitrary inputs are not formalized in Lean.</p>
+<h2>What the decoder promises</h2>
+<p>For each initial state, compute its record at the known labelled times. A
+<code>None</code> observation is an erasure. At other positions, count disagreements
+with the received residue. A state <strong>fits</strong> when that count is at most the
+declared substitution budget. There are exactly three possible answers:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Number of fitting states</th>
+<th>Required outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0</td>
+<td><code>InconsistentRecord</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td>Return that state</td>
+</tr>
+<tr>
+<td style="text-align: right;">2 or more</td>
+<td><code>AmbiguousRecord</code></td>
+</tr>
+</tbody>
+</table>
+<p>The separate work cap is checked <strong>before</strong> searching: if $q^2$ exceeds
+<code>max_states</code>, the source raises <code>WorkLimit</code>. At equality it searches. The
+default cap is $10^6$ states. For a valid request under the cap, the result
+does not depend on the order in which the states are scanned.</p>
+<h2>Lean proof</h2>
+<p><code>DecoderContract.lean</code> defines <code>fittingStates</code> and <code>finiteDecode</code>, which
+classify the finite set by zero, one or multiple fits. Lean proves that a
+singleton return fits and excludes every other state; conversely a unique fit
+is returned. It proves that inconsistency means <strong>no</strong> fit and ambiguity
+means <strong>two distinct</strong> fits. <code>finiteDamageDecode</code> instantiates this contract
+with the same <code>sampledRecord</code> and <code>fitsDamagedRecord</code> predicates as PUB02
+Theorem 5.3. Under the theorem's uniform damage condition, an actually sent
+state within budget is returned.</p>
+<table>
+<thead>
+<tr>
+<th>Proof job</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Returned candidate fits and is unique</td>
+<td><code>finiteDecode_unique_sound</code>, <code>finiteDecode_unique_only</code>, <code>finiteDecode_unique_complete</code></td>
+</tr>
+<tr>
+<td>No-candidate and multiple-candidate outcomes</td>
+<td><code>finiteDecode_inconsistent_iff</code>, <code>finiteDecode_ambiguous_iff</code></td>
+</tr>
+<tr>
+<td>Actual labelled-record contract</td>
+<td><code>finiteDamageDecode_unique_iff</code>, <code>finiteDamageDecode_inconsistent_iff</code>, <code>finiteDamageDecode_ambiguous_iff</code></td>
+</tr>
+<tr>
+<td>Correct recovery under Theorem 5.3 assumptions</td>
+<td><code>finiteDamageDecode_returns_actual</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>DecoderLoop.lean</code> closes the two decision gaps in that specification. For a
+candidate, each Boolean flag means one visible disagreement, with erased
+positions represented by <code>false</code>. <code>mismatchCount_damage_flags</code> proves that
+these flags count exactly the non-erased substitution positions in the paper's
+labelled-record definition. The source-shaped counter stops at the first
+count above the budget. <code>countUntilExceeded_le_iff</code> proves that this early
+exit accepts exactly when counting <strong>all</strong> flags would accept. The outer scan
+stores its first fitting state and returns ambiguity at the second.
+<code>scanCandidates_none</code> proves its three outcomes from the filtered candidate
+list. <code>scanCandidates_eq_finiteDecode</code> then proves that enumerating every
+canonical state exactly once gives the existing finite-set contract, regardless
+of enumeration order. <code>boundedScan_eq_finiteDecode</code> composes both early exits,
+and <code>boundedDamageScan_eq_finiteDamageDecode</code> identifies the result with the
+actual <code>sampledRecord</code> and <code>finiteDamageDecode</code> contract for every finite
+label type, modulus and natural budget.</p>
+<p>For example, if the budget is one and the flags are
+<code>[true, false, true, false]</code>, the counter stops at two; the full count is
+also two, so either path rejects the candidate. With <code>[true, false, false]</code>,
+both paths accept it.</p>
+<h2>Typed source path</h2>
+<p><code>DecoderSourceBridge.lean</code> follows the source's post-validation computation:</p>
+<ol>
+<li><strong>Compute a row.</strong> <code>sourceDecoderRow</code> forms
+   $(A_{t+1}-\kappa A_t,A_t)$ from the checked binary loop.
+   <code>source_decoder_row_eq_matrix_row</code> identifies it with the first row of
+   $U^t$ for every positive modulus, including composite moduli.
+   <code>source_decoder_row_reading</code> identifies its value on a state with the
+   actual sampled reading.</li>
+<li><strong>Keep each label.</strong> The decoder builds the row list once before scanning
+   states, then zips it with the equal-length observation list in caller order.
+   <code>zip_ofFn</code> proves that the pair at index $i$ retains that index.
+   <code>source_decoder_flags_eq</code> proves <code>None</code> contributes no mismatch and a
+   present observation is compared with the actual reading.</li>
+<li><strong>Count visible errors.</strong> <code>source_decoder_mismatch_count</code> equates the zipped
+   flags with the cardinality of the paper's labelled non-erased substitution
+   set.</li>
+<li><strong>Scan all states.</strong> The nested source order runs $a=0,\ldots,q-1$, then
+   $f=0,\ldots,q-1$. <code>sourcePairEquiv</code>, <code>source_state_list_nodup</code> and
+   <code>source_state_list_complete</code> prove this computable list visits every
+   modular state once. <code>source_decoder_scan_eq_damage</code> combines that list,
+   the flags and both early exits to obtain exactly <code>finiteDamageDecode</code>.</li>
+<li><strong>Apply the cap first.</strong> <code>sourceCappedDecoder</code> checks $q^2$ before searching.
+   A lower cap returns <code>workLimit</code>; equality and larger caps return the proved
+   decoder outcome. A direct Lean execution with $q=2$, one time-zero
+   observation of zero and no substitutions returned <code>workLimit</code> at cap 3 and
+   <code>ambiguous</code> at cap 4. The executable inputs are in
+   <code>verification/PUB02-decoder-typed-cap.lean</code> and the main verifier checks both
+   outputs.</li>
+</ol>
+<h2>Typed input validation and complete path</h2>
+<p><code>DecoderValidation.lean</code> starts from materialized finite lists of tagged
+ordinary integers, Booleans or other scalar values. It follows the supplied
+<code>decode</code> validation order:</p>
+<table>
+<thead>
+<tr>
+<th>Check in source order</th>
+<th>Lean result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$q\ge2$, $\kappa\ge1$, nonnegative error budget, cap $\ge1$</td>
+<td>Invalid scalar inputs are rejected before later checks.</td>
+</tr>
+<tr>
+<td>Nonempty, nonnegative, distinct acquisition times</td>
+<td>The successful list retains caller order and has no duplicates.</td>
+</tr>
+<tr>
+<td>One observation per time</td>
+<td>A count error precedes inspection of any reading.</td>
+</tr>
+<tr>
+<td>Each reading is <code>None</code> or an integer reduced modulo $q$</td>
+<td>Erasures stay in place; successful present values lie in $[0,q)$.</td>
+</tr>
+<tr>
+<td>$q^2$ work cap, then state scan</td>
+<td>The accepted request runs through <code>sourceCappedDecoder</code>.</td>
+</tr>
+</tbody>
+</table>
+<p><code>ValidatedDecoderRequest</code> carries those length and residue facts as proofs.
+<code>run_validated_decoder_refuses</code> proves that a cap below $q^2$ stops before
+the search; <code>run_validated_decoder_decides</code> proves that an adequate cap returns
+the established <code>finiteDamageDecode</code> result. <code>runRawDecoder</code> presents the
+invalid-input, work-limit and three decision categories, with the corresponding
+<code>run_raw_decoder_*</code> theorems. <code>parse_decoder_observations_integer_list</code> states
+coordinatewise normalization for every optional ordinary-integer list.</p>
+<p>The verifier executes 13 typed invalid-input/precedence controls and two
+accepted cap outcomes from <code>verification/PUB02-decoder-validation-eval.lean</code>.
+The independent Python checker executes the corresponding 13 invalid-input
+controls against the unchanged source. These finite controls supplement the
+general Lean theorems; they do not prove Python object coercion, arbitrary
+sequence behaviour, exact exception strings or runtime complexity. The
+fast-doubling arithmetic is proved in PUB02 - Fast doubling implementation proof.</p>
+<h2>Source implementation check</h2>
+<p><code>sources/PUB02/code/recovery.py</code> lines 190–222 validate $q$, $\kappa$,
+error budget, cap, distinct times, observation length and residues. They
+check $q^2&gt;\texttt{max\_states}$ before the search. The nested loops visit
+each canonical state $(a,f)$ exactly once. A <code>None</code> position is skipped;
+other mismatches are counted. Once the count exceeds the budget, further
+readings cannot make that state fit, so the inner loop may stop. The first
+fit is saved; a second fit raises ambiguity immediately. After the loops,
+no saved fit raises inconsistency, and one saved fit is returned.</p>
+<p>The source-bound independent checker <code>tools/check_pub02_decoder.py</code> imports
+the unchanged source module and calls its <code>decode</code> function. Its oracle forms
+records by direct pair iteration, enumerates every state and counts visible
+disagreements without calling the source's <code>encode</code>, <code>row</code> or fast-doubling
+routine. It compares outcomes for $q=2,3,4,5$, $\kappa=1,2$, all schedules
+of one to three times chosen from 0–4 plus an unsorted schedule, all
+residue-or-erasure observation words, and budgets 0–3. Extra cases cover
+noncanonical integer readings, 13 invalid-input controls and the cap below,
+at and above $q^2$.
+The exact source hash, domain and outcome counts are in
+<code>verification/pub02-decoder-audit.json</code>.</p>
+<h2>Python object boundary audit</h2>
+<p>The Lean validator starts with materialized finite lists and ordinary tagged
+scalars. Python's <code>Sequence[int]</code> annotations do not enforce those types at
+runtime. The separate source-hashed
+<code>verification/pub02-decoder-object-boundary.json</code> records ten deterministic
+calls to the unchanged <code>decode</code> function:</p>
+<table>
+<thead>
+<tr>
+<th>Input behavior</th>
+<th>Observed source result</th>
+<th>Boundary shown</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tuple or list of ordinary times/readings</td>
+<td>The same unique state <code>(0, 0)</code></td>
+<td>Standard finite data agree.</td>
+</tr>
+<tr>
+<td>Iterator of times</td>
+<td>The same unique state</td>
+<td><code>validated_times</code> first materializes <code>tuple(times)</code>.</td>
+</tr>
+<tr>
+<td>Iterator of readings</td>
+<td><code>TypeError</code> at <code>len(observed)</code></td>
+<td>The observation input must support length before iteration.</td>
+</tr>
+<tr>
+<td>Integer subclass changes <code>%</code> for a reading</td>
+<td><code>InconsistentRecord</code> from a returned residue of 99 modulo 2</td>
+<td>The source does not force ordinary integer remainder semantics.</td>
+</tr>
+<tr>
+<td>Integer subclass raises during <code>&lt;</code></td>
+<td>Its <code>RuntimeError</code> propagates</td>
+<td>The bound check invokes the object's method.</td>
+</tr>
+<tr>
+<td>Two distinct integer subclasses compare and hash equal</td>
+<td>Duplicate-time <code>ValueError</code></td>
+<td><code>set(result)</code> uses Python equality and hashing.</td>
+</tr>
+<tr>
+<td>Modulus subclass changes <code>q*q</code></td>
+<td><code>WorkLimit</code> reports the altered product</td>
+<td>The cap expression invokes the object's multiplication.</td>
+</tr>
+<tr>
+<td>Reading object reports length one but yields two valid values</td>
+<td>Search uses the first value and returns ambiguity</td>
+<td>The source does not recheck length after normalization; <code>zip</code> truncates.</td>
+</tr>
+<tr>
+<td>Same object yields an invalid second value</td>
+<td>Reading <code>ValueError</code> before the cap</td>
+<td>Normalization visits both yielded values, even though the scan would zip only one.</td>
+</tr>
+</tbody>
+</table>
+<p>These are deliberately unusual objects, but they identify concrete missing
+preconditions for an unrestricted Python-to-Lean refinement. The checker
+asserts each exact exception class/message or return value and binds the
+unchanged source and checker hashes. It is a finite behavior audit, not a Lean
+proof about Python objects. The typed Lean theorem remains valid for its
+stated materialized ordinary-input domain.</p>
+<p>The verifier reruns this source-bound audit and rejects stale source, checker,
+decoder-loop, typed-bridge or typed-validation Lean hashes. The finite audits
+supports its tested domain; the Lean theorems cover all materialized tagged
+finite inputs and the resulting typed state spaces, source-order rows and
+labelled-record mismatch counts. A full
+source-to-Lean refinement proof for arbitrary Python inputs and an independent
+software review remain open. These limits do not affect the separate Lean
+proof of PUB02 Theorem 5.3.</p>
+<p>PUB02 results · Uniform damage theorem · Other supporting claims</p></body></html>

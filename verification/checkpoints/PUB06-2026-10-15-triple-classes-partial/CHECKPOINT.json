@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-10-15T17:25:15.869208+11:00",
+  "scope": "PUB06 supplement partial: twenty actual triple sign classes and printed Gram determinants Lean checked; five-dimensional information characteristic polynomials and full spectra remain exact-computational. Numbered Corollary 5.2 remains previously checked. Plain non-Git tree.",
+  "files_sha256": {
+    "claim-registry.json": "e9404c3a14f95d9dbacf681b631ee688ae56926d20488e9fc951541297af63c0",
+    "Continuance.lean": "62b2537d298bcc89575c59b2248055cf7c373d0600a6cc4a5fb5b83d3cf64ee5",
+    "AxiomAudit.lean": "24e5cbdd90c850aa0cdfaa068605a1d03b1c69005f6ad4aef19ee77d7b7306af",
+    "Continuance/OrbitalQuadrupole/IcosahedralTripleSigns.lean": "f117919b8313338c90090833a198a713937a6517209dff6ec511a1bbd0502316",
+    "Continuance/OrbitalQuadrupole/IcosahedralThreePlaneAll.lean": "1e6f18e22601ff08b52664e8e970fa3f5e9efb15735eb5b837a4d69ff005d89b",
+    "docs/PUB06 - Triple orientation classes proof.md": "9c5f70fc5564bd8437fed891fa1794df5dcff00dce910854a38d010bde604126",
+    "docs/PUB06 - Proof Package.md": "d23fa624ddfafe9dce533db38667a8d01768334daf8b15528173441b2d326bd3",
+    "docs/00 - Proof Packages.md": "43058cd5811fbb64f380ecb6c940e96e691730b76c31a442850a6df3e595a0a5",
+    "tools/render_indexes.py": "e9faacf7f137534deb396de489acee0154416ab8acad173a15e4f58a6e640885",
+    "verification/current-proof-receipt.json": "6ee0a1b10fc9092e5a4d604798d4088a585da54708e7e606ce548cb8467c8276",
+    "verification/current-build.log": "129f6d14a8236f8b76fc4d2d488d23601ec4b24b5e2cfe64038838b49f02a332",
+    "verification/current-axioms.log": "6485dae6cb0580b0fe5069dd771d471778ad2d0f7cf0741e8fc44739cd23bbdf",
+    "verification/proof-preview/render-receipt.json": "2bb178e31782e13bb9a5ddb8235e44672c1b555059e4d5808a8e46830f3ea829",
+    "verification/computations/PUB06-three-plane-exact.json": "e45d4cfa65ee34a3ccf1f63a447f172b94ef579cea4542bd8cf0c0138c329693"
+  },
+  "supplement_source_sha256": "fab0e3f33095acbb53ec017a91c27e6ddb24b3fd0f60e86d109b205c27c5f1b7"
+}

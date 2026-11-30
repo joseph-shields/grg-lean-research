@@ -1,0 +1,22 @@
+{
+  "queries": [
+    "\"Jacobi tensors and Ricci curvature\" Wronskian",
+    "\"Jacobi\" \"Gram matrix\" reconstruction",
+    "\"tidal\" \"distance\" \"Wronskian\"",
+    "\"inverse\" \"Jacobi tensor\" metric",
+    "geodesic deviation distances reconstruction",
+    "\"Jacobi\" \"Cauchy-Green\"",
+    "\"tidal reconstruction\" \"distance\"",
+    "\"Wronskian\" \"reconstruction\" \"Gram\"",
+    "\"Jacobi\" \"X^T X\" \"inverse\""
+  ],
+  "engines": "Native web search engines and direct primary-page/PDF opening",
+  "selected_primary_ids": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "decision": "Credit the classical structures; present the combined inverse/stability contract without a first-ever assertion.",
+  "limitations": "Search completeness not guaranteed. Direct formula comparison and specialist contribution review remain pending; negative search results are not evidence of novelty."
+}

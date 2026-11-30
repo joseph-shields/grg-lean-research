@@ -1,0 +1,24 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1318:4: error: Type mismatch: After simplification, term
+  plane_kernel_component_euclidean_action ell Q q (↑v) v.property
+ has type
+  (planeTensorEuclideanAction ↑↑Q) ↑v = (planeKernelComponentScalars ell) Q q • ↑v
+but is expected to have type
+  ((planeTensorEuclideanAction ↑↑Q).restrict ⋯) v = ((planeKernelComponentScalars ell) Q q • LinearMap.id) v
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1321:2: error: `simp` made no progress
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    (planeKernelComponentScalars ell) Q q • LinearMap.id
+  has type
+    @LinearMap ℝ ℝ Real.semiring Real.semiring (RingHom.id ℝ) (↥(planeComponentEuclideanSpace ell q))
+      (↥(planeComponentEuclideanSpace ell q)) (planeComponentEuclideanSpace ell q).addCommMonoid
+      (planeComponentEuclideanSpace ell q).addCommMonoid (planeComponentEuclideanSpace ell q).module
+      (planeComponentEuclideanSpace ell q).module
+  but is expected to have type
+    @LinearMap ℝ ℝ Real.instCommSemiring.toSemiring Real.instCommSemiring.toSemiring (RingHom.id ℝ)
+      (↥(planeBlockSpace ell (Sum.inl q))) (↥(planeBlockSpace ell (Sum.inl q)))
+      (planeBlockSpace ell (Sum.inl q)).addCommMonoid (planeBlockSpace ell (Sum.inl q)).addCommMonoid
+      (planeBlockSpace ell (Sum.inl q)).module (planeBlockSpace ell (Sum.inl q)).module
+  in the application
+    (LinearMap.trace ℝ ↥(planeBlockSpace ell (Sum.inl q))) ((planeKernelComponentScalars ell) Q q • LinearMap.id)

@@ -1,0 +1,10 @@
+{
+  "created_at": "2026-10-16T12:29:32.058419+11:00",
+  "scope": "Unverified PUB04 flat-root-array experiment: data-only elaboration timed out at 45 s. One-row file generated but not run; no mathematical result or library change.",
+  "files_sha256": {
+    "experiments/PUB04-root-flat-data-only.lean": "d0f94e59bf486d8b425df32b96503838c0be2e501cd246ae7a794ff4ccfe7a34",
+    "experiments/PUB04-root-flat-one-row.lean": "036aadcba08b506c8d108f464c15b3a78b543399529394645350a8bf5ed923c7",
+    "verification/computations/PUB04-root-flat-array-benchmark.json": "6550061c2e730f99d233a82b2b0044f67d0468541af37857ac179e3a481c595b"
+  },
+  "source_csv_sha256": "fec9758f0acabc2bf822ebb253af71fbc4dad944890ef233ece63de905a4ecf6"
+}

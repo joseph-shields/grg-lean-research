@@ -1,0 +1,30 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:571:4: error: Type mismatch
+  fun x x_1 h => plane_normal_path_symmetric ell h
+has type
+  ∀ (x : Relation.ReflTransGen (planeNormalAdjacent ell) x✝ y✝) (x_1 : ?m.20 x),
+    Relation.ReflTransGen (planeNormalAdjacent ell) (?m.21 x x_1) (?m.22 x x_1) →
+      Relation.ReflTransGen (planeNormalAdjacent ell) (?m.22 x x_1) (?m.21 x x_1)
+but is expected to have type
+  Relation.ReflTransGen (planeNormalAdjacent ell) x✝ y✝ → Relation.ReflTransGen (planeNormalAdjacent ell) y✝ x✝
+the following variables have been introduced by the implicit lambda feature
+  x✝ : ι
+  y✝ : ι
+you can disable implicit lambdas using `@` or writing a lambda expression with `{}` or `[]` binder annotations.
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:578:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fintype (Quotient (planeComponentSetoid ell))
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:583:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:584:8: error: typeclass instance problem is stuck
+  Nonempty ?m.16
+
+Note: Lean will not try to resolve this typeclass instance problem because the type argument to `Nonempty` is a metavariable. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.

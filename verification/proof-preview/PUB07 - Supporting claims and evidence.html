@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB07 - Supporting claims and evidence</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB07 — supporting claims and evidence</h1>
+<p>The two numbered results are Lean checked within the homogeneous radiation model. This page tracks the calculations around those results. “Lean checked” here means the exact scoped statements named below; the surrounding physical interpretation and unstated premises do not inherit that label.</p>
+<table>
+<thead>
+<tr>
+<th>Source calculation</th>
+<th>Current evidence</th>
+<th>Remaining proof job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Critical lower branch, Eq. (17)</td>
+<td>Lean checks the displayed squared radius with arbitrary bang time, both physical Friedmann equations for <code>a = sqrt(x)</code>, zero radius at the bang, <code>0 &lt; a²(t) &lt; x_E</code> afterward, a finite static future limit and divergent remaining conformal duration. The signed bridge is now checked for the source parametrization.</td>
+<td>Uniqueness of arbitrary solutions remains separate. For the printed branch, the strict bound excludes a finite-time crossing.</td>
+</tr>
+<tr>
+<td>Critical upper branch, Eq. (18)</td>
+<td>Lean checks the displayed squared radius for arbitrary <code>C</code>, both physical Friedmann equations for <code>a = sqrt(x)</code> and <code>a²(t) &gt; x_E &gt; 0</code> at every finite time when <code>C &gt; 0</code>, a finite static past limit, unbounded future radius and finite remaining conformal duration. The signed bridge is checked for <code>C=x_E</code> in its chosen proper-time origin.</td>
+<td>Uniqueness of arbitrary solutions remains separate. The strict bound excludes a finite-time zero-radius bang.</td>
+</tr>
+<tr>
+<td>Supercritical explicit family, Eq. (20)</td>
+<td>Lean checks the exact hyperbolic-to-exponential binding for arbitrary bang time. The existing exponential branch proof checks both physical Friedmann equations and required endpoints under the strict threshold.</td>
+<td>Arbitrary-solution uniqueness remains separate.</td>
+</tr>
+<tr>
+<td>Critical signed reciprocal bridge in Section 4.1</td>
+<td>Lean checks the <code>tanh</code> field and derivative, positive physical domains, both proper-time differentials and the printed upper/lower formulas. The supplied SymPy package also checks finite algebraic identities, rerun 34/34.</td>
+<td>Arbitrary-solution uniqueness and metric-level smoothness are separate.</td>
+</tr>
+<tr>
+<td>Subcritical turning and recollapse in Eq. (20)</td>
+<td>Lean checks the source squared-radius formula for <code>0&lt;r&lt;1</code>, its finite positive interval, maximum at <code>u=artanh(sqrt(r))</code>, second zero at twice that phase, both printed <code>x</code> derivative identities, and both physical Friedmann equations for <code>a=sqrt(x)</code> on that interval.</td>
+<td>Arbitrary-solution uniqueness and behavior outside the physical interval are separate.</td>
+</tr>
+<tr>
+<td>Alternative normalization in Section 5</td>
+<td>Lean checks the positive <code>c₁,b</code> values, fixed physical <code>m,Λ</code> under the reciprocal map, the stipulated bridge-curvature ratio <code>1/sqrt(r)</code>, its strict difference from <code>4Λ</code> above threshold, and the exact source example.</td>
+<td>Metric-level derivation of curvature is separate.</td>
+</tr>
+<tr>
+<td>Section 5 local signed inverse-scale ODE</td>
+<td>Lean checks a smooth vector field at the crossover, local existence and uniqueness, opposite signs of the signed field, old and next positive scale factors on their respective domains, both conformal Friedmann equations, and <code>dt₊/dη=a₊&gt;0</code>. The specified old-history correspondence is now Lean checked.</td>
+<td>Generic metric/field continuation is not inferred.</td>
+</tr>
+<tr>
+<td>Section 5 explicit old branch pulled into conformal time</td>
+<td>Lean checks that its inverse radius tends to zero and, under an explicitly supplied conformal parametrization <code>dt/dη=a₋</code>, satisfies the printed signed inverse ODE at every positive proper time. The later coordinate, endpoint and overlap proof close this homogeneous chain.</td>
+<td>Metric/field continuation remains separate.</td>
+</tr>
+<tr>
+<td>Old conformal coordinate and endpoint</td>
+<td>Lean checks the integral coordinate for the explicit supercritical old branch, its derivative <code>dη/dt=1/a₋&gt;0</code>, strict increase and finite future limit. Around each finite positive proper-time point, Lean constructs a local inverse, proves <code>dt/dη=a₋&gt;0</code> and checks the inverse-scale ODE in that chart. Later proofs assemble the inverse and establish endpoint regularity and equality with the local signed solution.</td>
+<td>No additional scalar-coordinate obligation remains in this row.</td>
+</tr>
+<tr>
+<td>Old conformal image inverse and endpoint approach</td>
+<td>Lean checks a single inverse on the positive-time coordinate image, its derivative and signed inverse-scale ODE at every image point, openness of the image, coverage of <code>0&lt;η&lt;E</code>, and <code>t(η)→∞</code>, <code>1/a₋(t(η))→0</code> as <code>η↑E</code>. Later proofs establish the endpoint derivative and backward identification.</td>
+<td>No additional scalar image-inverse obligation remains in this row.</td>
+</tr>
+<tr>
+<td>Explicit old inverse-scale endpoint derivative</td>
+<td>Lean checks the zero value of the old-side extension, its continuity from below, and its left derivative <code>-sqrt(Λ/3)</code> using the checked interior ODE derivative and one-sided extension theorem. The later backward uniqueness proof identifies the branch.</td>
+<td>Generic metric/field crossover remains separate.</td>
+</tr>
+<tr>
+<td>Specified global old-to-local signed scalar correspondence</td>
+<td>Lean checks a nonempty old-side overlap between the explicit supercritical history and a signed local solution, with strict old/next signs and backward ODE uniqueness at the shared endpoint.</td>
+<td>A generic metric, matter-field or quantum crossover is outside this scalar statement.</td>
+</tr>
+<tr>
+<td>Reciprocal dust powers in Section 6</td>
+<td>Lean checks the exact positive-magnitude radiation–dust coefficient map, the opposite odd-cubic sign in the signed chart, the derivative and squared equation, and the real-power identity for positive bases. Dust has effective cubic power and <code>w=-2/3</code>; radiation maps to a quartic.</td>
+<td>Physical positivity, the dust trace relation, changed matching equations, and microscopic matter conversion remain separate.</td>
+</tr>
+<tr>
+<td>Reduced bridge and physical scalar curvatures</td>
+<td>These are explicit formal premises of Corollary 4.2.</td>
+<td>Derive them from metric-level curvature if the broader claim is needed.</td>
+</tr>
+</tbody>
+</table>
+<p>The supporting Lean files are in <code>Continuance/ReciprocalRadiation/</code>; <code>GlobalOldLocalCorrespondence.lean</code>, <code>OldConformalEndpoint.lean</code>, <code>OldConformalImageInverse.lean</code>, <code>OldConformalCoordinate.lean</code>, <code>GlobalConformalPullback.lean</code> and <code>DustPowerDuality.lean</code> join <code>SignedLocalContinuation.lean</code>, <code>AlternativeNormalization.lean</code>, <code>CriticalBranches.lean</code>, <code>CriticalReciprocalBridge.lean</code>, <code>SubcriticalBranches.lean</code> and <code>SupercriticalHyperbolicBinding.lean</code>. Source-bound entries <code>PUB07/CRITICAL-LOWER</code>, <code>PUB07/CRITICAL-UPPER</code>, <code>PUB07/CRITICAL-BRIDGE</code>, <code>PUB07/SUBCRITICAL-TURN</code>, <code>PUB07/SUPERCRITICAL-FORMULA</code>, <code>PUB07/ALTERNATIVE-NORMALIZATION</code>, <code>PUB07/LOCAL-SIGNED-CONTINUATION</code>, <code>PUB07/DUST-POWER</code>, <code>PUB07/GLOBAL-CONFORMAL-PULLBACK</code>, <code>PUB07/OLD-CONFORMAL-COORDINATE</code>, <code>PUB07/OLD-CONFORMAL-IMAGE-INVERSE</code>, <code>PUB07/OLD-ENDPOINT-DERIVATIVE</code> and <code>PUB07/GLOBAL-OLD-LOCAL-CORRESPONDENCE</code> in <code>claim-registry.json</code> identify the exact checked formulas. Their status does not cover the remaining third-column obligations. The parent working edition and PDF identity are in the dated build record.</p>
+<p><strong>Next proof:</strong> audit the remaining PUB07 supporting physical statements, especially the matter-era trace and changed matching equations, while keeping them separate from the completed radiation-only homogeneous chain. The printed critical formulas, local reciprocal exchange, subcritical turn, supercritical source family, alternative coefficient/curvature algebra, local scalar continuation, dust power algebra, global-branch pullback, old conformal image inverse, old endpoint derivative and specified old-history correspondence are Lean checked within their declared scopes. Generic metric and field claims remain open.</p></body></html>

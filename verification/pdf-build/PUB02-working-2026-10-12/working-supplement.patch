@@ -1,0 +1,60 @@
+--- sources/PUB02/source/supplement.tex
++++ verification/pdf-build/PUB02-working-2026-10-12/workspace/supplement.tex
+@@ -4,13 +4,13 @@
+ \usepackage[backend=biber,style=numeric-comp,sorting=none,giveninits=true,maxbibnames=6,isbn=false]{biblatex}
+ \addbibresource{source/references.bib}
+ \renewcommand{\CPRunning}{Scheduled scalar recovery / verification}
+-\fancyfoot[L]{\sffamily\fontsize{8}{10}\selectfont\color{CPMuted}11 October 2026}
+-\renewcommand{\CPEdition}{Author-review supplement 0.1}
++\fancyfoot[L]{\sffamily\fontsize{8}{10}\selectfont\color{CPMuted}12 October 2026}
++\renewcommand{\CPEdition}{Working supplement 12 October 2026}
+ \hypersetup{pdftitle={Verification and Contribution Supplement: Scheduled Scalar Recovery},pdfauthor={Joseph Shields},pdfsubject={Proof map, exact verification, source comparison and reproduction}}
+ \input{source/parent_identity.tex}
+ \CPSupplement
+ \begin{document}
+-\CPTitle{Verification supplement / PUB02}{Verification and Contribution Supplement}{Scheduled Scalar Recovery and Error Correction for Modular Recurrences}{Joseph Shields}{11 October 2026 \quad / \quad Parent manuscript version 0.1}
++\CPTitle{Verification supplement / PUB02}{Verification and Contribution Supplement}{Scheduled Scalar Recovery and Error Correction for Modular Recurrences}{Joseph Shields}{12 October 2026 \quad / \quad Matched working manuscript}
+ \noindent This supplement binds the manuscript's results to its proof locations, exact computations, source comparison and reproducible files. It is not a separate claim that numerical checks establish the infinite families. Those families are proved in the parent paper.
+ 
+ \section{The object being verified}
+@@ -21,9 +21,9 @@
+ Substitutions change residue symbols at unknown positions. Erasures retain the positions of missing readings. The bound does not cover unknown time labels, clock drift, unknown $q$ or $\kappa$, analogue perturbations, quotient digits, or a changed evolution law. Such a change requires another theorem, not a renamed application of this one.
+ 
+ \subsection{Parent identity}
+-The parent PDF is \texttt{Scheduled\_Scalar\_Recovery\_v0.1.pdf}. Its SHA-256 digest is
++The parent PDF is \texttt{PUB02\_Working\_manuscript\_2026-10-12.pdf}. Its SHA-256 digest is
+ \begin{quote}\small\ttfamily\expandafter\nolinkurl\expandafter{\ParentHash}\end{quote}
+-The source and bibliography digests are in \texttt{audit/parent\_manuscript.json}. The package-wide manifest additionally binds the source, figures, data and execution records. No DOI, submission, peer review or external replication is asserted by these identifiers.
++The archived \texttt{audit/parent\_manuscript.json} identifies the preserved delivered version 0.1, not this working PDF. The working-edition receipt beside this supplement binds this PDF, source, bibliography, figures and tool versions. The historical package manifest continues to bind its original files. No DOI, submission, peer review or external replication is asserted by these identifiers.
+ 
+ \section{Proof and evidence map}
+ The parent contains eleven numbered mathematical results. The numbering below is the parent numbering, not an independent supplement theorem sequence. The eight inherited semantic identities are preserved in the machine-readable ledger; several smaller lemmas can belong to one inherited result family.
+@@ -84,7 +84,7 @@
+ A five-step schedule retains a five-state fibre modulo 30 no matter how many samples are appended. A reading at time six removes it. By contrast the sensor $(1,10)$ modulo 89 is an eigen-reading and cannot be repaired by timing alone. The tests exercise both cases; the source theorem explains why their repairs differ.
+ 
+ \section{Comparison with predecessors}
+-The mathematical contribution is a schedule-specific classification, not the invention of recurrence codes, modular observability or the Hamming bound. The most direct overlap found is Koroglu, Ozbek and Siap's finite-field Fibonacci construction \cite[Section 2]{koroglu2017}. Our complete-period modulo-11 generator is their Example 2.13. Their prime-period cases are recomputed as controls rather than presented as new codes. The present theorem allows composite moduli and arbitrary labelled subsets of acquisition times, counting ambiguity and separation together.
++The mathematical contribution is a schedule-specific classification, not the invention of recurrence codes, modular observability or the Hamming bound. The most direct overlap found is Koroglu, Ozbek and Siap's finite-field Fibonacci construction \cite[Section 2]{koroglu2017}. The complete-period modulo-11 generator is their Example 2.13. Their prime-period cases are recomputed as controls rather than presented as new codes. The present theorem allows composite moduli and arbitrary labelled subsets of acquisition times, counting ambiguity and separation together.
+ 
+ The other external sources have limited, explicit roles: ring observability supplies the injective-map formulation \cite[Definition 3.1]{hermida2021}; sampled observability supplies the schedule-sensitive context \cite[Sections II--III]{jungers2016}; rank-of-apparition terminology is attributed to the historical Fibonacci literature \cite[p. 37]{vinson1963}; and the distance-to-damage step is attributed to coding theory \cite[Proposition 1.4.1 and Exercise 1.8]{grs2014}. The paper proves the specific results without making access to an unpublished source a logical prerequisite.
+ 
+@@ -103,7 +103,7 @@
+ \end{quote}
+ The two figures are available as PDF, SVG and PNG. Their final-size labels exceed 9 points. The first visualizes fibre counts, while the second compares the supplied corrupted word with the exact reconstructed record. Both are mathematical constructions; neither is empirical data.
+ 
+-The tested runtime used Python 3.13.5, Matplotlib 3.10.8 and NumPy 2.3.5 on Linux x86\_64. XeLaTeX from TeX Live 2025/dev and Biber 2.20 compiled the manuscript. Installed Libertinus fonts are used by the unchanged house style; font binaries are not distributed. The full platform strings appear in \texttt{audit/environment.json}. Execution on Joseph's local PC remains a later portability check, not an event inferred from this run.
++The tested runtime used Python 3.13.5, Matplotlib 3.10.8 and NumPy 2.3.5 on Linux x86\_64. XeLaTeX from TeX Live 2025/dev and Biber 2.20 compiled the preserved delivered manuscript. This working edition was rendered with Tectonic 0.17.0 and Biber 2.17. Installed Libertinus fonts are used by the unchanged house style; font binaries are not distributed. The full platform strings appear in \texttt{audit/environment.json}. Execution on Joseph's local PC remains a later portability check, not an event inferred from this run.
+ 
+ \subsection{What the functions return}
+ \texttt{recover\_exact} performs B\'ezout inversion for an injective schedule and substitutes the answer into every supplied reading. For a non-injective schedule it reports ambiguity of the schedule without claiming to decide whether an arbitrary input word is attainable. \texttt{decode} instead enumerates the admitted states and counts disagreements at non-erased positions. It returns one candidate only when exactly one fits the supplied error budget; zero or multiple candidates produce distinct exceptions.
+@@ -115,8 +115,8 @@
+ \section{Custody and author review}
+ The original Number Ocean manuscript, Pass08 archive, ten-pass plan and design toolkit remain unchanged. Only the selected ancestor Python sources and the two house style files are copied into this focused working package. The provenance map records their source member and digest. The package contains no external article PDFs or font files.
+ 
+-This is a complete author-review manuscript and its supporting material, not a submitted or published paper. The chosen contribution wording avoids first-priority claims. Joseph Shields is the proposed sole author; final content review, contribution approval, funding/competing-interest declarations where applicable, rights decisions and public release approval are pending. AI assistance in source review, mathematical checking, software, drafting and typesetting is disclosed in the parent. No formal proof-assistant certificate or independent external referee report has been obtained for this version.
++This is a private working manuscript and its supporting material, not a submitted or published paper. The chosen contribution wording avoids first-priority claims. Joseph Shields is the proposed sole author; final content review, contribution approval, funding/competing-interest declarations where applicable, rights decisions and public release approval are pending. AI assistance in source review, mathematical checking, software, drafting and typesetting is disclosed in the parent. All eleven numbered PUB02 results have Lean-checked statement bindings in the accompanying proof package; the finite complete-period Table 2 is also checked. The source Python decoder has not been proved equivalent to those mathematical statements. An independent external referee report has not been obtained for this working edition.
+ 
+-The updated manuscript board records this draft as delivered and the shape-and-tides manuscript as next. Completing this supplement does not authorize either an external repository write or a Zenodo deposit.
++The archived manuscript board records the original delivery state. This working supplement does not authorize an external repository write or a Zenodo deposit.
+ \printbibliography
+ \end{document}

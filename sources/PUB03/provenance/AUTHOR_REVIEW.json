@@ -1,0 +1,33 @@
+{
+  "manuscript_id": "PUB03",
+  "version": "0.1",
+  "manuscript_date": "2026-10-11",
+  "proposed_human_authors": [
+    {
+      "name": "Joseph Shields",
+      "orcid": null,
+      "affiliation": null
+    }
+  ],
+  "assistance": "Astra: source inspection, mathematical development and checks, code, drafting and typesetting; no external review implied.",
+  "drafting_authority": "User requested papers and further work in the current conversation.",
+  "gates": {
+    "complete_draft": "delivered",
+    "bounded_predecessor_comparison": "performed_with_recorded_access_limits",
+    "specialist_contribution_review": "pending",
+    "human_final_content_review": "pending",
+    "local_PC_reproduction": "pending",
+    "public_access_and_rights": "pending",
+    "licensing": "pending",
+    "funding_and_competing_interest_declarations": "pending_author_confirmation",
+    "external_peer_review": "not_obtained",
+    "publication_approval": "not_given"
+  },
+  "public_actions": {
+    "github_push": false,
+    "zenodo_deposit": false,
+    "doi_reserved": false,
+    "journal_submission": false
+  },
+  "important_scope": "Permission to draft is not permission to publish; no automatic overnight or background work is scheduled."
+}

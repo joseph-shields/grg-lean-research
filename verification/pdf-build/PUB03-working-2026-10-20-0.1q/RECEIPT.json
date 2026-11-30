@@ -1,0 +1,46 @@
+{
+  "edition": "PUB03 matched paper/supplement 0.1q / 20 October 2026",
+  "status": "readable_abstract_and_current_status_aligned; numbered_statements_unchanged",
+  "working_sources": {
+    "sources/PUB03/source/paper.tex": "a89a7d3abdca25ff82759c11913768ef7db76eec1bc0c7b31ba2c05c3b4bc964",
+    "sources/PUB03/source/supplement.tex": "37e9f9411aac3971eef1e1c47d679c6f7201d70e9e190b7abe68d54780df6ae2",
+    "sources/PUB03/source/parent_identity.tex": "6dbc85b5712f3541e3b48a0dd232a4a3b683f631ba59df93d0795cfb8fc39c3d",
+    "sources/PUB03/source/references.bib": "09e4afea70d07fe720d215be039ad2eccfe833ec4754f12e9b7aac862701ac75"
+  },
+  "reading_files": {
+    "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB03 - Tidal Reconstruction from Distance Histories.md": "90ffc25db4ba4aab77b76c5e68cdc7697fe6a05a2050f48c39e3ad417ffbb540",
+    "/home/joe/Work/Continuance_Papers_Obsidian/Supplements/PUB03 - Verification Supplement.md": "7e22250754282e5262741dc646a0c80bb0f4d4114f0ec18685f1b1fc964085cf",
+    "/home/joe/Work/Continuance_Papers_Obsidian/00 - Papers Index.md": "d2ae40a8607f846ad6b049cee7b1c4fe10fdcef627b3f854725408b4c74689a8"
+  },
+  "working_pdfs": {
+    "parent": {
+      "path": "docs/PUB03 - Working manuscript 2026-10-20-0.1q.pdf",
+      "sha256": "065694d290efb3c00e33c13d6750b8bb67038848325b64a6925b2c61dc81f6ec",
+      "pages": 14
+    },
+    "supplement": {
+      "path": "docs/PUB03 - Working supplement 2026-10-20-0.1q.pdf",
+      "sha256": "90234ab5fa320230e5fed2e1e8276d654ba5d8895a2b44129167c6dc29b8b2be",
+      "pages": 7,
+      "printed_parent_sha256": "065694d290efb3c00e33c13d6750b8bb67038848325b64a6925b2c61dc81f6ec"
+    }
+  },
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17"
+  },
+  "checks": {
+    "tex_markdown_abstract_alignment": true,
+    "source_reading_edition_alignment": true,
+    "parent_pdf_hash_printed": true,
+    "paper_and_supplement_first_pages_rendered_and_inspected": true,
+    "undefined_citations": false,
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "missing_characters": false
+  },
+  "execution_scope": "Editorial PDF build. No scientific method, simulation or measurement rerun.",
+  "limitations": [
+    "Native Obsidian current-edition visual QA and independent mathematical review remain open."
+  ]
+}

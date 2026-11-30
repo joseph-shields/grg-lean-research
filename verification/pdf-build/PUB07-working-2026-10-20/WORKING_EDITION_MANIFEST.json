@@ -1,0 +1,43 @@
+{
+  "edition": "PUB07 matched paper 1.4.3 / supplement 0.1b, 20 October 2026",
+  "inputs_sha256": {
+    "sources/PUB07/Reciprocal_Radiation_Consistency_v1_4_1.tex": "1d01445da4654b5e94f8214abee39dc723c965c3c754fc6d2405023f47b0ad3a",
+    "sources/PUB07/verification_supplement_working_2026_10_17.tex": "4db6ffe431b5970a258a2456e42d6d5e00365027439e37069c24dfbb202c9738",
+    "sources/PUB07/scientificpaper.sty": "4aa450d04367cca2e9219b5490d440af38c43f8f82ff514b150028d497b94346",
+    "sources/PUB07/relationalpaper.sty": "77d805724f17b00881ef44cb7ea6ecf01ff2d93b32e71b27cf33cbae480721b6",
+    "verification/pdf-build/PUB07-working-2026-10-20/Reciprocal_Radiation_Consistency_v1_4_1.tex": "1d01445da4654b5e94f8214abee39dc723c965c3c754fc6d2405023f47b0ad3a",
+    "verification/pdf-build/PUB07-working-2026-10-20/verification_supplement_working_2026_10_17.tex": "4db6ffe431b5970a258a2456e42d6d5e00365027439e37069c24dfbb202c9738",
+    "verification/pdf-build/PUB07-working-2026-10-20/scientificpaper.sty": "4aa450d04367cca2e9219b5490d440af38c43f8f82ff514b150028d497b94346",
+    "verification/pdf-build/PUB07-working-2026-10-20/relationalpaper.sty": "77d805724f17b00881ef44cb7ea6ecf01ff2d93b32e71b27cf33cbae480721b6"
+  },
+  "outputs_sha256": {
+    "docs/PUB07 - Working manuscript 2026-10-20-1.4.3.pdf": "cd5a7930fe2c5ab29ba5f360b7739c491bc4e14a0f5c4c53e718164986c5d903",
+    "docs/PUB07 - Working supplement 2026-10-20-0.1b.pdf": "dea578d47b6108ec587074cde2e12895d13ae6fd214e8702095b67d2b31780f8",
+    "verification/pdf-build/PUB07-working-2026-10-20/Reciprocal_Radiation_Consistency_v1_4_1.pdf": "cd5a7930fe2c5ab29ba5f360b7739c491bc4e14a0f5c4c53e718164986c5d903",
+    "verification/pdf-build/PUB07-working-2026-10-20/verification_supplement_working_2026_10_17.pdf": "dea578d47b6108ec587074cde2e12895d13ae6fd214e8702095b67d2b31780f8"
+  },
+  "receipts_and_patches_sha256": {
+    "verification/pdf-build/PUB07-working-2026-10-20/RECEIPT.json": "3d724de8e0df4f0bbd0e00685d8f6a506e278e41434557ac172d87c9b4f37a07",
+    "verification/pdf-build/PUB07-working-2026-10-20/paper-build-output.log": "156e82430335252b642970ea86d92a92883b43c3ec62552583dd27b482ed1e61",
+    "verification/pdf-build/PUB07-working-2026-10-20/supplement-build-output.log": "50de6f373c198c94c7293f53c965a9edf9320a6ada1f6c6f594c5977a3e5c43a",
+    "verification/pdf-build/PUB07-working-2026-10-20/Reciprocal_Radiation_Consistency_v1_4_1.log": "cb3997d6924f2cc87f240a6404ab71e4de489cecde2fd6e3b3f257f054d61fc9",
+    "verification/pdf-build/PUB07-working-2026-10-20/verification_supplement_working_2026_10_17.log": "52bdfd0c2412d853c990edc4a50020ca83b69d5137fb4a89a8e257bb260350e8",
+    "verification/pdf-build/PUB07-working-2026-10-20/paper-page-1.png": "07a77b09a4ec8f6230d7896d3df15dc12367c04003c434b813bdbc9fb2272cd7",
+    "verification/pdf-build/PUB07-working-2026-10-20/paper-page-2.png": "40f65168ba18499efae07ad4f6fe54bcc5171ee13ed655571b6f52eddf00ebcb",
+    "verification/pdf-build/PUB07-working-2026-10-20/supplement-page-1.png": "9f10b03136cf23124ddbb67dc82e188cb348c75c52fd5ba48b614641d38f7789"
+  },
+  "preserved_originals_sha256": {
+    "docs/PUB07 - Working manuscript 2026-10-17.pdf": "bd125c8e5a4685217cb29c55af17f663363762347b3be426ca3824b3b909fe47",
+    "docs/PUB07 - Working supplement 2026-10-17.pdf": "34104c3b209e771f7a38505936b87a9e34482a44b1ae9c1313a5d8ad7f48ed7a",
+    "sources/PUB07/Reciprocal_Radiation_Consistency_v1_4_1.pdf": "c7b0de730a10445e55f3de119056b3ea5446f8eb65c5b7a979b6860bf0da19a6",
+    "verification/manuscript-checkpoints/PUB07-2026-10-20-before-readable-abstract/paper.tex": "6ad1b5631ddda4123e0a060392bfe6d69d743791849c8436756c79596c5be065",
+    "verification/manuscript-checkpoints/PUB07-2026-10-20-before-readable-abstract/supplement.tex": "9ed2eddcaa0df9d0b6634bb716ab038e26cd07448c11377d2a94c6ff231ea70a",
+    "verification/manuscript-checkpoints/PUB07-2026-10-20-before-readable-abstract/paper.md": "ceb11772d68a9197a77771fae96d0f2ab288710c26679322c3b49c72955bea87",
+    "verification/manuscript-checkpoints/PUB07-2026-10-20-before-readable-abstract/supplement.md": "e25ac8e198533f62310a5462ed7cc108f860f3dd913b8b2166da521730a1ce27",
+    "verification/manuscript-checkpoints/PUB07-2026-10-20-before-readable-abstract/index.md": "d2ae40a8607f846ad6b049cee7b1c4fe10fdcef627b3f854725408b4c74689a8"
+  },
+  "parent_pdf": "docs/PUB07 - Working manuscript 2026-10-20-1.4.3.pdf",
+  "parent_pdf_sha256": "cd5a7930fe2c5ab29ba5f360b7739c491bc4e14a0f5c4c53e718164986c5d903",
+  "supplement_pdf": "docs/PUB07 - Working supplement 2026-10-20-0.1b.pdf",
+  "supplement_pdf_sha256": "dea578d47b6108ec587074cde2e12895d13ae6fd214e8702095b67d2b31780f8"
+}

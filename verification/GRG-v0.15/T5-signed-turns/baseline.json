@@ -1,0 +1,6 @@
+{
+  "module_sha256": "45375afd8c2b27fe26b1921365955eec49165415b43b4cca5841a3e7b5d3ec00",
+  "previous_migration_receipt_sha256": "8c2824e0c1c94071324446dafac8d5c6a6c3d8911b2389c3f9579cc63ab1a2fa",
+  "source": "plain non-Git; no branch/commit",
+  "scope": "T5 only; targeted compilation and new-declaration axiom checks"
+}

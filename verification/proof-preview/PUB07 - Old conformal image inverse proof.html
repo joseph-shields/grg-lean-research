@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB07 - Old conformal image inverse proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB07 — inverse of the old conformal coordinate</h1>
+<p><strong>Source:</strong> the FLRW relation $d\eta=dt/a$ and the Section 5 explicit supercritical old branch. The exact Lean statements are in <code>Continuance/ReciprocalRadiation/OldConformalImageInverse.lean</code>.</p>
+<p><strong>Status:</strong> Lean constructs one inverse on the full positive-proper-time image of the checked conformal coordinate. It has the physical derivative and signed inverse-scale ODE at every image point. Its proper time diverges, and its inverse radius tends to zero, as conformal time approaches the finite future endpoint from below. Later endpoint and backward uniqueness proofs close the scalar correspondence.</p>
+<p>For the explicit expanding old radius $a_-(t)$ and positive origin $t_0$, let</p>
+<p>$$
+\eta(t)=\int_{t_0}^{t}\frac{du}{a_-(u)},\qquad
+E=\int_{(t_0,\infty)}\frac{du}{a_-(u)}.
+$$</p>
+<p>The coordinate proof established $d\eta/dt=1/a_-&gt;0$, strict increase and $\eta(t)\to E$. Lean now defines the unique inverse $t(\eta)$ on the image of positive proper times and proves both inverse identities there. The image is open. Its local agreement with the inverse-function-theorem charts gives, for every image value,</p>
+<p>$$
+\frac{dt}{d\eta}=a_-(t(\eta))&gt;0,
+\qquad
+\frac{d}{d\eta}\frac1{a_-(t(\eta))}
+=-\sqrt{P\!\left(\frac1{a_-(t(\eta))}\right)},
+\quad P(s)=\frac\Lambda3-ks^2+\frac m3s^4.
+$$</p>
+<p>Lean also proves $\eta(t)&lt;E$ for every finite positive $t$, and that every value $0&lt;\eta&lt;E$ belongs to the coordinate image. As $\eta\uparrow E$, the inverse satisfies $t(\eta)\to+\infty$, hence $1/a_-(t(\eta))\to0$. This is a one-sided limit along the physical old domain.</p>
+<p>This module does not itself establish the endpoint derivative. The later one-sided derivative and backward uniqueness proofs do. The image inverse is assigned an arbitrary value off its image; this assignment has no physical meaning. No generic metric or matter-field continuation is inferred.</p>
+<p>Supporting-claim inventory · PUB07 package · Working paper.</p></body></html>

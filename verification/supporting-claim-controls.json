@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "controls": [
+    {
+      "control": "incomplete_subclaim",
+      "exit_code": 1,
+      "expected_refusal": "Incomplete statement correspondence",
+      "observed": true,
+      "tail": "Traceback (most recent call last):\n  File \"/home/joe/Work/continuance-proof-packages/tools/verify.py\", line 262, in <module>\n    main()\n    ~~~~^^\n  File \"/home/joe/Work/continuance-proof-packages/tools/verify.py\", line 213, in main\n    raise RuntimeError(f\"Incomplete statement correspondence: {claim['id']}\")\nRuntimeError: Incomplete statement correspondence: PUB03/WHITENED-TIDE\n"
+    },
+    {
+      "control": "stale_source_hash",
+      "exit_code": 1,
+      "expected_refusal": "Stale supporting statement binding",
+      "observed": true,
+      "tail": "Traceback (most recent call last):\n  File \"/home/joe/Work/continuance-proof-packages/tools/verify.py\", line 262, in <module>\n    main()\n    ~~~~^^\n  File \"/home/joe/Work/continuance-proof-packages/tools/verify.py\", line 220, in main\n    raise RuntimeError(f\"Stale supporting statement binding: {claim['id']}\")\nRuntimeError: Stale supporting statement binding: PUB03/WHITENED-TIDE\n"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-10-15T12:47:03.009130+11:00",
+  "scope": "PUB06 Proposition 4.2 partial: canonical Frobenius-normalized five-dimensional information matrix equals the actual two-vector readout energy when the physical normal Gram matrix is diag(a,b,0); three scalar eigenvectors and two diagonal-block characteristic roots checked. General-frame transport, diagonal eigenspaces/multiplicities and least actual eigenvalue remain open. Plain non-Git tree; verifier receipt has dependencies.",
+  "files_sha256": {
+    "claim-registry.json": "f773e08d4291a6cea67930b350189dc70de3edfbd1623111cdf3ec803c1e5053",
+    "Continuance.lean": "8b2103ebef11e04f149b69daead37ca9df502e1dda3affecdf2fb658c040385f",
+    "AxiomAudit.lean": "bea11e7b05abafc2c432092ab20a85f7fac7bec01f51198a155b7021fc016393",
+    "Continuance/OrbitalQuadrupole/TwoFullSensitivity.lean": "885c912101aad4ebede8a63f81e2d50948649350d5a83c401eb1cd0141e21950",
+    "Continuance/OrbitalQuadrupole/TwoFullSensitivityBounds.lean": "30a7f3c9c223a4ccf9ca499a006e30cc416fdfeea3ff45ec9e2c8d95ba3244ab",
+    "Continuance/OrbitalQuadrupole/TwoFullReadings.lean": "e788eb0e845c6371141ca0d50f508f70b4be87f46566c06ab133cff42b60a9a6",
+    "Continuance/OrbitalQuadrupole/TwoFullFrame.lean": "97e8a041e61da26d47cae65754d2ac8ba836435c28765b5628a564a3e3b263c5",
+    "docs/PUB06 - Two-orbit sensitivity proof.md": "53ddb020a04f0f2703bd4ef0023b033150e71294770a25021cf798aaae23f1d4",
+    "docs/PUB06 - Proof Package.md": "33cbc853a1797307294978ba2f2de61cecccaf9b6cd6c1ccdf7fe82f03b2084c",
+    "docs/00 - Proof Packages.md": "78a03136860af7c55172e2c5cd95e96c923810f2d125b9372a90aec8cc8c6999",
+    "tools/render_indexes.py": "d58dc11602f4769ba03e27de7f3d30ac73b641ce24ec8fdd6bf0fc6af20d9166",
+    "verification/current-proof-receipt.json": "57ff57a03ef66fdff157ea6bd5d7a0c27a2a63fb94859ffbace272d6b29f1782",
+    "verification/current-build.log": "3a9b76aec19e12fa1c924b78e487b1c92e39edea8cf55c7a512513af97c6aaad",
+    "verification/current-axioms.log": "dd8e08bb90e193491686a29531977213282ee8bcbafb162a69967503ec0721e5",
+    "verification/proof-preview/render-receipt.json": "4b68a0d0c64f5f3c03b00c007cbb7afaae812274247a74bd9e103f2791cf2691",
+    "Continuance/OrbitalQuadrupole/TwoFullInformationCoordinates.lean": "051cbc5a5abbcd05d56dbfc0510937668d2961ed800a73a00da94347dca704c8"
+  }
+}

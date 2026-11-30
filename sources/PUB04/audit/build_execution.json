@@ -1,0 +1,123 @@
+{
+  "successful": true,
+  "jobs": [
+    {
+      "document": "paper",
+      "step": 1,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/source-pair-build-utso9ua6/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-10T23:38:13.241555+00:00",
+      "finished_utc": "2026-10-10T23:38:16.009341+00:00",
+      "exit_code": 0,
+      "log_sha256": "f1d87e50a0585af993549fe8f693845bfcfd1d9b2a519ae7ae746214e3c499fb"
+    },
+    {
+      "document": "paper",
+      "step": 2,
+      "command": [
+        "biber",
+        "--input-directory=/tmp/source-pair-build-utso9ua6/paper",
+        "--output-directory=/tmp/source-pair-build-utso9ua6/paper",
+        "paper"
+      ],
+      "started_utc": "2026-10-10T23:38:16.009457+00:00",
+      "finished_utc": "2026-10-10T23:38:16.610409+00:00",
+      "exit_code": 0,
+      "log_sha256": "6ea6c40d70310950d0d0055548fe52f4d8f856341ef16844b4aeeebc35c0cea3"
+    },
+    {
+      "document": "paper",
+      "step": 3,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/source-pair-build-utso9ua6/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-10T23:38:16.610477+00:00",
+      "finished_utc": "2026-10-10T23:38:19.501917+00:00",
+      "exit_code": 0,
+      "log_sha256": "3247c47cc9b06826afaba606e88e3fa154ce4426a9cd5d74307b3d2c87fb22f5"
+    },
+    {
+      "document": "paper",
+      "step": 4,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/source-pair-build-utso9ua6/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-10T23:38:19.501988+00:00",
+      "finished_utc": "2026-10-10T23:38:22.320942+00:00",
+      "exit_code": 0,
+      "log_sha256": "44a2c058d8d70da1685ac41e0740dd5efea8c0da54dfabc6ca759370d5d7aa21"
+    },
+    {
+      "document": "supplement",
+      "step": 1,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/source-pair-build-utso9ua6/supplement",
+        "source/supplement.tex"
+      ],
+      "started_utc": "2026-10-10T23:38:22.322568+00:00",
+      "finished_utc": "2026-10-10T23:38:24.939908+00:00",
+      "exit_code": 0,
+      "log_sha256": "2bf371ae9c380d4251bef919fae54abd5ef701cfdb959277dfe2d556644b269f"
+    },
+    {
+      "document": "supplement",
+      "step": 2,
+      "command": [
+        "biber",
+        "--input-directory=/tmp/source-pair-build-utso9ua6/supplement",
+        "--output-directory=/tmp/source-pair-build-utso9ua6/supplement",
+        "supplement"
+      ],
+      "started_utc": "2026-10-10T23:38:24.940091+00:00",
+      "finished_utc": "2026-10-10T23:38:25.529499+00:00",
+      "exit_code": 0,
+      "log_sha256": "1c1bd18dbb53ebe7480c8073374709608246a2a2d8e5d330df660a50ad45b95b"
+    },
+    {
+      "document": "supplement",
+      "step": 3,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/source-pair-build-utso9ua6/supplement",
+        "source/supplement.tex"
+      ],
+      "started_utc": "2026-10-10T23:38:25.529560+00:00",
+      "finished_utc": "2026-10-10T23:38:28.267717+00:00",
+      "exit_code": 0,
+      "log_sha256": "85fdb89498474049546e9880fa94ddd1c6980b97353e14608e27b0ae000560a2"
+    },
+    {
+      "document": "supplement",
+      "step": 4,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/source-pair-build-utso9ua6/supplement",
+        "source/supplement.tex"
+      ],
+      "started_utc": "2026-10-10T23:38:28.267799+00:00",
+      "finished_utc": "2026-10-10T23:38:30.906207+00:00",
+      "exit_code": 0,
+      "log_sha256": "3f05c329fc2411e362138da2a6a20babb87fdbe4ccc6029ae770fbd49338da6e"
+    }
+  ]
+}

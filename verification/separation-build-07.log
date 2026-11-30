@@ -1,0 +1,21 @@
+✖ [1909/1911] Building Continuance.ScheduledRecovery.Separation (1.3s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Separation.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Separation.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Separation.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Separation.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Separation.setup.json --json
+error: Continuance/ScheduledRecovery/Separation.lean:306:91: unsolved goals
+case «0».«1»
+Index : Type u_2
+modulus divisor : ℕ
+divides : divisor ∣ modulus
+coefficient : ℕ
+times : Index → ℕ
+⊢ ZMod.cast 1 = 1
+
+case «1».«0»
+Index : Type u_2
+modulus divisor : ℕ
+divides : divisor ∣ modulus
+coefficient : ℕ
+times : Index → ℕ
+⊢ ZMod.cast 1 = 1
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Separation
+error: build failed

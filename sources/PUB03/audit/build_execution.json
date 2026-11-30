@@ -1,0 +1,123 @@
+{
+  "successful": true,
+  "jobs": [
+    {
+      "document": "paper",
+      "step": 1,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/tidal-reconstruction-build-yw1jffh5/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-10T15:09:30.540781+00:00",
+      "finished_utc": "2026-10-10T15:09:33.381623+00:00",
+      "exit_code": 0,
+      "log_sha256": "fd77f9e3ae055db13094312063992f129ee4eebc07804619602bc20f35fa623a"
+    },
+    {
+      "document": "paper",
+      "step": 2,
+      "command": [
+        "biber",
+        "--input-directory=/tmp/tidal-reconstruction-build-yw1jffh5/paper",
+        "--output-directory=/tmp/tidal-reconstruction-build-yw1jffh5/paper",
+        "paper"
+      ],
+      "started_utc": "2026-10-10T15:09:33.381735+00:00",
+      "finished_utc": "2026-10-10T15:09:34.034074+00:00",
+      "exit_code": 0,
+      "log_sha256": "b6b65ffdc1a9722701e032e957656f0b7cfb651c5187e58f4bc08dc8fffc5037"
+    },
+    {
+      "document": "paper",
+      "step": 3,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/tidal-reconstruction-build-yw1jffh5/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-10T15:09:34.034139+00:00",
+      "finished_utc": "2026-10-10T15:09:37.078744+00:00",
+      "exit_code": 0,
+      "log_sha256": "8b2069e85c263c6c00ff657a26353d5a6a9189e4c59a2767a9f300264979f986"
+    },
+    {
+      "document": "paper",
+      "step": 4,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/tidal-reconstruction-build-yw1jffh5/paper",
+        "source/paper.tex"
+      ],
+      "started_utc": "2026-10-10T15:09:37.078819+00:00",
+      "finished_utc": "2026-10-10T15:09:40.349459+00:00",
+      "exit_code": 0,
+      "log_sha256": "1e823f091cfeee9a0485865f951091c047d19c2bda6223df4c72e7ac4420aeca"
+    },
+    {
+      "document": "supplement",
+      "step": 1,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/tidal-reconstruction-build-yw1jffh5/supplement",
+        "source/supplement.tex"
+      ],
+      "started_utc": "2026-10-10T15:09:40.350886+00:00",
+      "finished_utc": "2026-10-10T15:09:43.384853+00:00",
+      "exit_code": 0,
+      "log_sha256": "d00d345f10ac25fb5f2f5f205e40cd296a2e8b8a8b7a55aff14b3e945c55b52c"
+    },
+    {
+      "document": "supplement",
+      "step": 2,
+      "command": [
+        "biber",
+        "--input-directory=/tmp/tidal-reconstruction-build-yw1jffh5/supplement",
+        "--output-directory=/tmp/tidal-reconstruction-build-yw1jffh5/supplement",
+        "supplement"
+      ],
+      "started_utc": "2026-10-10T15:09:43.384925+00:00",
+      "finished_utc": "2026-10-10T15:09:44.020266+00:00",
+      "exit_code": 0,
+      "log_sha256": "84b6878d583843a0ef419c7ca1fde0d7769c538d0e5a01db0c45811226cbddbd"
+    },
+    {
+      "document": "supplement",
+      "step": 3,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/tidal-reconstruction-build-yw1jffh5/supplement",
+        "source/supplement.tex"
+      ],
+      "started_utc": "2026-10-10T15:09:44.020325+00:00",
+      "finished_utc": "2026-10-10T15:09:46.876946+00:00",
+      "exit_code": 0,
+      "log_sha256": "5d101f47e368d07984d49da847d06d2859f98a2985c6b5ba8048cbe3178189f7"
+    },
+    {
+      "document": "supplement",
+      "step": 4,
+      "command": [
+        "xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/tmp/tidal-reconstruction-build-yw1jffh5/supplement",
+        "source/supplement.tex"
+      ],
+      "started_utc": "2026-10-10T15:09:46.877021+00:00",
+      "finished_utc": "2026-10-10T15:09:49.602863+00:00",
+      "exit_code": 0,
+      "log_sha256": "10324d891e61fd2b45ab8e4deb99f6d777eeb7fe771b34f5ccece517117c9864"
+    }
+  ]
+}

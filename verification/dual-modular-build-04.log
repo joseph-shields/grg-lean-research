@@ -1,0 +1,37 @@
+✖ [1897/1899] Building Continuance.NumberOcean.DualModular (1.1s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/NumberOcean/DualModular.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/NumberOcean/DualModular.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/NumberOcean/DualModular.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/NumberOcean/DualModular.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/NumberOcean/DualModular.setup.json --json
+error: Continuance/NumberOcean/DualModular.lean:137:72: unexpected token 'omit'; expected 'lemma'
+error: Continuance/NumberOcean/DualModular.lean:146:4: Type mismatch: After simplification, term
+  congrArg Prod.fst (retained_update_is_triangular coefficient root root_equation state)
+ has type
+  @Eq (ZMod modulus) ((advance coefficient state).1 + root * (advance coefficient state).2)
+    (root * (state.1 + root * state.2))
+but is expected to have type
+  @Eq (ZMod modulus)
+    ({ toFun := fun state => (state.1 + root * state.2, state.1 + (coefficient - root) * state.2), map_zero' := ⋯,
+          map_add' := ⋯ }
+        (advance coefficient state)).1
+    (root *
+      ({ toFun := fun state => (state.1 + root * state.2, state.1 + (coefficient - root) * state.2), map_zero' := ⋯,
+            map_add' := ⋯ }
+          state).1)
+error: Continuance/NumberOcean/DualModular.lean:148:4: Type mismatch: After simplification, term
+  congrArg Prod.fst
+    (retained_update_is_triangular coefficient (coefficient - root) (complementary_root coefficient root root_equation)
+      state)
+ has type
+  @Eq (ZMod modulus) ((advance coefficient state).1 + (coefficient - root) * (advance coefficient state).2)
+    ((coefficient - root) * (state.1 + (coefficient - root) * state.2))
+but is expected to have type
+  @Eq (ZMod modulus)
+    ({ toFun := fun state => (state.1 + root * state.2, state.1 + (coefficient - root) * state.2), map_zero' := ⋯,
+          map_add' := ⋯ }
+        (advance coefficient state)).2
+    ((coefficient - root) *
+      ({ toFun := fun state => (state.1 + root * state.2, state.1 + (coefficient - root) * state.2), map_zero' := ⋯,
+            map_add' := ⋯ }
+          state).2)
+error: Continuance/NumberOcean/DualModular.lean:169:83: unexpected token 'omit'; expected 'lemma'
+Some required targets logged failures:
+- Continuance.NumberOcean.DualModular
+error: build failed

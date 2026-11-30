@@ -1,0 +1,240 @@
+note: using only cached resource files
+note: Running TeX ...
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 19: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 20: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 23: invalid constant used : monospace
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 42: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 43: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 46: invalid constant used : sans-serif
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 68: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 69: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 72: invalid constant used : serif
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 88: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 89: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 92: invalid constant used : emoji
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 108: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 109: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 112: invalid constant used : math
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 120: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 121: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 124: invalid constant used : system-ui
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 132: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 133: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 136: invalid constant used : cursive
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 144: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 145: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 148: invalid constant used : fantasy
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 156: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 157: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 160: invalid constant used : ui-sans-serif
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 168: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 169: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 172: invalid constant used : ui-serif
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 180: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 181: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 184: invalid constant used : ui-monospace
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 192: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 193: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 196: invalid constant used : ui-rounded
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 204: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 205: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 208: invalid constant used : fangsong
+Fontconfig warning: "/etc/fonts/conf.d/48-spacing.conf", line 14: invalid constant used : monospace
+Fontconfig warning: "/etc/fonts/conf.d/49-sansserif.conf", line 10: invalid constant used : serif
+Fontconfig warning: "/etc/fonts/conf.d/49-sansserif.conf", line 18: invalid constant used : sans-serif
+Fontconfig warning: "/etc/fonts/conf.d/49-sansserif.conf", line 26: invalid constant used : monospace
+Fontconfig warning: "/etc/fonts/conf.d/49-sansserif.conf", line 34: invalid constant used : emoji
+Fontconfig warning: "/etc/fonts/conf.d/49-sansserif.conf", line 42: invalid constant used : math
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 19: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 20: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 23: invalid constant used : monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 42: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 43: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 46: invalid constant used : sans-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 68: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 69: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 72: invalid constant used : serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 88: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 89: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 92: invalid constant used : emoji
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 108: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 109: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 112: invalid constant used : math
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 120: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 121: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 124: invalid constant used : system-ui
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 132: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 133: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 136: invalid constant used : cursive
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 144: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 145: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 148: invalid constant used : fantasy
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 156: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 157: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 160: invalid constant used : ui-sans-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 168: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 169: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 172: invalid constant used : ui-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 180: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 181: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 184: invalid constant used : ui-monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 192: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 193: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 196: invalid constant used : ui-rounded
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 204: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 205: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 208: invalid constant used : fangsong
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-spacing.conf", line 14: invalid constant used : monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 10: invalid constant used : serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 18: invalid constant used : sans-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 26: invalid constant used : monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 34: invalid constant used : emoji
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 42: invalid constant used : math
+warning: libertinus-otf.sty:113: 
+Requested font "[LibertinusSerif-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Bold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Italic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-BoldItalic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:113: Requested font "[LibertinusSerif-Regular.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: libertinus-otf.sty:133: Requested font "[LibertinusSerif-Semibold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:133: Requested font "[LibertinusSerif-SemiboldItalic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Bold.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:193: Requested font "[LibertinusSans-Italic.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:250: Requested font "[LibertinusMono-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:428: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;" at 10.95pt
+warning: libertinus-otf.sty:428: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;;'.
+warning: libertinus-otf.sty:430: Requested font "[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;embolden=3,;" at 10.95pt
+warning: libertinus-otf.sty:430: Unknown feature `' in font `[LibertinusMath-Regular.otf]/OT:script=math;language=dflt;embolden=3,;'.
+warning: libertinus-otf.sty:438: Requested font "[LibertinusKeyboard-Regular.otf]" scaled 1000
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:439: Requested font "[LibertinusSerifDisplay-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT" at 10.94997pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT" at 10.95003pt
+warning: libertinus-otf.sty:440: Requested font "[LibertinusSerifInitials-Regular.otf]/OT:script=latn;language=dflt;" at 10.95003pt
+warning: hyperref.sty:4873: Requested font "pzdr" at 0.00002pt
+warning: hyperref.sty:4873:  -> pzdr
+error: paper.tex:5: ! LaTeX Error: File `float.sty' not found.
+note: Writing `../paper.log` (85.087890625 KiB)
+error: something bad happened inside XeTeX; its output follows:
+
+===============================================================================
+(paper.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (article.cls
+Document Class: article 2021/10/04 v1.4n Standard LaTeX document class
+(size11.clo)) (tex/continuancepaper.sty
+
+LaTeX Warning: You have requested package `tex/continuancepaper',
+               but the package provides `continuancepaper'.
+
+(iftex.sty) (mathtools.sty (keyval.sty) (calc.sty) (mhsetup.sty) (amsmath.sty
+For additional information on amsmath, use the `?' option.
+(amstext.sty (amsgen.sty)) (amsbsy.sty) (amsopn.sty))) (amsthm.sty)
+(amssymb.sty (amsfonts.sty)) (libertinus.sty (xkeyval.sty (xkeyval (xkvutils)))
+ (libertinus-otf.sty (ifxetex.sty) (ifluatex.sty) (textcomp.sty)
+(unicode-math.sty (expl3.sty (l3backend-xetex.def)) (unicode-math-xetex.sty
+(xparse.sty) (l3keys2e.sty) (fontspec.sty (fontspec-xetex.sty (fontenc.sty)
+(fontspec.cfg))) (fix-cm.sty (ts1enc.def)) (unicode-math-table.tex)))
+*************************************
+* Using libertinus math *
+*************************************
+)) (microtype.sty (etoolbox.sty) (microtype-xetex.def) (microtype.cfg))
+(geometry.sty (ifvtex.sty)) (xcolor.sty (color.cfg) (xetex.def)) (booktabs.sty)
+ (tabularx.sty (array.sty)) (longtable.sty) (graphicx.sty (graphics.sty
+(trig.sty) (graphics.cfg))) (caption.sty (caption3.sty) (ltcaption.sty))
+(enumitem.sty) (needspace.sty) (fancyhdr.sty) (titlesec.sty) (tcolorbox.sty
+(pgf.sty (pgfrcs.sty (pgfutil-common.tex (pgfutil-common-lists.tex))
+(pgfutil-latex.def) (pgfrcs.code.tex (pgf.revision.tex))) (pgfcore.sty
+(pgfsys.sty (pgfsys.code.tex (pgfkeys.code.tex (pgfkeysfiltered.code.tex))
+(pgf.cfg) (pgfsys-xetex.def (pgfsys-dvipdfmx.def (pgfsys-common-pdf.def))))
+(pgfsyssoftpath.code.tex) (pgfsysprotocol.code.tex)) (pgfcore.code.tex
+(pgfmath.code.tex (pgfmathcalc.code.tex (pgfmathutil.code.tex)
+(pgfmathparser.code.tex) (pgfmathfunctions.code.tex
+(pgfmathfunctions.basic.code.tex) (pgfmathfunctions.trigonometric.code.tex)
+(pgfmathfunctions.random.code.tex) (pgfmathfunctions.comparison.code.tex)
+(pgfmathfunctions.base.code.tex) (pgfmathfunctions.round.code.tex)
+(pgfmathfunctions.misc.code.tex) (pgfmathfunctions.integerarithmetics.code.tex)
+)) (pgfmathfloat.code.tex)) (pgfint.code.tex) (pgfcorepoints.code.tex)
+(pgfcorepathconstruct.code.tex) (pgfcorepathusage.code.tex)
+(pgfcorescopes.code.tex) (pgfcoregraphicstate.code.tex)
+(pgfcoretransformations.code.tex) (pgfcorequick.code.tex)
+(pgfcoreobjects.code.tex) (pgfcorepathprocessing.code.tex)
+(pgfcorearrows.code.tex) (pgfcoreshade.code.tex) (pgfcoreimage.code.tex
+(pgfcoreexternal.code.tex)) (pgfcorelayers.code.tex)
+(pgfcoretransparency.code.tex) (pgfcorepatterns.code.tex) (pgfcorerdf.code.tex)
+)) (pgfmoduleshapes.code.tex) (pgfmoduleplot.code.tex)
+(pgfcomp-version-0-65.sty) (pgfcomp-version-1-18.sty)) (verbatim.sty)
+(environ.sty (trimspaces.sty)) (tcbraster.code.tex
+Library (tcolorbox): 'tcbraster.code.tex' version '5.0.2'
+) (tcbskins.code.tex
+Library (tcolorbox): 'tcbskins.code.tex' version '5.0.2'
+(tikz.sty (pgffor.sty (pgfkeys.sty (pgfkeys.code.tex)) (pgfmath.sty
+(pgfmath.code.tex)) (pgffor.code.tex (pgfmath.code.tex))) (tikz.code.tex
+(pgflibraryplothandlers.code.tex) (pgfmodulematrix.code.tex)
+(tikzlibrarytopaths.code.tex))) (tcbskinsjigsaw.code.tex
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '5.0.2'
+)) (tcbbreakable.code.tex
+Library (tcolorbox): 'tcbbreakable.code.tex' version '5.0.2'
+(pdfcol.sty (ltxcmds.sty) (infwarerr.sty))) (tcbhooks.code.tex
+Library (tcolorbox): 'tcbhooks.code.tex' version '5.0.2'
+) (tcbtheorems.code.tex
+Library (tcolorbox): 'tcbtheorems.code.tex' version '5.0.2'
+) (tcbfitting.code.tex
+Library (tcolorbox): 'tcbfitting.code.tex' version '5.0.2'
+) (tcbxparse.code.tex
+Library (tcolorbox): 'tcbxparse.code.tex' version '5.0.2'
+) (tcblistingsutf8.code.tex
+Library (tcolorbox): 'tcblistingsutf8.code.tex' version '5.0.2'
+(tcblistings.code.tex
+Library (tcolorbox): 'tcblistings.code.tex' version '5.0.2'
+(listings.sty (lstmisc.sty) (listings.cfg)) (tcblistingscore.code.tex
+Library (tcolorbox): 'tcblistingscore.code.tex' version '5.0.2'
+(tcbprocessing.code.tex
+Library (tcolorbox): 'tcbprocessing.code.tex' version '5.0.2'
+(pdftexcmds.sty) (shellesc.sty
+
+Package shellesc Warning: Shell escape disabled on input line 73.
+
+))))) (tcbexternal.code.tex
+Library (tcolorbox): 'tcbexternal.code.tex' version '5.0.2'
+) (tcbmagazine.code.tex
+Library (tcolorbox): 'tcbmagazine.code.tex' version '5.0.2'
+) (tcbvignette.code.tex
+Library (tcolorbox): 'tcbvignette.code.tex' version '5.0.2'
+(tikzlibraryfadings.code.tex (pgflibraryfadings.code.tex))) (tcbposter.code.tex
+
+Library (tcolorbox): 'tcbposter.code.tex' version '5.0.2'
+)) (pgflibraryarrows.meta.code.tex) (tikzlibrarypositioning.code.tex)
+(tikzlibrarycalc.code.tex) (siunitx.sty (translations.sty)) (hyperref.sty
+(kvsetkeys.sty) (kvdefinekeys.sty) (pdfescape.sty) (hycolor.sty)
+(letltxmacro.sty) (auxhook.sty) (kvoptions.sty) (pd1enc.def) (intcalc.sty)
+(etexcmds.sty) (puenc.def) (url.sty) (bitset.sty (bigintcalc.sty))
+(atbegshi-ltx.sty)) (hxetex.def (stringenc.sty) (rerunfilecheck.sty
+(atveryend-ltx.sty) (uniquecounter.sty))) (cleveref.sty))
+(tex/continuance-evidence.sty
+
+LaTeX Warning: You have requested package `tex/continuance-evidence',
+               but the package provides `continuance-evidence'.
+
+)
+! ! LaTeX Error: File `float.sty' not found..
+\@missingfileerror ...or: File `#1.#2' not found.}
+                                                  
+l.5 \usepackage
+               [backend=biber,style=numeric-comp,sorting=none,maxbibnames=6,...
+No pages of output.
+Transcript written on paper.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified

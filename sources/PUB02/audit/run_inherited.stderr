@@ -1,0 +1,24 @@
+test_01_companion_powers (test_arithmetic.ArithmeticChecks.test_01_companion_powers) ... ok
+test_02_pair_determinant (test_arithmetic.ArithmeticChecks.test_02_pair_determinant) ... ok
+test_03_strong_divisibility (test_arithmetic.ArithmeticChecks.test_03_strong_divisibility) ... ok
+test_04_fibre_counts (test_arithmetic.ArithmeticChecks.test_04_fibre_counts) ... ok
+test_05_gcd_of_lags (test_arithmetic.ArithmeticChecks.test_05_gcd_of_lags) ... ok
+test_06_joint_nonunit_recovery (test_arithmetic.ArithmeticChecks.test_06_joint_nonunit_recovery) ... ok
+test_07_indefinitely_blind_strobe (test_arithmetic.ArithmeticChecks.test_07_indefinitely_blind_strobe) ... ok
+test_08_general_sensor (test_arithmetic.ArithmeticChecks.test_08_general_sensor) ... ok
+test_09_eigen_readout_cannot_self_repair (test_arithmetic.ArithmeticChecks.test_09_eigen_readout_cannot_self_repair) ... ok
+test_10_rank_of_apparition (test_arithmetic.ArithmeticChecks.test_10_rank_of_apparition) ... ok
+test_11_exact_hamming_distance (test_arithmetic.ArithmeticChecks.test_11_exact_hamming_distance) ... ok
+test_12_distance_attaining_witness (test_arithmetic.ArithmeticChecks.test_12_distance_attaining_witness) ... ok
+test_13_prime_power_distinction (test_arithmetic.ArithmeticChecks.test_13_prime_power_distinction) ... ok
+test_14_two_corrupted_symbols (test_arithmetic.ArithmeticChecks.test_14_two_corrupted_symbols) ... ok
+test_15_five_erased_symbols (test_arithmetic.ArithmeticChecks.test_15_five_erased_symbols) ... ok
+test_16_mixed_corruption_erasure (test_arithmetic.ArithmeticChecks.test_16_mixed_corruption_erasure) ... ok
+test_17_sharp_distance_boundary (test_arithmetic.ArithmeticChecks.test_17_sharp_distance_boundary) ... ok
+test_18_inconsistent_records_and_inputs (test_arithmetic.ArithmeticChecks.test_18_inconsistent_records_and_inputs) ... ok
+test_35_consecutive_schedule_optimality (test_arithmetic.ArithmeticChecks.test_35_consecutive_schedule_optimality) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.634s
+
+OK

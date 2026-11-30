@@ -1,0 +1,7 @@
+Continuance/OrbitalQuadrupole/PositiveSource.lean:111:52: error: unsolved goals
+k : Fin 9
+A : Tensor3
+M K R : ℝ
+⊢ ∑ k, (finiteSphereWeights A M K k / 2) • R • finiteSphereDirections k +
+      -((finiteSphereWeights A M K k / 2) • R • finiteSphereDirections k) =
+    0

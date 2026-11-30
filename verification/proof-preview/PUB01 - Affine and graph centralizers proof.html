@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Affine and graph centralizers proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — affine and graph centralizers</h1>
+<p><strong>Source:</strong> frozen <code>paper.tex</code>, lines 241–252. <strong>Status:</strong> the affine criterion and count, general finite-permutation centralizer formula, and complete modulo-99 example are Lean checked. This is a supporting proof package; the 11 numbered PUB01 results have their own entries.</p>
+<h2>Affine maps</h2>
+<p>The state update is $T(r)=\beta r\pmod q$. An affine map is $F(r)=ur+v\pmod q$. Subtracting $T(F(r))$ from $F(T(r))$ cancels the terms containing $r$, leaving $(1-\beta)v$. Thus, for every state,</p>
+<p>$$F\circ T=T\circ F\quad\Longleftrightarrow\quad(\beta-1)v=0\pmod q.$$</p>
+<p>Lean proves both directions by evaluating at zero and simplifying the general state (<code>affine_commutes_iff</code>). Translation by $v$ is bijective. Multiplication by $u$ is bijective exactly when $u$ is a unit, equivalently $\gcd(q,u)=1$ for positive $q$ (<code>affine_bijective_iff_unit</code>, <code>affine_bijective_iff_gcd</code>).</p>
+<p>The coefficients are unique: $F(0)$ gives $v$, then $F(1)-F(0)$ gives $u$ (<code>affinePerm_parameters_injective</code>). The allowed translations are the kernel of multiplication by $\beta-1$ on $\mathbb Z/q\mathbb Z$, whose size is $\gcd(q,\beta-1)$. The units number $\varphi(q)$. An actual set of commuting affine permutations is defined, characterized, and counted:</p>
+<p>$$\#\{F\text{ affine permutation}:FT=TF\}=\varphi(q)\gcd(q,\beta-1).$$</p>
+<p>This is <code>commuting_affine_set_spec</code> and <code>commuting_affine_permutation_card</code>. For $q=99$ and $\beta=10$, Lean computes $\varphi(99)=60$, $\gcd(99,9)=9$, and the exact answer <strong>540</strong> (<code>mod99_commuting_affine_card</code>).</p>
+<h2>All permutations of the state graph</h2>
+<p>For an invertible update on a finite set, any commuting permutation can permute cycles of equal length and rotate each cycle. The full centralizer therefore has</p>
+<p>$$\prod_{L\ge1}L^{m_L}m_L!$$</p>
+<p>members, where $m_L$ counts cycles of length $L$. <code>graph_centralizer_cycle_product</code> derives this from Mathlib's centralizer cardinality theorem. Mathlib's <code>cycleType</code> omits fixed states, so the Lean formula writes the $L=1$ contribution separately as the factorial of the fixed-state count. The result is equivalent to the displayed all-length product.</p>
+<p>For the <strong>actual</strong> update $r\mapsto10r\pmod{99}$, Lean proves that ten is a unit and the update squared is the identity. Fixed states solve $9r=0\pmod{99}$, giving nine states. Since the carrier has 99 states, the other 90 form 45 two-cycles (<code>mod99_fixed_card</code>, <code>mod99_cycle_type</code>). Substitution gives</p>
+<p>$$\#C(T)=9!\,2^{45}\,45!.$$</p>
+<p><code>commuting_affine_subgraph_centralizer</code> proves every counted affine permutation belongs to this full centralizer. <code>mod99_graph_centralizer_strictly_larger</code> proves its count exceeds 540. Consequently the graph centralizer contains commuting permutations that do not preserve affine arithmetic.</p>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Checked Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affine commutation and permutation conditions</td>
+<td><code>affine_commutes_iff</code>; <code>affine_bijective_iff_gcd</code></td>
+</tr>
+<tr>
+<td>Exact affine parameter classification and count</td>
+<td><code>commuting_affine_set_spec</code>; <code>commuting_affine_permutation_card</code></td>
+</tr>
+<tr>
+<td>Base-ten modulo-99 affine count</td>
+<td><code>mod99_commuting_affine_card</code></td>
+</tr>
+<tr>
+<td>Full finite graph formula</td>
+<td><code>graph_centralizer_cycle_product</code></td>
+</tr>
+<tr>
+<td>Modulo-99 inventory and graph count</td>
+<td><code>mod99_fixed_card</code>; <code>mod99_cycle_type</code>; <code>mod99_graph_centralizer_card</code></td>
+</tr>
+<tr>
+<td>Affine inclusion and strict graph enlargement</td>
+<td><code>commuting_affine_subgraph_centralizer</code>; <code>mod99_graph_centralizer_strictly_larger</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/AffineCentralizer.lean</code>. The exact finite proof needs no Monte Carlo simulation. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Supporting inventory · PUB01 result map</p></body></html>

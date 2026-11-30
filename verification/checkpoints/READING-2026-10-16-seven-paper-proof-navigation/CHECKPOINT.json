@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-10-16T12:27:06.706992+11:00",
+  "scope": "Seven live Obsidian papers now link proof-package result maps and companion notes before abstracts; PUB01 source callout distinguishes preserved original from working edition. Reading receipt and targeted pronoun/navigation audit updated. Plain non-Git trees.",
+  "files_sha256": {
+    "reading-tree/Papers/PUB01 - Number Ocean.md": "105a342f0f680422cac8657a9f067002fe79b625440d7852e1b2241e273db5d3",
+    "reading-tree/Papers/PUB02 - Scheduled Scalar Recovery and Error Correction for Modular Recurrences.md": "499c0c8d9c83aadd452f727df2f928cebe7299803a89d80a89e728bc90196ea9",
+    "reading-tree/Papers/PUB03 - Tidal Reconstruction from Distance Histories.md": "0dd7d4ee7fdace9300fc080566a09683d103f3cf6a04931fb83223e85b714f21",
+    "reading-tree/Papers/PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md": "41c38255428218b26fbe3f38fc2c8fb3c1710d67cb0415627aa55a63a397b53c",
+    "reading-tree/Papers/PUB05 - Two-Spin State Reconstruction from One-Spin Readout.md": "8c5a6695e846e7763e14b328eecf8798c66deacfd568c8d8687241cfcbd02d16",
+    "reading-tree/Papers/PUB06 - Quadrupole Recovery from Orbital Precession.md": "58ad1129af57ec77d684d7184ada82423988c8c673f47fe2b9ab7858a01fd1c8",
+    "reading-tree/Papers/PUB07 - A Global Consistency Test for Reciprocal Radiation Cosmologies.md": "74d50c69388b67dde715db345756d8db037b93df7028966226d44b451a0909b5",
+    "verification/reading-edit-receipt.json": "bc7d1ac5c6b965deb1c9c0a60794e12e852eb024843f5ae18b30e63e2eb2b9d4",
+    "project-records/reading-edition-changes.json": "4e7a4a02ef2ae4d3986f7731a21a0e73b5be9ee7fa2702878dc83ee3f26b2c02",
+    "verification/reading-impersonal-audit.json": "b69ee1c79d89870e2e2c680e3533c8e42e70760d27c52500c3a5b7ab573aa172",
+    "verification/current-proof-receipt.json": "3062d6ef316b8ad71d22ed11b239b9dc1d1ddcbc447b41c3ff4f53c842a54ca4"
+  },
+  "source_paths": {
+    "reading-tree/Papers/PUB01 - Number Ocean.md": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB01 - Number Ocean.md",
+    "reading-tree/Papers/PUB02 - Scheduled Scalar Recovery and Error Correction for Modular Recurrences.md": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB02 - Scheduled Scalar Recovery and Error Correction for Modular Recurrences.md",
+    "reading-tree/Papers/PUB03 - Tidal Reconstruction from Distance Histories.md": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB03 - Tidal Reconstruction from Distance Histories.md",
+    "reading-tree/Papers/PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md",
+    "reading-tree/Papers/PUB05 - Two-Spin State Reconstruction from One-Spin Readout.md": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB05 - Two-Spin State Reconstruction from One-Spin Readout.md",
+    "reading-tree/Papers/PUB06 - Quadrupole Recovery from Orbital Precession.md": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB06 - Quadrupole Recovery from Orbital Precession.md",
+    "reading-tree/Papers/PUB07 - A Global Consistency Test for Reciprocal Radiation Cosmologies.md": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB07 - A Global Consistency Test for Reciprocal Radiation Cosmologies.md",
+    "verification/reading-edit-receipt.json": "/home/joe/Work/continuance-proof-packages/verification/reading-edit-receipt.json",
+    "project-records/reading-edition-changes.json": "/home/joe/Work/continuance-proof-packages/project-records/reading-edition-changes.json",
+    "verification/reading-impersonal-audit.json": "/home/joe/Work/continuance-proof-packages/verification/reading-impersonal-audit.json",
+    "verification/current-proof-receipt.json": "/home/joe/Work/continuance-proof-packages/verification/current-proof-receipt.json"
+  }
+}

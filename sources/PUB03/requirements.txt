@@ -1,0 +1,6 @@
+# Recorded scientific runtime; no installation was performed by this package.
+# Python 3.13.5 was used. TeX/XeLaTeX/Biber are separate build dependencies.
+numpy==2.3.5
+scipy==1.17.0
+sympy==1.14.0
+matplotlib==3.10.8

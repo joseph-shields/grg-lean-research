@@ -1,0 +1,88 @@
+{
+  "figures": [
+    {
+      "figure": "same_shape_tides",
+      "claim_id": "PUB03/SAME-SHAPE",
+      "category": "Calculated exact-formula or numerical model illustration; no empirical data",
+      "input": "data/same_shape_tides.csv",
+      "input_sha256": "2cb9c20615a61b79ecc2606e8a2bc33c5df799cc596dc8c2aeb3dc2eac19943c",
+      "generator": "code/make_figures.py",
+      "generator_sha256": "55b716ccfa49a78653704138264c523e17ef866cb06d8b63c0d7318a57977baa",
+      "files": {
+        "pdf": {
+          "path": "figures/same_shape_tides.pdf",
+          "sha256": "8ff0b297545f0efd34f59052b18ac4f50c73e95a9c309b6061d9a8d6dea63c88"
+        },
+        "svg": {
+          "path": "figures/same_shape_tides.svg",
+          "sha256": "ad648571bb2110daded6b040d188b737edf3f3a22c6729e762317dc62c98a2de"
+        },
+        "png": {
+          "path": "figures/same_shape_tides.png",
+          "sha256": "6beaddd568a0d8639ad6881e4d959bbba9989e993ef1abebc04435bf90e3738b"
+        }
+      },
+      "alt_text": "Three curves of tidal trace over proper time for the same Gram history. Zero initial skew has zero tide; initial rotation parameters 0.2 and 0.5 give positive traces decreasing as the inverse fourth power of the scale factor. Values are calculated model quantities.",
+      "smallest_main_axis_label_pt_at_paper_width": 9.305555555555555,
+      "caption_source": "source/paper.tex",
+      "color_only_distinctions": false,
+      "accessible_pdf_certification": false
+    },
+    {
+      "figure": "caustic_sensitivity",
+      "claim_id": "PUB03/SINGLE-ERRORS",
+      "category": "Calculated exact-formula or numerical model illustration; no empirical data",
+      "input": "data/caustic_sensitivity.csv",
+      "input_sha256": "20f2eabf0138a542718ac60b3d46928d6ee72ab9fa9626f72e4979d606c6a313",
+      "generator": "code/make_figures.py",
+      "generator_sha256": "55b716ccfa49a78653704138264c523e17ef866cb06d8b63c0d7318a57977baa",
+      "files": {
+        "pdf": {
+          "path": "figures/caustic_sensitivity.pdf",
+          "sha256": "3fcd6426dc96000408bc21d5da786f5585bb3f207492fc279b29bbae0cd514ef"
+        },
+        "svg": {
+          "path": "figures/caustic_sensitivity.svg",
+          "sha256": "104d43533919383e323aae109868cc1a89bc309876dc3d147749112f2d9badfc"
+        },
+        "png": {
+          "path": "figures/caustic_sensitivity.png",
+          "sha256": "1e0bcad1783417f4129612e05f0c3d9fc2b3d1f34046580930a24e34eb83715c"
+        }
+      },
+      "alt_text": "Log-log curves show generalized tidal eigenvalue error against the smallest Gram eigenvalue for three fixed second-derivative error budgets. As the Gram eigenvalue shrinks toward a flat caustic, the error grows inversely. These are calculations, not measured noise.",
+      "smallest_main_axis_label_pt_at_paper_width": 9.305555555555555,
+      "caption_source": "source/paper.tex",
+      "color_only_distinctions": false,
+      "accessible_pdf_certification": false
+    },
+    {
+      "figure": "finite_samples",
+      "claim_id": "PUB03/FINITE-SAMPLES",
+      "category": "Calculated exact-formula or numerical model illustration; no empirical data",
+      "input": "data/finite_samples.csv",
+      "input_sha256": "a8ba8a2cbde0ef65df99f5ac08cec823c4d7227a3f214b2bfc07a1568f857727",
+      "generator": "code/make_figures.py",
+      "generator_sha256": "55b716ccfa49a78653704138264c523e17ef866cb06d8b63c0d7318a57977baa",
+      "files": {
+        "pdf": {
+          "path": "figures/finite_samples.pdf",
+          "sha256": "64634dc04232bde79eda082da3e2ce6a65000538279ed4653934c22835c4038b"
+        },
+        "svg": {
+          "path": "figures/finite_samples.svg",
+          "sha256": "2d1a44fece55a8be684fb96ccf6d28b50a7f7ea62cc9eb8008b723c3ecc82081"
+        },
+        "png": {
+          "path": "figures/finite_samples.png",
+          "sha256": "b71f39adaa4ea6c5a60a8f6ebff3941992a1726eacc76f253c92a12fd9ecbd45"
+        }
+      },
+      "alt_text": "Constant separation and a smooth oscillating separation agree at every displayed integer time and have equal first derivatives there. Between samples the second separation rises by four percent. Its second derivative and inferred tide differ despite the shared samples. The legend is above the curves.",
+      "smallest_main_axis_label_pt_at_paper_width": 9.305555555555555,
+      "caption_source": "source/paper.tex",
+      "color_only_distinctions": false,
+      "accessible_pdf_certification": false
+    }
+  ]
+}

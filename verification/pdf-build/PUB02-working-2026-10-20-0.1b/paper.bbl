@@ -1,0 +1,271 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global}
+    \entry{hermida2021}{article}{}
+      \name{author}{4}{}{%
+        {{hash=24c28602b158439bc29ef20dd744c8c0}{%
+           family={Hermida-Alonso},
+           familyi={H\bibinithyphendelim A\bibinitperiod},
+           given={José\bibnamedelima Ángel},
+           giveni={J\bibinitperiod\bibinitdelim Á\bibinitperiod}}}%
+        {{hash=f97f5c547696a754f993af387b511d16}{%
+           family={Carriegos},
+           familyi={C\bibinitperiod},
+           given={Miguel\bibnamedelima V.},
+           giveni={M\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+        {{hash=4277f34f53b059b0e2292e36400d30c4}{%
+           family={Sáez-Schwedt},
+           familyi={S\bibinithyphendelim S\bibinitperiod},
+           given={Andrés},
+           giveni={A\bibinitperiod}}}%
+        {{hash=c8e275f9fdc464768eedfaebe6445c5c}{%
+           family={Sánchez-Giralda},
+           familyi={S\bibinithyphendelim G\bibinitperiod},
+           given={Tomás},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{9e5ce294d2a0ccf4e6059609103d8416}
+      \strng{fullhash}{bb19874e76fb125a21eb1104b4a46dde}
+      \strng{bibnamehash}{bb19874e76fb125a21eb1104b4a46dde}
+      \strng{authorbibnamehash}{bb19874e76fb125a21eb1104b4a46dde}
+      \strng{authornamehash}{9e5ce294d2a0ccf4e6059609103d8416}
+      \strng{authorfullhash}{bb19874e76fb125a21eb1104b4a46dde}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Open Mathematics}
+      \field{number}{1}
+      \field{title}{On the regulator problem for linear systems over rings and algebras}
+      \field{volume}{19}
+      \field{year}{2021}
+      \field{pages}{101\bibrangedash 110}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1515/math-2021-0002
+      \endverb
+    \endentry
+    \entry{jungers2016}{online}{}
+      \name{author}{3}{}{%
+        {{hash=18ab9389471b63b2ae360382e18be159}{%
+           family={Jungers},
+           familyi={J\bibinitperiod},
+           given={Raphael\bibnamedelima M.},
+           giveni={R\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=3bb4b9b6bb5e640bee79206d3a0a9b3c}{%
+           family={Heemels},
+           familyi={H\bibinitperiod},
+           given={W.\bibnamedelimi P.\bibnamedelimi M.\bibnamedelimi H.},
+           giveni={W\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=3e1545bdeff4556c4058522d89b07479}{%
+           family={Kundu},
+           familyi={K\bibinitperiod},
+           given={Atreyee},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{cd6c30b6956165acc68bf39c7e39177b}
+      \strng{fullhash}{cd6c30b6956165acc68bf39c7e39177b}
+      \strng{bibnamehash}{cd6c30b6956165acc68bf39c7e39177b}
+      \strng{authorbibnamehash}{cd6c30b6956165acc68bf39c7e39177b}
+      \strng{authornamehash}{cd6c30b6956165acc68bf39c7e39177b}
+      \strng{authorfullhash}{cd6c30b6956165acc68bf39c7e39177b}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{math.OC}
+      \field{eprinttype}{arxiv}
+      \field{note}{Version 1; definitions and sampled observability matrices in Sections II--III}
+      \field{title}{Observability and controllability analysis of linear systems subject to data losses}
+      \field{year}{2016}
+      \verb{eprint}
+      \verb 1609.05840
+      \endverb
+    \endentry
+    \entry{koroglu2017}{article}{}
+      \name{author}{3}{}{%
+        {{hash=9cff2695b172016264e5e8b360f42ded}{%
+           family={Koroglu},
+           familyi={K\bibinitperiod},
+           given={Mehmet\bibnamedelima E.},
+           giveni={M\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=f64defec7813bfe4c80eb0dd6a021cf8}{%
+           family={Ozbek},
+           familyi={O\bibinitperiod},
+           given={Ibrahim},
+           giveni={I\bibinitperiod}}}%
+        {{hash=18ed3d1f8e33ab50934e23d994b31a17}{%
+           family={Siap},
+           familyi={S\bibinitperiod},
+           given={Irfan},
+           giveni={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{ef0d39eb53c50aeabf011cd6d010adc0}
+      \strng{fullhash}{ef0d39eb53c50aeabf011cd6d010adc0}
+      \strng{bibnamehash}{ef0d39eb53c50aeabf011cd6d010adc0}
+      \strng{authorbibnamehash}{ef0d39eb53c50aeabf011cd6d010adc0}
+      \strng{authornamehash}{ef0d39eb53c50aeabf011cd6d010adc0}
+      \strng{authorfullhash}{ef0d39eb53c50aeabf011cd6d010adc0}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Arabian Journal of Mathematics}
+      \field{title}{Optimal codes from {Fibonacci} polynomials and secret sharing schemes}
+      \field{volume}{6}
+      \field{year}{2017}
+      \field{pages}{297\bibrangedash 308}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1007/s40065-017-0171-7
+      \endverb
+    \endentry
+    \entry{vinson1963}{article}{}
+      \name{author}{1}{}{%
+        {{hash=19dad140503ac4cb18d961512a07d5a8}{%
+           family={Vinson},
+           familyi={V\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{19dad140503ac4cb18d961512a07d5a8}
+      \strng{fullhash}{19dad140503ac4cb18d961512a07d5a8}
+      \strng{bibnamehash}{19dad140503ac4cb18d961512a07d5a8}
+      \strng{authorbibnamehash}{19dad140503ac4cb18d961512a07d5a8}
+      \strng{authornamehash}{19dad140503ac4cb18d961512a07d5a8}
+      \strng{authorfullhash}{19dad140503ac4cb18d961512a07d5a8}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Fibonacci Quarterly}
+      \field{note}{Historical terminology, p. 37; later corrected material is not used here}
+      \field{number}{2}
+      \field{title}{The relation of the period modulo {$m$} to the rank of apparition of {$m$} in the {Fibonacci} sequence}
+      \field{volume}{1}
+      \field{year}{1963}
+      \field{pages}{37\bibrangedash 46}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1080/00150517.1963.12431578
+      \endverb
+    \endentry
+    \entry{grs2014}{online}{}
+      \name{author}{3}{}{%
+        {{hash=fb6e0e6ff36a30395ada0c82fe11cc98}{%
+           family={Guruswami},
+           familyi={G\bibinitperiod},
+           given={Venkatesan},
+           giveni={V\bibinitperiod}}}%
+        {{hash=c02d96ae7fa9b72bff94f3a0c401e570}{%
+           family={Rudra},
+           familyi={R\bibinitperiod},
+           given={Atri},
+           giveni={A\bibinitperiod}}}%
+        {{hash=8753fbfaaa4aa8a1195c657edc9daef4}{%
+           family={Sudan},
+           familyi={S\bibinitperiod},
+           given={Madhu},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{8fe8db0b12d48acd8b44623d74bb2f57}
+      \strng{fullhash}{8fe8db0b12d48acd8b44623d74bb2f57}
+      \strng{bibnamehash}{8fe8db0b12d48acd8b44623d74bb2f57}
+      \strng{authorbibnamehash}{8fe8db0b12d48acd8b44623d74bb2f57}
+      \strng{authornamehash}{8fe8db0b12d48acd8b44623d74bb2f57}
+      \strng{authorfullhash}{8fe8db0b12d48acd8b44623d74bb2f57}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{16}
+      \field{month}{7}
+      \field{note}{Author-hosted Chapter 1; Proposition 1.4.1 and Exercise 1.8}
+      \field{title}{Essential Coding Theory: The Fundamental Question}
+      \field{urlday}{10}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{year}{2014}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/chapters/chap1.pdf
+      \endverb
+      \verb{url}
+      \verb https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/chapters/chap1.pdf
+      \endverb
+    \endentry
+    \entry{shields2026ocean}{unpublished}{}
+      \name{author}{1}{}{%
+        {{hash=e9d5bb1585b403f899a1bd58dae8284f}{%
+           family={Shields},
+           familyi={S\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{fullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{bibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorbibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authornamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorfullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \field{extraname}{1}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{10}
+      \field{month}{10}
+      \field{note}{Author-review manuscript, version 1.0; source provenance, not a prerequisite for the proofs here}
+      \field{title}{Number Ocean: A Quotient--Remainder Engine for Dynamics, Recurrence and Recovery}
+      \field{year}{2026}
+      \field{dateera}{ce}
+    \endentry
+    \entry{shields2026pass}{unpublished}{}
+      \name{author}{1}{}{%
+        {{hash=e9d5bb1585b403f899a1bd58dae8284f}{%
+           family={Shields},
+           familyi={S\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{fullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{bibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorbibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authornamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorfullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \field{extraname}{2}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{10}
+      \field{month}{10}
+      \field{note}{Continuance research note, Pass 08, version 0.1; Sections 2--4. Unpublished source of the present theorem chain}
+      \field{title}{Arithmetic Readouts, Damaged Records and Fixed Histories}
+      \field{year}{2026}
+      \field{dateera}{ce}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

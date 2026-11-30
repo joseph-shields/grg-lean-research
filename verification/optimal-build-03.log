@@ -1,0 +1,39 @@
+✖ [1916/1918] Building Continuance.ScheduledRecovery.Optimal (1.2s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Optimal.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Optimal.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Optimal.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Optimal.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Optimal.setup.json --json
+error: Continuance/ScheduledRecovery/Optimal.lean:93:57: unsolved goals
+Index : Type u_1
+inst✝¹ : Fintype Index
+prime : ℕ
+inst✝ : Fact (Nat.Prime prime)
+coefficient : ZMod prime
+times : Index → ℕ
+rank : ℕ := samplingRank coefficient
+rank_pos : 0 < rank
+ceiling : ℕ := Fintype.card Index ⌈/⌉ rank
+empty : ¬Fintype.card Index = 0
+total_pos : 0 < Fintype.card Index
+ceiling_pos : 0 < ceiling
+strict : rank * (ceiling - 1) < Fintype.card Index
+residueOf : Index → Fin rank := fun index => ⟨times index % rank, ⋯⟩
+residue : Fin rank
+left✝ : residue ∈ Finset.univ
+many : ceiling - 1 < {x | residueOf x = residue}.card
+index : Index
+⊢ ⟨times index % samplingRank coefficient, ⋯⟩ = residue ↔ times index % samplingRank coefficient = ↑residue
+warning: Continuance/ScheduledRecovery/Optimal.lean:72:10: This simp argument is unused:
+  ceiling
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [empty]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/ScheduledRecovery/Optimal.lean:96:21: This simp argument is unused:
+  acquisitionBucket
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [residueOf, rank]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Optimal
+error: build failed

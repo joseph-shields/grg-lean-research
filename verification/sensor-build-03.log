@@ -1,0 +1,31 @@
+✖ [1902/1904] Building Continuance.ScheduledRecovery.Sensors (6.3s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Sensors.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Sensors.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Sensors.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Sensors.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Sensors.setup.json --json
+error: Continuance/ScheduledRecovery/Sensors.lean:302:8: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  sensorSchedule ?coefficient ?first ?second ?firstTime ?lags ?state
+in the target expression
+  (sensorEquiv (↑coefficient) first second determinant_unit).symm ↑state ∈
+    {state | sensorSchedule coefficient first second firstTime lags state = record}
+
+R : Type u_1
+inst✝ : CommRing R
+modulus coefficient : ℕ
+first second : ZMod modulus
+determinant_unit : IsUnit (orientedArea ↑coefficient (first, second))
+firstTime : ℕ
+lags : List ℕ
+record : Fin (lags.length + 1) → ZMod modulus
+state : ↑{state | (vectorScheduleRecord coefficient firstTime lags) state = record}
+⊢ (sensorEquiv (↑coefficient) first second determinant_unit).symm ↑state ∈
+    {state | sensorSchedule coefficient first second firstTime lags state = record}
+error: Continuance/ScheduledRecovery/Sensors.lean:374:10: unexpected token ':'; expected ')'
+error: Continuance/ScheduledRecovery/Sensors.lean:381:5: Unknown identifier `modulo89_sensor_invisible_coordinates`
+error: Continuance/ScheduledRecovery/Sensors.lean:383:2: Type mismatch: After simplification, term
+  reading
+ has type
+  ((advance 1)^[time] (79, 1)).1 + 10 * ((advance 1)^[time] (79, 1)).2 =
+    ((advance 1)^[time] 0).1 + 10 * ((advance 1)^[time] 0).2
+but is expected to have type
+  ((advance 1)^[time] (79, 1)).1 + 10 * ((advance 1)^[time] (79, 1)).2 = 0
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Sensors
+error: build failed

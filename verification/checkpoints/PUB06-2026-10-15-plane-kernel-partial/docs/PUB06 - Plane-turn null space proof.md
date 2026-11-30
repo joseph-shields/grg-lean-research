@@ -1,0 +1,29 @@
+# PUB06 — plane-turn null space
+
+**Theorem 3.1 is partially formalised.** Lean checks the theorem's exact criterion for full recovery from plane-turn readings. Its numerical formula for the dimension of every nonzero kernel remains an open proof obligation.
+
+[[PUB06 - Quadrupole Recovery from Orbital Precession#Theorem 3.1 — Exact plane-turn null space|Source theorem]] · [[PUB06 - Proof Package|Paper proof map]].
+
+## What the reading measures
+
+Each unit normal $\ell_i$ gives the projection of $Q\ell_i$ perpendicular to $\ell_i$, with $Q$ a symmetric trace-free $3\times3$ matrix. A zero reading says that $\ell_i$ is an eigenvector of $Q$. Lean represents all five independent entries of $Q$ by an explicit linear equivalence, so the ambient tensor space has dimension five.
+
+Connect two sampled normals when their dot product is nonzero. Symmetry of $Q$ forces the eigenvalues at connected normals to agree: taking the dot product of each eigenvector equation with the other normal gives $(\alpha_i-\alpha_j)(\ell_i\cdot\ell_j)=0$. This equality propagates along every graph path. Thus an invisible $Q$ acts as one scalar on each component's span. Lean also proves that distinct component spans are orthogonal.
+
+If the graph is connected and the normals span $\mathbb R^3$, the single scalar action holds everywhere. Trace freedom makes that scalar zero. Hence the complete plane-turn observation map is injective.
+
+Conversely, if the sampled span is proper, choose a nonzero vector $w$ perpendicular to every sampled normal. The trace-free tensor
+
+$$Q_w=ww^T-\frac{w\cdot w}{3}I$$
+
+is nonzero but its action on every sampled normal is parallel to that normal, so every plane reading vanishes. If the graph is disconnected, the orthogonal component spans in three dimensions force one component to span a line. Choose its normal as $w$. Every sampled normal is either parallel or perpendicular to $w$, and the same $Q_w$ is again invisible. These are exact constructions, not numerical rank tests.
+
+The Lean result `plane_observation_injective_iff_connected_full_span` therefore proves, for a nonempty family of unit normals, that full recovery holds exactly when their span is $\mathbb R^3$ and their nonorthogonality graph is connected. It checks the final sentence of the source theorem without using the source's unproved dimension formula.
+
+## Remaining formula
+
+The manuscript states $\dim\ker\mathcal D=c+s(s+1)/2-1$, where $c$ is the number of graph components and $s$ is the dimension of the orthogonal complement of the sampled span. The present Lean file has the component eigenvalue and orthogonality lemmas and an explicit five-coordinate STF model. It does **not** yet construct a full linear equivalence between the kernel and the trace-free block operators or count their dimensions. Theorem 3.1 remains partial until that formula is checked.
+
+## Evidence and scope
+
+`Continuance/OrbitalQuadrupole/PlaneKernel.lean` defines the observation map and proves the criterion and witness lemmas. `verification/current-proof-receipt.json` records the full build and transitive axiom audit for the integrated file. The graph uses exact nonzero dot products; near-zero floating-point values require a separate stability analysis. The proof assumes unit normals and exact readings, as in the mathematical statement.

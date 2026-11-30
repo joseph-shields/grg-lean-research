@@ -1,0 +1,40 @@
+{
+  "checked_at_local": "2026-10-18T17:03:20+11:00",
+  "vault": "/home/joe/Obsidian/QVL and Lola Plans",
+  "app": "Obsidian 1.14.4 (Flatpak, live Wayland window)",
+  "mode": "Native reading preview and built-in PDF viewer; read-only inspection",
+  "files_sha256": {
+    "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md": "23c96c600757e2ce089598d6ec2295411c492a0800fa15f635396dbc8c243169",
+    "/home/joe/Work/Continuance_Papers_Obsidian/Supplements/PUB04 - Verification Supplement.md": "b4000519c6e6405f30f072092d68299b8b8e0b05e94a2f2a7daa7b7c7b09d464",
+    "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Working manuscript 2026-10-18-0.1f.pdf": "b98640b9e529c97bc4ad95e2a394e4dca6da4d7a9da632331f050f69e141b5a6",
+    "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Working supplement 2026-10-18-0.1b.pdf": "14fc8f3124c5bb33cffe0d875e4291f6da9adba81373558557fe3b6f41be8e94"
+  },
+  "observations": [
+    {
+      "file": "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md",
+      "result": "Native reading preview rendered the complete field operator in Eq. (3), the Proposition 2.1 heading, Green matrix formula, global-continuity-and-decay competitor statement and first proof paragraph. The proof/status callout rendered as navigable links."
+    },
+    {
+      "file": "/home/joe/Work/Continuance_Papers_Obsidian/Supplements/PUB04 - Verification Supplement.md",
+      "result": "Native reading preview displayed version 0.1b, parent 0.1f, the full parent PDF hash, distinct continuous-decay pointwise and global-L1 almost-everywhere scopes, and the proof map table."
+    },
+    {
+      "file": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Working manuscript 2026-10-18-0.1f.pdf",
+      "result": "Built-in PDF viewer opened 13 pages. Searching Proposition 2.1 returned one match and navigated to page 3, where the complete competitor statement and beginning of the proof rendered legibly."
+    },
+    {
+      "file": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Working supplement 2026-10-18-0.1b.pdf",
+      "result": "Built-in PDF viewer opened 7 pages. Searching the parent hash prefix returned one match on page 1; the full printed hash and distinct proof scopes rendered legibly."
+    }
+  ],
+  "cross_checks": {
+    "parent_hash_in_supplement_matches_pdf": true,
+    "hashes_unchanged_after_ui_inspection": true,
+    "native_file_opened": true
+  },
+  "limits": [
+    "This is visual QA of selected native views, not a proof of every Obsidian feature or independent mathematical review.",
+    "Full PDF contact-sheet and detail page visual review was performed earlier and recorded in each PDF build receipt.",
+    "No desktop screenshots are retained in the shared proof package."
+  ]
+}

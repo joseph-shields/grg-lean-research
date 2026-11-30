@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Single-row deletion rank proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 — deleting one scalar measurement</h1>
+<p><strong>Status: Lean checked for every labeled row of the source fifteen-mean design.</strong> Removing any one scalar measurement leaves rank fourteen and a one-dimensional kernel. Distinct physical states can agree on all fourteen retained means.</p>
+<p>Paper index · Full inverse and scalar minimum · Supporting evidence map.</p>
+<h2>Source and deleted-row map</h2>
+<p>The supporting statement is “every scalar deletion leaves rank fourteen” in the supplement result table, <code>sources/PUB05/source/supplement.tex</code>, line 33. The full matrix $M\in\mathbb R^{15\times15}$ is bound to the actual source measurement schedule and has the checked inverse $K=M^{-1}$.</p>
+<p>Fix any removed row $i\in\{0,\ldots,14\}$. Let $D_i$ retain the other fourteen rows in their original order. The remaining coefficient map is</p>
+<p>$$
+F_i(v)=D_iMv.
+$$</p>
+<p>Lean labels the retained rows by <code>Fin.succAbove</code>. Thus one theorem covers all fifteen deletion choices with the exact original row order.</p>
+<h2>Constructing every retained mean vector</h2>
+<p>Take an arbitrary $z\in\mathbb R^{14}$. Insert zero at the omitted position to obtain $\widetilde z\in\mathbb R^{15}$. Then $D_i\widetilde z=z$. Choose</p>
+<p>$$
+v=K\widetilde z.
+$$</p>
+<p>Because $MK=I$,</p>
+<p>$$
+F_i(v)=D_iMK\widetilde z=D_i\widetilde z=z.
+$$</p>
+<p>This is an explicit right inverse. The retained linear map is onto $\mathbb R^{14}$, so its rank is exactly fourteen. Rank–nullity gives</p>
+<p>$$
+\dim\ker F_i=15-14=1.
+$$</p>
+<p>The rank concerns the unrestricted real coefficient map. It does not assert that every arbitrary fourteen-vector is physically admissible.</p>
+<h2>Binding the result to physical readout</h2>
+<p>For every positive trace-one source matrix $\rho$, the retained actual physical means equal $F_i(v(\rho))$. This uses the checked unitary history and exact matrix correspondence from the full inverse proof.</p>
+<p>The checked scalar lower-bound theorem supplies distinct positive trace-one matrices agreeing under any linear map to fewer than fifteen real means. Applied to this same $F_i$, it yields distinct physical matrices agreeing on the fourteen retained actual means. Their ambiguity is therefore present within physical states.</p>
+<h2>Formal evidence and scope</h2>
+<p>The source is <code>Continuance/SpinReadout/RowDeletion.lean</code>. <code>source_deleted_measurement_right_inverse</code> proves the explicit construction; <code>source_row_deletion_rank_fourteen</code> is the registered rank theorem. <code>source_row_deletion_kernel_one</code>, <code>source_deleted_physical_schedule</code> and <code>source_row_deletion_physical_noninjective</code> supply the kernel dimension and physical interpretation.</p>
+<p>This result deletes one scalar row of the fixed source design. Robustness to arbitrary missing data, altered controls or nonlinear additional observables requires a separately stated result. No numerical rank threshold or simulation is used in the proof.</p></body></html>

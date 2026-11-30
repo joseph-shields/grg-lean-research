@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB07 - Endpoint criterion proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB07 — endpoint criterion</h1>
+<p><strong>Source:</strong> Proposition 4.1 and the required expanding-history definition in Section 1 of the supplied PUB07 paper.</p>
+<p><strong>Status:</strong> Lean checked for the exact homogeneous FLRW radiation equations with $m&gt;0$, $k&gt;0$, and $\Lambda&gt;0$. Both directions of the printed endpoint criterion are proved. The source hyperbolic family is checked equal to the exponential branch used here. The explicit critical branches, their local signed exchange, and the subcritical turn with both physical scale-factor equations are checked separately.</p>
+<h2>The potential and the threshold</h2>
+<p>The source conformal-time radiation equation uses</p>
+<p>$$
+F(a)=\frac m3-ka^2+\frac\Lambda3a^4.
+$$</p>
+<p><code>radiationPotential</code> is exactly this polynomial. Put $E=3k/(2\Lambda)$. <code>radiation_potential_square_completion</code> proves</p>
+<p>$$
+F(a)=\frac\Lambda3(a^2-E)^2+\frac m3-\frac{3k^2}{4\Lambda}.
+$$</p>
+<p>The minimum is attained at $a=\sqrt E$. Consequently <code>radiation_potential_pos_iff_threshold</code> proves, with no numerical approximation,</p>
+<p>$$
+\bigl(\forall a\ge0,\ F(a)&gt;0\bigr)
+\quad\Longleftrightarrow\quad
+m\Lambda&gt;\frac94k^2.
+$$</p>
+<p>At equality, <code>radiation_potential_fixed_double_root</code> proves the displayed Einstein-static double square. These algebraic lemmas use $k\ge0$ where possible; the source result uses $k&gt;0$.</p>
+<h2>Why a full history requires the strict inequality</h2>
+<p><code>ExpandingRadiationHistory</code> records the source's finite bang time, continuity from the bang, zero radius there, positive radius and positive proper-time derivative thereafter, the proper-time form $a^2\dot a^2=F(a)$ of the first Friedmann equation, and unbounded future radius as proper time tends to infinity.</p>
+<p><code>expanding_history_attains_positive_radius</code> applies the intermediate value theorem between the bang and a sufficiently large future radius. Hence such a history passes through every $a&gt;0$. Its Friedmann equation and strict expansion imply $F(a)&gt;0$ there; $F(0)=m/3&gt;0$. <code>expanding_history_requires_strict_threshold</code> therefore proves the necessary inequality. This excludes a full history at equality or below without assuming the source's branch classification.</p>
+<h2>Explicit history above the threshold</h2>
+<p>Set</p>
+<p>$$
+H=\sqrt{\Lambda/3},\qquad
+E=\frac{3k}{2\Lambda},\qquad
+A=\frac{\sqrt{m\Lambda}-3k/2}{2\Lambda},\qquad
+B=\frac{\sqrt{m\Lambda}+3k/2}{2\Lambda}.
+$$</p>
+<p>Under the strict threshold, Lean proves $H,E,A,B&gt;0$ and $E=B-A$. Define the squared scale factor at proper time $t$ after a bang at $t=0$ by</p>
+<p>$$
+x(t)=E+A e^{2Ht}-B e^{-2Ht},\qquad a(t)=\sqrt{x(t)}.
+$$</p>
+<p>This is the exact exponential form of the source hyperbolic family. <code>supercritical_squared_radius_at_bang</code> gives $x(0)=0$; the exact derivative is $x&#x27;=2H(Ae^{2Ht}+Be^{-2Ht})&gt;0$. Thus $a(t)&gt;0$ and $\dot a(t)&gt;0$ for every $t&gt;0$. Lean proves the squared-radius energy identity, lifts it through the square root, and verifies the first proper-time Friedmann equation $a^2\dot a^2=F(a)$ at every positive time. <code>supercritical_radius_acceleration</code> separately differentiates the branch again and verifies the source's second equation,</p>
+<p>$$
+\frac{\ddot a}{a}=\frac\Lambda3-\frac{m}{3a^4}.
+$$</p>
+<p>The positive growing exponential proves $a(t)\to\infty$ as $t\to\infty$, so the future proper-time endpoint is infinite.</p>
+<h2>Finite remaining conformal duration</h2>
+<p>Lean proves that after some finite $T&gt;0$,</p>
+<p>$$
+x(t)\ge \frac A2 e^{2Ht}
+\quad\text{and therefore}\quad
+\frac1{a(t)}\le \sqrt{\frac2A}\,e^{-Ht}
+\qquad(t\ge T).
+$$</p>
+<p>The exponential majorant is integrable on $(T,\infty)$. On every compact interval $[t_0,T]$ with $t_0&gt;0$, $1/a(t)$ is continuous and integrable. <code>supercritical_finite_remaining_conformal_duration</code> combines the two parts: $\int_{t_0}^{\infty}dt/a(t)$ is finite for <strong>every</strong> $t_0&gt;0$. This proves the required finite remaining conformal time directly from the constructed solution.</p>
+<p><code>FullRadiationHistory</code> joins both Friedmann equations and all four endpoint properties in one checked contract. <code>pub07_proposition_4_1</code> proves that such a history exists <strong>if and only if</strong> $m\Lambda&gt;9k^2/4$. The construction verifies the physical endpoint properties directly, so it does not need the source proof's inverse-radius time integrals. It does not establish a claim of geodesic completeness at the bang.</p>
+<p>The separate Corollary 4.2 proof uses the necessary direction. The printed critical upper/lower formulas and local signed exchange are separately Lean checked. The subcritical turn and physical equations are checked as supporting work; density-conservation derivation and metric-level curvature calculation remain open.</p>
+<p>PUB07 package · Source paper.</p></body></html>

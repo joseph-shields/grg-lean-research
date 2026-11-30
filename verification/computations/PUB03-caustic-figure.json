@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "evidence_type": "saved numerical model illustration checked against exact diagonal formula",
+  "frozen_source_sha256": "7009dd0f424bc2a0fc8f0b78f2d9fa90e4236a1289ed1984660ef1b185b82b11",
+  "csv_sha256": "20f2eabf0138a542718ac60b3d46928d6ee72ab9fa9626f72e4979d606c6a313",
+  "generator_sha256": "55b716ccfa49a78653704138264c523e17ef866cb06d8b63c0d7318a57977baa",
+  "figure_sha256": {
+    "pdf": "3fcd6426dc96000408bc21d5da786f5585bb3f207492fc279b29bbae0cd514ef",
+    "svg": "104d43533919383e323aae109868cc1a89bc309876dc3d147749112f2d9badfc",
+    "png": "1e0bcad1783417f4129612e05f0c3d9fc2b3d1f34046580930a24e34eb83715c"
+  },
+  "rows": 303,
+  "scales": 101,
+  "error_budgets": [
+    1e-08,
+    1e-06,
+    0.0001
+  ],
+  "scale_interval": [
+    0.002,
+    1.0
+  ],
+  "max_relative_spectral_roundoff": 5.048639214554287e-08,
+  "max_absolute_spectral_roundoff": 3.838545984975045e-11,
+  "max_relative_bound_roundoff": 0.0,
+  "limitation": "The CSV spectral errors are floating point; the bound and Lean theorem are exact. No instrument measurements or native Obsidian visual QA."
+}

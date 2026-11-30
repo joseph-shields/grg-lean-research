@@ -1,0 +1,27 @@
+{
+  "renderer": "PDFium via pypdfium2",
+  "dpi": 150,
+  "inspector": "Astra visual review",
+  "inspected_utc": "2026-10-11T00:29:17.019507+00:00",
+  "main_pages": 11,
+  "supplement_pages": 7,
+  "total_pages": 18,
+  "all_pages_rendered": true,
+  "all_final_layouts_inspected": true,
+  "workflow": "All 18 pages inspected in two-page render sheets; six changed pages separately inspected full-size after final label and figure-font edits. Other twelve pages pixel-identical to inspected version.",
+  "pdf_checks": {
+    "Controlled_Two_Spin_Reconstruction_v0.1.pdf": {
+      "pages": 11,
+      "sha256": "3004365269b72dfd504c98626acba19a11daa62e8e814519786ea9bd746d1c35",
+      "text_outside_canvas": []
+    },
+    "Verification_Supplement_v0.1.pdf": {
+      "pages": 7,
+      "sha256": "d711b8b08164a632d91883c2485257357b1bb7f0461cabb0b33b880b3c8d4d2f",
+      "text_outside_canvas": []
+    }
+  },
+  "figure_minimum_legend_tick_size_estimate_pt": 8.5,
+  "font_files_distributed": false,
+  "is_external_peer_review": false
+}

@@ -1,0 +1,43 @@
+{
+  "pdfs": {
+    "Scheduled_Scalar_Recovery_v0.1.pdf": {
+      "pages": 14,
+      "sha256": "42f69e36c5121074e945323e74aabbc86a4314264c8801afcf4b4d62bba8f69e",
+      "searchable_text_characters": 29482,
+      "all_pages_rendered_and_visually_inspected": true,
+      "off_page_text_blocks": 0,
+      "renderer": "PDF skill render_pdf.py at 120 dpi"
+    },
+    "Verification_Supplement_v0.1.pdf": {
+      "pages": 6,
+      "sha256": "6bf0fcf0180efd3be5dc96f531e488a0a378d36d38285813cc003b663bd41640",
+      "searchable_text_characters": 16462,
+      "all_pages_rendered_and_visually_inspected": true,
+      "off_page_text_blocks": 0,
+      "renderer": "PDF skill render_pdf.py at 120 dpi"
+    }
+  },
+  "numbered_mathematical_results": 11,
+  "proof_environments": 11,
+  "numbered_equations": 37,
+  "figures": 2,
+  "tables": 2,
+  "bibliography_entries": 7,
+  "dedicated_methods": 26,
+  "dedicated_modes": [
+    "normal",
+    "optimized"
+  ],
+  "selected_inherited_methods": 19,
+  "inherited_modes": [
+    "normal"
+  ],
+  "independent_external_review": false,
+  "formal_proof_certificate": false,
+  "author_approval": "pending",
+  "private_working_package": true,
+  "original_sources_unchanged": 4,
+  "no_font_binaries": true,
+  "public_release": false,
+  "note": "Mechanical artifact checks and recorded visual inspection, not automatic proof or novelty certification."
+}

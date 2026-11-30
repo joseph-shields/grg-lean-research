@@ -1,0 +1,100 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB06 - Rank table and figure data audit</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB06 — rank table and calculated-figure audit</h1>
+<p><strong>Source:</strong> current PUB06 paper, table 1 and figures 1–2; companion figures 1–2. <strong>Evidence:</strong> the rank formula is Lean checked; the saved plotted rows have a separate finite CSV audit. No observational data are claimed.</p>
+<p>Numbered results · Source-line map · Evidence labels</p>
+<h2>Six table rows from one kernel formula</h2>
+<p>Theorem 3.1 proves $\dim\ker\mathcal D=c+s(s+1)/2-1$ with $s=3-r$ for the actual plane-turn map. The printed table has five STF coordinates, so the number read is $5-\dim\ker\mathcal D$.</p>
+<table>
+<thead>
+<tr>
+<th>Normal geometry</th>
+<th style="text-align: right;">Span $r$</th>
+<th style="text-align: right;">Graph components $c$</th>
+<th style="text-align: right;">Kernel dimension</th>
+<th style="text-align: right;">Readable components</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One normal</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Two independent, nonperpendicular normals</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Two perpendicular normals</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Three perpendicular normals</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Connected normals spanning a plane</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Spanning normals with a connected graph</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">5</td>
+</tr>
+</tbody>
+</table>
+<p>The table uses <strong>exact</strong> nonzero dot products. It is a substitution into the checked general theorem, with the indicated geometric $r,c$ values; this page is not a separate Lean theorem about floating-point classifications.</p>
+<h2>Saved figure rows</h2>
+<p><code>tools/check_pub06_figure_data.py</code> rereads the four source CSVs, checks the analytic endpoints and caption-sensitive properties, and writes <code>verification/computations/PUB06-figure-data-audit.json</code>. The full verifier reruns this finite audit and checks its source and data hashes. The 20-file figure provenance receipt separately checks the declared CSV, generator, PDF, SVG and PNG hashes. All four PNGs were visually inspected for legible axes, legends and labels.</p>
+<table>
+<thead>
+<tr>
+<th>Location</th>
+<th>Saved input</th>
+<th>Finite audit</th>
+<th>Analytic proof</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paper figure 1, two-plane conditioning</td>
+<td><code>sources/PUB06/data/two_full_angle.csv</code></td>
+<td>180 angle rows match the five printed information eigenvalues and derived condition number within $5\times10^{-12}$ absolute error; the $90^\circ$ minimum is $1/3$.</td>
+<td>Proposition 4.2</td>
+</tr>
+<tr>
+<td>Paper figure 2, plane information</td>
+<td><code>sources/PUB06/data/information_spectra.csv</code></td>
+<td>15 rows cover three designs; perpendicular has two numerical zeros and three $1/3$ per-orbit values, while all five balanced values are $1/5$ per orbit.</td>
+<td>Theorem 3.1 and Theorem 5.1</td>
+</tr>
+<tr>
+<td>Companion figure 1, lost orbits</td>
+<td><code>sources/PUB06/data/erasure_spectra.csv</code></td>
+<td>All 63 nonempty retained subsets appear once, with expected rank and the printed worst minima for one through six axes. The three-axis worst value is $3/5-1/\sqrt5$.</td>
+<td>Corollary 5.2 and triple classes</td>
+</tr>
+<tr>
+<td>Companion figure 2, reversed pairs</td>
+<td><code>sources/PUB06/data/reversed_pair_control.csv</code></td>
+<td>81 saved amplitudes from 0 to 0.08; unpaired error rises, while paired tensor and rotation-recovery errors stay below $10^{-12}$ in this noiseless calculation.</td>
+<td>Proposition 6.1</td>
+</tr>
+</tbody>
+</table>
+<p>These checks test the saved numerical samples and labels. The Lean proofs cover the stated mathematical families; the CSV audit does not prove a universal result or a physical detection. The two companion plots are not figures in the paper body.</p></body></html>

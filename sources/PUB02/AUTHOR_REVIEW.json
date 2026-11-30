@@ -1,0 +1,15 @@
+{
+  "task": "Create first new manuscript in proposed sequence",
+  "user_instruction": "Can you start making the papers now",
+  "authorized_action": "Draft scientific papers and supporting artifacts in the working environment",
+  "publication_authorized": false,
+  "submission_authorized": false,
+  "remote_write_authorized": false,
+  "manuscript": "PUB02 v0.1",
+  "proposed_author": "Joseph Shields",
+  "author_content_approval": "pending",
+  "declarations_approval": "pending",
+  "external_review": "not_obtained",
+  "rights_and_licensing": "not_selected",
+  "doi": null
+}

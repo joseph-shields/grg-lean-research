@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-10-15T19:05:36.583313+11:00",
+  "scope": "PUB01 Theorem 3 Lean checked: exact first-valid-step divisor, prime-support existence, valuation-ceiling threshold, empty maximum and persistence. Plain non-Git tree.",
+  "files_sha256": {
+    "Continuance.lean": "cae9f7f11a019aba96665952c9dbcc1dfcdb1d1ecf34d787a8764be8eec123e1",
+    "AxiomAudit.lean": "8c8512520a66c71ce5fa0fd610bd684904b364a62ae15ac3fccced03df44e51b",
+    "claim-registry.json": "dddd0083f021d896e59518e2be0c745e033c662543d905c1d0619e0d9e30940a",
+    "Continuance/NumberOcean/Onset.lean": "cedcbeb04de14b2e117e9a23e15bce55ce27f9e537a6a756faf34befd8d08ee5",
+    "Continuance/NumberOcean/PolynomialStateLaw.lean": "48833788f9da85bec1905939f100e33985e9f553de720ea5575f847fb6049312",
+    "Continuance/NumberOcean/DualModular.lean": "5f7ee359d316e4eed838b2717788c29f0fae121a3023e04d98da14bd1a0c0334",
+    "docs/PUB01 - First-valid-step proof.md": "616371622864157ec0bb4d7fbd91b736b2b5a4a8e62a733481f057ebc51ca65f",
+    "docs/PUB01 - Proof Package.md": "ee7cfe1dadca1fecda3ce41b2b69ea0bfc0ebf783ffc31aa6d82fc6f7d82c7f4",
+    "docs/00 - Proof Packages.md": "4a055fc824981fa2611b54d97bd5793f58130a6dfe3e05e2f4d2c4a4706910e3",
+    "tools/render_indexes.py": "041132ed8d665243a0545bf287d039d7644f972647dc6ee2d66ed55954e0262b",
+    "verification/current-proof-receipt.json": "a72dd00d14c1a3281e6e4ce73e48123b6c0624578af2e00c641f564347a97526",
+    "verification/current-build.log": "0d3f8692cf18d1f42b7ef7df6cc874c134dfe92be193a57222aec7058e8b27f7",
+    "verification/current-axioms.log": "823d9698b07d0246395ddb74df29b7117a1fdff3b44fa653b2a5d20e7787e000",
+    "verification/proof-preview/render-receipt.json": "62686749199be85578e7f8a00be286192e5e816a357b408b047d8fc8c3047e04"
+  },
+  "source_snapshot_sha256": "a9f94b2ef87921a2f029306d8a3cbc8b9bcbfdca1689df8f1b9eec145de634d1"
+}

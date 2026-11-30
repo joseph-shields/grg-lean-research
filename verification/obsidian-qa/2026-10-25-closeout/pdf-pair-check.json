@@ -1,0 +1,149 @@
+[
+  {
+    "paper": "PUB01",
+    "manifest": "PUB01-working-2026-10-19-1.0c",
+    "files": [
+      {
+        "kind": "parent",
+        "path": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Working manuscript 2026-10-19 1.0c.pdf",
+        "sha256": "034411f0e0a53f79e922888397fa5b04def8cb71013083a4c076562b7f1c7d21",
+        "manifest_match": true,
+        "pages": 19
+      },
+      {
+        "kind": "supplement",
+        "path": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Working supplement 2026-10-19 1.0c.pdf",
+        "sha256": "73c0efabc2d29d1520ccab24e8dae47209ba23dfb5e14b1b4b26b2fbbbe24df0",
+        "manifest_match": true,
+        "pages": 7
+      }
+    ],
+    "printed_parent_hash_found": true
+  },
+  {
+    "paper": "PUB02",
+    "manifest": "PUB02-working-2026-10-20-0.1b",
+    "files": [
+      {
+        "kind": "parent",
+        "path": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Working manuscript 2026-10-20-0.1b.pdf",
+        "sha256": "c566a9801b0f9b4f0f903359694791dd59acbfa32a03cfb487275d0dd359bc42",
+        "manifest_match": true,
+        "pages": 14
+      },
+      {
+        "kind": "supplement",
+        "path": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Working supplement 2026-10-20-0.1b.pdf",
+        "sha256": "fa9b9cea7d72697f5288dc5e8ca1108521ec35211e6f230864bde4c3f9008cdb",
+        "manifest_match": true,
+        "pages": 6
+      }
+    ],
+    "printed_parent_hash_found": true
+  },
+  {
+    "paper": "PUB03",
+    "manifest": "PUB03-working-2026-10-20-0.1r",
+    "files": [
+      {
+        "kind": "parent",
+        "path": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working manuscript 2026-10-20-0.1r.pdf",
+        "sha256": "c3c7669433723041d6dfd7bb3ca174defb3dd140476156b04e99cf8ce9ff8f0a",
+        "manifest_match": true,
+        "pages": 14
+      },
+      {
+        "kind": "supplement",
+        "path": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working supplement 2026-10-20-0.1r.pdf",
+        "sha256": "e5f4baf59ce9173fdfa7118eae77a56d69c7752d4d46e086773dea0789a2ef5d",
+        "manifest_match": true,
+        "pages": 7
+      }
+    ],
+    "printed_parent_hash_found": true
+  },
+  {
+    "paper": "PUB04",
+    "manifest": "PUB04-working-supplement-2026-10-20-0.1d",
+    "files": [
+      {
+        "kind": "parent",
+        "path": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Working manuscript 2026-10-20-0.1g.pdf",
+        "sha256": "432d0e2667edb22521321fd16ebbd0ab7c1bbac3b359c87ff317b2c91a853884",
+        "manifest_match": true,
+        "pages": 13
+      },
+      {
+        "kind": "supplement",
+        "path": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Working supplement 2026-10-20-0.1d.pdf",
+        "sha256": "b620fae7a62f7e9aec5a0081ce3f7aab6291e2dc2f77a881138e1132988afe59",
+        "manifest_match": true,
+        "pages": 7
+      }
+    ],
+    "printed_parent_hash_found": true
+  },
+  {
+    "paper": "PUB05",
+    "manifest": "PUB05-working-supplement-2026-10-17-formal-status",
+    "files": [
+      {
+        "kind": "parent",
+        "path": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Working manuscript 2026-10-14-certified.pdf",
+        "sha256": "b30fe0d03c0b6f2efc1ce3ebd83585a05a27453bcb98c8140ef91846a2384df8",
+        "manifest_match": true,
+        "pages": 12
+      },
+      {
+        "kind": "supplement",
+        "path": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Working supplement 2026-10-17-lean-status.pdf",
+        "sha256": "2d01ef4923062d877185ca13c00f62c9b5bc099d800385da3d5f1102caa3bd92",
+        "manifest_match": true,
+        "pages": 8
+      }
+    ],
+    "printed_parent_hash_found": true
+  },
+  {
+    "paper": "PUB06",
+    "manifest": "PUB06-working-2026-10-17-proof-aligned",
+    "files": [
+      {
+        "kind": "parent",
+        "path": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Working manuscript 2026-10-17.pdf",
+        "sha256": "c6eba505a1f34712cc52b6b0330e6445a3d43b810229527c4c3330d38c0b9b91",
+        "manifest_match": true,
+        "pages": 11
+      },
+      {
+        "kind": "supplement",
+        "path": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Working supplement 2026-10-17.pdf",
+        "sha256": "3d0e73504c582b46958f642f8656299d4a45a5db52558cfa813b0953dc63d960",
+        "manifest_match": true,
+        "pages": 7
+      }
+    ],
+    "printed_parent_hash_found": true
+  },
+  {
+    "paper": "PUB07",
+    "manifest": "PUB07-working-2026-10-20",
+    "files": [
+      {
+        "kind": "parent",
+        "path": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Working manuscript 2026-10-20-1.4.3.pdf",
+        "sha256": "cd5a7930fe2c5ab29ba5f360b7739c491bc4e14a0f5c4c53e718164986c5d903",
+        "manifest_match": true,
+        "pages": 11
+      },
+      {
+        "kind": "supplement",
+        "path": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Working supplement 2026-10-20-0.1b.pdf",
+        "sha256": "dea578d47b6108ec587074cde2e12895d13ae6fd214e8702095b67d2b31780f8",
+        "manifest_match": true,
+        "pages": 2
+      }
+    ],
+    "printed_parent_hash_found": true
+  }
+]

@@ -1,0 +1,529 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{liu2004}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=483a1d4d335d67988c1717f32ed87fd5}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Yu-xi},
+           giveni={Y\bibinithyphendelim x\bibinitperiod}}}%
+        {{hash=7cd322100504ab7ba31901eef413362d}{%
+           family={Wei},
+           familyi={W\bibinitperiod},
+           given={L.\bibnamedelimi F.},
+           giveni={L\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=2cfaf55a849299a0fe647e070cffada8}{%
+           family={Nori},
+           familyi={N\bibinitperiod},
+           given={Franco},
+           giveni={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{de1b5d1ae48c1dc03b2ea32a070c23fd}
+      \strng{fullhash}{de1b5d1ae48c1dc03b2ea32a070c23fd}
+      \strng{fullhashraw}{de1b5d1ae48c1dc03b2ea32a070c23fd}
+      \strng{bibnamehash}{de1b5d1ae48c1dc03b2ea32a070c23fd}
+      \strng{authorbibnamehash}{de1b5d1ae48c1dc03b2ea32a070c23fd}
+      \strng{authornamehash}{de1b5d1ae48c1dc03b2ea32a070c23fd}
+      \strng{authorfullhash}{de1b5d1ae48c1dc03b2ea32a070c23fd}
+      \strng{authorfullhashraw}{de1b5d1ae48c1dc03b2ea32a070c23fd}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{Europhysics Letters}
+      \field{title}{Quantum tomography for solid-state qubits}
+      \field{volume}{67}
+      \field{year}{2004}
+      \field{dateera}{ce}
+      \field{pages}{874\bibrangedash 880}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1209/epl/i2004-10154-1
+      \endverb
+      \verb{eprint}
+      \verb quant-ph/0402179
+      \endverb
+    \endentry
+    \entry{dalessandro2003}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=3674d23c39e2038c2ce5890b32012c7f}{%
+           family={D'Alessandro},
+           familyi={D\bibinitperiod},
+           given={Domenico},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{3674d23c39e2038c2ce5890b32012c7f}
+      \strng{fullhash}{3674d23c39e2038c2ce5890b32012c7f}
+      \strng{fullhashraw}{3674d23c39e2038c2ce5890b32012c7f}
+      \strng{bibnamehash}{3674d23c39e2038c2ce5890b32012c7f}
+      \strng{authorbibnamehash}{3674d23c39e2038c2ce5890b32012c7f}
+      \strng{authornamehash}{3674d23c39e2038c2ce5890b32012c7f}
+      \strng{authorfullhash}{3674d23c39e2038c2ce5890b32012c7f}
+      \strng{authorfullhashraw}{3674d23c39e2038c2ce5890b32012c7f}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{Journal of Physics A: Mathematical and General}
+      \field{title}{On quantum state observability and measurement}
+      \field{volume}{36}
+      \field{year}{2003}
+      \field{dateera}{ce}
+      \field{pages}{9721\bibrangedash 9735}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1088/0305-4470/36/37/310
+      \endverb
+      \verb{eprint}
+      \verb quant-ph/0307127
+      \endverb
+    \endentry
+    \entry{dalessandro2006}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=3674d23c39e2038c2ce5890b32012c7f}{%
+           family={D'Alessandro},
+           familyi={D\bibinitperiod},
+           given={Domenico},
+           giveni={D\bibinitperiod}}}%
+        {{hash=b44f549fac60be885fa423fb3483f95c}{%
+           family={Romano},
+           familyi={R\bibinitperiod},
+           given={Raffaele},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{4db7bf1038f32be99a37d2a788094187}
+      \strng{fullhash}{4db7bf1038f32be99a37d2a788094187}
+      \strng{fullhashraw}{4db7bf1038f32be99a37d2a788094187}
+      \strng{bibnamehash}{4db7bf1038f32be99a37d2a788094187}
+      \strng{authorbibnamehash}{4db7bf1038f32be99a37d2a788094187}
+      \strng{authornamehash}{4db7bf1038f32be99a37d2a788094187}
+      \strng{authorfullhash}{4db7bf1038f32be99a37d2a788094187}
+      \strng{authorfullhashraw}{4db7bf1038f32be99a37d2a788094187}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{Quantum Information Processing}
+      \field{title}{Further results on the observability of quantum systems under general measurement}
+      \field{volume}{5}
+      \field{year}{2006}
+      \field{dateera}{ce}
+      \field{pages}{139\bibrangedash 160}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.1007/s11128-006-0022-5
+      \endverb
+      \verb{eprint}
+      \verb quant-ph/0509054
+      \endverb
+    \endentry
+    \entry{yang2020}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=41bd79319c73db840b0c330e18725c0e}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Pengcheng},
+           giveni={P\bibinitperiod}}}%
+        {{hash=a5c0147ca4aa379c1f1a9544724dc64c}{%
+           family={Yu},
+           familyi={Y\bibinitperiod},
+           given={Min},
+           giveni={M\bibinitperiod}}}%
+        {{hash=b86117f6d0e23b505424832b5c7bdcac}{%
+           family={Betzholz},
+           familyi={B\bibinitperiod},
+           given={Ralf},
+           giveni={R\bibinitperiod}}}%
+        {{hash=94cf302247b4e3adf5bf4383df54c2a9}{%
+           family={Arenz},
+           familyi={A\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod}}}%
+        {{hash=5d3aec9d8d57d04122e0c7579bfbabf5}{%
+           family={Cai},
+           familyi={C\bibinitperiod},
+           given={Jianming},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{154c6c276254671daee6429a484b3594}
+      \strng{fullhash}{e8fa438401bcba8147a3bc88e7132948}
+      \strng{fullhashraw}{e8fa438401bcba8147a3bc88e7132948}
+      \strng{bibnamehash}{e8fa438401bcba8147a3bc88e7132948}
+      \strng{authorbibnamehash}{e8fa438401bcba8147a3bc88e7132948}
+      \strng{authornamehash}{154c6c276254671daee6429a484b3594}
+      \strng{authorfullhash}{e8fa438401bcba8147a3bc88e7132948}
+      \strng{authorfullhashraw}{e8fa438401bcba8147a3bc88e7132948}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{010405}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{Physical Review Letters}
+      \field{title}{Complete Quantum-State Tomography with a Local Random Field}
+      \field{volume}{124}
+      \field{year}{2020}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.1103/PhysRevLett.124.010405
+      \endverb
+      \verb{eprint}
+      \verb 1909.09980
+      \endverb
+    \endentry
+    \entry{li2017}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=bc20e54573d2db853852f86802ab83de}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Jun},
+           giveni={J\bibinitperiod}}}%
+        {{hash=58f50df5be9ce4706bfa82ae0bc1df64}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={Shilin},
+           giveni={S\bibinitperiod}}}%
+        {{hash=90fc595c7efad6600ef8a6e80bdeb764}{%
+           family={Luo},
+           familyi={L\bibinitperiod},
+           given={Zhihuang},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=21dac870aa8f691187460c0660a3937b}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Keren},
+           giveni={K\bibinitperiod}}}%
+        {{hash=d3dd886c61ea610183beddb1fb640c37}{%
+           family={Lu},
+           familyi={L\bibinitperiod},
+           given={Dawei},
+           giveni={D\bibinitperiod}}}%
+        {{hash=07ba683130d88cf9a99c773c6dfd862d}{%
+           family={Zeng},
+           familyi={Z\bibinitperiod},
+           given={Bei},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{d013596c237565989985e1de4e44bac1}
+      \strng{fullhash}{ed3b670a97ff066779e99984265f221f}
+      \strng{fullhashraw}{ed3b670a97ff066779e99984265f221f}
+      \strng{bibnamehash}{ed3b670a97ff066779e99984265f221f}
+      \strng{authorbibnamehash}{ed3b670a97ff066779e99984265f221f}
+      \strng{authornamehash}{d013596c237565989985e1de4e44bac1}
+      \strng{authorfullhash}{ed3b670a97ff066779e99984265f221f}
+      \strng{authorfullhashraw}{ed3b670a97ff066779e99984265f221f}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{032307}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{Physical Review A}
+      \field{title}{Optimal experiment design for quantum state tomography}
+      \field{volume}{96}
+      \field{year}{2017}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.1103/PhysRevA.96.032307
+      \endverb
+      \verb{eprint}
+      \verb 1705.01524
+      \endverb
+    \endentry
+    \entry{shieldsPass06}{unpublished}{}{}
+      \name{author}{1}{}{%
+        {{hash=e9d5bb1585b403f899a1bd58dae8284f}{%
+           family={Shields},
+           familyi={S\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{fullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{fullhashraw}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{bibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorbibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authornamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorfullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorfullhashraw}{e9d5bb1585b403f899a1bd58dae8284f}
+      \field{extraname}{1}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{10}
+      \field{month}{10}
+      \field{note}{Continuance research Pass06, version 0.1, Sections 2--7; unpublished source note}
+      \field{title}{The atomic relation, its readable state, and the environment that remains}
+      \field{year}{2026}
+      \field{dateera}{ce}
+    \endentry
+    \entry{nunn2010}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=20b917ce8cfabed5b8db4be6fcc80edb}{%
+           family={Nunn},
+           familyi={N\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=11a0e461ca7b946284d57c10b0e9c91c}{%
+           family={Smith},
+           familyi={S\bibinitperiod},
+           given={B.\bibnamedelimi J.},
+           giveni={B\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=7070b8b099f17993c8e29fba0e0aee88}{%
+           family={Puentes},
+           familyi={P\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+        {{hash=67974d22dd3f50d712a0a32667cee5db}{%
+           family={Walmsley},
+           familyi={W\bibinitperiod},
+           given={I.\bibnamedelimi A.},
+           giveni={I\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=e0ae5a13e9f83e0c35560d427dcbf81b}{%
+           family={Lundeen},
+           familyi={L\bibinitperiod},
+           given={J.\bibnamedelimi S.},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{4ff2a88de79a4047b7b8ebc0485262e0}
+      \strng{fullhash}{016a692f5fe47af1e899893252fa7349}
+      \strng{fullhashraw}{016a692f5fe47af1e899893252fa7349}
+      \strng{bibnamehash}{016a692f5fe47af1e899893252fa7349}
+      \strng{authorbibnamehash}{016a692f5fe47af1e899893252fa7349}
+      \strng{authornamehash}{4ff2a88de79a4047b7b8ebc0485262e0}
+      \strng{authorfullhash}{016a692f5fe47af1e899893252fa7349}
+      \strng{authorfullhashraw}{016a692f5fe47af1e899893252fa7349}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{042109}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{Physical Review A}
+      \field{title}{Optimal experiment design for quantum state tomography: Fair, precise, and minimal tomography}
+      \field{volume}{81}
+      \field{year}{2010}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.1103/PhysRevA.81.042109
+      \endverb
+      \verb{eprint}
+      \verb 0911.4310
+      \endverb
+    \endentry
+    \entry{smolin2012}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=5509489ab50cd678d68437275b870be5}{%
+           family={Smolin},
+           familyi={S\bibinitperiod},
+           given={John\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=13ffee31f58f6a53a6d6969d093862dc}{%
+           family={Gambetta},
+           familyi={G\bibinitperiod},
+           given={Jay\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=66a4586e0f679a1bc1a6ec09bf4e497b}{%
+           family={Smith},
+           familyi={S\bibinitperiod},
+           given={Graeme},
+           giveni={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{dd69e67fc82ccf96d3c720529d55d805}
+      \strng{fullhash}{dd69e67fc82ccf96d3c720529d55d805}
+      \strng{fullhashraw}{dd69e67fc82ccf96d3c720529d55d805}
+      \strng{bibnamehash}{dd69e67fc82ccf96d3c720529d55d805}
+      \strng{authorbibnamehash}{dd69e67fc82ccf96d3c720529d55d805}
+      \strng{authornamehash}{dd69e67fc82ccf96d3c720529d55d805}
+      \strng{authorfullhash}{dd69e67fc82ccf96d3c720529d55d805}
+      \strng{authorfullhashraw}{dd69e67fc82ccf96d3c720529d55d805}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{070502}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{Physical Review Letters}
+      \field{title}{Efficient Method for Computing the Maximum-Likelihood Quantum State from Measurements with Additive Gaussian Noise}
+      \field{volume}{108}
+      \field{year}{2012}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.1103/PhysRevLett.108.070502
+      \endverb
+      \verb{eprint}
+      \verb 1106.5458
+      \endverb
+    \endentry
+    \entry{ziman2001}{online}{}{}
+      \name{author}{6}{}{%
+        {{hash=67ae804daaa56fc575b721681abca2e9}{%
+           family={Ziman},
+           familyi={Z\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=8046605ec60a36171be4595ba4888f82}{%
+           family={Stelmachovic},
+           familyi={S\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=b16f7ba77df11e225c65d2a309421aaa}{%
+           family={Buzek},
+           familyi={B\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=acbea24b4b75a7dc9a7174174ee7b820}{%
+           family={Hillery},
+           familyi={H\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=9b511e54b105e4dfdd00007ae756f494}{%
+           family={Scarani},
+           familyi={S\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=6c7d3bafdfe6e75582eb9c11259e7402}{%
+           family={Gisin},
+           familyi={G\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{848b61e312db968e2ff34c00bb50d646}
+      \strng{fullhash}{ed4e48425f9bf5b57ac74d66b67209cf}
+      \strng{fullhashraw}{ed4e48425f9bf5b57ac74d66b67209cf}
+      \strng{bibnamehash}{ed4e48425f9bf5b57ac74d66b67209cf}
+      \strng{authorbibnamehash}{ed4e48425f9bf5b57ac74d66b67209cf}
+      \strng{authornamehash}{848b61e312db968e2ff34c00bb50d646}
+      \strng{authorfullhash}{ed4e48425f9bf5b57ac74d66b67209cf}
+      \strng{authorfullhashraw}{ed4e48425f9bf5b57ac74d66b67209cf}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{note}{Original partial-swap formulation; arXiv version inspected}
+      \field{title}{Quantum homogenization}
+      \field{year}{2001}
+      \field{dateera}{ce}
+      \verb{eprint}
+      \verb quant-ph/0110164
+      \endverb
+    \endentry
+    \entry{nistHyperfine}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=ef9cb61878e61d434507444346b29d1a}{%
+           family={{National Institute of Standards and Technology}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{fullhash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{fullhashraw}{ef9cb61878e61d434507444346b29d1a}
+      \strng{bibnamehash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{authorbibnamehash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{authornamehash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{authorfullhash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{authorfullhashraw}{ef9cb61878e61d434507444346b29d1a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Hydrogen and hydrogen-like ions subsection}
+      \field{title}{Atomic Spectroscopy: Atomic States, Shells, and Configurations}
+      \field{urlday}{11}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.nist.gov/pml/atomic-spectroscopy-compendium-basic-ideas-notation-data-and-formulas/atomic-spectroscopy-10
+      \endverb
+      \verb{url}
+      \verb https://www.nist.gov/pml/atomic-spectroscopy-compendium-basic-ideas-notation-data-and-formulas/atomic-spectroscopy-10
+      \endverb
+    \endentry
+    \entry{shieldsAtomic}{unpublished}{}{}
+      \name{author}{1}{}{%
+        {{hash=e9d5bb1585b403f899a1bd58dae8284f}{%
+           family={Shields},
+           familyi={S\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{fullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{fullhashraw}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{bibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorbibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authornamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorfullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorfullhashraw}{e9d5bb1585b403f899a1bd58dae8284f}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{1}
+      \field{month}{10}
+      \field{note}{Source edition 1.1; unpublished project manuscript; effective operator and calibration context}
+      \field{title}{Relational Information Time: Exact Copy Dynamics, Spinorial Completion, and Atomic Frequency Ratios}
+      \field{year}{2026}
+      \field{dateera}{ce}
+    \endentry
+    \entry{hoeffding1963}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=26d3c01664dc4b0c60afbdf4153437e2}{%
+           family={Hoeffding},
+           familyi={H\bibinitperiod},
+           given={Wassily},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{26d3c01664dc4b0c60afbdf4153437e2}
+      \strng{fullhash}{26d3c01664dc4b0c60afbdf4153437e2}
+      \strng{fullhashraw}{26d3c01664dc4b0c60afbdf4153437e2}
+      \strng{bibnamehash}{26d3c01664dc4b0c60afbdf4153437e2}
+      \strng{authorbibnamehash}{26d3c01664dc4b0c60afbdf4153437e2}
+      \strng{authornamehash}{26d3c01664dc4b0c60afbdf4153437e2}
+      \strng{authorfullhash}{26d3c01664dc4b0c60afbdf4153437e2}
+      \strng{authorfullhashraw}{26d3c01664dc4b0c60afbdf4153437e2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the American Statistical Association}
+      \field{number}{301}
+      \field{title}{Probability Inequalities for Sums of Bounded Random Variables}
+      \field{volume}{58}
+      \field{year}{1963}
+      \field{dateera}{ce}
+      \field{pages}{13\bibrangedash 30}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1080/01621459.1963.10500830
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

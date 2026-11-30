@@ -1,0 +1,51 @@
+{
+  "document": "PUB03 working verification supplement 0.1n",
+  "status": "rendered_and_structurally_checked; all eleven numbered PUB03 results Lean checked, including both clauses of Proposition 9.1",
+  "created_utc": "2026-10-13T03:09:13.559851+00:00",
+  "preserved_source": "/home/joe/Work/continuance-proof-packages/sources/PUB03/source/supplement.tex",
+  "preserved_source_sha256": "d80d1994c8ccaf9df2936c77c3abf032cce677cfe769d5e58afe22efe505ffd6",
+  "derived_source": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-13-lean91/workspace/supplement.tex",
+  "derived_source_sha256": "2fbbb5e343cb6291b77bd770cdc2e0a2148a1120f5f0a97817f38abd69f22f7d",
+  "derived_source_patch": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-13-lean91/working-supplement.patch",
+  "derived_source_patch_sha256": "251e3495936bbaa96ad2f71124bd72a6f3c1b9eaefc0c9b72727fcc26d24f847",
+  "parent_pdf": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working manuscript 2026-10-12.pdf",
+  "parent_pdf_sha256": "ec8cec6aac57a1a765da7b96e422f91e4fbaf43a60cbc6985b641457e8d006d2",
+  "supplement_pdf": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working supplement 2026-10-13-lean91.pdf",
+  "supplement_pdf_sha256": "31750b89244b1f0d3505d10af01e1cad0a3f93a6d70f16b8f9a99607adaf2859",
+  "preserved_prior_working_supplement": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working supplement 2026-10-13-lean82.pdf",
+  "preserved_prior_working_supplement_sha256": "a09f1f11dd1860248ec280ac97a0addc9ae9efd2c2258e59f7cd07eeac550ee3",
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17"
+  },
+  "build_command": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH /home/joe/.local/bin/tectonic -C --keep-logs --keep-intermediates -o .. supplement.tex > ../tectonic-build-output.log 2>&1",
+  "checks": {
+    "six_pages": true,
+    "complete_status_notice": true,
+    "proposition_9_1_complete_clause_explicit": true,
+    "parent_hash_in_pdf": true,
+    "bibliography_present": true,
+    "undefined_references": false,
+    "undefined_citations": false,
+    "empty_bibliography": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "all_six_pages_contact_sheet_reviewed": true
+  },
+  "limitations": [
+    "PDF rendering and status notice do not prove mathematical correctness.",
+    "Independent mathematical review and physical measurement validation remain open.",
+    "Actual full-page Obsidian visual QA remains open."
+  ],
+  "proof_receipt_at_build": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-13-lean91/PROOF_RECEIPT_AT_BUILD.json",
+  "proof_receipt_at_build_sha256": "7fe102cdb8e4699a8c068d8eed275bf3159b541b2e2e66fb27dec9a8d4bf3825",
+  "formal_coverage_at_build": {
+    "PUB03_checked": 11,
+    "PUB03_partial": 0,
+    "PUB03_pending": 0,
+    "seven_paper_checked": 27,
+    "seven_paper_partial": 0,
+    "seven_paper_pending": 39,
+    "PUB03_supporting_checked": 1
+  }
+}

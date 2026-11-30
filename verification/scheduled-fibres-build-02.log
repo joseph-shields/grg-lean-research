@@ -1,0 +1,15 @@
+⚠ [1900/1902] Built Continuance.ScheduledRecovery.Fibres (1.5s)
+warning: Continuance/ScheduledRecovery/Fibres.lean:53:0: automatically included section variable(s) unused in theorem `Continuance.ScheduledRecovery.gcd_annihilator`:
+  [NeZero modulus]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero modulus] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Continuance/ScheduledRecovery/Fibres.lean:103:0: automatically included section variable(s) unused in theorem `Continuance.ScheduledRecovery.lag_record_kernel`:
+  [NeZero modulus]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero modulus] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [1901/1902] Built Continuance (1.0s)
+Build completed successfully (1902 jobs).

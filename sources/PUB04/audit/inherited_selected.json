@@ -1,0 +1,52 @@
+{
+  "scope": "Selected unchanged Pass04 methods, not all original ancestral suites",
+  "started_utc": "2026-10-10T23:27:14.699928+00:00",
+  "finished_utc": "2026-10-10T23:27:15.326922+00:00",
+  "elapsed_seconds": 0.6269924349999201,
+  "methods": [
+    "test_01_graph_from_integer_roots",
+    "test_02_exact_projector_algebra",
+    "test_03_positive_pair_preparations",
+    "test_04_exact_single_mode_isolation",
+    "test_05_maximum_symmetric_contrast",
+    "test_06_exact_finite_pinning",
+    "test_07_pinning_map_direct_matrix",
+    "test_08_pinning_eigenvector",
+    "test_09_hidden_modes_remain_under_finite_pinning",
+    "test_10_exterior_spherical_convolution",
+    "test_11_two_distance_recovery",
+    "test_12_exact_range_constraints",
+    "test_13_broader_kinetic_countermodel",
+    "test_14_frozen_source_and_marginal_controls",
+    "test_15_preparation_leakage_is_detectable",
+    "test_16_sampling_variance",
+    "test_20_input_validation",
+    "test_21_relation_ensembles_preserve_marginals",
+    "test_22_exact_class_transform_and_covariance",
+    "test_23_direct_five_class_recovery",
+    "test_24_force_and_phase_use_same_filter"
+  ],
+  "methods_run": 21,
+  "passed": true,
+  "source_unchanged": true,
+  "source_sha256": {
+    "field_filters.py": "cab2f490cce347c09825bd81b088affc749947977ef35cdd3706959cedcdcb6c",
+    "verify_pass04.py": "6a920586a95bd10dfdc158818321c0431b9252196adb6b43a9518ce7244ba9e7"
+  },
+  "scopes": {
+    "roots": 240,
+    "ordered_pairs": 57600,
+    "exact_projector_products": 25,
+    "exact_nonnegative_pair_entries": 460800,
+    "exact_filter_mode_checks": 40,
+    "rational_pinning_preparations": 5,
+    "two_distance_mode_cases": 144,
+    "uniform_marginal_relation_classes": 5,
+    "five_class_transformation_cases": 9
+  },
+  "omitted": [
+    "17 stability thresholds",
+    "18 contact moment invariant",
+    "19 low-momentum confounding"
+  ]
+}

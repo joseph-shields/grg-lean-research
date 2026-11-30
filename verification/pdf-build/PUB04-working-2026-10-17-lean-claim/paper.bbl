@@ -1,0 +1,330 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global}
+    \entry{lancaster1958}{article}{}
+      \name{author}{1}{}{%
+        {{hash=ef3f3ba74d22aa7c68a5fd91b67fd952}{%
+           family={Lancaster},
+           familyi={L\bibinitperiod},
+           given={H.\bibnamedelimi O.},
+           giveni={H\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+      }
+      \strng{namehash}{ef3f3ba74d22aa7c68a5fd91b67fd952}
+      \strng{fullhash}{ef3f3ba74d22aa7c68a5fd91b67fd952}
+      \strng{bibnamehash}{ef3f3ba74d22aa7c68a5fd91b67fd952}
+      \strng{authorbibnamehash}{ef3f3ba74d22aa7c68a5fd91b67fd952}
+      \strng{authornamehash}{ef3f3ba74d22aa7c68a5fd91b67fd952}
+      \strng{authorfullhash}{ef3f3ba74d22aa7c68a5fd91b67fd952}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Annals of Mathematical Statistics}
+      \field{note}{Historical attribution; the accessed contemporary formulation is given by Szabłowski (2022)}
+      \field{number}{3}
+      \field{title}{The Structure of Bivariate Distributions}
+      \field{volume}{29}
+      \field{year}{1958}
+      \field{pages}{719\bibrangedash 736}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1214/aoms/1177706532
+      \endverb
+    \endentry
+    \entry{szablowski2022}{article}{}
+      \name{author}{1}{}{%
+        {{hash=11d977b7f89cadff63f38f01a1633c06}{%
+           family={Szabłowski},
+           familyi={S\bibinitperiod},
+           given={Paweł\bibnamedelima J.},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{11d977b7f89cadff63f38f01a1633c06}
+      \strng{fullhash}{11d977b7f89cadff63f38f01a1633c06}
+      \strng{bibnamehash}{11d977b7f89cadff63f38f01a1633c06}
+      \strng{authorbibnamehash}{11d977b7f89cadff63f38f01a1633c06}
+      \strng{authornamehash}{11d977b7f89cadff63f38f01a1633c06}
+      \strng{authorfullhash}{11d977b7f89cadff63f38f01a1633c06}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{19}
+      \field{journaltitle}{Positivity}
+      \field{title}{On positivity of orthogonal series and its applications in probability}
+      \field{volume}{26}
+      \field{year}{2022}
+      \verb{doi}
+      \verb 10.1007/s11117-022-00883-4
+      \endverb
+    \endentry
+    \entry{godsil2010}{online}{}
+      \name{author}{1}{}{%
+        {{hash=9f6f47abf5bc40b14b1f97987d145304}{%
+           family={Godsil},
+           familyi={G\bibinitperiod},
+           given={Chris},
+           giveni={C\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {University of Waterloo}%
+      }
+      \strng{namehash}{9f6f47abf5bc40b14b1f97987d145304}
+      \strng{fullhash}{9f6f47abf5bc40b14b1f97987d145304}
+      \strng{bibnamehash}{9f6f47abf5bc40b14b1f97987d145304}
+      \strng{authorbibnamehash}{9f6f47abf5bc40b14b1f97987d145304}
+      \strng{authornamehash}{9f6f47abf5bc40b14b1f97987d145304}
+      \strng{authorfullhash}{9f6f47abf5bc40b14b1f97987d145304}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{3}
+      \field{month}{6}
+      \field{note}{Author-hosted notes; Sections 1.3--1.5 and 3.1--3.2}
+      \field{title}{Association Schemes}
+      \field{urlday}{11}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{year}{2010}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.math.uwaterloo.ca/~cgodsil/pdfs/assoc2.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.math.uwaterloo.ca/~cgodsil/pdfs/assoc2.pdf
+      \endverb
+    \endentry
+    \entry{elfving1952}{article}{}
+      \name{author}{1}{}{%
+        {{hash=34384175dc8501cb4cfbc44876b2d9fb}{%
+           family={Elfving},
+           familyi={E\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{34384175dc8501cb4cfbc44876b2d9fb}
+      \strng{fullhash}{34384175dc8501cb4cfbc44876b2d9fb}
+      \strng{bibnamehash}{34384175dc8501cb4cfbc44876b2d9fb}
+      \strng{authorbibnamehash}{34384175dc8501cb4cfbc44876b2d9fb}
+      \strng{authornamehash}{34384175dc8501cb4cfbc44876b2d9fb}
+      \strng{authorfullhash}{34384175dc8501cb4cfbc44876b2d9fb}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Annals of Mathematical Statistics}
+      \field{number}{2}
+      \field{title}{Optimum Allocation in Linear Regression Theory}
+      \field{volume}{23}
+      \field{year}{1952}
+      \field{pages}{255\bibrangedash 262}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1214/aoms/1177729442
+      \endverb
+    \endentry
+    \entry{dette2009}{article}{}
+      \name{author}{2}{}{%
+        {{hash=fa3b766d0cbffb284ed8c09a487dcc08}{%
+           family={Dette},
+           familyi={D\bibinitperiod},
+           given={Holger},
+           giveni={H\bibinitperiod}}}%
+        {{hash=d962929274a7380db6b84a9fca03325c}{%
+           family={Holland-Letz},
+           familyi={H\bibinithyphendelim L\bibinitperiod},
+           given={Tim},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{c833db8a4439202bd628871942c90c13}
+      \strng{fullhash}{c833db8a4439202bd628871942c90c13}
+      \strng{bibnamehash}{c833db8a4439202bd628871942c90c13}
+      \strng{authorbibnamehash}{c833db8a4439202bd628871942c90c13}
+      \strng{authornamehash}{c833db8a4439202bd628871942c90c13}
+      \strng{authorfullhash}{c833db8a4439202bd628871942c90c13}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{The Annals of Statistics}
+      \field{number}{6B}
+      \field{title}{A geometric characterization of {$c$}-optimal designs for heteroscedastic regression}
+      \field{volume}{37}
+      \field{year}{2009}
+      \field{pages}{4088\bibrangedash 4103}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1214/09-AOS708
+      \endverb
+      \verb{eprint}
+      \verb 0911.3801
+      \endverb
+    \endentry
+    \entry{kan2005}{article}{}
+      \name{author}{2}{}{%
+        {{hash=b8d0a87c71743bc3652817625027d96a}{%
+           family={Kan},
+           familyi={K\bibinitperiod},
+           given={Nahomi},
+           giveni={N\bibinitperiod}}}%
+        {{hash=7025911bbe50077494c95a122763d187}{%
+           family={Shiraishi},
+           familyi={S\bibinitperiod},
+           given={Kiyoshi},
+           giveni={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{b43d41ce67c83fbcb37c0fda386d6bf5}
+      \strng{fullhash}{b43d41ce67c83fbcb37c0fda386d6bf5}
+      \strng{bibnamehash}{b43d41ce67c83fbcb37c0fda386d6bf5}
+      \strng{authorbibnamehash}{b43d41ce67c83fbcb37c0fda386d6bf5}
+      \strng{authornamehash}{b43d41ce67c83fbcb37c0fda386d6bf5}
+      \strng{authorfullhash}{b43d41ce67c83fbcb37c0fda386d6bf5}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{112301}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{Journal of Mathematical Physics}
+      \field{title}{Divergences in quantum electrodynamics on a graph}
+      \field{volume}{46}
+      \field{year}{2005}
+      \verb{doi}
+      \verb 10.1063/1.2109687
+      \endverb
+      \verb{eprint}
+      \verb hep-th/0409268
+      \endverb
+    \endentry
+    \entry{shieldsSource}{unpublished}{}
+      \name{author}{1}{}{%
+        {{hash=e9d5bb1585b403f899a1bd58dae8284f}{%
+           family={Shields},
+           familyi={S\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{fullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{bibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorbibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authornamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorfullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \field{extraname}{1}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{20}
+      \field{month}{9}
+      \field{note}{Unpublished research manuscript; source snapshot included in the author-review package}
+      \field{title}{Source Selection and Range Tests in an {$E_8$}-Indexed Gauge Theory}
+      \field{year}{2026}
+      \field{dateera}{ce}
+    \endentry
+    \entry{shieldsStability}{unpublished}{}
+      \name{author}{1}{}{%
+        {{hash=e9d5bb1585b403f899a1bd58dae8284f}{%
+           family={Shields},
+           familyi={S\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{fullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{bibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorbibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authornamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorfullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \field{extraname}{2}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{20}
+      \field{month}{9}
+      \field{note}{Unpublished research manuscript; inherited spectral results, not new results of this paper}
+      \field{title}{Stability and Low-Energy Signatures of an {$E_8$}-Indexed Abelian Gauge Theory}
+      \field{year}{2026}
+      \field{dateera}{ce}
+    \endentry
+    \entry{shieldsPass04}{unpublished}{}
+      \name{author}{1}{}{%
+        {{hash=e9d5bb1585b403f899a1bd58dae8284f}{%
+           family={Shields},
+           familyi={S\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{fullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{bibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorbibnamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authornamehash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \strng{authorfullhash}{e9d5bb1585b403f899a1bd58dae8284f}
+      \field{extraname}{3}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{10}
+      \field{month}{10}
+      \field{note}{Continuance research Pass04, version 0.1; source snapshot and selected unchanged checks included}
+      \field{title}{Separating the Field Modes by Retaining the Relation between Sources}
+      \field{year}{2026}
+      \field{dateera}{ce}
+    \endentry
+    \entry{aimE8}{online}{}
+      \name{author}{1}{}{%
+        {{hash=e63431edb412597fa0a5afa7c5a5dbd6}{%
+           family={{American Institute of Mathematics}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{e63431edb412597fa0a5afa7c5a5dbd6}
+      \strng{fullhash}{e63431edb412597fa0a5afa7c5a5dbd6}
+      \strng{bibnamehash}{e63431edb412597fa0a5afa7c5a5dbd6}
+      \strng{authorbibnamehash}{e63431edb412597fa0a5afa7c5a5dbd6}
+      \strng{authornamehash}{e63431edb412597fa0a5afa7c5a5dbd6}
+      \strng{authorfullhash}{e63431edb412597fa0a5afa7c5a5dbd6}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Canonical coordinate definition of the 240-root system}
+      \field{title}{What is {$E_8$}?}
+      \field{urlday}{11}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://aimath.org/e8/e8.html
+      \endverb
+      \verb{url}
+      \verb https://aimath.org/e8/e8.html
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

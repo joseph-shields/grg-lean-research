@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/home/joe/Work/continuance-proof-packages/tools/verify.py", line 184, in <module>
+    main()
+    ~~~~^^
+  File "/home/joe/Work/continuance-proof-packages/tools/verify.py", line 158, in main
+    nav = navigation()
+  File "/home/joe/Work/continuance-proof-packages/tools/verify.py", line 79, in navigation
+    raise RuntimeError("Reading/navigation check failed:\n" + "\n".join(errors))
+RuntimeError: Reading/navigation check failed:
+PUB02 - Scheduled Scalar Recovery and Error Correction for Modular Recurrences.md: unconverted ASCII table
+PUB04 - Positive Source-Pair Preparations for Separating Screened Field Responses.md: unconverted ASCII table
+PUB05 - Two-Spin State Reconstruction from One-Spin Readout.md: unconverted ASCII table
+PUB06 - Quadrupole Recovery from Orbital Precession.md: unconverted ASCII table
+PUB02 - Verification Supplement.md: unconverted ASCII table
+PUB03 - Verification Supplement.md: unconverted ASCII table
+PUB04 - Verification Supplement.md: unconverted ASCII table
+PUB05 - Verification Supplement.md: unconverted ASCII table
+PUB06 - Verification Supplement.md: unconverted ASCII table

@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB02 - Sorted labelled recovery bridge proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB02 — sorted labelled recovery bridge</h1>
+<p><strong>Frozen claim:</strong> Theorem 2.2 proof, <code>sources/PUB02/source/paper.tex</code> lines 139–153. <strong>Supplied code:</strong> <code>sources/PUB02/code/recovery.py</code>, <code>recover_exact</code> lines 113–128. The Lean file is <code>Continuance/ScheduledRecovery/LabelledScheduleBridge.lean</code>. Source paper and Python remain frozen.</p>
+<h2>From caller order to earliest-time lags</h2>
+<p>After validation, the source reduces each reading modulo $q$, zips each value with its acquisition time, and sorts the <strong>whole</strong> $(t,y)$ pairs. Lean's <code>sorted_labelled_nonempty</code> proves a validated nonempty word still has a first pair after sorting. <code>sorted_labelled_first_le_tail</code> proves that pair's time $t_0$ is no later than any remaining time. The remaining lags $h_i=t_i-t_0$ are therefore nonnegative and satisfy $h_i+t_0=t_i$ exactly.</p>
+<p><code>lagsFromLabelled</code> constructs those lags; <code>recordFromLabelled</code> stores the first value and every later value at matching finite indices. <code>fits_labelled_iff_schedule_record</code> proves that a state fits <strong>every sorted labelled pair</strong> exactly when its mathematical <code>scheduleRecord</code> equals this stored record. <code>sorted_labelled_schedule_iff_caller_replay</code> combines that fact with the earlier permutation proof: equality of the scheduled record is equivalent to replaying every reading in the caller's <strong>original order</strong>.</p>
+<h2>Three outcomes after successful validation</h2>
+<p><code>runValidatedScheduledOutcome</code> is a pure typed function that sorts the canonical labelled word and invokes the checked three-outcome scheduled inverse on its earliest-time/lag record. Its <code>none</code> case makes the function total on manually constructed empty requests; <code>validated_run_has_outcome</code> proves this case cannot occur after successful validation.</p>
+<table>
+<thead>
+<tr>
+<th>Mathematical condition for a successfully validated request</th>
+<th>Checked result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\gcd(q,A_{h_1},\ldots,A_{h_r})\ne1$</td>
+<td><code>validated_run_ambiguous</code>: ambiguity is reported before consistency.</td>
+</tr>
+<tr>
+<td>Gcd one, and some state generates all caller-order readings</td>
+<td><code>validated_run_attained</code>: the exact generating state is returned.</td>
+</tr>
+<tr>
+<td>Gcd one, and no state generates all caller-order readings</td>
+<td><code>validated_run_inconsistent</code>: inconsistency is reported after replay.</td>
+</tr>
+<tr>
+<td>The runner returns state $x$</td>
+<td><code>validated_run_recovered_replays</code>: $x$ reproduces all caller-order readings.</td>
+</tr>
+</tbody>
+</table>
+<p><code>validated_request_sorted_pairs</code> connects the prior typed validator to this representation. The proofs are general for any finite validated list, positive modulus, and nonnegative acquisition times; they do not rely on the bounded Python test domain. The separately source-hashed independent finite audit compared 2,140 actual Python return/exception outcomes against all-state enumeration in its declared 240 settings.</p>
+<p><strong>Scope limit:</strong> this establishes the typed mathematical path from validated finite lists through sorting, Bézout recovery and complete replay. It does not formalize arbitrary Python object iteration, integer subclasses, exception text, or a Python interpreter refinement of every source operation. Standalone negative-input Bézout, distance/decoder implementation correspondence, independent software and mathematical review, and native Obsidian visual QA remain open. The frozen eleven PUB02 numbered results remain checked; the paper as a whole remains open.</p>
+<p>PUB02 package · Evidence map · Input contract · Outcome contract</p></body></html>

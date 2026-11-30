@@ -1,0 +1,5 @@
+Initial registry integration attempt, 2026-10-15 about 11:49 AEDT.
+python3 tools/lean_declarations.py: Prepared axiom audit for 2297 named public declarations.
+python3 tools/verify.py: RuntimeError: Missing audited declarations: PUB06/PLANE-KERNEL.
+Cause: the named planeComponentFintype instance was added to the claim's lean_declarations, but tools/lean_declarations.py does not enumerate instance declarations. The instance remains compiled and transitively covered by declarations that use it. Removed only that instance name from the audited-declaration list; a fresh full verifier run passed with 2297 audits.
+This file records the failed attempt retrospectively; the initial failure output was overwritten by the passing verifier log.

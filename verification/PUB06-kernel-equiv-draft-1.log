@@ -1,0 +1,7 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:889:2: error: Type mismatch: After simplification, term
+  hcomm
+ has type
+  Q *ᵥ (EuclideanSpace.equiv (Fin 3) ℝ) y ⬝ᵥ (EuclideanSpace.equiv (Fin 3) ℝ) x =
+    (EuclideanSpace.equiv (Fin 3) ℝ) y ⬝ᵥ Q *ᵥ (EuclideanSpace.equiv (Fin 3) ℝ) x
+but is expected to have type
+  y.ofLp ⬝ᵥ Q *ᵥ (EuclideanSpace.equiv (Fin 3) ℝ) x = Q *ᵥ (EuclideanSpace.equiv (Fin 3) ℝ) y ⬝ᵥ x.ofLp

@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB03 - Complete inverse proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB03 — complete shape-and-motion inverse</h1>
+<p><strong>Result:</strong> Theorem 3.2.
+<strong>Formal status:</strong> Lean checked under the displayed interval and shape model. This is a mathematical result; it does not certify a physical distance-measurement pipeline.</p>
+<h2>Statement and data</h2>
+<p>Let $I$ be a real interval with at least two times and let $t_0$ belong
+to $I$. The supplied Gram history $G(t)$ is positive definite and
+entrywise $C^2$. Write $H=G&#x27;$ and $K=H&#x27;$, with derivatives taken from
+within $I$ at an included endpoint. Choose a constant skew matrix $W$
+and an initial matrix $X_0$ with $X_0^TX_0=G(t_0)$. Define</p>
+<p>$$A(t)=\tfrac12 G(t)^{-1}(H(t)+W), \qquad X&#x27;(t)=X(t)A(t), \qquad X(t₀)=X₀.$$</p>
+<p>The conclusion is a unique $C^2$ lift $X$ on $I$. It has $X^TX=G$,
+is invertible, has skew record $X^TX&#x27;-X&#x27;^TX=W$, and defines a
+continuous symmetric tide $T=-X&#x27;&#x27;X^{-1}$ satisfying $X&#x27;&#x27;=-TX$.
+Every compatible invertible Jacobi motion arises from its own constant
+$W$. For fixed $G$ and $W$, two initial square roots differ throughout
+$I$ by one constant orthogonal left factor.</p>
+<h2>Checked proof</h2>
+<h3>1. Bind the shape data.</h3>
+<p>A non-singleton interval has unique within-interval derivatives. Entrywise C² regularity gives continuous G, H and K and the exact matrix derivatives G′=H and H′=K. Positive definiteness gives symmetry and a nonzero determinant at every time. Differentiating equal off-diagonal entries shows H is symmetric.</p>
+<h3>2. Differentiate the forced coefficient.</h3>
+<p>The determinant is a finite sum of products of entries. Each adjugate entry is another such determinant with one constant row. The inverse-entry identity $(G^{-1})_{ij}=(det G)^{-1}(adj G)_{ij}$ therefore makes G⁻¹ entrywise C¹. Since H is C¹, A is C¹. This proof stays in the entrywise matrix topology used by the ODE construction.</p>
+<h3>3. Construct the lift and its acceleration.</h3>
+<p>Compatible compact solutions of X′=XA assemble on the entire order-connected interval, including one-sided derivatives at included endpoints. Compact uniqueness gives one solution from X₀. The matrix product rule gives</p>
+<p>$$X&#x27;&#x27;=(XA)A+XA&#x27;.$$</p>
+<p>The right-hand side is continuous. The within-interval C² criterion then proves every entry of X is C².</p>
+<h3>4. Recover both observable channels.</h3>
+<p>For $D=X^TX$, differentiation gives $D&#x27;=A^TD+DA$. The coefficient
+identities give $G&#x27;=A^TG+GA$ and $GA-A^TG=W$. Forward and backward
+compact uniqueness from $D(t_0)=G(t_0)$ gives $D=G$ at every time of
+$I$. Positive-definite $D$ makes $X$ invertible. Substituting $X&#x27;=XA$
+into the skew pairing gives $X^TX&#x27;-X&#x27;^TX=W$.</p>
+<h3>5. Recover the tide.</h3>
+<p>Constancy of $W$ and the two checked derivatives of $X$ imply
+$X^TX&#x27;&#x27;=X&#x27;&#x27;^TX$. Invertibility transfers this symmetry to
+$T=-X&#x27;&#x27;X^{-1}$. Continuity of $X&#x27;&#x27;$ and $X^{-1}$ makes $T$
+continuous. Matrix inverse identities give $X&#x27;&#x27;=-TX$.</p>
+<h3>6. Prove the converse.</h3>
+<p>A compatible Jacobi motion has constant skew pairing by Lemma 3.1.
+Differentiating its Gram identity yields $H=X^TX&#x27;+X&#x27;^TX$. Adding the
+measured skew identity gives $X^TX&#x27;=(H+W)/2$, so invertibility forces
+$X&#x27;=XA$. The checked interval uniqueness theorem makes that motion
+equal to the reconstructed lift with the same initial matrix.</p>
+<h3>7. Fix the axis ambiguity.</h3>
+<p>If $X_0$ and $Y_0$ have the same Gram matrix, $O=Y_0X_0^{-1}$
+satisfies $O^TO=I$. The motion $OX$ solves the same right-linear
+equation as $Y$ and has the same initial value. Interval uniqueness
+proves $Y(t)=OX(t)$ for every $t$ in $I$.</p>
+<h2>Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Manuscript clause</th>
+<th>Principal checked declarations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C² shape and endpoint data</td>
+<td><code>canonical_gram_data_of_entrywise_C2</code>, <code>gram_history_second_data_of_entrywise_C2</code></td>
+</tr>
+<tr>
+<td>C¹ inverse and forced coefficient</td>
+<td><code>matrix_det_contDiffOn_of_entries</code>, <code>matrix_adjugate_entry_contDiffOn_of_entries</code>, <code>matrix_inverse_entry_contDiffOn_of_entries</code>, <code>shape_lift_coefficient_C1_data_of_entrywise_C2</code></td>
+</tr>
+<tr>
+<td>Unique first-order solution</td>
+<td><code>shape_lift_exists_on_ordConnected_of_entrywise_C2</code>, <code>shape_lift_unique_on_ordConnected_of_entrywise_C2</code></td>
+</tr>
+<tr>
+<td>Lift C² and acceleration</td>
+<td><code>right_linear_ode_C2_of_C1_coefficient</code>, <code>shape_lift_C2_of_entrywise_C2</code></td>
+</tr>
+<tr>
+<td>Global Gram, invertibility and prescribed W</td>
+<td><code>shape_lift_exists_with_observables_of_entrywise_C2</code></td>
+</tr>
+<tr>
+<td>Continuous symmetric tide and Jacobi equation</td>
+<td><code>shape_lift_tide_of_entrywise_C2</code>, <code>reconstructed_tide_continuous_symmetric</code></td>
+</tr>
+<tr>
+<td>Complete forward package</td>
+<td><code>complete_shape_skew_inverse_forward</code></td>
+</tr>
+<tr>
+<td>Jacobi converse</td>
+<td><code>jacobi_motion_equals_reconstructed_lift</code></td>
+</tr>
+<tr>
+<td>Constant orthogonal left factor</td>
+<td><code>shape_lift_fixed_orthogonal_factor_of_entrywise_C2</code></td>
+</tr>
+</tbody>
+</table>
+<p>Formal source files are under <code>Continuance/TidalReconstruction/</code>; the named declarations are indexed in <code>claim-registry.json</code>. The current build and transitive axiom audit are recorded in <code>verification/current-proof-receipt.json</code>. The theorem status applies to the working manuscript's stated mathematical data class. Independent specialist review, actual Obsidian full-page visual QA and physical measurement validation remain separate work.</p>
+<p>Conserved pairing · PUB03 package · Evidence labels</p></body></html>

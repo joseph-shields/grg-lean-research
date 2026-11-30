@@ -1,0 +1,19 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:126:4: error: Tactic `assumption` failed
+
+n : Type u_1
+inst✝ : Fintype n
+A B : Matrix n n ℝ
+hA : A ∈ {A | Aᵀ = A}
+hB : B ∈ {A | Aᵀ = A}
+⊢ Aᵀ + Bᵀ = A + B
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:129:4: error: Tactic `assumption` failed
+
+n : Type u_1
+inst✝ : Fintype n
+c : ℝ
+A : Matrix n n ℝ
+hA : A ∈ {A | Aᵀ = A}
+⊢ c • Aᵀ = c • A
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:158:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`

@@ -1,0 +1,33 @@
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:85:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  fun phi => Real.sin theta * (F (sphericalPoint theta phi) + G (sphericalPoint theta phi))
+in the target expression
+  (fun x => ∫ (phi : ℝ) in 0..2 * Real.pi, Real.sin x * (fun n => F n + G n) (sphericalPoint x phi)) theta =
+    (fun x =>
+        (∫ (phi : ℝ) in 0..2 * Real.pi, Real.sin x * F (sphericalPoint x phi)) +
+          ∫ (phi : ℝ) in 0..2 * Real.pi, Real.sin x * G (sphericalPoint x phi))
+      theta
+
+F G : Vector3 → ℝ
+hF : Continuous F
+hG : Continuous G
+hinner :
+  ∀ (H : Vector3 → ℝ),
+    Continuous H →
+      ∀ (theta : ℝ),
+        IntervalIntegrable (fun phi => Real.sin theta * H (sphericalPoint theta phi)) volume 0 (2 * Real.pi)
+houterF :
+  IntervalIntegrable (fun theta => ∫ (phi : ℝ) in 0..2 * Real.pi, Real.sin theta * F (sphericalPoint theta phi)) volume
+    0 Real.pi
+houterG :
+  IntervalIntegrable (fun theta => ∫ (phi : ℝ) in 0..2 * Real.pi, Real.sin theta * G (sphericalPoint theta phi)) volume
+    0 Real.pi
+theta : ℝ
+a✝ : theta ∈ uIcc 0 Real.pi
+heq :
+  (fun phi => Real.sin theta * (F (sphericalPoint theta phi) + G (sphericalPoint theta phi))) = fun phi =>
+    Real.sin theta * F (sphericalPoint theta phi) + Real.sin theta * G (sphericalPoint theta phi)
+⊢ (fun x => ∫ (phi : ℝ) in 0..2 * Real.pi, Real.sin x * (fun n => F n + G n) (sphericalPoint x phi)) theta =
+    (fun x =>
+        (∫ (phi : ℝ) in 0..2 * Real.pi, Real.sin x * F (sphericalPoint x phi)) +
+          ∫ (phi : ℝ) in 0..2 * Real.pi, Real.sin x * G (sphericalPoint x phi))
+      theta

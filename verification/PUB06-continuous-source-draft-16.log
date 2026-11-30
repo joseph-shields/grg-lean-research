@@ -1,0 +1,41 @@
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:120:14: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:129:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:133:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:151:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:219:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:297:4: warning: Unused tactic linter: `change
+  M / (4 * Real.pi) * solidAngleIntegral obs +
+      M / (4 * Real.pi) * epsilon * solidAngleIntegral (fun n => (n ⬝ᵥ (A *ᵥ n)) * obs n) =
+    _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:336:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:385:14: error: expected token
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:379:22: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Norm Tensor3
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:384:28: error: unsolved goals
+case hi
+A : Tensor3
+n : Vector3
+hunit : n ⬝ᵥ n = 1
+x : EuclideanSpace ℝ (Fin 3) := (EuclideanSpace.equiv (Fin 3) ℝ).symm n
+hxn : x.ofLp = n
+⊢ sorry
+
+A : Tensor3
+n : Vector3
+hunit : n ⬝ᵥ n = 1
+x : EuclideanSpace ℝ (Fin 3) := (EuclideanSpace.equiv (Fin 3) ℝ).symm n
+hxn : x.ofLp = n
+hi : sorry
+⊢ ‖x‖ ^ 2 = 1
+Continuance/OrbitalQuadrupole/ContinuousSource.lean:379:29: error: unsolved goals
+A : Tensor3
+n : Vector3
+hunit : n ⬝ᵥ n = 1
+x : EuclideanSpace ℝ (Fin 3) := (EuclideanSpace.equiv (Fin 3) ℝ).symm n
+hxn : x.ofLp = n
+hsq : ‖x‖ ^ 2 = 1
+⊢ |n ⬝ᵥ A *ᵥ n| ≤ sorry

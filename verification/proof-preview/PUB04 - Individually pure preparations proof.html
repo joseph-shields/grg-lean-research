@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB04 - Individually pure preparations proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB04 — individually pure preparations</h1>
+<p><strong>Result:</strong> Proposition 4.2.
+<strong>Formal status:</strong> Lean checked for the exact five-class response table stated in the manuscript, in <code>Continuance/SourcePairFiltering/PurePreparations.lean</code>. The separate identification of that table with projectors of the concrete 240-root graph remains an open supporting binding under Proposition 4.1.</p>
+<h2>What “pure” means here</h2>
+<p>A class probability vector $p=(p_s)$ is required to have mean $F_0+\gamma F_l$ for <strong>every</strong> real spectral coefficient vector $F$, where the class response is $Y_s=\sum_m c_m(s)F_m$ and $l$ is one of the four nonconstant rows. Requiring the identity for every $F$ fixes the entire coefficient vector of the response. It is stronger than matching one measured response.</p>
+<p>The source formula is</p>
+<p>$$p_s=w_s\left(1+\frac{\gamma c_l(s)}{d_l}\right),\qquad w_s=\frac{n_s}{240}.$$</p>
+<p>Lean checks the exact dual-column identity of the printed five-by-five table. It then recovers <strong>any</strong> class vector from its five response moments, so a vector with the required response must equal the displayed $p$. Conversely, substituting the displayed $p$ gives $F_0+\gamma F_l$ for every $F$. The five probabilities always sum to one; nonnegativity determines feasibility.</p>
+<h2>Sharp nonnegative range</h2>
+<p>Each $w_s$ is strictly positive. The same-label class has $c_l(2)=d_l$, so its probability requires $1+\gamma\geq0$, or $\gamma\geq-1$. The most negative class coefficient gives the upper bound. Lean checks the minimum entry in each table row and proves that <strong>all five</strong> class probabilities are nonnegative exactly when</p>
+<p>$$-1\leq\gamma\leq-\frac{d_l}{\min_s c_l(s)}.$$</p>
+<table>
+<thead>
+<tr>
+<th>Level $l$</th>
+<th style="text-align: right;">$d_l$</th>
+<th style="text-align: right;">$\min_s c_l(s)$</th>
+<th>Exact feasible interval</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>28</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">−8</td>
+<td>$[-1,1]$</td>
+</tr>
+<tr>
+<td>48</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">−5</td>
+<td>$[-1,7]$</td>
+</tr>
+<tr>
+<td>58</td>
+<td style="text-align: right;">112</td>
+<td style="text-align: right;">−112</td>
+<td>$[-1,1]$</td>
+</tr>
+<tr>
+<td>60</td>
+<td style="text-align: right;">84</td>
+<td style="text-align: right;">−6</td>
+<td>$[-1,14]$</td>
+</tr>
+</tbody>
+</table>
+<p><code>individually_pure_preparations</code> combines uniqueness, response, normalization and the exact interval. This is a statement about finite class mixtures and the printed response table. It does not assert that a laboratory source can realize a chosen mixture, and it does not resolve Proposition 4.1's graph-projector table binding. The manuscript's broader two-preparation contrast problem is a later theorem.</p>
+<p>PUB04 package · Evidence labels</p></body></html>

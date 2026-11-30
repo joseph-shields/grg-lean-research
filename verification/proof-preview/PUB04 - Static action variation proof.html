@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB04 - Static action variation proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB04 — static action variation</h1>
+<p><strong>Source:</strong> current working PUB04 <code>paper.tex</code>, lines 57–68. <strong>Formal status:</strong> the variational derivation of the displayed static operator is Lean checked for smooth finite-component fields and ordinary sources under the explicit full-space integrability conditions below. The point-source Green equation is a separate distributional result in Proposition 2.1.</p>
+<p>Numbered results · Source-line map · Point-source scope</p>
+<h2>What the action says</h2>
+<p>For a symmetric graph Laplacian $L$, set $Z=I+\eta L$. On ordinary three-dimensional Euclidean space, the paper writes</p>
+<p>$$
+S[\Phi]=\frac12\int_{\mathbb R^3}
+\left[\sum_{a=1}^{3}(\partial_a\Phi)^TZ(\partial_a\Phi)
++\mu^2\Phi^TL\Phi-2j^T\Phi\right]d^3x.
+$$</p>
+<p>Let $h$ be a smooth compactly supported variation of every internal component. The base action and the first two variation coefficients are assumed integrable. These are the conditions under which the full-space integral and its derivative at $t=0$ are defined in this proof. Lean checks the exact quadratic expansion of $S[\Phi+th]$ and hence its first derivative:</p>
+<p>$$
+\left.\frac{d}{dt}S[\Phi+th]\right|_{t=0}
+=\int_{\mathbb R^3}\left[\sum_a(\partial_a h)^TZ(\partial_a\Phi)
++\mu^2 h^TL\Phi-j^Th\right]d^3x.
+$$</p>
+<p><code>StaticActionVariation.lean</code> proves this for any finite number of internal components and spatial directions. Symmetry of $L$ gives symmetry of $Z$ and combines the two cross terms. No positivity of $\mu$ or $\eta$ is needed for this algebra.</p>
+<h2>Boundary term and field equation</h2>
+<p><code>StaticActionSpatialIBP.lean</code> uses <strong>actual Euclidean derivatives</strong> of the component fields. A compactly supported test kills the boundary term in each spatial direction. Lean proves the scalar directional integration-by-parts identity, lifts it through the finite matrix and three spatial directions, and identifies the sum of second directional derivatives with Mathlib's Euclidean Laplacian. The result is</p>
+<p>$$
+\left.\frac{d}{dt}S[\Phi+th]\right|_{t=0}
+=\int_{\mathbb R^3}h^T\bigl[-Z\nabla^2\Phi+\mu^2L\Phi-j\bigr]d^3x.
+$$</p>
+<p>For every admitted compact test, Lean proves that stationarity is <strong>equivalent to the weak field equation</strong> for exactly the operator printed in the paper. If the residual is continuous, Lean also uses the compact-test fundamental lemma componentwise to conclude the pointwise equation at every spatial point. This latter conclusion applies to ordinary sufficiently regular sources; it does not reinterpret a Dirac point source as a continuous function. The distributional point Green proof remains separate.</p>
+<p>The field equation is the adopted static model. This variation establishes its mathematical origin from the written quadratic action; it does not derive the Abelian gauge interpretation, source actuation, loop effects or backreaction.</p></body></html>

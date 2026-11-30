@@ -1,0 +1,26 @@
+AlgEquiv.ofAlgHom.{uR, uA₁, uA₂} {R : Type uR} {A₁ : Type uA₁} {A₂ : Type uA₂} [CommSemiring R] [Semiring A₁]
+  [Semiring A₂] [Algebra R A₁] [Algebra R A₂] (f : A₁ →ₐ[R] A₂) (g : A₂ →ₐ[R] A₁) (h₁ : f.comp g = AlgHom.id R A₂)
+  (h₂ : g.comp f = AlgHom.id R A₁) : A₁ ≃ₐ[R] A₂
+AdjoinRoot.eval₂_root.{u_1} {R : Type u_1} [CommRing R] (f : Polynomial R) :
+  Polynomial.eval₂ (AdjoinRoot.of f) (AdjoinRoot.root f) f = 0
+AdjoinRoot.liftAlgHom_root.{u_1, u_2, u_3} {R : Type u_1} {S : Type u_2} {T : Type u_3} [CommRing R] [CommRing S]
+  [CommRing T] [Algebra S R] [Algebra S T] (p : Polynomial R) (i : R →ₐ[S] T) (x : T)
+  (h : Polynomial.eval₂ (↑i) x p = 0) : (AdjoinRoot.liftAlgHom p i x h) (AdjoinRoot.root p) = x
+QuadraticAlgebra.lift.{u_2, u_3} {R : Type u_2} {a b : R} [CommSemiring R] {A : Type u_3} [Ring A] [Algebra R A] :
+  { u // u * u = a • 1 + b • u } ≃ (QuadraticAlgebra R a b →ₐ[R] A)
+verification/QuadraticProbe.lean:7:7: error(lean.unknownIdentifier): Unknown constant `QuadraticAlgebra.lift_apply`
+verification/QuadraticProbe.lean:8:7: error(lean.unknownIdentifier): Unknown constant `QuadraticAlgebra.lift_apply_coe`
+QuadraticAlgebra.re_mul.{u_1} {R : Type u_1} {a b : R} [Mul R] [Add R] (z w : QuadraticAlgebra R a b) :
+  (z * w).re = z.re * w.re + a * z.im * w.im
+QuadraticAlgebra.im_mul.{u_1} {R : Type u_1} {a b : R} [Mul R] [Add R] (z w : QuadraticAlgebra R a b) :
+  (z * w).im = z.re * w.im + z.im * w.re + b * z.im * w.im
+AdjoinRoot.algHom_ext.{u_1, u_2} {R : Type u_1} {S : Type u_2} [CommRing R] {f : Polynomial R} [Semiring S]
+  [Algebra R S] {g₁ g₂ : AdjoinRoot f →ₐ[R] S} (h : g₁ (AdjoinRoot.root f) = g₂ (AdjoinRoot.root f)) : g₁ = g₂
+QuadraticAlgebra.algHom_ext.{u_2, u_3} {R : Type u_2} {a b : R} [CommSemiring R] {A : Type u_3} [Ring A] [Algebra R A]
+  {f g : QuadraticAlgebra R a b →ₐ[R] A} (h : f QuadraticAlgebra.omega = g QuadraticAlgebra.omega) : f = g
+Polynomial.aeval_sub.{u, z} {R : Type u} {A : Type z} [CommRing R] {p q : Polynomial R} [Ring A] [Algebra R A] (x : A) :
+  (Polynomial.aeval x) (p - q) = (Polynomial.aeval x) p - (Polynomial.aeval x) q
+Polynomial.eval₂_sub.{u, u_1} {R : Type u} [Ring R] {p q : Polynomial R} {S : Type u_1} [Ring S] (f : R →+* S) {x : S} :
+  Polynomial.eval₂ f x (p - q) = Polynomial.eval₂ f x p - Polynomial.eval₂ f x q
+mul_left_cancel₀.{u_1} {M₀ : Type u_1} [Mul M₀] [Zero M₀] [IsLeftCancelMulZero M₀] {a b c : M₀} (ha : a ≠ 0)
+  (h : a * b = a * c) : b = c

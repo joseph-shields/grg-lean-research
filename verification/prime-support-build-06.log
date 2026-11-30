@@ -1,0 +1,63 @@
+✖ [1908/1910] Building Continuance.ScheduledRecovery.PrimeSupport (1.3s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/PrimeSupport.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/PrimeSupport.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/PrimeSupport.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/PrimeSupport.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/PrimeSupport.setup.json --json
+warning: Continuance/ScheduledRecovery/PrimeSupport.lean:258:0: automatically included section variable(s) unused in theorem `Continuance.ScheduledRecovery.composite_support_weights_nonempty`:
+  [NeZero modulus]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero modulus] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Continuance/ScheduledRecovery/PrimeSupport.lean:268:0: automatically included section variable(s) unused in theorem `Continuance.ScheduledRecovery.prime_minimum_weights_nonempty`:
+  [NeZero modulus]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero modulus] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+error: Continuance/ScheduledRecovery/PrimeSupport.lean:289:46: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  minimumCompositeSupport (reduceMatrix divides matrix)
+in the target expression
+  sInf (compositeSupportWeights matrix) ≤ sInf (compositeSupportWeights (reduceMatrix divides matrix))
+
+case h₁
+modulus : ℕ
+inst✝¹ : NeZero modulus
+Rows : Type u_1
+inst✝ : Fintype Rows
+matrix : Matrix Rows (Fin 2) (ZMod modulus)
+admitted : 2 ≤ modulus
+prime : ℕ
+prime_is_prime : Nat.Prime prime
+divides : prime ∣ modulus
+outer_eq : minimumCompositeSupport (reduceMatrix divides matrix) = sInf (primeMinimumWeights matrix)
+this : NeZero prime := { out := Nat.Prime.ne_zero prime_is_prime }
+reduced : Fin 2 → ZMod prime
+nonzero : reduced ≠ 0
+inner_eq :
+  supportWeight (reduceMatrix divides matrix *ᵥ reduced) = sInf (compositeSupportWeights (reduceMatrix divides matrix))
+lifted_nonzero : liftVector divides reduced ≠ 0
+member : supportWeight (matrix *ᵥ liftVector divides reduced) ∈ compositeSupportWeights matrix
+bound : sInf (compositeSupportWeights matrix) ≤ sInf (compositeSupportWeights (reduceMatrix divides matrix))
+⊢ minimumCompositeSupport matrix ≤ minimumPrimeSupport matrix
+error: Continuance/ScheduledRecovery/PrimeSupport.lean:314:44: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  minimumCompositeSupport (reduceMatrix divides matrix)
+in the target expression
+  sInf (compositeSupportWeights (reduceMatrix divides matrix)) = minimumCompositeSupport matrix
+
+modulus : ℕ
+inst✝¹ : NeZero modulus
+Rows : Type u_1
+inst✝ : Fintype Rows
+matrix : Matrix Rows (Fin 2) (ZMod modulus)
+admitted : 2 ≤ modulus
+prime : ℕ
+prime_is_prime : Nat.Prime prime
+divides : prime ∣ modulus
+outer_eq : minimumCompositeSupport (reduceMatrix divides matrix) = sInf (primeMinimumWeights matrix)
+this : NeZero prime := { out := Nat.Prime.ne_zero prime_is_prime }
+reduced : Fin 2 → ZMod prime
+nonzero : reduced ≠ 0
+inner_eq :
+  supportWeight (reduceMatrix divides matrix *ᵥ reduced) = sInf (compositeSupportWeights (reduceMatrix divides matrix))
+⊢ sInf (compositeSupportWeights (reduceMatrix divides matrix)) = minimumCompositeSupport matrix
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.PrimeSupport
+error: build failed

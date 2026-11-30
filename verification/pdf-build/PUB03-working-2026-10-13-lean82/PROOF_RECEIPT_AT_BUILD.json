@@ -1,0 +1,4583 @@
+{
+  "success": true,
+  "started_utc": "2026-10-13T02:44:31.188450+00:00",
+  "finished_utc": "2026-10-13T02:44:41.146314+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "audited_declarations": {
+    "Continuance.NumberOcean.carryNumerator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.signedWrapCarry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.state_carry_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.carry_to_digit_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.integral_carries_to_digits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.successor": [],
+    "Continuance.NumberOcean.emittedQuotient": [],
+    "Continuance.NumberOcean.quotient_remainder_balance": [
+      "propext"
+    ],
+    "Continuance.NumberOcean.successor_is_valid": [],
+    "Continuance.NumberOcean.successor_composition": [
+      "propext"
+    ],
+    "Continuance.NumberOcean.successor_commutation": [
+      "propext"
+    ],
+    "Continuance.NumberOcean.emitted_quotient_composition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.emitted_quotient_composition_reversed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.modulo89_root": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.modulo89_complement": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.modulo89_gap_inverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.modulo89_joint_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.modulo89_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.modulo89_explicit_inverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.modulo5_root": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.modulo5_complement": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.modulo5_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.modulo5_joint_not_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.modulo5_retained_recovery": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.scalarReading": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.scalar_reading_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.scalar_reading_image_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.scalar_reading_kernel_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.jointReading": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.jointKernelEquiv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.joint_reading_kernel_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.joint_reading_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.joint_reading_injective_iff_gcd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.residue_is_unit_iff_gcd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.joint_reading_injective_iff_unit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.joint_reading_diagonal_update": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.joint_recovery_iff_discriminant_unit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.joint_recovery_iff_discriminant_gcd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.modular_dual_recovery": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.run": [],
+    "Continuance.NumberOcean.FutureEquivalent": [],
+    "Continuance.NumberOcean.futureSetoid": [],
+    "Continuance.NumberOcean.future_equivalence_preserved_by_update": [],
+    "Continuance.NumberOcean.quotientUpdate": [
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.quotientRead": [],
+    "Continuance.NumberOcean.quotient_preserves_update": [
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.quotient_preserves_readout": [],
+    "Continuance.NumberOcean.quotient_equality_iff_future_equivalence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.encoding_preserves_sequences": [
+      "propext"
+    ],
+    "Continuance.NumberOcean.exact_encoding_implies_future_equivalence": [
+      "propext"
+    ],
+    "Continuance.NumberOcean.advance": [],
+    "Continuance.NumberOcean.reverse": [],
+    "Continuance.NumberOcean.reverse_after_continue": [
+      "propext"
+    ],
+    "Continuance.NumberOcean.continue_after_reverse": [
+      "propext"
+    ],
+    "Continuance.NumberOcean.orientedArea": [],
+    "Continuance.NumberOcean.oriented_area_changes_sign": [
+      "propext"
+    ],
+    "Continuance.NumberOcean.recurrenceCoefficient": [],
+    "Continuance.NumberOcean.repeated_continuation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.successor_determinant": [
+      "propext"
+    ],
+    "Continuance.NumberOcean.complementary_root": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.complementary_roots_product": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.scalar_root_is_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.complementary_root_is_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.retainedCoordinates": [],
+    "Continuance.NumberOcean.restoreCoordinates": [],
+    "Continuance.NumberOcean.restore_retained_coordinates": [
+      "propext"
+    ],
+    "Continuance.NumberOcean.retain_restored_coordinates": [
+      "propext"
+    ],
+    "Continuance.NumberOcean.retained_update_is_triangular": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.dual_reading_product": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.root_gap_discriminant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.dual_readings_recover_second": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.dual_readings_recover_first": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.quadraticPolynomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.carrierElement": [],
+    "Continuance.NumberOcean.quotient_root_relation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.quotientToCarrier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.carrierToQuotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.quotient_to_carrier_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.carrier_to_quotient_generator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.quadraticQuotientEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.quotientCoordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.quotient_normal_form_exists_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.quotient_coordinate_expression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.carrier_multiplication": [
+      "propext"
+    ],
+    "Continuance.NumberOcean.quotient_coordinate_multiplication": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.generator_multiplication_is_update": [
+      "propext"
+    ],
+    "Continuance.NumberOcean.quotient_generator_is_update": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.recurrence_operator_power": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.successor_matrix_determinant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.recurrence_matrix_determinant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.NumberOcean.quotient_generator_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.consecutiveReadings": [],
+    "Continuance.ScheduledRecovery.consecutive_next": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.consecutive_syndrome_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.consecutive_syndrome_iff_record": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.differingPositions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.substitutionPositions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.fitsDamagedRecord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.differing_positions_le_damage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.exists_ambiguous_damaged_record": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampledRecord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.differing_positions_eq_support_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.state_distance_le_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.exists_states_attaining_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.uniformStateRecovery": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.unique_state_from_allowed_record": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.uniform_state_recovery_iff_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.zero_distance_no_uniform_recovery": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.fittingStates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.FiniteDecodeResult": [],
+    "Continuance.ScheduledRecovery.finiteDecode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.finiteDecode_unique_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.finiteDecode_unique_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.finiteDecode_unique_only": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.finiteDecode_inconsistent_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.finiteDecode_ambiguous_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.finiteDamageDecode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.finiteDamageDecode_unique_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.finiteDamageDecode_inconsistent_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.finiteDamageDecode_ambiguous_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.finiteDamageDecode_returns_actual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_strobe_and_repair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_nine_readings": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_sharp_difference_readings": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_three_error_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo2_sampling_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo5_sampling_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_nine_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_nine_damage_limits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_printed_damaged_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.commonDivisor": [],
+    "Continuance.ScheduledRecovery.common_divisor_dvd_modulus": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.common_divisor_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.annihilator_of_dvd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.gcd_annihilator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.common_annihilator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.lagRecord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.lag_record_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.lagWeights": [
+      "propext"
+    ],
+    "Continuance.ScheduledRecovery.lagKernelEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.lag_record_kernel_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.lag_record_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.updateEquiv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.shiftEquiv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.shift_equiv_iterate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.scheduleRecord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.scheduleKernelEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.schedule_record_kernel_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.schedule_record_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.schedule_record_injective_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.schedule_record_image_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.lag_record_actual_reading": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.schedule_first_reading": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.schedule_later_reading": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.shift_equiv_reverse_iterate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.common_divisor_bezout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.schedule_bezout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.recoverLag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.recover_lag_from_bezout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.recoverSchedule": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.recover_schedule_from_bezout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.exists_schedule_recovery": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.recordVectorEquiv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.vectorScheduleRecord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.vector_schedule_first_reading": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.vector_schedule_later_reading": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.vector_schedule_kernel_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.vector_schedule_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.vector_schedule_injective_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.vector_schedule_image_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.recover_vector_schedule_from_bezout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.schedule_record_consistency_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.coefficient_zero": [],
+    "Continuance.ScheduledRecovery.coefficient_one": [],
+    "Continuance.ScheduledRecovery.coefficient_step": [],
+    "Continuance.ScheduledRecovery.coefficient_map": [
+      "propext"
+    ],
+    "Continuance.ScheduledRecovery.coefficient_addition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.coefficient_adjacent_coprime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.coefficient_gcd_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.coefficient_gcd_add_multiple": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.coefficient_strong_divisibility": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.coefficient_natCast": [
+      "propext"
+    ],
+    "Continuance.ScheduledRecovery.coefficient_integer_strong_divisibility": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.updateMatrix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.update_matrix_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.update_matrix_operator_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.samplingRows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_rows_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.initial_sampling_determinant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_determinant_offset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_determinant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.schedule_gcd_reduction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.common_divisor_dvd_member": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.dvd_common_divisor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.uniformLags": [],
+    "Continuance.ScheduledRecovery.uniform_index_gcd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.uniform_schedule_gcd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.uniform_schedule_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.reduced_schedule_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_pair03_fibre": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_pair08_fibre": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_pair38_fibre": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_triple_fibre": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_triple_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_pair03_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_pair08_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_pair38_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_triple_explicit_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo30_worked_readings": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.primeFieldRank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.primeSamplingRanks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.leastPrimeSamplingRank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.exists_least_prime_sampling_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.least_prime_sampling_rank_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.least_prime_sampling_rank_two_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.prime_largest_bucket_ge_ceiling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.consecutiveTimes": [],
+    "Continuance.ScheduledRecovery.consecutive_times_strictMono": [
+      "propext"
+    ],
+    "Continuance.ScheduledRecovery.consecutive_times_injective": [
+      "propext"
+    ],
+    "Continuance.ScheduledRecovery.consecutive_residue_bucket_le_ceiling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.consecutive_largest_bucket_le_ceiling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.global_bucket_ge_least_ceiling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.schedule_distance_optimal_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.consecutive_global_bucket_le_least_ceiling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.consecutive_schedule_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.primeClassCount": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.all_prime_classes_le_iff_global_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.optimal_schedule_iff_all_prime_classes_bounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.completePeriodWeight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.completePeriodWeightCount": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo7_complete_period_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo11_complete_period_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo19_complete_period_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo7_complete_period_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo11_complete_period_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo19_complete_period_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo7_complete_period_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo11_complete_period_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo19_complete_period_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo7_complete_period_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo11_complete_period_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo19_complete_period_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo7_complete_period_weight_classes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo11_complete_period_weight_classes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo19_complete_period_weight_classes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.rowUpdate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.samplingRow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.row_update_iterate_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_row_nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_row_matrix_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_row_second": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.samplingDirection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.directionUpdate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.direction_update_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_direction_next": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_direction_iterate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_direction_return_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.samplingRank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_direction_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_rank_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_rank_upper_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.coefficient_zero_iff_rank_dvd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_rank_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_direction_eq_iff_mod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_rows_proportional_iff_mod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.prime_sampling_rank_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_rank_first_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_rank_eq_of_first_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.update_matrix_at_sampling_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_rank_return_scalar_nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sampling_rows_nonzero_proportional_iff_mod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo3_sampling_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo3_projective_return_not_state_return": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.divisorLift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.divisor_lift_intCast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.divisor_lift_natCast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.divisor_lift_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.divisor_lift_eq_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.divisor_lift_range_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.divisor_lift_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.nonzero_prime_order_multiple": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.outputSupport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.supportWeight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.output_support_nsmul_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.support_weight_nsmul_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.liftVector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.lift_vector_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.lift_vector_eq_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.annihilated_vector_lifts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.reduceMatrix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.matrix_lift_vector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.output_support_lift_vector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.matrix_lift_support_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.exists_prime_reduction_weight_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.compositeSupportWeights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.minimumCompositeSupport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.primeMinimumWeights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.minimumPrimeSupport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.composite_support_weights_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.prime_minimum_weights_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.minimum_support_eq_prime_minimum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.exists_prime_lift_attaining_minimum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.minimum_support_eq_of_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.supportExampleMatrix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo6_prime_support_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.radicalModulus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.radical_modulus_admitted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.radical_modulus_prime_factors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.largest_prime_bucket_of_same_factors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.schedule_distance_radical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.coefficient_twenty_five": [
+      "propext"
+    ],
+    "Continuance.ScheduledRecovery.modulus_five_twentyfive_fibres": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulus_five_twentyfive_zero_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.scheduleSymbolRate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.injective_schedule_image_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.injective_schedule_symbol_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensorReading": [
+      "propext"
+    ],
+    "Continuance.ScheduledRecovery.sensorCoordinates": [
+      "propext"
+    ],
+    "Continuance.ScheduledRecovery.sensorMatrix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_matrix_determinant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_matrix_polynomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_coordinates_are_two_readings": [
+      "propext"
+    ],
+    "Continuance.ScheduledRecovery.sensor_coordinates_commute": [
+      "propext"
+    ],
+    "Continuance.ScheduledRecovery.sensor_coordinates_iterate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_temporal_coordinate_equivalence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_temporal_span": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensorHistory": [
+      "propext"
+    ],
+    "Continuance.ScheduledRecovery.sensor_history_eq_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_history_injective_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.restoreSensor": [
+      "propext"
+    ],
+    "Continuance.ScheduledRecovery.restore_sensor_coordinates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_restore_coordinates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensorEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_coordinates_unit_of_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_coordinates_injective_iff_unit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_history_injective_iff_gcd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_nonunit_invisible_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensorSchedule": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_schedule_coordinate_equivalence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_nonunit_no_schedule": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_matrix_commutes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_schedule_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensorFibreEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_schedule_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_schedule_injective_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_distinct_record_pairs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo89_sensor_determinant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo89_sensor_invisible_coordinates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo89_sensor_invisible_all_times": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo89_sensor_eigen_reading": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo89_sensor_history_formula": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.sensor_schedule_image_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.recover_sensor_schedule_from_bezout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.rowReading": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.perpendicular": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.perpendicular_nonzero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.row_reading_perpendicular": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.row_determinant_zero_iff_proportional": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.row_reading_zero_iff_annihilator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.scheduledRowOutput": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.scheduled_output_zero_iff_direction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.scheduled_output_zero_iff_class": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.perpendicular_output_zero_iff_class": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.acquisitionBucket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.largestAcquisitionBucket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.zeroOutputCount": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.support_weight_add_zero_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.largest_acquisition_bucket_le_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.acquisition_bucket_le_largest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.largest_acquisition_bucket_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.scheduled_zero_count_le_largest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.scheduled_support_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.exists_largest_acquisition_class": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.perpendicular_attains_largest_class": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.exists_perpendicular_attaining_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.scheduledSamplingMatrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.scheduled_matrix_pair_output": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.state_vector_pair_eta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.state_vector_pair_nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.prime_schedule_minimum_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.scheduled_matrix_reduction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.SchedulePrimeFactor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.primeFactorBucket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.largestPrimeAcquisitionBucket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.prime_factor_bucket_le_largest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.largest_prime_acquisition_bucket_le_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.schedule_prime_factor_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.exists_largest_prime_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.composite_schedule_minimum_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.largest_prime_acquisition_bucket_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.scheduled_matrix_actual_reading": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.recordSeparationWeights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.record_separation_weights_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.scheduleStateDistance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.schedule_state_distance_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.primeClassWitness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.prime_class_witness_attains": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.exists_prime_class_attaining_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.ScheduledRecovery.modulo6_schedule_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.matrix_det_contDiffOn_of_entries": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.matrix_adjugate_entry_contDiffOn_of_entries": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.matrix_inverse_entry_contDiffOn_of_entries": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_coefficient_entry_C1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.matrix_C1_derivative_data": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_coefficient_C1_data_of_entrywise_C2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_C2_of_entrywise_C2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.matrix_hasDerivWithinAt_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_agrees_on_compact_overlap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.matrix_hasDerivWithinAt_reflect_Icc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_compact_segment_from_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_compact_segment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_exists_on_compact_segment_of_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.matrix_hasDerivWithinAt_mono_of_mem_nhdsWithin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_unique_on_compact_segment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_unique_on_compact_segment_of_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.complete_shape_skew_inverse_forward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_derivative_of_gram_motion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatible_motion_forced_equation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.jacobi_motion_satisfies_forced_shape_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.jacobi_motion_equals_reconstructed_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.materialBasisCongruence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.position_basis_gram_and_tide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.constant_right_basis_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.constant_basis_congruence_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.entrywise_C2_right_basis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.entrywise_C2_left_basis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.entrywise_C2_basis_congruence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.positive_gram_basis_congruence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.canonical_gram_derivatives_basis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.relative_motion_pairing_basis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_basis_pencil_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_form_basis_covariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.ruler_basis_congruence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_form_ruler_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_form_clock_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_pencil_uniform_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.sourceTimeOfClock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.clockInterval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.clock_interval_source_shape": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.entrywise_C2_clock_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.matrix_hasDerivWithinAt_clock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.matrix_hasDerivWithinAt_const_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.canonical_gram_derivatives_clock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.relative_motion_pairing_clock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatibleMotionInClock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatible_motion_clock_admitted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatible_motion_clock_covariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatibleMotionInBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatible_motion_basis_admitted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatible_motion_material_basis_covariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.ruler_basis_isUnit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatible_motion_ruler_covariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_continuous_on_Icc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_finite_chain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_compact_segment_from_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.lifted_gram_agrees_on_ordConnected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_gram_agrees_on_ordConnected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_derivative_symmetric_of_derivWithin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_gram_agrees_of_entrywise_C2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_exists_with_gram_of_entrywise_C2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_unit_and_skew_record": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_exists_with_observables_of_entrywise_C2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_constant_left_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_fixed_orthogonal_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_fixed_orthogonal_factor_of_entrywise_C2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_interval_of_compact_cover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.ordConnected_compact_cover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_exists_on_interval_of_compact_cover_of_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_ordConnected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_Ioc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_Ico": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_Ioi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_Iio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_Ici": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_Iic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_unique_on_ordConnected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_exists_on_ordConnected_of_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_unique_on_ordConnected_of_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shapeLiftCoefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_mul_lift_coefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.lift_coefficient_transpose_mul_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.lift_coefficient_shape_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.lift_coefficient_skew_record": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatible_velocity_forced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.position_isUnit_of_posDef_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.equal_gram_initial_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_entry_derivative_at": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_entry_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_lift_derivative_algebra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructed_tide_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_matrix_multiplication_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.left_matrix_multiplication_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_vector_field_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_unique_forward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_unique_backward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.coefficient_norm_bounded_on_Icc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_inverse_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_coefficient_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_coefficient_continuousOn_of_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_coefficient_bounded_on_Icc_of_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_unique_forward_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_unique_backward_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_unique_global": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_short_segment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_field_bound_on_ball": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_bounded_short_segment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_on_uniform_short_segment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_near_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_with_uniform_local_radius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_growth_forward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_evolution_unique_forward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_evolution_unique_backward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_coefficient_norm_bounded_on_Icc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_evolution_unique_forward_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_evolution_unique_backward_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.lifted_gram_has_derivative_at": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.lifted_gram_has_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.lifted_gram_agrees_forward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.lifted_gram_agrees_backward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_posDef_of_norm_error_lt_least_eigenvalue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.perturbed_gram_eigenvalues_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.perturbed_gram_inverse_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.perturbed_gram_inverse_difference_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_quadratic_change_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_tidal_form_difference_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_tidal_form_difference_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.simultaneous_material_form_difference_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.whitened_material_change_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.whitened_material_budget_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.inverse_root_norm_le_reciprocal_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.jointMaterialBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.jointInverseRootBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.positive_gram_sqrt_sylvester_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.positive_gram_sqrt_spectrum_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.positive_gram_sqrt_order_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.positive_gram_sqrt_quadratic_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.symmetric_sylvester_eigenvector_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.unit_matrix_quadratic_abs_le_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.symmetric_matrix_extremal_unit_eigenvector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.positive_gram_sqrt_difference_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.positive_gram_sqrt_difference_norm_le_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.inverse_root_difference_norm_le_of_sqrt_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.inverse_root_difference_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.simultaneous_ordered_tidal_eigenvalues_le_of_inverse_root_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.simultaneous_ordered_tidal_eigenvalues_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.simultaneous_max_ordered_tidal_eigenvalue_error_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.matrix_mul_hasDerivWithinAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_velocity_has_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.scalar_C2_of_continuous_second_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_C2_of_C1_coefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.LocalCoordinate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.centralCoordinate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.coordinateShift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.coordinatePartial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.localMetricQuadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.localMetricLapse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.localMetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_lapse_central": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_central_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_central_spatial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_diagonal_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.coordinate_shift_central_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_lapse_time_partial_central": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.coordinate_shift_central_spatial_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.coordinate_shift_central_spatial_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_quadratic_spatial_ray": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_lapse_spatial_partial_central": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.localInverseMetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_inverse_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_inverse_central": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_lapse_continuousAt_central": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_lapse_positive_near_central": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.coordinate_shift_spatial_entry_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_quadratic_spatial_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_lapse_spatial_partial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_lapse_spatial_partial_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.localChristoffel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_mixed_partial_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_time_spatial_partial_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_spatial_partial_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_time_partial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_christoffel_spatial_time_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_christoffel_spatial_time_time_eq_tidal_action": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_christoffel_spatial_mixed_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_metric_partial_central_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_christoffel_central_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_christoffel_spatial_time_time_partial_central": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_christoffel_spatial_mixed_time_partial_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.localRiemann": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.local_riemann_tidal_central": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.centralVelocity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spatialBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.central_coordinate_component_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.central_coordinate_component_acceleration_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.central_line_geodesic_equation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.central_line_unit_timelike": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.central_spatial_frame_parallel_equation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.materialTidalForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.forced_velocity_gram_material_term": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.second_gram_derivative_of_motion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.jacobi_second_gram_algebra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_tidal_form_algebra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.materialPencilPolynomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_pencil_congruence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_pencil_polynomial_matrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_pencil_polynomial_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_pencil_roots_with_multiplicity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.sourceMaterialPencilPolynomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.source_material_pencil_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.source_material_pencil_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.symmetric_tide_characteristic_roots_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_tide_congruence_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_tidal_form_of_compatible_motion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatible_motion_material_pencil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.positive_gram_initial_factor_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.relative_motion_pairing_orthogonal_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.fixed_axes_preserve_initial_skew_record": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.equal_skew_records_fixed_axes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.CompatibleJacobiMotion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatibleMotionSkewRecord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatible_motion_skew_record_independent_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.sameFixedOrthogonalAxes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.same_fixed_axes_iff_skew_record": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatible_motion_skew_record_surjective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatibleMotionAxesSetoid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatible_motion_classes_equiv_skew": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatible_motion_classes_equiv_skew_mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructedTide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_second_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_skew_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructed_tide_second_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructed_tide_skew_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.whitened_error_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.inverse_root_norm_sq_eq_inverse_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.positive_gram_inverse_norm_le_of_spectrum_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gramLeastEigenvalue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_least_eigenvalue_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_least_eigenvalue_le_spectrum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_inverse_norm_le_reciprocal_least_eigenvalue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_tidal_form_symmetric_of_source": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructed_tide_symmetric_of_source": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructed_tide_skew_perturbed_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructed_tide_second_perturbed_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.triple_product_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.skew_material_change_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructed_tide_second_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructed_tide_skew_norm_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructed_tide_skew_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructed_tide_second_norm_le_least_eigenvalue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructed_tide_skew_norm_le_least_eigenvalue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructed_tide_hermitian_of_source": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructed_tide_second_ordered_eigenvalues_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructed_tide_skew_ordered_eigenvalues_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.matrix_hasDerivWithinAt_time_reverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_growth_backward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_growth_two_sided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_growth_two_sided_of_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_exists_with_uniform_local_radius_of_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_glue_adjacent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_extend_right_short": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_extend_left_short": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.uniqueDiffOn_of_ordConnected_nontrivial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gramFirstDerivativeWithin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gramSecondDerivativeWithin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_history_data_of_entrywise_C2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.gram_history_second_data_of_entrywise_C2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.canonical_gram_data_of_entrywise_C2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_exists_on_ordConnected_of_entrywise_C2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_unique_on_ordConnected_of_entrywise_C2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_exists_on_ordConnected_of_canonical_C2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.skewRecordSpace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.UpperSkewPair": [],
+    "Continuance.TidalReconstruction.skew_record_diagonal_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.skewRecordFromUpper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.skewRecordUpperEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.upper_skew_pair_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.skew_record_space_finrank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.abs_rayleigh_quotient_sub_le_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.exists_nonzero_in_both_of_finrank_sum_gt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.antitone_weighted_square_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.antitone_weighted_square_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.exists_common_prefix_suffix_vector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.symmetric_spectral_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.symmetric_quadratic_lower_on_prefix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.symmetric_quadratic_upper_on_suffix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.ordered_eigenvalue_sub_le_operator_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.abs_ordered_eigenvalue_sub_le_operator_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.abs_ordered_matrix_eigenvalues_zero_sub_le_operator_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.abs_ordered_matrix_eigenvalue_sub_le_operator_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.zRotation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.zGenerator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.zPlane": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.z_generator_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.z_generator_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.z_rotation_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.z_rotation_generator_commutes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.z_rotation_preserves_generator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.z_rotation_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.z_generator_rotation_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.radialScale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.rotationAngle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.radial_scale_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.rotation_angle_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.rotation_rate_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.sphericalPosition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.sphericalVelocity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_position_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.sphericalSkew": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.sphericalTide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_skew_record": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_acceleration_algebra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_velocity_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.z_plane_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_tide_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_family_jacobi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_tide_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.sphericalGram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.sphericalGramFirst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.sphericalGramSecond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_gram_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_gram_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_gram_first_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_gram_entry_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_gram_entry_second_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_gram_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_tide_continuousAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.spherical_equal_shape_distinct_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.reconstructed_tide_continuous_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_tide_of_entrywise_C2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.material_trace_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.frobeniusNormSquared": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.frobenius_norm_squared_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.frobenius_norm_squared_eq_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.trace_tide_eq_inverse_gram_material": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.whitened_skew_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.sharp_trace_gap_algebra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.whitened_skew_norm_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatible_motion_sharp_trace_pointwise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.zero_skew_motion_attains_trace_minimum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.frobenius_norm_squared_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.nonzero_skew_record_of_two_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.positive_quadratic_unbounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatible_motion_trace_no_upper_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.positiveGramInverseSqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.positive_gram_inverse_sqrt_data": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.whitened_gram_factor_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.whitened_material_tide_representation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.compatible_motion_whitened_tide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_global": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.right_linear_ode_exists_unique_global": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.shape_lift_exists_global_of_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.relativeMotionPairing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.relative_motion_pairing_skew": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.jacobi_skew_acceleration_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.relative_motion_pairing_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.relative_motion_pairing_entry_derivative_at": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.constant_pairing_implies_symmetric_acceleration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.TidalReconstruction.relative_motion_pairing_conserved": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "result_coverage": [
+    {
+      "id": "PUB01/thm:composition",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.NumberOcean.quotient_remainder_balance",
+        "Continuance.NumberOcean.successor_is_valid",
+        "Continuance.NumberOcean.successor_composition",
+        "Continuance.NumberOcean.successor_commutation",
+        "Continuance.NumberOcean.emitted_quotient_composition",
+        "Continuance.NumberOcean.emitted_quotient_composition_reversed"
+      ]
+    },
+    {
+      "id": "PUB01/thm:future",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.NumberOcean.futureSetoid",
+        "Continuance.NumberOcean.future_equivalence_preserved_by_update",
+        "Continuance.NumberOcean.quotientUpdate",
+        "Continuance.NumberOcean.quotientRead",
+        "Continuance.NumberOcean.quotient_preserves_update",
+        "Continuance.NumberOcean.quotient_preserves_readout",
+        "Continuance.NumberOcean.quotient_equality_iff_future_equivalence",
+        "Continuance.NumberOcean.encoding_preserves_sequences",
+        "Continuance.NumberOcean.exact_encoding_implies_future_equivalence"
+      ]
+    },
+    {
+      "id": "PUB01/thm:carry",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.NumberOcean.carryNumerator",
+        "Continuance.NumberOcean.signedWrapCarry",
+        "Continuance.NumberOcean.state_carry_balance",
+        "Continuance.NumberOcean.carry_to_digit_transfer",
+        "Continuance.NumberOcean.integral_carries_to_digits"
+      ]
+    },
+    {
+      "id": "PUB01/thm:quadratic",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.NumberOcean.quadraticQuotientEquiv",
+        "Continuance.NumberOcean.quotient_normal_form_exists_unique",
+        "Continuance.NumberOcean.quotient_coordinate_expression",
+        "Continuance.NumberOcean.quotient_coordinate_multiplication",
+        "Continuance.NumberOcean.quotient_generator_is_update",
+        "Continuance.NumberOcean.quotient_generator_inverse",
+        "Continuance.NumberOcean.reverse_after_continue",
+        "Continuance.NumberOcean.continue_after_reverse",
+        "Continuance.NumberOcean.repeated_continuation",
+        "Continuance.NumberOcean.recurrence_operator_power",
+        "Continuance.NumberOcean.successor_matrix_determinant",
+        "Continuance.NumberOcean.recurrence_matrix_determinant",
+        "Continuance.NumberOcean.oriented_area_changes_sign"
+      ]
+    },
+    {
+      "id": "PUB01/thm:dual",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.NumberOcean.complementary_root",
+        "Continuance.NumberOcean.complementary_roots_product",
+        "Continuance.NumberOcean.scalar_root_is_unit",
+        "Continuance.NumberOcean.complementary_root_is_unit",
+        "Continuance.NumberOcean.joint_reading_diagonal_update",
+        "Continuance.NumberOcean.scalar_reading_image_card",
+        "Continuance.NumberOcean.scalar_reading_kernel_card",
+        "Continuance.NumberOcean.jointKernelEquiv",
+        "Continuance.NumberOcean.joint_reading_fibre_card",
+        "Continuance.NumberOcean.joint_reading_injective_iff_gcd",
+        "Continuance.NumberOcean.joint_reading_injective_iff_unit",
+        "Continuance.NumberOcean.modular_dual_recovery",
+        "Continuance.NumberOcean.dual_readings_recover_second",
+        "Continuance.NumberOcean.dual_readings_recover_first",
+        "Continuance.NumberOcean.restore_retained_coordinates",
+        "Continuance.NumberOcean.retain_restored_coordinates",
+        "Continuance.NumberOcean.retained_update_is_triangular",
+        "Continuance.NumberOcean.dual_reading_product",
+        "Continuance.NumberOcean.root_gap_discriminant",
+        "Continuance.NumberOcean.joint_recovery_iff_discriminant_unit",
+        "Continuance.NumberOcean.joint_recovery_iff_discriminant_gcd",
+        "Continuance.NumberOcean.modulo89_root",
+        "Continuance.NumberOcean.modulo89_complement",
+        "Continuance.NumberOcean.modulo89_gap_inverse",
+        "Continuance.NumberOcean.modulo89_joint_injective",
+        "Continuance.NumberOcean.modulo89_fibre_card",
+        "Continuance.NumberOcean.modulo89_explicit_inverse",
+        "Continuance.NumberOcean.modulo5_root",
+        "Continuance.NumberOcean.modulo5_complement",
+        "Continuance.NumberOcean.modulo5_fibre_card",
+        "Continuance.NumberOcean.modulo5_joint_not_injective",
+        "Continuance.NumberOcean.modulo5_retained_recovery"
+      ]
+    },
+    {
+      "id": "PUB02/lem:identities",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.ScheduledRecovery.update_matrix_power",
+        "Continuance.ScheduledRecovery.update_matrix_operator_power",
+        "Continuance.ScheduledRecovery.sampling_rows_factor",
+        "Continuance.ScheduledRecovery.initial_sampling_determinant",
+        "Continuance.ScheduledRecovery.sampling_determinant_offset",
+        "Continuance.ScheduledRecovery.sampling_determinant",
+        "Continuance.ScheduledRecovery.coefficient_addition",
+        "Continuance.ScheduledRecovery.coefficient_adjacent_coprime",
+        "Continuance.ScheduledRecovery.coefficient_gcd_add",
+        "Continuance.ScheduledRecovery.coefficient_gcd_add_multiple",
+        "Continuance.ScheduledRecovery.coefficient_strong_divisibility",
+        "Continuance.ScheduledRecovery.coefficient_map",
+        "Continuance.ScheduledRecovery.coefficient_natCast",
+        "Continuance.ScheduledRecovery.coefficient_integer_strong_divisibility"
+      ]
+    },
+    {
+      "id": "PUB02/thm:fibre",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.ScheduledRecovery.sampling_weight",
+        "Continuance.ScheduledRecovery.lag_record_actual_reading",
+        "Continuance.ScheduledRecovery.schedule_first_reading",
+        "Continuance.ScheduledRecovery.schedule_later_reading",
+        "Continuance.ScheduledRecovery.vector_schedule_first_reading",
+        "Continuance.ScheduledRecovery.vector_schedule_later_reading",
+        "Continuance.ScheduledRecovery.updateEquiv",
+        "Continuance.ScheduledRecovery.shiftEquiv",
+        "Continuance.ScheduledRecovery.shift_equiv_iterate",
+        "Continuance.ScheduledRecovery.shift_equiv_reverse_iterate",
+        "Continuance.ScheduledRecovery.scheduleKernelEquiv",
+        "Continuance.ScheduledRecovery.common_divisor_dvd_modulus",
+        "Continuance.ScheduledRecovery.common_divisor_positive",
+        "Continuance.ScheduledRecovery.gcd_annihilator",
+        "Continuance.ScheduledRecovery.common_annihilator",
+        "Continuance.ScheduledRecovery.lag_record_kernel",
+        "Continuance.ScheduledRecovery.lagKernelEquiv",
+        "Continuance.ScheduledRecovery.schedule_record_kernel_card",
+        "Continuance.ScheduledRecovery.schedule_record_fibre_card",
+        "Continuance.ScheduledRecovery.schedule_record_image_card",
+        "Continuance.ScheduledRecovery.vector_schedule_fibre_card",
+        "Continuance.ScheduledRecovery.vector_schedule_image_card",
+        "Continuance.ScheduledRecovery.schedule_record_injective_iff",
+        "Continuance.ScheduledRecovery.vector_schedule_injective_iff",
+        "Continuance.ScheduledRecovery.common_divisor_bezout",
+        "Continuance.ScheduledRecovery.schedule_bezout",
+        "Continuance.ScheduledRecovery.recover_lag_from_bezout",
+        "Continuance.ScheduledRecovery.recover_schedule_from_bezout",
+        "Continuance.ScheduledRecovery.exists_schedule_recovery",
+        "Continuance.ScheduledRecovery.recover_vector_schedule_from_bezout",
+        "Continuance.ScheduledRecovery.recordVectorEquiv",
+        "Continuance.ScheduledRecovery.vectorScheduleRecord",
+        "Continuance.ScheduledRecovery.vector_schedule_kernel_eq",
+        "Continuance.ScheduledRecovery.schedule_record_consistency_iff"
+      ]
+    },
+    {
+      "id": "PUB02/cor:lag",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.ScheduledRecovery.schedule_gcd_reduction",
+        "Continuance.ScheduledRecovery.common_divisor_dvd_member",
+        "Continuance.ScheduledRecovery.dvd_common_divisor",
+        "Continuance.ScheduledRecovery.uniform_index_gcd",
+        "Continuance.ScheduledRecovery.uniform_schedule_gcd",
+        "Continuance.ScheduledRecovery.uniform_schedule_fibre_card",
+        "Continuance.ScheduledRecovery.reduced_schedule_fibre_card",
+        "Continuance.ScheduledRecovery.modulo30_pair03_fibre",
+        "Continuance.ScheduledRecovery.modulo30_pair08_fibre",
+        "Continuance.ScheduledRecovery.modulo30_pair38_fibre",
+        "Continuance.ScheduledRecovery.modulo30_triple_fibre",
+        "Continuance.ScheduledRecovery.modulo30_pair03_image",
+        "Continuance.ScheduledRecovery.modulo30_pair08_image",
+        "Continuance.ScheduledRecovery.modulo30_pair38_image",
+        "Continuance.ScheduledRecovery.modulo30_triple_image",
+        "Continuance.ScheduledRecovery.modulo30_triple_explicit_inverse",
+        "Continuance.ScheduledRecovery.modulo30_worked_readings"
+      ]
+    },
+    {
+      "id": "PUB02/prop:sensor",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.ScheduledRecovery.sensorReading",
+        "Continuance.ScheduledRecovery.sensorCoordinates",
+        "Continuance.ScheduledRecovery.sensorMatrix",
+        "Continuance.ScheduledRecovery.sensor_matrix_determinant",
+        "Continuance.ScheduledRecovery.sensor_matrix_polynomial",
+        "Continuance.ScheduledRecovery.sensor_coordinates_are_two_readings",
+        "Continuance.ScheduledRecovery.sensor_coordinates_commute",
+        "Continuance.ScheduledRecovery.sensor_coordinates_iterate",
+        "Continuance.ScheduledRecovery.sensor_temporal_coordinate_equivalence",
+        "Continuance.ScheduledRecovery.sensor_temporal_span",
+        "Continuance.ScheduledRecovery.sensorHistory",
+        "Continuance.ScheduledRecovery.sensor_history_eq_iff",
+        "Continuance.ScheduledRecovery.sensor_history_injective_iff",
+        "Continuance.ScheduledRecovery.restoreSensor",
+        "Continuance.ScheduledRecovery.restore_sensor_coordinates",
+        "Continuance.ScheduledRecovery.sensor_restore_coordinates",
+        "Continuance.ScheduledRecovery.sensorEquiv",
+        "Continuance.ScheduledRecovery.sensor_coordinates_unit_of_injective",
+        "Continuance.ScheduledRecovery.sensor_coordinates_injective_iff_unit",
+        "Continuance.ScheduledRecovery.sensor_history_injective_iff_gcd",
+        "Continuance.ScheduledRecovery.sensor_nonunit_invisible_difference",
+        "Continuance.ScheduledRecovery.sensorSchedule",
+        "Continuance.ScheduledRecovery.sensor_schedule_coordinate_equivalence",
+        "Continuance.ScheduledRecovery.sensor_nonunit_no_schedule",
+        "Continuance.ScheduledRecovery.sensor_matrix_commutes",
+        "Continuance.ScheduledRecovery.sensor_schedule_range",
+        "Continuance.ScheduledRecovery.sensorFibreEquiv",
+        "Continuance.ScheduledRecovery.sensor_schedule_fibre_card",
+        "Continuance.ScheduledRecovery.sensor_schedule_injective_iff",
+        "Continuance.ScheduledRecovery.sensor_distinct_record_pairs",
+        "Continuance.ScheduledRecovery.modulo89_sensor_determinant",
+        "Continuance.ScheduledRecovery.modulo89_sensor_invisible_coordinates",
+        "Continuance.ScheduledRecovery.modulo89_sensor_invisible_all_times",
+        "Continuance.ScheduledRecovery.modulo89_sensor_eigen_reading",
+        "Continuance.ScheduledRecovery.modulo89_sensor_history_formula",
+        "Continuance.ScheduledRecovery.sensor_schedule_image_card",
+        "Continuance.ScheduledRecovery.recover_sensor_schedule_from_bezout"
+      ]
+    },
+    {
+      "id": "PUB02/lem:prime",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.ScheduledRecovery.rowUpdate",
+        "Continuance.ScheduledRecovery.samplingRow",
+        "Continuance.ScheduledRecovery.row_update_iterate_zero",
+        "Continuance.ScheduledRecovery.sampling_row_nonzero",
+        "Continuance.ScheduledRecovery.sampling_row_matrix_power",
+        "Continuance.ScheduledRecovery.sampling_row_second",
+        "Continuance.ScheduledRecovery.samplingDirection",
+        "Continuance.ScheduledRecovery.directionUpdate",
+        "Continuance.ScheduledRecovery.direction_update_injective",
+        "Continuance.ScheduledRecovery.sampling_direction_next",
+        "Continuance.ScheduledRecovery.sampling_direction_iterate",
+        "Continuance.ScheduledRecovery.sampling_direction_return_iff",
+        "Continuance.ScheduledRecovery.samplingRank",
+        "Continuance.ScheduledRecovery.sampling_direction_card",
+        "Continuance.ScheduledRecovery.sampling_rank_positive",
+        "Continuance.ScheduledRecovery.sampling_rank_upper_bound",
+        "Continuance.ScheduledRecovery.coefficient_zero_iff_rank_dvd",
+        "Continuance.ScheduledRecovery.sampling_rank_lower_bound",
+        "Continuance.ScheduledRecovery.sampling_direction_eq_iff_mod",
+        "Continuance.ScheduledRecovery.sampling_rows_proportional_iff_mod",
+        "Continuance.ScheduledRecovery.prime_sampling_rank_bounds",
+        "Continuance.ScheduledRecovery.sampling_rank_first_zero",
+        "Continuance.ScheduledRecovery.sampling_rank_eq_of_first_zero",
+        "Continuance.ScheduledRecovery.update_matrix_at_sampling_rank",
+        "Continuance.ScheduledRecovery.sampling_rank_return_scalar_nonzero",
+        "Continuance.ScheduledRecovery.sampling_rows_nonzero_proportional_iff_mod",
+        "Continuance.ScheduledRecovery.modulo3_sampling_rank",
+        "Continuance.ScheduledRecovery.modulo3_projective_return_not_state_return"
+      ]
+    },
+    {
+      "id": "PUB02/lem:socle",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.ScheduledRecovery.divisorLift",
+        "Continuance.ScheduledRecovery.divisor_lift_intCast",
+        "Continuance.ScheduledRecovery.divisor_lift_natCast",
+        "Continuance.ScheduledRecovery.divisor_lift_injective",
+        "Continuance.ScheduledRecovery.divisor_lift_eq_zero_iff",
+        "Continuance.ScheduledRecovery.divisor_lift_range_iff",
+        "Continuance.ScheduledRecovery.divisor_lift_mul",
+        "Continuance.ScheduledRecovery.nonzero_prime_order_multiple",
+        "Continuance.ScheduledRecovery.outputSupport",
+        "Continuance.ScheduledRecovery.supportWeight",
+        "Continuance.ScheduledRecovery.output_support_nsmul_subset",
+        "Continuance.ScheduledRecovery.support_weight_nsmul_le",
+        "Continuance.ScheduledRecovery.liftVector",
+        "Continuance.ScheduledRecovery.lift_vector_injective",
+        "Continuance.ScheduledRecovery.lift_vector_eq_zero_iff",
+        "Continuance.ScheduledRecovery.annihilated_vector_lifts",
+        "Continuance.ScheduledRecovery.reduceMatrix",
+        "Continuance.ScheduledRecovery.matrix_lift_vector",
+        "Continuance.ScheduledRecovery.output_support_lift_vector",
+        "Continuance.ScheduledRecovery.matrix_lift_support_weight",
+        "Continuance.ScheduledRecovery.exists_prime_reduction_weight_le",
+        "Continuance.ScheduledRecovery.compositeSupportWeights",
+        "Continuance.ScheduledRecovery.minimumCompositeSupport",
+        "Continuance.ScheduledRecovery.primeMinimumWeights",
+        "Continuance.ScheduledRecovery.minimumPrimeSupport",
+        "Continuance.ScheduledRecovery.composite_support_weights_nonempty",
+        "Continuance.ScheduledRecovery.prime_minimum_weights_nonempty",
+        "Continuance.ScheduledRecovery.minimum_support_eq_prime_minimum",
+        "Continuance.ScheduledRecovery.exists_prime_lift_attaining_minimum",
+        "Continuance.ScheduledRecovery.minimum_support_eq_of_certificate",
+        "Continuance.ScheduledRecovery.supportExampleMatrix",
+        "Continuance.ScheduledRecovery.modulo6_prime_support_example"
+      ]
+    },
+    {
+      "id": "PUB02/thm:distance",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.ScheduledRecovery.rowReading",
+        "Continuance.ScheduledRecovery.perpendicular",
+        "Continuance.ScheduledRecovery.perpendicular_nonzero",
+        "Continuance.ScheduledRecovery.row_reading_perpendicular",
+        "Continuance.ScheduledRecovery.row_determinant_zero_iff_proportional",
+        "Continuance.ScheduledRecovery.row_reading_zero_iff_annihilator",
+        "Continuance.ScheduledRecovery.scheduledRowOutput",
+        "Continuance.ScheduledRecovery.scheduled_output_zero_iff_direction",
+        "Continuance.ScheduledRecovery.scheduled_output_zero_iff_class",
+        "Continuance.ScheduledRecovery.perpendicular_output_zero_iff_class",
+        "Continuance.ScheduledRecovery.acquisitionBucket",
+        "Continuance.ScheduledRecovery.largestAcquisitionBucket",
+        "Continuance.ScheduledRecovery.zeroOutputCount",
+        "Continuance.ScheduledRecovery.support_weight_add_zero_count",
+        "Continuance.ScheduledRecovery.largest_acquisition_bucket_le_card",
+        "Continuance.ScheduledRecovery.acquisition_bucket_le_largest",
+        "Continuance.ScheduledRecovery.largest_acquisition_bucket_positive",
+        "Continuance.ScheduledRecovery.scheduled_zero_count_le_largest",
+        "Continuance.ScheduledRecovery.scheduled_support_lower_bound",
+        "Continuance.ScheduledRecovery.exists_largest_acquisition_class",
+        "Continuance.ScheduledRecovery.perpendicular_attains_largest_class",
+        "Continuance.ScheduledRecovery.exists_perpendicular_attaining_support",
+        "Continuance.ScheduledRecovery.scheduledSamplingMatrix",
+        "Continuance.ScheduledRecovery.scheduled_matrix_pair_output",
+        "Continuance.ScheduledRecovery.state_vector_pair_eta",
+        "Continuance.ScheduledRecovery.state_vector_pair_nonzero",
+        "Continuance.ScheduledRecovery.prime_schedule_minimum_support",
+        "Continuance.ScheduledRecovery.scheduled_matrix_reduction",
+        "Continuance.ScheduledRecovery.SchedulePrimeFactor",
+        "Continuance.ScheduledRecovery.primeFactorBucket",
+        "Continuance.ScheduledRecovery.largestPrimeAcquisitionBucket",
+        "Continuance.ScheduledRecovery.prime_factor_bucket_le_largest",
+        "Continuance.ScheduledRecovery.largest_prime_acquisition_bucket_le_card",
+        "Continuance.ScheduledRecovery.schedule_prime_factor_nonempty",
+        "Continuance.ScheduledRecovery.exists_largest_prime_factor",
+        "Continuance.ScheduledRecovery.composite_schedule_minimum_support",
+        "Continuance.ScheduledRecovery.largest_prime_acquisition_bucket_positive",
+        "Continuance.ScheduledRecovery.scheduled_matrix_actual_reading",
+        "Continuance.ScheduledRecovery.recordSeparationWeights",
+        "Continuance.ScheduledRecovery.record_separation_weights_eq",
+        "Continuance.ScheduledRecovery.scheduleStateDistance",
+        "Continuance.ScheduledRecovery.schedule_state_distance_formula",
+        "Continuance.ScheduledRecovery.primeClassWitness",
+        "Continuance.ScheduledRecovery.prime_class_witness_attains",
+        "Continuance.ScheduledRecovery.exists_prime_class_attaining_distance",
+        "Continuance.ScheduledRecovery.modulo6_schedule_example"
+      ]
+    },
+    {
+      "id": "PUB02/cor:radical",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.ScheduledRecovery.radicalModulus",
+        "Continuance.ScheduledRecovery.radical_modulus_admitted",
+        "Continuance.ScheduledRecovery.radical_modulus_prime_factors",
+        "Continuance.ScheduledRecovery.largest_prime_bucket_of_same_factors",
+        "Continuance.ScheduledRecovery.schedule_distance_radical",
+        "Continuance.ScheduledRecovery.coefficient_twenty_five",
+        "Continuance.ScheduledRecovery.modulus_five_twentyfive_fibres",
+        "Continuance.ScheduledRecovery.modulus_five_twentyfive_zero_distance"
+      ]
+    },
+    {
+      "id": "PUB02/thm:optimal",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.ScheduledRecovery.primeFieldRank",
+        "Continuance.ScheduledRecovery.primeSamplingRanks",
+        "Continuance.ScheduledRecovery.leastPrimeSamplingRank",
+        "Continuance.ScheduledRecovery.exists_least_prime_sampling_rank",
+        "Continuance.ScheduledRecovery.least_prime_sampling_rank_le",
+        "Continuance.ScheduledRecovery.least_prime_sampling_rank_two_le",
+        "Continuance.ScheduledRecovery.prime_largest_bucket_ge_ceiling",
+        "Continuance.ScheduledRecovery.consecutiveTimes",
+        "Continuance.ScheduledRecovery.consecutive_times_strictMono",
+        "Continuance.ScheduledRecovery.consecutive_times_injective",
+        "Continuance.ScheduledRecovery.consecutive_residue_bucket_le_ceiling",
+        "Continuance.ScheduledRecovery.consecutive_largest_bucket_le_ceiling",
+        "Continuance.ScheduledRecovery.global_bucket_ge_least_ceiling",
+        "Continuance.ScheduledRecovery.schedule_distance_optimal_bound",
+        "Continuance.ScheduledRecovery.consecutive_global_bucket_le_least_ceiling",
+        "Continuance.ScheduledRecovery.consecutive_schedule_optimal"
+      ]
+    },
+    {
+      "id": "PUB02/cor:allschedules",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.ScheduledRecovery.primeClassCount",
+        "Continuance.ScheduledRecovery.all_prime_classes_le_iff_global_le",
+        "Continuance.ScheduledRecovery.optimal_schedule_iff_all_prime_classes_bounded"
+      ]
+    },
+    {
+      "id": "PUB02/thm:damage",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.ScheduledRecovery.differingPositions",
+        "Continuance.ScheduledRecovery.substitutionPositions",
+        "Continuance.ScheduledRecovery.fitsDamagedRecord",
+        "Continuance.ScheduledRecovery.differing_positions_le_damage",
+        "Continuance.ScheduledRecovery.exists_ambiguous_damaged_record",
+        "Continuance.ScheduledRecovery.sampledRecord",
+        "Continuance.ScheduledRecovery.differing_positions_eq_support_weight",
+        "Continuance.ScheduledRecovery.state_distance_le_pair",
+        "Continuance.ScheduledRecovery.exists_states_attaining_distance",
+        "Continuance.ScheduledRecovery.uniformStateRecovery",
+        "Continuance.ScheduledRecovery.unique_state_from_allowed_record",
+        "Continuance.ScheduledRecovery.uniform_state_recovery_iff_distance",
+        "Continuance.ScheduledRecovery.zero_distance_no_uniform_recovery"
+      ]
+    },
+    {
+      "id": "PUB03/W-CONSERVATION",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.TidalReconstruction.relativeMotionPairing",
+        "Continuance.TidalReconstruction.relative_motion_pairing_skew",
+        "Continuance.TidalReconstruction.jacobi_skew_acceleration_zero",
+        "Continuance.TidalReconstruction.relative_motion_pairing_entry",
+        "Continuance.TidalReconstruction.relative_motion_pairing_conserved"
+      ]
+    },
+    {
+      "id": "PUB03/SHAPE-INVERSE",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.TidalReconstruction.shapeLiftCoefficient",
+        "Continuance.TidalReconstruction.gram_mul_lift_coefficient",
+        "Continuance.TidalReconstruction.lift_coefficient_transpose_mul_gram",
+        "Continuance.TidalReconstruction.lift_coefficient_shape_derivative",
+        "Continuance.TidalReconstruction.lift_coefficient_skew_record",
+        "Continuance.TidalReconstruction.compatible_velocity_forced",
+        "Continuance.TidalReconstruction.position_isUnit_of_posDef_gram",
+        "Continuance.TidalReconstruction.equal_gram_initial_orthogonal",
+        "Continuance.TidalReconstruction.gram_entry_derivative",
+        "Continuance.TidalReconstruction.gram_lift_derivative_algebra",
+        "Continuance.TidalReconstruction.gram_entry_derivative_at",
+        "Continuance.TidalReconstruction.relative_motion_pairing_entry_derivative_at",
+        "Continuance.TidalReconstruction.constant_pairing_implies_symmetric_acceleration",
+        "Continuance.TidalReconstruction.reconstructed_tide_symmetric",
+        "Continuance.TidalReconstruction.right_matrix_multiplication_lipschitz",
+        "Continuance.TidalReconstruction.left_matrix_multiplication_lipschitz",
+        "Continuance.TidalReconstruction.gram_vector_field_lipschitz",
+        "Continuance.TidalReconstruction.right_linear_ode_unique_forward",
+        "Continuance.TidalReconstruction.right_linear_ode_unique_backward",
+        "Continuance.TidalReconstruction.coefficient_norm_bounded_on_Icc",
+        "Continuance.TidalReconstruction.right_linear_ode_unique_forward_continuous",
+        "Continuance.TidalReconstruction.right_linear_ode_unique_backward_continuous",
+        "Continuance.TidalReconstruction.right_linear_ode_unique_global",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_short_segment",
+        "Continuance.TidalReconstruction.right_linear_field_bound_on_ball",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_bounded_short_segment",
+        "Continuance.TidalReconstruction.right_linear_ode_growth_forward",
+        "Continuance.TidalReconstruction.gram_evolution_unique_forward",
+        "Continuance.TidalReconstruction.gram_evolution_unique_backward",
+        "Continuance.TidalReconstruction.gram_coefficient_norm_bounded_on_Icc",
+        "Continuance.TidalReconstruction.gram_evolution_unique_forward_continuous",
+        "Continuance.TidalReconstruction.gram_evolution_unique_backward_continuous",
+        "Continuance.TidalReconstruction.lifted_gram_has_derivative_at",
+        "Continuance.TidalReconstruction.lifted_gram_has_derivative",
+        "Continuance.TidalReconstruction.lifted_gram_agrees_forward",
+        "Continuance.TidalReconstruction.lifted_gram_agrees_backward",
+        "Continuance.TidalReconstruction.gram_inverse_continuousOn",
+        "Continuance.TidalReconstruction.shape_lift_coefficient_continuousOn",
+        "Continuance.TidalReconstruction.shape_lift_coefficient_continuousOn_of_posDef",
+        "Continuance.TidalReconstruction.shape_lift_coefficient_bounded_on_Icc_of_posDef",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_uniform_short_segment",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_near_time",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_with_uniform_local_radius",
+        "Continuance.TidalReconstruction.matrix_hasDerivWithinAt_time_reverse",
+        "Continuance.TidalReconstruction.right_linear_ode_growth_backward",
+        "Continuance.TidalReconstruction.right_linear_ode_growth_two_sided",
+        "Continuance.TidalReconstruction.shape_lift_growth_two_sided_of_posDef",
+        "Continuance.TidalReconstruction.shape_lift_exists_with_uniform_local_radius_of_posDef",
+        "Continuance.TidalReconstruction.right_linear_ode_glue_adjacent",
+        "Continuance.TidalReconstruction.right_linear_ode_extend_right_short",
+        "Continuance.TidalReconstruction.right_linear_ode_extend_left_short",
+        "Continuance.TidalReconstruction.right_linear_ode_continuous_on_Icc",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_finite_chain",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_compact_segment_from_left",
+        "Continuance.TidalReconstruction.matrix_hasDerivWithinAt_reflect_Icc",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_compact_segment_from_right",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_compact_segment",
+        "Continuance.TidalReconstruction.shape_lift_exists_on_compact_segment_of_posDef",
+        "Continuance.TidalReconstruction.matrix_hasDerivWithinAt_mono_of_mem_nhdsWithin",
+        "Continuance.TidalReconstruction.right_linear_ode_unique_on_compact_segment",
+        "Continuance.TidalReconstruction.shape_lift_unique_on_compact_segment_of_posDef",
+        "Continuance.TidalReconstruction.matrix_hasDerivWithinAt_mono",
+        "Continuance.TidalReconstruction.right_linear_ode_agrees_on_compact_overlap",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_global",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_unique_global",
+        "Continuance.TidalReconstruction.shape_lift_exists_global_of_posDef",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_interval_of_compact_cover",
+        "Continuance.TidalReconstruction.ordConnected_compact_cover",
+        "Continuance.TidalReconstruction.shape_lift_exists_on_interval_of_compact_cover_of_posDef",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_ordConnected",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_Ioo",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_Ioc",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_Ico",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_Ioi",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_Iio",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_Ici",
+        "Continuance.TidalReconstruction.right_linear_ode_exists_on_Iic",
+        "Continuance.TidalReconstruction.right_linear_ode_unique_on_ordConnected",
+        "Continuance.TidalReconstruction.shape_lift_exists_on_ordConnected_of_posDef",
+        "Continuance.TidalReconstruction.shape_lift_unique_on_ordConnected_of_posDef",
+        "Continuance.TidalReconstruction.uniqueDiffOn_of_ordConnected_nontrivial",
+        "Continuance.TidalReconstruction.gramFirstDerivativeWithin",
+        "Continuance.TidalReconstruction.gramSecondDerivativeWithin",
+        "Continuance.TidalReconstruction.gram_history_data_of_entrywise_C2",
+        "Continuance.TidalReconstruction.gram_history_second_data_of_entrywise_C2",
+        "Continuance.TidalReconstruction.canonical_gram_data_of_entrywise_C2",
+        "Continuance.TidalReconstruction.shape_lift_exists_on_ordConnected_of_entrywise_C2",
+        "Continuance.TidalReconstruction.shape_lift_unique_on_ordConnected_of_entrywise_C2",
+        "Continuance.TidalReconstruction.shape_lift_exists_on_ordConnected_of_canonical_C2",
+        "Continuance.TidalReconstruction.matrix_mul_hasDerivWithinAt",
+        "Continuance.TidalReconstruction.right_linear_ode_velocity_has_derivative",
+        "Continuance.TidalReconstruction.lifted_gram_agrees_on_ordConnected",
+        "Continuance.TidalReconstruction.shape_lift_gram_agrees_on_ordConnected",
+        "Continuance.TidalReconstruction.shape_derivative_symmetric_of_derivWithin",
+        "Continuance.TidalReconstruction.shape_lift_gram_agrees_of_entrywise_C2",
+        "Continuance.TidalReconstruction.shape_lift_exists_with_gram_of_entrywise_C2",
+        "Continuance.TidalReconstruction.shape_lift_unit_and_skew_record",
+        "Continuance.TidalReconstruction.shape_lift_exists_with_observables_of_entrywise_C2",
+        "Continuance.TidalReconstruction.right_linear_ode_constant_left_factor",
+        "Continuance.TidalReconstruction.right_linear_ode_fixed_orthogonal_factor",
+        "Continuance.TidalReconstruction.shape_lift_fixed_orthogonal_factor_of_entrywise_C2",
+        "Continuance.TidalReconstruction.scalar_C2_of_continuous_second_derivative",
+        "Continuance.TidalReconstruction.right_linear_ode_C2_of_C1_coefficient",
+        "Continuance.TidalReconstruction.matrix_det_contDiffOn_of_entries",
+        "Continuance.TidalReconstruction.matrix_adjugate_entry_contDiffOn_of_entries",
+        "Continuance.TidalReconstruction.matrix_inverse_entry_contDiffOn_of_entries",
+        "Continuance.TidalReconstruction.shape_lift_coefficient_entry_C1",
+        "Continuance.TidalReconstruction.matrix_C1_derivative_data",
+        "Continuance.TidalReconstruction.shape_lift_coefficient_C1_data_of_entrywise_C2",
+        "Continuance.TidalReconstruction.shape_lift_C2_of_entrywise_C2",
+        "Continuance.TidalReconstruction.reconstructed_tide_continuous_symmetric",
+        "Continuance.TidalReconstruction.shape_lift_tide_of_entrywise_C2",
+        "Continuance.TidalReconstruction.shape_derivative_of_gram_motion",
+        "Continuance.TidalReconstruction.compatible_motion_forced_equation",
+        "Continuance.TidalReconstruction.jacobi_motion_satisfies_forced_shape_lift",
+        "Continuance.TidalReconstruction.jacobi_motion_equals_reconstructed_lift",
+        "Continuance.TidalReconstruction.complete_shape_skew_inverse_forward"
+      ]
+    },
+    {
+      "id": "PUB03/MOTION-FIBRE",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.TidalReconstruction.skewRecordSpace",
+        "Continuance.TidalReconstruction.UpperSkewPair",
+        "Continuance.TidalReconstruction.skew_record_diagonal_zero",
+        "Continuance.TidalReconstruction.skewRecordFromUpper",
+        "Continuance.TidalReconstruction.skewRecordUpperEquiv",
+        "Continuance.TidalReconstruction.upper_skew_pair_card",
+        "Continuance.TidalReconstruction.skew_record_space_finrank",
+        "Continuance.TidalReconstruction.positive_gram_initial_factor_exists",
+        "Continuance.TidalReconstruction.relative_motion_pairing_orthogonal_left",
+        "Continuance.TidalReconstruction.fixed_axes_preserve_initial_skew_record",
+        "Continuance.TidalReconstruction.equal_skew_records_fixed_axes",
+        "Continuance.TidalReconstruction.CompatibleJacobiMotion",
+        "Continuance.TidalReconstruction.compatibleMotionSkewRecord",
+        "Continuance.TidalReconstruction.compatible_motion_skew_record_independent_time",
+        "Continuance.TidalReconstruction.sameFixedOrthogonalAxes",
+        "Continuance.TidalReconstruction.same_fixed_axes_iff_skew_record",
+        "Continuance.TidalReconstruction.compatible_motion_skew_record_surjective",
+        "Continuance.TidalReconstruction.compatibleMotionAxesSetoid",
+        "Continuance.TidalReconstruction.compatible_motion_classes_equiv_skew",
+        "Continuance.TidalReconstruction.compatible_motion_classes_equiv_skew_mk"
+      ]
+    },
+    {
+      "id": "PUB03/TIDAL-PENCIL",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.TidalReconstruction.materialTidalForm",
+        "Continuance.TidalReconstruction.forced_velocity_gram_material_term",
+        "Continuance.TidalReconstruction.second_gram_derivative_of_motion",
+        "Continuance.TidalReconstruction.jacobi_second_gram_algebra",
+        "Continuance.TidalReconstruction.material_tidal_form_algebra",
+        "Continuance.TidalReconstruction.materialPencilPolynomial",
+        "Continuance.TidalReconstruction.material_pencil_congruence",
+        "Continuance.TidalReconstruction.material_pencil_polynomial_matrix",
+        "Continuance.TidalReconstruction.material_pencil_polynomial_eq",
+        "Continuance.TidalReconstruction.material_pencil_roots_with_multiplicity",
+        "Continuance.TidalReconstruction.sourceMaterialPencilPolynomial",
+        "Continuance.TidalReconstruction.source_material_pencil_sign",
+        "Continuance.TidalReconstruction.source_material_pencil_roots",
+        "Continuance.TidalReconstruction.symmetric_tide_characteristic_roots_card",
+        "Continuance.TidalReconstruction.material_tide_congruence_symmetric",
+        "Continuance.TidalReconstruction.material_tidal_form_of_compatible_motion",
+        "Continuance.TidalReconstruction.compatible_motion_material_pencil"
+      ]
+    },
+    {
+      "id": "PUB03/CALIBRATION",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.TidalReconstruction.materialBasisCongruence",
+        "Continuance.TidalReconstruction.position_basis_gram_and_tide",
+        "Continuance.TidalReconstruction.constant_right_basis_derivative",
+        "Continuance.TidalReconstruction.constant_basis_congruence_derivative",
+        "Continuance.TidalReconstruction.entrywise_C2_right_basis",
+        "Continuance.TidalReconstruction.entrywise_C2_left_basis",
+        "Continuance.TidalReconstruction.entrywise_C2_basis_congruence",
+        "Continuance.TidalReconstruction.positive_gram_basis_congruence",
+        "Continuance.TidalReconstruction.canonical_gram_derivatives_basis",
+        "Continuance.TidalReconstruction.relative_motion_pairing_basis",
+        "Continuance.TidalReconstruction.material_basis_pencil_roots",
+        "Continuance.TidalReconstruction.material_form_basis_covariance",
+        "Continuance.TidalReconstruction.ruler_basis_congruence",
+        "Continuance.TidalReconstruction.material_form_ruler_scale",
+        "Continuance.TidalReconstruction.material_form_clock_scale",
+        "Continuance.TidalReconstruction.material_pencil_uniform_scale",
+        "Continuance.TidalReconstruction.sourceTimeOfClock",
+        "Continuance.TidalReconstruction.clockInterval",
+        "Continuance.TidalReconstruction.clock_interval_source_shape",
+        "Continuance.TidalReconstruction.entrywise_C2_clock_gram",
+        "Continuance.TidalReconstruction.matrix_hasDerivWithinAt_clock",
+        "Continuance.TidalReconstruction.matrix_hasDerivWithinAt_const_smul",
+        "Continuance.TidalReconstruction.canonical_gram_derivatives_clock",
+        "Continuance.TidalReconstruction.relative_motion_pairing_clock",
+        "Continuance.TidalReconstruction.compatibleMotionInClock",
+        "Continuance.TidalReconstruction.compatible_motion_clock_admitted",
+        "Continuance.TidalReconstruction.compatible_motion_clock_covariance",
+        "Continuance.TidalReconstruction.compatibleMotionInBasis",
+        "Continuance.TidalReconstruction.compatible_motion_basis_admitted",
+        "Continuance.TidalReconstruction.compatible_motion_material_basis_covariance",
+        "Continuance.TidalReconstruction.ruler_basis_isUnit",
+        "Continuance.TidalReconstruction.compatible_motion_ruler_covariance"
+      ]
+    },
+    {
+      "id": "PUB03/TRACE-MINIMUM",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.TidalReconstruction.material_trace_difference",
+        "Continuance.TidalReconstruction.frobeniusNormSquared",
+        "Continuance.TidalReconstruction.frobenius_norm_squared_nonneg",
+        "Continuance.TidalReconstruction.frobenius_norm_squared_eq_zero_iff",
+        "Continuance.TidalReconstruction.trace_tide_eq_inverse_gram_material",
+        "Continuance.TidalReconstruction.whitened_skew_trace",
+        "Continuance.TidalReconstruction.sharp_trace_gap_algebra",
+        "Continuance.TidalReconstruction.whitened_skew_norm_zero_iff",
+        "Continuance.TidalReconstruction.compatible_motion_sharp_trace_pointwise",
+        "Continuance.TidalReconstruction.zero_skew_motion_attains_trace_minimum",
+        "Continuance.TidalReconstruction.frobenius_norm_squared_smul",
+        "Continuance.TidalReconstruction.nonzero_skew_record_of_two_le",
+        "Continuance.TidalReconstruction.positive_quadratic_unbounded",
+        "Continuance.TidalReconstruction.compatible_motion_trace_no_upper_bound"
+      ]
+    },
+    {
+      "id": "PUB03/SAME-SHAPE",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.TidalReconstruction.zRotation",
+        "Continuance.TidalReconstruction.zGenerator",
+        "Continuance.TidalReconstruction.zPlane",
+        "Continuance.TidalReconstruction.z_generator_transpose",
+        "Continuance.TidalReconstruction.z_generator_square",
+        "Continuance.TidalReconstruction.z_rotation_orthogonal",
+        "Continuance.TidalReconstruction.z_rotation_generator_commutes",
+        "Continuance.TidalReconstruction.z_rotation_preserves_generator",
+        "Continuance.TidalReconstruction.z_rotation_hasDerivAt",
+        "Continuance.TidalReconstruction.z_generator_rotation_hasDerivAt",
+        "Continuance.TidalReconstruction.radialScale",
+        "Continuance.TidalReconstruction.rotationAngle",
+        "Continuance.TidalReconstruction.radial_scale_hasDerivAt",
+        "Continuance.TidalReconstruction.rotation_angle_hasDerivAt",
+        "Continuance.TidalReconstruction.rotation_rate_hasDerivAt",
+        "Continuance.TidalReconstruction.sphericalPosition",
+        "Continuance.TidalReconstruction.sphericalVelocity",
+        "Continuance.TidalReconstruction.spherical_position_hasDerivAt",
+        "Continuance.TidalReconstruction.spherical_gram",
+        "Continuance.TidalReconstruction.sphericalSkew",
+        "Continuance.TidalReconstruction.sphericalTide",
+        "Continuance.TidalReconstruction.spherical_skew_record",
+        "Continuance.TidalReconstruction.spherical_acceleration_algebra",
+        "Continuance.TidalReconstruction.spherical_velocity_hasDerivAt",
+        "Continuance.TidalReconstruction.z_plane_symmetric",
+        "Continuance.TidalReconstruction.spherical_tide_symmetric",
+        "Continuance.TidalReconstruction.spherical_family_jacobi",
+        "Continuance.TidalReconstruction.spherical_tide_trace",
+        "Continuance.TidalReconstruction.sphericalGram",
+        "Continuance.TidalReconstruction.sphericalGramFirst",
+        "Continuance.TidalReconstruction.sphericalGramSecond",
+        "Continuance.TidalReconstruction.spherical_gram_identity",
+        "Continuance.TidalReconstruction.spherical_gram_hasDerivAt",
+        "Continuance.TidalReconstruction.spherical_gram_first_hasDerivAt",
+        "Continuance.TidalReconstruction.spherical_gram_entry_deriv",
+        "Continuance.TidalReconstruction.spherical_gram_entry_second_deriv",
+        "Continuance.TidalReconstruction.spherical_gram_positive",
+        "Continuance.TidalReconstruction.spherical_tide_continuousAt",
+        "Continuance.TidalReconstruction.spherical_equal_shape_distinct_trace"
+      ]
+    },
+    {
+      "id": "PUB03/LOCAL-METRIC",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.TidalReconstruction.LocalCoordinate",
+        "Continuance.TidalReconstruction.centralCoordinate",
+        "Continuance.TidalReconstruction.coordinateShift",
+        "Continuance.TidalReconstruction.coordinatePartial",
+        "Continuance.TidalReconstruction.localMetricQuadratic",
+        "Continuance.TidalReconstruction.localMetricLapse",
+        "Continuance.TidalReconstruction.localMetric",
+        "Continuance.TidalReconstruction.local_metric_lapse_central",
+        "Continuance.TidalReconstruction.local_metric_central_time",
+        "Continuance.TidalReconstruction.local_metric_central_spatial",
+        "Continuance.TidalReconstruction.local_metric_diagonal_quadratic",
+        "Continuance.TidalReconstruction.coordinate_shift_central_time",
+        "Continuance.TidalReconstruction.local_metric_lapse_time_partial_central",
+        "Continuance.TidalReconstruction.coordinate_shift_central_spatial_time",
+        "Continuance.TidalReconstruction.coordinate_shift_central_spatial_entry",
+        "Continuance.TidalReconstruction.local_metric_quadratic_spatial_ray",
+        "Continuance.TidalReconstruction.local_metric_lapse_spatial_partial_central",
+        "Continuance.TidalReconstruction.localInverseMetric",
+        "Continuance.TidalReconstruction.local_metric_inverse_mul",
+        "Continuance.TidalReconstruction.local_metric_inverse_central",
+        "Continuance.TidalReconstruction.local_metric_lapse_continuousAt_central",
+        "Continuance.TidalReconstruction.local_metric_lapse_positive_near_central",
+        "Continuance.TidalReconstruction.coordinate_shift_spatial_entry_hasDerivAt",
+        "Continuance.TidalReconstruction.local_metric_quadratic_spatial_hasDerivAt",
+        "Continuance.TidalReconstruction.local_metric_lapse_spatial_partial",
+        "Continuance.TidalReconstruction.local_metric_lapse_spatial_partial_symmetric",
+        "Continuance.TidalReconstruction.localChristoffel",
+        "Continuance.TidalReconstruction.local_metric_mixed_partial_zero",
+        "Continuance.TidalReconstruction.local_metric_time_spatial_partial_zero",
+        "Continuance.TidalReconstruction.local_metric_spatial_partial_zero",
+        "Continuance.TidalReconstruction.local_metric_time_partial",
+        "Continuance.TidalReconstruction.local_christoffel_spatial_time_time",
+        "Continuance.TidalReconstruction.local_christoffel_spatial_time_time_eq_tidal_action",
+        "Continuance.TidalReconstruction.local_christoffel_spatial_mixed_zero",
+        "Continuance.TidalReconstruction.local_metric_partial_central_zero",
+        "Continuance.TidalReconstruction.local_christoffel_central_zero",
+        "Continuance.TidalReconstruction.local_christoffel_spatial_time_time_partial_central",
+        "Continuance.TidalReconstruction.local_christoffel_spatial_mixed_time_partial_zero",
+        "Continuance.TidalReconstruction.localRiemann",
+        "Continuance.TidalReconstruction.local_riemann_tidal_central",
+        "Continuance.TidalReconstruction.centralVelocity",
+        "Continuance.TidalReconstruction.spatialBasis",
+        "Continuance.TidalReconstruction.central_coordinate_component_hasDerivAt",
+        "Continuance.TidalReconstruction.central_coordinate_component_acceleration_zero",
+        "Continuance.TidalReconstruction.central_line_geodesic_equation",
+        "Continuance.TidalReconstruction.central_line_unit_timelike",
+        "Continuance.TidalReconstruction.central_spatial_frame_parallel_equation"
+      ]
+    },
+    {
+      "id": "PUB03/SINGLE-ERRORS",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.TidalReconstruction.reconstructedTide",
+        "Continuance.TidalReconstruction.material_second_difference",
+        "Continuance.TidalReconstruction.material_skew_difference",
+        "Continuance.TidalReconstruction.reconstructed_tide_second_difference",
+        "Continuance.TidalReconstruction.reconstructed_tide_skew_difference",
+        "Continuance.TidalReconstruction.whitened_error_norm_le",
+        "Continuance.TidalReconstruction.inverse_root_norm_sq_eq_inverse_norm",
+        "Continuance.TidalReconstruction.positive_gram_inverse_norm_le_of_spectrum_lower",
+        "Continuance.TidalReconstruction.gramLeastEigenvalue",
+        "Continuance.TidalReconstruction.gram_least_eigenvalue_positive",
+        "Continuance.TidalReconstruction.gram_least_eigenvalue_le_spectrum",
+        "Continuance.TidalReconstruction.gram_inverse_norm_le_reciprocal_least_eigenvalue",
+        "Continuance.TidalReconstruction.material_tidal_form_symmetric_of_source",
+        "Continuance.TidalReconstruction.reconstructed_tide_symmetric_of_source",
+        "Continuance.TidalReconstruction.reconstructed_tide_skew_perturbed_symmetric",
+        "Continuance.TidalReconstruction.reconstructed_tide_second_perturbed_symmetric",
+        "Continuance.TidalReconstruction.triple_product_norm_le",
+        "Continuance.TidalReconstruction.skew_material_change_norm_le",
+        "Continuance.TidalReconstruction.reconstructed_tide_second_norm_le",
+        "Continuance.TidalReconstruction.reconstructed_tide_skew_norm_core",
+        "Continuance.TidalReconstruction.reconstructed_tide_skew_norm_le",
+        "Continuance.TidalReconstruction.reconstructed_tide_second_norm_le_least_eigenvalue",
+        "Continuance.TidalReconstruction.reconstructed_tide_skew_norm_le_least_eigenvalue",
+        "Continuance.TidalReconstruction.abs_rayleigh_quotient_sub_le_norm",
+        "Continuance.TidalReconstruction.exists_nonzero_in_both_of_finrank_sum_gt",
+        "Continuance.TidalReconstruction.antitone_weighted_square_lower",
+        "Continuance.TidalReconstruction.antitone_weighted_square_upper",
+        "Continuance.TidalReconstruction.exists_common_prefix_suffix_vector",
+        "Continuance.TidalReconstruction.symmetric_spectral_quadratic",
+        "Continuance.TidalReconstruction.symmetric_quadratic_lower_on_prefix",
+        "Continuance.TidalReconstruction.symmetric_quadratic_upper_on_suffix",
+        "Continuance.TidalReconstruction.ordered_eigenvalue_sub_le_operator_norm",
+        "Continuance.TidalReconstruction.abs_ordered_eigenvalue_sub_le_operator_norm",
+        "Continuance.TidalReconstruction.abs_ordered_matrix_eigenvalues_zero_sub_le_operator_norm",
+        "Continuance.TidalReconstruction.abs_ordered_matrix_eigenvalue_sub_le_operator_norm",
+        "Continuance.TidalReconstruction.reconstructed_tide_hermitian_of_source",
+        "Continuance.TidalReconstruction.reconstructed_tide_second_ordered_eigenvalues_le",
+        "Continuance.TidalReconstruction.reconstructed_tide_skew_ordered_eigenvalues_le"
+      ]
+    },
+    {
+      "id": "PUB03/JOINT-ERRORS",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.TidalReconstruction.gram_posDef_of_norm_error_lt_least_eigenvalue",
+        "Continuance.TidalReconstruction.perturbed_gram_eigenvalues_ge",
+        "Continuance.TidalReconstruction.perturbed_gram_inverse_norm_le",
+        "Continuance.TidalReconstruction.perturbed_gram_inverse_difference_norm_le",
+        "Continuance.TidalReconstruction.material_quadratic_change_norm_le",
+        "Continuance.TidalReconstruction.material_tidal_form_difference_eq",
+        "Continuance.TidalReconstruction.material_tidal_form_difference_norm_le",
+        "Continuance.TidalReconstruction.simultaneous_material_form_difference_norm_le",
+        "Continuance.TidalReconstruction.whitened_material_change_norm_le",
+        "Continuance.TidalReconstruction.whitened_material_budget_norm_le",
+        "Continuance.TidalReconstruction.inverse_root_norm_le_reciprocal_sqrt",
+        "Continuance.TidalReconstruction.jointMaterialBudget",
+        "Continuance.TidalReconstruction.jointInverseRootBudget",
+        "Continuance.TidalReconstruction.positive_gram_sqrt_sylvester_identity",
+        "Continuance.TidalReconstruction.inverse_root_difference_norm_le_of_sqrt_difference",
+        "Continuance.TidalReconstruction.simultaneous_ordered_tidal_eigenvalues_le_of_inverse_root_bound",
+        "Continuance.TidalReconstruction.positive_gram_sqrt_spectrum_lower",
+        "Continuance.TidalReconstruction.positive_gram_sqrt_order_lower",
+        "Continuance.TidalReconstruction.positive_gram_sqrt_quadratic_lower",
+        "Continuance.TidalReconstruction.symmetric_sylvester_eigenvector_quadratic",
+        "Continuance.TidalReconstruction.unit_matrix_quadratic_abs_le_norm",
+        "Continuance.TidalReconstruction.symmetric_matrix_extremal_unit_eigenvector",
+        "Continuance.TidalReconstruction.positive_gram_sqrt_difference_norm_le",
+        "Continuance.TidalReconstruction.positive_gram_sqrt_difference_norm_le_budget",
+        "Continuance.TidalReconstruction.inverse_root_difference_norm_le",
+        "Continuance.TidalReconstruction.simultaneous_ordered_tidal_eigenvalues_le",
+        "Continuance.TidalReconstruction.simultaneous_max_ordered_tidal_eigenvalue_error_le"
+      ]
+    }
+  ],
+  "supporting_coverage": [
+    {
+      "id": "PUB03/WHITENED-TIDE",
+      "status": "lean_checked",
+      "declarations": [
+        "Continuance.TidalReconstruction.positiveGramInverseSqrt",
+        "Continuance.TidalReconstruction.positive_gram_inverse_sqrt_data",
+        "Continuance.TidalReconstruction.whitened_gram_factor_orthogonal",
+        "Continuance.TidalReconstruction.whitened_material_tide_representation",
+        "Continuance.TidalReconstruction.compatible_motion_whitened_tide"
+      ]
+    }
+  ],
+  "navigation": {
+    "wiki_references": 655,
+    "rectangular_markdown_tables": 93,
+    "notes": 61,
+    "scope": "File, exact heading, block target and table structure; visible rendering is a separate check."
+  },
+  "source_integrity": {
+    "source_files_checked": 498,
+    "recorded_source_changes": [
+      "sources/PUB01/source/paper.tex",
+      "sources/PUB02/source/paper.tex",
+      "sources/PUB03/source/paper.tex",
+      "sources/PUB04/source/paper.tex",
+      "sources/PUB05/source/paper.tex",
+      "sources/PUB06/source/paper.tex",
+      "sources/PUB07/Reciprocal_Radiation_Consistency_v1_4_1.tex"
+    ],
+    "preserved_markdown_archive_members": 43,
+    "reading_notes_bound_to_edit_receipt": 17
+  },
+  "computational_receipts": {
+    "supplied_unittest_methods": 163,
+    "normal_and_optimized_executions": 326,
+    "PUB07_symbolic_groups": 34,
+    "independent_review_methods": 20,
+    "scope": "Source-bound finite/symbolic/numerical checks; no unrestricted proof or empirical claim."
+  },
+  "numbered_statement_bindings_checked": 66,
+  "input_sha256": {
+    "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+    "lakefile.toml": "cb9d788d1bdae28fa9078425fc3695f3ee4268501a4c0070879f4762f1b2e629",
+    "lake-manifest.json": "236bcd43ce276b918ead67604bde4a1712735b69145c9c57ed4e213fbf14d3b6",
+    "Continuance.lean": "d30af4ec54b484866048b49c8558e1957fa4a7c4318c51456ef7e68330ed9962",
+    "AxiomAudit.lean": "0994f7cc6e24223456d19b20b71ad8992f84ec8746d597925585c7263ce2c005",
+    "claim-registry.json": "a5e93185cbf4911dd65dab684aae982b0c1e2646a0361dd260298fe38f7c94ec",
+    "Continuance/NumberOcean/Carry.lean": "6d99086370ca681694a9a0c0742854311d8cdc7b1f5c3e8813007729c148f6d8",
+    "Continuance/NumberOcean/Division.lean": "0ee46ade3a199d4da689924e28a9a48312c30fc8b92c7244e692f5dab532a963",
+    "Continuance/NumberOcean/DualExamples.lean": "50465e0e8136bce64da43e9681c1023ce07ec02f5db993b504569ec8a8630ce8",
+    "Continuance/NumberOcean/DualModular.lean": "5f7ee359d316e4eed838b2717788c29f0fae121a3023e04d98da14bd1a0c0334",
+    "Continuance/NumberOcean/FutureState.lean": "ff7a8dc4cfa1c36c8d6a6792f72444df66311db479b053ac87fd0f935a0d7f11",
+    "Continuance/NumberOcean/QuadraticCarrier.lean": "923ff4e1209d526ea82316cfc9ffc0a64567a3594f3fa802a6e10136410efc48",
+    "Continuance/NumberOcean/QuadraticQuotient.lean": "f865034afbe9078f7f7c68a5c150517a09b1e6b7b86c12d931892f14b358a243",
+    "Continuance/ScheduledRecovery/Algorithms.lean": "228cecb2c4f55505a4eaab5e9febc1da789e75e25f856a42b6db89bc019bce41",
+    "Continuance/ScheduledRecovery/Damage.lean": "5c8cc14c9bec433a9a937843bfc4aa5ab2a46bdc4b19a44530e9469d8dbc299e",
+    "Continuance/ScheduledRecovery/DecoderContract.lean": "98991fdb002409a3962c1f12bed3d9bda1e83dcd7d16a107e7bd83cbf8accf56",
+    "Continuance/ScheduledRecovery/Examples.lean": "33521a9a0caa0f95bcb1fb44ba9cd773be55d94fb2d6c325feebfd5eaa93f191",
+    "Continuance/ScheduledRecovery/Fibres.lean": "3815948139640cf70a6a6326edbb4543c5ebd8653354eb38d62dd7156fd29d09",
+    "Continuance/ScheduledRecovery/Identities.lean": "ef70ce9ee1a70b09c74b726b2af187605a695079f79c1633ad21290edac2f781",
+    "Continuance/ScheduledRecovery/LagReduction.lean": "ec083a4eb56c8533b098a555efd58b0a9d723cb63dd179a0b4e0662be0b28271",
+    "Continuance/ScheduledRecovery/Optimal.lean": "f44cf4dca4c383c7f8cd74d6ab04497932932e56c9b8dfdab8f7d4fc30dfe2bb",
+    "Continuance/ScheduledRecovery/OptimalCharacterization.lean": "373e4e52347af3f6a385e44eb251772f272e9c499d33e965b96953286a5095de",
+    "Continuance/ScheduledRecovery/PeriodTables.lean": "6a0f2ba3bd9633d80a06d8696189898eff9dab58ef4d65f650ed5ea3a2b2b57c",
+    "Continuance/ScheduledRecovery/PrimeDirections.lean": "7a094db8d54393b6e96a236d14734aefc767a8c4e9da1e564112e4843134bc92",
+    "Continuance/ScheduledRecovery/PrimeSupport.lean": "8d6375607530db1571725902551b69f757121033b9087ec8da41cb8bce9b257d",
+    "Continuance/ScheduledRecovery/Radical.lean": "5a6dffdaea593b4ec3bcab55597e63dc65a7a472a76be61d53ec14b7c9833925",
+    "Continuance/ScheduledRecovery/Rate.lean": "e85541ca1a18260cabec8949c8e08a34a003122c7e6443a5cbc51aa5820bae08",
+    "Continuance/ScheduledRecovery/Sensors.lean": "a7d1c262a0d16e198d4cdeb54a71e3bb151caaef4a5b1702da14f9fc46052b40",
+    "Continuance/ScheduledRecovery/Separation.lean": "60af5ec4b1301158c89d0a789a33c775cb491dc882a6bf30af82a6a77dfebc1c",
+    "Continuance/TidalReconstruction/CoefficientRegularity.lean": "933440c8d4062acb960caf5bf7e6d24d36da2dbd1b3db43dadbe7355c1a01329",
+    "Continuance/TidalReconstruction/CompactOverlap.lean": "58de7aeea250c9e854ae905d2633d43613472945e2740bc9ee9761848b26468a",
+    "Continuance/TidalReconstruction/CompactReflection.lean": "632fd82c268608eedbd4e9e9f9ff2058bc053634ac22d27d9c481cc6b0b25b42",
+    "Continuance/TidalReconstruction/CompactUniqueness.lean": "17d46ff0a41984cb0bef539ed0b29c76225b542f5b44c11edca08044fa2be36f",
+    "Continuance/TidalReconstruction/CompleteInverse.lean": "c30b1bb09b7e7e4e5ad04df74aa6608bfcb6cbece8309ec4877d5e4a2899afb6",
+    "Continuance/TidalReconstruction/ConverseAssembly.lean": "d45c0be79849e44ddf5eacc5d88832a8435b26a612653119c12b413801f5f394",
+    "Continuance/TidalReconstruction/Covariance.lean": "a081f434e276c5fcc5811dd48e975b4354bed7d20c512bb174ff59223559ee8b",
+    "Continuance/TidalReconstruction/FiniteContinuation.lean": "21b384e2e31ad6c6c0430f428a5c58b86838e4b5ae31cf44818749041db7e510",
+    "Continuance/TidalReconstruction/GramAssembly.lean": "d1ee84e510a9e60a82b26c5e9d06ba09fd395fbbc4b1cdaf750f6862d7b4db78",
+    "Continuance/TidalReconstruction/IntervalAssembly.lean": "8df1ee18163f22c0e568826fc40e41e7031ba155dea4866ff740f89cebec80f9",
+    "Continuance/TidalReconstruction/InverseAlgebra.lean": "e8872ecf9c0725bd47af31a0dc4a0e793833cd49f4efb5b6d79cefb61c40bcd0",
+    "Continuance/TidalReconstruction/InverseODE.lean": "cd1f39209154085c10ba8e925f737eb5f680b5e128a4d167fa712f1b2a548c5f",
+    "Continuance/TidalReconstruction/JointBounds.lean": "40d6c2bad167ef880f0db70afa2d5537d7ac7eb61ab9e385b37bec605880a9c2",
+    "Continuance/TidalReconstruction/LiftSecondRegularity.lean": "44e87ff3e08d0283fd53ffa9b85dccd12a5f85dad31614e57ae647671e5988c6",
+    "Continuance/TidalReconstruction/LocalMetric.lean": "74c8614a7e9b52ad625b7f60353479270333e13957f0e6d280805eb4a1d7b13c",
+    "Continuance/TidalReconstruction/MaterialPencil.lean": "c83a12a166f053b602d2f38a42a1bb77bb6b6b8ea9956cc7b3408a06b2826451",
+    "Continuance/TidalReconstruction/MotionFibre.lean": "4ca661c470a496254cacf220338a4011b7613213a858d921062e0a137995dc07",
+    "Continuance/TidalReconstruction/OneChannelBounds.lean": "f838da97a4880f4284df2a987fedbe248b29a9e06a19d10899b887cf19561f10",
+    "Continuance/TidalReconstruction/ReverseGrowth.lean": "f0d0960f82c2ad9113723e2460141c3d0f964e6adcf2a5287606993f54153a1a",
+    "Continuance/TidalReconstruction/SegmentGlue.lean": "670a23a40835b51683c92132f8208d37d000ceba5a8431ef97aec0c43441fdaa",
+    "Continuance/TidalReconstruction/ShapeRegularity.lean": "1deda875ba5dcd1dac59a132793cd357bb254540f7ac8c6e2815cad7ef4b3d3b",
+    "Continuance/TidalReconstruction/SkewDimension.lean": "d298afd1113c03d49a5f2f2fdf77731de65efe1bf2c15a9fe2dd0c397272e18e",
+    "Continuance/TidalReconstruction/SpectralPerturbation.lean": "39b09536258f6b5b2b28a8ee0b79ff7710856ecab3f5debca2a9a8d9e896e982",
+    "Continuance/TidalReconstruction/SphericalFamily.lean": "8cfa11f2e64f34fbb373424eb41fe996d6009d70ec7d91a1a747577a5a38f0ef",
+    "Continuance/TidalReconstruction/TideAssembly.lean": "da97c80af039d0ab1f85687c2d59662f15264b6e2dbd7721e3713ef7eb2cd9ef",
+    "Continuance/TidalReconstruction/TraceMinimum.lean": "1f10252ef9ca7354b9455f0c1686a80821126bee25988b1ce42d132303a3cf0e",
+    "Continuance/TidalReconstruction/Whitening.lean": "68492fe4ba30c48b5b5673f126638ddadb59f5e373d77213604502dd1ae7a7e3",
+    "Continuance/TidalReconstruction/WholeLineAssembly.lean": "30775857b339c8ac0eb3a4065976afd8e8369126bf7d044c33049e5da2bf5a88",
+    "Continuance/TidalReconstruction/Wronskian.lean": "e21c9da6f37be65f0616de2adcbdf77c312aaf9109b8aae3122c412fb43575b1",
+    "docs/00 - Proof Packages.md": "2a0ae7128fc57ae2d9f2148e7bfd32473af53b7a95739b5dd19eae33e51fd0fd",
+    "docs/PUB01 - Carry transfer proof.md": "116baa06438d3362fe7171b76e0b68ee06cd65c63a43468de131dd6e13fc58ed",
+    "docs/PUB01 - Dual recovery proof.md": "5d2254f95222bb587f0c5357b4b3a4ed2afdd9ec643dab1954eeb4cc4d6b3c76",
+    "docs/PUB01 - Future equivalence proof.md": "4ab9c001c4a75e4665579f1a4f269afc3ce00a057b93d01aeb9ca260e7e0cd99",
+    "docs/PUB01 - Polynomial quotient proof.md": "43568d519dde6ee5fd31542f030e0b767808e720f016e7d4823400ba3946b72b",
+    "docs/PUB01 - Proof Package.md": "0be6d483c5ba8cbbb128cbf510a7282bdb92aa7d3b5d4292c5254ea4eaec8f1f",
+    "docs/PUB01 - Quadratic carrier proofs.md": "8052adc618b78349166a99740ca985fa520ed3ec3e8f8f8faa799331e91a824c",
+    "docs/PUB01 - Quotient and remainder proofs.md": "4a6a0214bde9b30a0da02fa518cf45a519e886166bb25e9fcba6b6844bd8ee63",
+    "docs/PUB02 - Complete period table proof.md": "afab9c5c72b3603c146443b7b3f20d788938aba064179f7d56eff5a9bb680525",
+    "docs/PUB02 - Damage correction proof.md": "39e9bbe10f1b72dac357f23461ce78eb90c418189ddec56306079262abd2a9fb",
+    "docs/PUB02 - Decoder contract proof.md": "f607f6061eddf1bd5613e04566e69af4354e9d34271c8260ed7e83fc79da83e3",
+    "docs/PUB02 - Lag reduction proof.md": "43e777cf7d6ed7b56c5b82f9904c2bd23fe99bcedfa41ab466b0fd3ef59f6634",
+    "docs/PUB02 - Optimal schedule characterization proof.md": "67d9063e1fc0f2d359587b9e4189724df4e7e5dbab7d989c1aa3260a57bd0020",
+    "docs/PUB02 - Optimal schedule proof.md": "2ec41b80839c3acad63af55ae774bfc3f1cdaabd95938d6ecf2ca9e9c21efc10",
+    "docs/PUB02 - Prime powers and separation proof.md": "e7a3161da44d77de1fc5c4b5f9b3f356e97c11ae21c965ae12cdb0422c8f927c",
+    "docs/PUB02 - Prime support reduction proof.md": "7b3d1bb2e90d50e2f451af60584433a9599ac46863285735b7a96977f67c284a",
+    "docs/PUB02 - Proof Package.md": "ce2cf7349e57f7434014d6e6cc247fb492e6762492e5287cb726aa3b2d3f5645",
+    "docs/PUB02 - Recurrence and sampling proof.md": "93e2227f4e5f1c0b633e149b94018dae7d2b7acbb481215209453d40aaa2d891",
+    "docs/PUB02 - Sampling directions proof.md": "7b8f28470d0c2e667748dd3418cde71eca21b7560fc9ff39b7b4414fdf8f2dea",
+    "docs/PUB02 - Scheduled recovery proof.md": "07ea7744a972091a6538cde0ade2f6a0f2a4c08a19e4d354567cd2b274786ae8",
+    "docs/PUB02 - Sensor recovery proof.md": "b2138bd91fe0fa7e6f9ecb8b078dbd6f767bf78b66aa8382933af12bb855c0d9",
+    "docs/PUB02 - State separation proof.md": "50edf28083881ae19c8d5ea8112493bf2a19bc56a0f34adcfc79ad19f953e082",
+    "docs/PUB02 - Supporting claims and evidence.md": "dc4ea4187ccdefdafc466bbc0208cba995921a8a4d9931b691bc2dfafea8a95c",
+    "docs/PUB02 - Symbol rate proof.md": "24d69326214c26bf2941a169263d84858ac1cd6df6a07e9763ff592b85e5a6b2",
+    "docs/PUB02 - Working PDF and build evidence.md": "beb41ff428a920c000b23eb36c1c1222ea4a75282d19bcee133fc8419a2cf01a",
+    "docs/PUB03 - Complete inverse proof.md": "8e5fde7499501348ebc70d6968a9b7b65f827aea5f242c7364bbe140374e124e",
+    "docs/PUB03 - Conserved motion pairing proof.md": "ff055c279842d2bd2614e941ef3b1bebfd338431e9d63c8c53caa29fa227d1b2",
+    "docs/PUB03 - Covariance proof progress.md": "7c1a67bd020899f58bf58788b2e08c03ef096f1f78b1a04a6d2bae9ddadb95fb",
+    "docs/PUB03 - Covariance proof.md": "5d120f07ec1c64cff696e6b9bce612ea6ba854c90b3d92c7466faf234b344696",
+    "docs/PUB03 - Equal shapes and tidal focusing proof.md": "d5e4b18b4430d4fbd2f909d98403c6fac114de189631394dd59f8ad5517f167f",
+    "docs/PUB03 - Local Lorentzian realization proof.md": "75b5d3fd6a44156ed26025f514ffa0627438f14ce18d13b8147d5e30577d9993",
+    "docs/PUB03 - Material tide and spectrum proof.md": "0d950be24e90c61e7455b5e63581906506a9d703b7c3325af5d66d367f692cd3",
+    "docs/PUB03 - Motion ambiguity proof.md": "d51cf80135f1854a41985d960807439d01dfeb14391e12340e604a3da58a0e88",
+    "docs/PUB03 - One-channel perturbation bounds proof.md": "254d5072ec3ac015daa7753b10ed062a0bf6d3ab98f0240aebbfa286711ae339",
+    "docs/PUB03 - Proof Package.md": "1e0fdf5ff610eaae01d71c0e1b9c879c037ed188758cf969d82d4cbd529a0140",
+    "docs/PUB03 - Sharp trace minimum proof.md": "5b93522a68a4d7ca52cf704a509f11df5c24fc2ec7abb4d30a643a28ab0d318f",
+    "docs/PUB03 - Simultaneous-data spectral bound proof.md": "b5d5e620f54eb921894a772767d02c5d72a93cbce0da618a3cd647017585e5a4",
+    "docs/PUB03 - Supporting claims and evidence.md": "9a845fbd5ba069611f538a1ae8f138b8c11c8a30aabc1891f7954ec4b69b1cc0",
+    "docs/PUB03 - Working PDF and build evidence.md": "d232898fb4478e4f032f567a5ae818dd01be908dbc30e14d69048f95d9709870",
+    "docs/PUB04 - Proof Package.md": "314b8be376376f39e3ffb4a23fc18a2f314b45ee2d2cc3acf116ab2051283eae",
+    "docs/PUB05 - Proof Package.md": "787ed00c12622e3cb978c57f7f62863b61aaa84e1fb3a2a73dc9bcbfa93672ea",
+    "docs/PUB06 - Proof Package.md": "28206a46bbbbff89f8f147fa58ced92925a62165729c106513341b2c289e1cd0",
+    "docs/PUB07 - Proof Package.md": "74826707108ad1775325d01967f105c327f28254caeca15e8eae25eee9b2b339",
+    "docs/Proof standard.md": "f6bd7aa1707735f6b5860119d09e77fe1c3f164fb5729140be73122ff84b8331",
+    "tools/check_pdf_manifest.py": "7e13796fcb1c54883c28835098cc7b830c3b59f22904efa5ef67f49e728586c5",
+    "tools/check_pub02_decoder.py": "f85a9a3895fe2883a7fab4fb3b6a6090244e161199f9bab6e2b6d935b1732601",
+    "tools/check_pub02_support.py": "0e41eaa0b065939a5eae7f41f556e161879c96c5fabe37a800e40ade4d91d2af",
+    "tools/lean_declarations.py": "8e48631c92d31b9e5554ea0f0a934b3c008d8920b2a75da2db1ac68090e9088c",
+    "tools/prepare_reading.py": "852314aadabc6add995938ef16709134bf436c43129587b2baf97306136ec2a1",
+    "tools/prepare_sources.py": "80094e788a91a904974eee9687eaf87e0150b8cba2636cbf4206768363f93246",
+    "tools/render_indexes.py": "3c51a1a3e7f2883f2cb7c9d3ef58f71174f395ed48dc84d46db37cf8af69ce4d",
+    "tools/render_proof_previews.py": "72b4e00d84f78d5694c4c5b675deee0c97ddf92268f29db92e2bc42335918070",
+    "tools/run_scientific_checks.py": "42c8a657e54c61d11426786f4928bce9263e641219eacebb82764e2ff9ae2b40",
+    "tools/verify.py": "6daa975b3cf33e9074585e2662db941663013318a9c085face769362a2cbb468",
+    "project-records/source-declarations.json": "35d3c67dd531b51bcbe2337e92404bfb1b3e6b9090d897523fa1fc465521ab70",
+    "project-records/working-source-changes.json": "5caaa76c0986ec9f1da0e15e092040afd8a027ef9ebad139dc84ff8320f71c9a",
+    "verification/source-import.json": "58f8c632f8c86f1e20b38f3776248e3217f77b0fb879679ad62c6a818123f1b7",
+    "verification/reading-edit-receipt.json": "2dcde8001fd9f279972209da515976b5f4d75689b27f9e7723920afd13633536",
+    "verification/statement-bindings.json": "df63fd0abea49f3c9eee10e1cbb7d0f596037400449646876c75dfbd150a7be9"
+  },
+  "limitations": [
+    "Statement correspondence is reviewed, not itself a formal theorem.",
+    "Unnumbered claims and many numbered results remain open.",
+    "No visible Obsidian rendering or new empirical validation is claimed."
+  ]
+}

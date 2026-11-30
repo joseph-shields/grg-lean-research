@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB06 - Triple orientation classes proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB06 — triple orientation classes</h1>
+<p><strong>Source:</strong> the PUB06 supplement, “The two three-plane classes,” following the numbered erasure Corollary 5.2.</p>
+<p><strong>Status:</strong> The twenty actual icosahedral triples, their two sign classes, the source Gram determinant, and the complete five-dimensional characteristic polynomial for every triple are Lean checked. This is supporting work for the already checked numbered erasure corollary. It is an exact statement about the printed axes and ideal tangent-readout model.</p>
+<h2>The finite classification</h2>
+<p><code>icoTripleAxes</code> lists all twenty triples of the six printed normalized axes. <code>ico_triple_axes_match_subset</code> proves that each row equals the corresponding retained subset in the existing theorem, and <code>ico_triple_axis_injective</code> checks the three axes are distinct. <code>icoNegativeTriple</code> lists the ten triples with negative orientation product; <code>ico_negative_triple_card</code> proves its size is ten, leaving ten positive triples.</p>
+<p>For ordered unit axes $a,b,c$, define the orientation product</p>
+<p>$$
+\tau(a,b,c)=(a\cdot b)(b\cdot c)(c\cdot a).
+$$</p>
+<p>Reversing any single axis flips two factors, so the product is unchanged. Lean computes the dot products from the actual source-normal coordinates and proves, for every table row,</p>
+<p>$$
+\tau=\begin{cases}
+-\sqrt5/25,&amp;\text{negative class},\\
++\sqrt5/25,&amp;\text{positive class}.
+\end{cases}
+$$</p>
+<p>The proof uses the already checked $\|a\|=1$, $\texttt{icoSmall}\,\texttt{icoLarge}=\sqrt5/5$, and $\texttt{icoLarge}^2-\texttt{icoSmall}^2=\sqrt5/5$. It is finite symbolic arithmetic, with no floating-point sign tests.</p>
+<h2>Gram determinant</h2>
+<p><code>ico_triple_gram_determinant</code> expands the determinant of the <strong>actual</strong> three-vector Gram matrix. Its three diagonal entries are one; each off-diagonal square is $1/5$; the remaining term is twice the orientation product. <code>ico_triple_gram_source_formula</code> then proves the supplement's exact expression</p>
+<p>$$
+\det\operatorname{Gram}(a,b,c)
+=\frac25+s\frac{2}{5\sqrt5},\qquad s\in\{-1,+1\}.
+$$</p>
+<h2>From readings to the five-dimensional operator</h2>
+<p>Write an STF tensor as $Q(q)$ using the five source coordinates $q$. They are not an orthonormal basis: the Frobenius form is $q^TFq$, where</p>
+<p>$$
+F=\begin{pmatrix}2&amp;1&amp;0&amp;0&amp;0\\1&amp;2&amp;0&amp;0&amp;0\\0&amp;0&amp;2&amp;0&amp;0\\0&amp;0&amp;0&amp;2&amp;0\\0&amp;0&amp;0&amp;0&amp;2\end{pmatrix},\qquad \det F=24.
+$$</p>
+<p>For three axes $i,j,k$, let $G_{ijk}$ be the sum of their actual plane-information matrices. <code>ico_three_information_is_actual_readout</code> proves $q^TG_{ijk}q$ is exactly the sum of the three squared tangent readings; <code>ico_frobenius_gram_quadratic</code> proves $q^TFq=\|Q(q)\|_F^2$. Since $F$ is invertible, the coordinate information operator is $A_{ijk}=F^{-1}G_{ijk}$. Lean proves its characteristic determinant is</p>
+<p>$$
+\det(zI-A_{ijk})=\frac{\det(zF-G_{ijk})}{\det F}.
+$$</p>
+<p>This change of coordinates connects the source's Frobenius-orthonormal information matrix to the existing unnormalized STF coordinates. No numerical diagonalization is used.</p>
+<h2>Exact factorization and all twenty triples</h2>
+<p><code>ico_negative_information_matrix</code>, <code>ico_positive_information_matrix</code>, and the two <code>other</code> matrix lemmas derive $G$ entry by entry from the printed golden-coordinate normals for triples $(1,2,3)$, $(1,3,5)$, $(1,2,5)$ and $(1,3,6)$. Lean expands each $5\times5$ determinant and proves the same class-dependent factorization:</p>
+<p>$$
+\det(zI-A)=
+\left(z-\frac35-\frac{s\sqrt5}{5}\right)
+\left[z^2+\left(-\frac65+\frac{s\sqrt5}{10}\right)z
+ +\frac3{10}-\frac{3s\sqrt5}{50}\right]^2,
+\qquad s\in\{-1,+1\}.
+$$</p>
+<p>The coordinate cycle and $z$-flip map the actual printed axes to one another. <code>ico_cycle_frobenius_congruence</code> and <code>ico_flip_frobenius_congruence</code> preserve $F$; the corresponding plane-information congruences preserve $G$ and have determinant-one coordinate maps. Thus they preserve $\det(zF-G)/\det F$. Four seed triples and these two checked transports cover all twenty source-table rows. <code>ico_all_triple_actual_characteristic</code> states the result for each row's <strong>named axes</strong>, after proving that the transported set and ordered source triple have the same information sum.</p>
+<p>The root identity <code>ico_triple_source_factor_roots</code> gives one simple root $3/5+s\sqrt5/5$ and two doubled roots $3/5-s\sqrt5/20\pm\sqrt{29}/20$. <code>ico_all_triple_coordinate_characteristic_factorization</code> attaches that identity to the actual coordinate information operator for every source row. This proves the printed algebraic spectrum, including multiplicities. The separate exact-arithmetic Python certificate at <code>verification/computations/PUB06-three-plane-exact.json</code> is a cross-check, not a premise of the Lean proof.</p>
+<p>Numbered erasure theorem · PUB06 package.</p></body></html>

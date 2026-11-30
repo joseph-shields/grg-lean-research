@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Invertible sliding-word transfer proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — invertible sliding-word transfer proof</h1>
+<p><strong>Result:</strong> Theorem 9. <strong>Status:</strong> Lean checked for a positive modulus, base greater than one and positive word width.</p>
+<h2>Claim in plain language</h2>
+<p>Take a periodic sequence of canonical remainders of length $L$ that follows the one-digit update. Read a $k$-digit word at <strong>every original index</strong>, wrapping around the cycle. The word signal is a linear transform of the remainder signal. No Fourier coefficient is lost, and the transform is invertible on the entire $L$-dimensional complex space of periodic signals. Its singular values and Euclidean condition number obey the intervals printed in the paper.</p>
+<h2>Proof</h2>
+<p>The checked quotient–remainder identity, applied after $k$ actual digit updates, gives</p>
+<p>$$qW_k(r_n)=\beta^k r_n-r_{n+k}.$$</p>
+<p>Lean represents the periodic indices by <code>ZMod L</code>. Its <code>cycleDFT</code> uses the paper's unnormalized <strong>negative-exponent</strong> Fourier convention. Reindexing the finite sum shows that a forward shift by $k$ multiplies the coefficient at $j$ by $e^{2\pi ijk/L}$. Applying the DFT to the pointwise identity gives exactly</p>
+<p>$$\widehat W_{k,j}=\frac{\beta^k-e^{2\pi ijk/L}}q\widehat r_j.$$</p>
+<p>The phase has norm one. Since $\beta^k&gt;1$, the numerator cannot vanish; hence the two Fourier coefficients are zero together.</p>
+<p>For the <strong>complete</strong> periodic-signal space, Lean defines the linear map $A=(\beta^k I-S^k)/q$, where $S^k$ is the circular coordinate shift. It proves $S^k$ preserves the Euclidean norm. The triangle and reverse-triangle inequalities then give, for every complex signal $x$,</p>
+<p>$$\frac{\beta^k-1}{q}\lVert x\rVert_2\leq\lVert Ax\rVert_2\leq\frac{\beta^k+1}{q}\lVert x\rVert_2.$$</p>
+<p>The positive lower bound proves injectivity, hence bijectivity in this finite-dimensional space. Lean applies the same lower and upper bounds to an eigenvector of $A^*A$ for each of the $L$ singular values, giving the paper's interval. The forward and inverse operator-norm bounds give the stated condition-number bound. A separate equality identifies $A$ applied to the <strong>actual cycle remainder signal</strong> with its sliding-word signal, so this whole-space operator is the extension of the quotient construction used in the Fourier statement.</p>
+<h2>Exact Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One-digit cycle implies the actual $k$-step update</td>
+<td><code>digit_cycle_is_block_cycle</code></td>
+</tr>
+<tr>
+<td>Printed negative-exponent DFT and positive shift phase</td>
+<td><code>cycleDFT</code>; <code>cycle_dft_forward_shift</code>; <code>cycle_phase_eq_exponential</code></td>
+</tr>
+<tr>
+<td>Exact sliding-word Fourier formula</td>
+<td><code>sliding_word_source_dft_formula</code></td>
+</tr>
+<tr>
+<td>Coincidence of spectral zeros</td>
+<td><code>sliding_word_dft_zero_iff</code></td>
+</tr>
+<tr>
+<td>Complete-signal operator equals the actual cycle word signal</td>
+<td><code>slidingTransfer</code>; <code>sliding_transfer_on_cycle</code></td>
+</tr>
+<tr>
+<td>Each of the $L$ singular values lies in the interval</td>
+<td><code>sliding_transfer_singular_value_bounds</code></td>
+</tr>
+<tr>
+<td>Euclidean condition-number bound</td>
+<td><code>sliding_transfer_condition_bound</code></td>
+</tr>
+<tr>
+<td>Numbered clauses together</td>
+<td><code>invertible_sliding_word_transfer</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Scope:</strong> <code>L&gt;0</code> and <code>q&gt;0</code> are represented by <code>NeZero</code>; <code>β&gt;1</code> and <code>k&gt;0</code> are explicit. The cycle need not be declared minimal: every genuine period works. The all-signals operator is defined on the complex Euclidean space, while actual remainder and word signals are its integer-valued members. The source's intermediate statement that normalized DFT multiplier <strong>magnitudes equal</strong> the singular values is not separately formalized; the numbered interval and condition-number conclusions are proved directly from the same operator's Euclidean bounds. Independent mathematical review remains open.</p>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/SpectralTransfer.lean</code> and <code>Continuance/NumberOcean/SpectralOperator.lean</code>.<br />
+<strong>Source:</strong> preserved original review snapshot <code>PUB01/paper.tex</code>, Theorem 9 and proof, lines 403–424.</p>
+<p>PUB01 result map · All proof packages</p></body></html>

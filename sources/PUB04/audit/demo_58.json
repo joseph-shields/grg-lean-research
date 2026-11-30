@@ -1,0 +1,40 @@
+{
+  "scope": "Calculated static model, not measured data",
+  "level": 58,
+  "relations": [
+    2,
+    1,
+    0,
+    -1,
+    -2
+  ],
+  "plus": [
+    "1/3",
+    "0",
+    "0",
+    "2/3",
+    "0"
+  ],
+  "minus": [
+    "0",
+    "2/3",
+    "0",
+    "0",
+    "1/3"
+  ],
+  "contrast": "80",
+  "input_parameters": {
+    "mu": 1.0,
+    "eta": 0.05,
+    "a": 10,
+    "b": 10,
+    "radius_a": 0.05,
+    "radius_b": 0.05
+  },
+  "R1": 0.2,
+  "R2": 0.6,
+  "first_filtered_response": 0.09108330373476677,
+  "second_filtered_response": 0.01947664131803084,
+  "recovered_inverse_range": 3.8563966175427113,
+  "field_inverse_range": 3.8563966175427122
+}

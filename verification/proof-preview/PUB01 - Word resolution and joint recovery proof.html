@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Word resolution and joint recovery proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — word resolution and joint recovery proof</h1>
+<p><strong>Result:</strong> Theorem 5. <strong>Status:</strong> Lean checked for a positive modulus, positive base and any finite family of simultaneous modular multipliers.</p>
+<h2>Claim in plain language</h2>
+<p>A state is one of the integers $0,\ldots,q-1$. A block of $k$ base-$\beta$ digits is the quotient</p>
+<p>$$W_k(r)=\left\lfloor\frac{\beta^k r}{q}\right\rfloor.$$</p>
+<p>Lean proves that this word identifies every state exactly when $\beta^k\ge q$. When it does, an attained word recovers its state by $r=\lceil qW_k(r)/\beta^k\rceil$. At <strong>every</strong> width, retaining the successor as well gives</p>
+<p>$$r=\frac{qW_k(r)+T^k(r)}{\beta^k}.$$</p>
+<p>For a finite family of readings $F(r)=(a_i r\bmod q)_i$, let $g=\gcd(q,a_1,\ldots,a_m)$. Every output that actually occurs has exactly $g$ preimages. All states are resolved exactly when $g=1$. This includes the empty family: its one output has all $q$ states as preimages.</p>
+<h2>Why each step holds</h2>
+<ol>
+<li><strong>Word threshold.</strong> If $\beta^k&lt;q$, states 0 and 1 both print zero. If $\beta^k\ge q$, the quotient and remainder equation puts the state at the first integer at or above $qW_k(r)/\beta^k$. Lean proves the ceiling equality, then uses it as a left inverse to prove injectivity.</li>
+<li><strong>Word plus successor.</strong> The checked quotient–remainder balance says $qW_k(r)+T^k(r)=\beta^k r$. A separate iteration lemma proves that the remainder after multiplication by $\beta^k$ really is the $k$-fold one-digit update $T^k(r)$.</li>
+<li><strong>Joint readings.</strong> A candidate is in the joint kernel exactly when every $a_i r$ vanishes modulo $q$. The finite gcd distributes over multiplication by $r$, so this is exactly the kernel of multiplication by the coefficient gcd. The already checked scalar-kernel theorem gives its size $\gcd(q,a_1,\ldots,a_m)$. Each attained fibre is a translate of that kernel. Kernel size one is equivalent to injectivity.</li>
+</ol>
+<p>The Lean word state type <code>Fin q</code> is precisely the canonical integer set $X_q$. The joint state type <code>ZMod q</code> is the same residue space as an additive group. Coefficients in the checked joint map are natural-number representatives; every modular multiplier has such a representative, and the gcd with $q$ is unchanged by reduction modulo $q$. The source assumes $q,\beta\ge2$; the proof works for $q,\beta&gt;0$.</p>
+<h2>Exact Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$W_k$ and $T^k$ on canonical states</td>
+<td><code>wordValue</code>; <code>wordSuccessor</code>; <code>successor_iterate_is_power</code>; <code>word_successor_is_iterate</code></td>
+</tr>
+<tr>
+<td>Injective exactly at $\beta^k\ge q$</td>
+<td><code>word_not_injective_below</code>; <code>word_injective_of_span</code>; <code>word_injective_iff</code></td>
+</tr>
+<tr>
+<td>Ceiling recovery of an attained word</td>
+<td><code>word_recover_ceil</code>; <code>word_recover_source</code></td>
+</tr>
+<tr>
+<td>Recovery from word and successor at every width</td>
+<td><code>word_balance</code>; <code>word_successor_recover</code></td>
+</tr>
+<tr>
+<td>Joint kernel and its gcd count</td>
+<td><code>simultaneous_zero_iff_gcd_zero</code>; <code>simultaneous_kernel_eq_gcd</code>; <code>simultaneous_kernel_card</code></td>
+</tr>
+<tr>
+<td>Every attained fibre has $g$ states</td>
+<td><code>simultaneous_fibre_card</code></td>
+</tr>
+<tr>
+<td>Full joint recovery iff $g=1$</td>
+<td><code>simultaneous_injective_iff_gcd_one</code></td>
+</tr>
+<tr>
+<td>All numbered clauses together</td>
+<td><code>word_resolution_and_joint_recovery</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/WordRecovery.lean</code>. The proof uses exact arithmetic and finite group structure. The later unnumbered full-space bin-count formula and balance are checked separately. Orbit-restricted examples remain separate; no empirical validation or independent review is implied.</p>
+<p><strong>Source:</strong> preserved original review snapshot <code>PUB01/paper.tex</code>, Theorem 5 and proof, lines 265–284.</p>
+<p>PUB01 result map · All proof packages</p></body></html>

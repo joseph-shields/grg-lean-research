@@ -1,0 +1,4 @@
+[221672:221672:1012/023331.374009:WARNING:chrome/browser/signin/account_consistency_mode_manager.cc:74] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[221672:221705:1012/023331.382569:WARNING:chrome/browser/apps/user_type_filter.cc:59] No user type filter specified for ckiplbjpfoaeijjpijkpmhcmdfolhonm. Using default user type filter, please update the app.
+[221721:221721:1012/023331.409022:WARNING:sandbox/policy/linux/sandbox_linux.cc:405] InitializeSandbox() called with multiple threads in process gpu-process.
+[221672:221672:1012/023331.501004:WARNING:components/dbus/xdg/portal.cc:126] Failed to register with org.freedesktop.host.portal.Registry

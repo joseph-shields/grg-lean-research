@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB04 - Single-defect eigenstate proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB04 — single-defect stationary profile</h1>
+<p><strong>Source:</strong> current working PUB04 paper, lines 269–277. <strong>Status:</strong> Lean checked as <code>PUB04/SINGLE-DEFECT-EIGENSTATE</code>.</p>
+<p>Numbered results · Finite profile theorem · Source-line map</p>
+<h2>Exact statement</h2>
+<p>Let $L$ be the paper's 240-root graph Laplacian, $a&gt;0$, and $G_a=(L+aI)^{-1}$. For a chosen label $i$, set $\psi=G_ae_i$ and $\Delta_a=1/(G_a)_{ii}$. Lean proves</p>
+<p>$$
+\bigl(L-\Delta_a e_ie_i^\mathsf{T}\bigr)\psi=-a\psi.
+$$</p>
+<p>Thus the resolvent column is an eigenvector of the specified single-defect operator with eigenvalue $-a$. This is the mathematical stationary-profile construction used before Proposition 6.1. It does not assert that a laboratory source with the required defect can be maintained.</p>
+<h2>Why it holds</h2>
+<p>The checked spectral resolvent identity gives $(L+aI)G_a=I$. Applied to $e_i$, it says $(L+aI)\psi=e_i$. The rank-one matrix $e_ie_i^\mathsf{T}$ sends $\psi$ to its $i$th coordinate times $e_i$, which is $(G_a)_{ii}e_i$. The actual root resolvent has strictly positive entries, so $\Delta_a$ exists and its defect term is exactly $e_i$. Subtracting leaves $L\psi-e_i=-a\psi$.</p>
+<p><code>Continuance/SourcePairFiltering/DefectEigenstate.lean</code> checks both the general rank-one identity and its actual 240-root instance. The eigenstate is a vector; the source's probability profile is the squared, normalized wavefunction, as handled by the separate finite-pinning theorem.</p></body></html>

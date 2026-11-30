@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Quadratic carrier proofs</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — quadratic carrier proofs</h1>
+<p><strong>Coverage:</strong> coordinate overview for Proposition 10 and Theorem 11.
+Detailed proof correspondence appears in PUB01 - Polynomial quotient proof
+and PUB01 - Dual recovery proof. Current acceptance is recorded in the package index.</p>
+<h2>The retained state</h2>
+<p>A state is a pair $(a,f)$. Its next state is</p>
+<p>$$U_\kappa(a,f)=(f,a+\kappa f).$$</p>
+<p>The coefficient and coordinates lie in a commutative ring. This includes
+the integers and the modular rings used in the manuscript.</p>
+<p>The inverse is immediate:</p>
+<p>$$U_\kappa^{-1}(a,f)=(f-\kappa a,a).$$</p>
+<p>Substituting either expression into the other recovers both coordinates.
+No division is used.</p>
+<h2>Repeated updates and oriented area</h2>
+<p>Define $A_0=0$, $A_1=1$ and $A_{n+2}=\kappa A_{n+1}+A_n$.
+Induction gives</p>
+<p>$$U_\kappa^{n+1}(a,f)=
+\bigl(A_na+A_{n+1}f,\ A_{n+1}a+A_{n+2}f\bigr).$$</p>
+<p>The determinant of the state and its successor is</p>
+<p>$$Q_\kappa(a,f)=a^2+\kappa af-f^2.$$</p>
+<p>Substitution proves $Q_\kappa(U_\kappa(a,f))=-Q_\kappa(a,f)$.</p>
+<h2>A scalar reading with a retained coordinate</h2>
+<p>Assume a root $\beta$ satisfies $\beta^2=\kappa\beta+1$. Define</p>
+<p>$$r=a+\beta f,\qquad \gamma=\kappa-\beta.$$</p>
+<p>The pair $(r,f)$ recovers the state as $a=r-\beta f$. Its update is</p>
+<p>$$r&#x27;=\beta r,\qquad f&#x27;=r+\gamma f.$$</p>
+<p>These identities follow by substitution and the root equation. The retained
+coordinate $f$ prevents information loss even when two scalar readings
+fail to distinguish the original state.</p>
+<h2>Two scalar readings</h2>
+<p>For $s=a+\gamma f$, subtraction gives $s-r=(\gamma-\beta)f$.
+If an inverse $v$ of $\gamma-\beta$ exists, then</p>
+<p>$$f=v(s-r),\qquad a=r-\beta f.$$</p>
+<p>The inverse formulas are checked under that explicit inverse equation.
+The modular gcd criterion and exact number of preimages are proved in
+PUB01 - Dual recovery proof.</p>
+<h2>Detailed proofs and remaining paper work</h2>
+<ul>
+<li>PUB01 - Polynomial quotient proof proves the unique normal form,
+  multiplication, operator-power identity and determinants.</li>
+<li>PUB01 - Dual recovery proof proves the exact ambiguity count,
+  recovery criteria, retained coordinates and worked modular examples.</li>
+<li>Other PUB01 results and supporting claims remain open. The paper index
+  distinguishes accepted results from pending formalisation.</li>
+</ul>
+<p>Formal file: <code>Continuance/NumberOcean/QuadraticCarrier.lean</code>.
+The exact checked declarations are listed in the result registry and axiom receipt.</p>
+<p>Return to PUB01 · Proof and evidence labels</p></body></html>

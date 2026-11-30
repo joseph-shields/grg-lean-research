@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB02 - Optimal schedule characterization proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB02 — optimal schedule characterization proof</h1>
+<p><strong>Result:</strong> Corollary 5.2, “Characterization of all optimal schedules”.</p>
+<h2>Claim in plain language</h2>
+<p>Consecutive times are one way to reach the best possible separation.
+This corollary describes <strong>every</strong> schedule that reaches it: no prime-factor
+sampling class may contain more than the unavoidable ceiling number of
+readings. The condition tests all actual prime factors and all of their
+rank-residue classes.</p>
+<h2>Definitions and assumptions</h2>
+<p>Fix $q\ge2$, $\kappa\ge1$, the first-coordinate sensor and a nonempty
+strictly increasing schedule $\mathcal T$ with $m$ readings. For each
+prime $p\mid q$, let $z_\kappa(p)$ be its sampling rank, let
+$N_{p,r}(\mathcal T)$ count times in rank residue $r$, and put
+$z_{\min}=\min_{p\mid q}z_\kappa(p)$.</p>
+<p>Lean proves the criterion for any finite nonempty labelled schedule,
+including repeated times; the paper's schedules are included. It uses
+the actual distinct-initial-state distance, which is zero if distinct
+states have the same full record. The update, modulus and sensor remain
+fixed throughout.</p>
+<h2>Exact statement</h2>
+<p>The schedule reaches the Theorem 5.1 optimum exactly when</p>
+<p>$$
+d_{\mathcal T}=m-\left\lceil\frac{m}{z_{\min}}\right\rceil
+\quad\Longleftrightarrow\quad
+N_{p,r}(\mathcal T)\le\left\lceil\frac{m}{z_{\min}}\right\rceil
+\quad\text{for every }p\mid q\text{ and every }0\le r&lt;z_\kappa(p).
+$$</p>
+<p>There is no requirement that the schedule be consecutive. Any pattern
+meeting all these class bounds is optimal.</p>
+<h2>Step 1 — reduce every class bound to one largest count</h2>
+<p>Lean defines the actual count in a selected prime and rank-residue class.
+Taking the maximum across all residues and all prime factors gives exactly
+the largest acquisition count in Theorem 4.3. A finite maximum is at most
+the ceiling if and only if <strong>each</strong> entry is at most the ceiling. The proof
+checks both implications, including classes with no acquisition.</p>
+<h2>Step 2 — connect the count to distance</h2>
+<p>Theorem 4.3 says $d_{\mathcal T}=m-L$, where $L$ is the largest prime class.
+Theorem 5.1's pigeonhole step proves
+$L\ge\lceil m/z_{\min}\rceil$ for every schedule. Both $L$ and the
+ceiling are at most $m$. Therefore</p>
+<p>$$m-L=m-\lceil m/z_{\min}\rceil
+\quad\Longleftrightarrow\quad
+L\le\lceil m/z_{\min}\rceil.$$</p>
+<p>The lower bound turns that last inequality into equality. Step 1 replaces
+it with the statement about <strong>every</strong> prime and class, proving the full
+if-and-only-if criterion. The bounds by $m$ matter because natural-number
+subtraction is truncated; Lean proves them before cancelling anything.</p>
+<h2>Example of a nonconsecutive optimum</h2>
+<p>For $q=6$, $\kappa=1$ and $m=3$, the prime ranks are three and four, so
+$\lceil m/z_{\min}\rceil=1$. Times $(0,1,2)$ are consecutive and have
+one reading per class at both primes. Times $(0,2,7)$ are nonconsecutive:
+their residues are $(0,2,1)$ modulo rank three and $(0,2,3)$ modulo rank
+four. Every class still contains at most one reading, so this schedule
+also attains the optimum. Times $(0,1,5)$ fail because their residues
+modulo rank four are $(0,1,1)$, with two readings in one class.</p>
+<p>The unrestricted theorem is formally proved; the small arithmetic is an
+illustration of how to inspect a candidate schedule.</p>
+<h2>Exact Lean correspondence</h2>
+<p>All declarations below are in <code>Continuance.ScheduledRecovery</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Actual count for one prime and one residue</td>
+<td><code>primeClassCount</code></td>
+</tr>
+<tr>
+<td>Every class bound iff global largest-class bound</td>
+<td><code>all_prime_classes_le_iff_global_le</code></td>
+</tr>
+<tr>
+<td>Full optimal-distance iff all-class-count criterion</td>
+<td><code>optimal_schedule_iff_all_prime_classes_bounded</code></td>
+</tr>
+</tbody>
+</table>
+<p>Formal file: <code>Continuance/ScheduledRecovery/OptimalCharacterization.lean</code>.
+The actual distance formula and unavoidable pigeonhole bound are in
+<code>Separation.lean</code> and <code>Optimal.lean</code>. A current build, full transitive
+axiom audit and source correspondence review are recorded in the
+verification receipt. Independent mathematical review remains open.</p>
+<p>Optimal bound and attainment · State separation · PUB02 index</p></body></html>

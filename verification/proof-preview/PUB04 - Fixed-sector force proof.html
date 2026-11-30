@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB04 - Fixed-sector force proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB04 — force response of a fixed screened sector</h1>
+<p><strong>Source:</strong> current working PUB04 paper, line 435. <strong>Status:</strong> Lean checked as <code>PUB04/FIXED-SECTOR-FORCE</code>.</p>
+<p>Numbered results · Exterior response · Source-line map</p>
+<h2>Exact statement</h2>
+<p>For a fixed amplitude $A$, inverse range $\kappa$, nonzero common calibration $\mathcal C$ and separation $R&gt;0$, write</p>
+<p>$$
+F(R)=A e^{-\kappa R},\qquad
+V(R)=\frac{\mathcal C F(R)}{R}.
+$$</p>
+<p>Lean checks the paper's normalized radial-force formula:</p>
+<p>$$
+\frac{R^2}{\mathcal C}\left(-\frac{dV}{dR}\right)
+=F(R)(1+\kappa R).
+$$</p>
+<p>The calculation uses the same normalization as the checked potential response. It is a derivative identity for a fixed profile, not an instrument calibration or a detector sensitivity prediction.</p>
+<h2>Why it holds</h2>
+<p>The product and quotient rules differentiate the exponential and the geometric $1/R$ separately. Multiplying the negative derivative by $R^2/\mathcal C$ cancels the common calibration and denominator. <code>Continuance/SourcePairFiltering/DriftReadout.lean</code> checks the identity for every real fixed amplitude and inverse range with $R&gt;0$ and $\mathcal C\ne0$.</p>
+<p>A changing amplitude contributes another derivative term and cannot be treated as fixed. The quasistatic phase formula is checked under a separate linear calibration premise.</p></body></html>

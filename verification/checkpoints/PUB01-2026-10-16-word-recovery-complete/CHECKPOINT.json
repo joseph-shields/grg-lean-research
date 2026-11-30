@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-10-16T11:52:17.097980+11:00",
+  "scope": "PUB01 Theorem 5 word threshold, ceiling recovery, word plus actual iterated successor, simultaneous gcd fibre and injectivity checked. Plain non-Git proof tree.",
+  "files_sha256": {
+    "Continuance.lean": "210211539910ddcbe212a6cdbb93af05a1687334930c3eb5e9785ba1a3dcd924",
+    "AxiomAudit.lean": "f6ad4b4237ec68a56c62fe3b3fdc2fed6321f43a89f2e2a231969ebfe726b36c",
+    "claim-registry.json": "d94b5b37b294c1622fb8c4ea13f9c9c6690f878c220274971a81d2dacc0f55ce",
+    "Continuance/NumberOcean/WordRecovery.lean": "4ac3dc1f3c9b9e7b3d413a2c03a5061af7d10fc9d82c6af83919935f1a40dbac",
+    "Continuance/NumberOcean/Onset.lean": "aaae783465d7295932789c4da828e7986cdc1543f9efff1fdf725015c577e751",
+    "Continuance/NumberOcean/MirrorTimes.lean": "2133f78acfc11996acd86d09732011722b8ef05962e613a8250c406a9e33accc",
+    "docs/PUB01 - Word resolution and joint recovery proof.md": "f2f5c3b4d040e624126e00c7a9bef546403a3635fe7cd43aa25c0a14e3d014d8",
+    "docs/PUB01 - Proof Package.md": "b4b0d6d81e10f237ccf2d7d6f96c819fbb41fe4fbb89048533287880ae05a374",
+    "docs/00 - Proof Packages.md": "a52b546f6dcaf255abe444905c604b9140c10a6d31e6c909abe022f6932f16be",
+    "tools/render_indexes.py": "996cb16bcd6901dc29e44af6c6b781e1ed375a065317006858cb53511c36b6c6",
+    "verification/current-proof-receipt.json": "9be777e6bc1d516d5349d6dd5ebaabc328f95111344a45a10d6ce82fc029e954",
+    "verification/current-build.log": "e3cebf7ef82305bdecd92a6e7626bae0e6f28610d822703c7c131e133e8e135f",
+    "verification/current-axioms.log": "579d31178ac82ddb5a73c1cc4ae0322a03844d20c34357b74e59e98bf3daf0fe",
+    "verification/proof-preview/render-receipt.json": "b247470f266064d77b3d3b0e712a9e8db822809561874d47af8d5352502eca39"
+  },
+  "source_snapshot_sha256": "a9f94b2ef87921a2f029306d8a3cbc8b9bcbfdca1689df8f1b9eec145de634d1"
+}

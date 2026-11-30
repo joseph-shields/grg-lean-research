@@ -1,0 +1,62 @@
+{
+  "created_utc": "2026-11-30T01:57:07.323000+00:00",
+  "source": "sources/PUB02/code/recovery.py",
+  "source_sha256": "7b5cfc60ab08fd3501055bdde02421dbb115adf9fc84cf8497b63d16f7b0fb7b",
+  "checker_sha256": "8a822fc0b0890e3b718c5bc5fd41d96e6073448ff0525f1ffe7159b80a7e3062",
+  "case_count": 10,
+  "cases": [
+    {
+      "case": "ordinary tuple baseline",
+      "outcome": "return",
+      "detail": "(0, 0)"
+    },
+    {
+      "case": "ordinary list inputs",
+      "outcome": "return",
+      "detail": "(0, 0)"
+    },
+    {
+      "case": "times iterator materialized",
+      "outcome": "return",
+      "detail": "(0, 0)"
+    },
+    {
+      "case": "observed iterator has no len",
+      "outcome": "TypeError",
+      "detail": "object of type 'tuple_iterator' has no len()"
+    },
+    {
+      "case": "integer subclass alters residue",
+      "outcome": "InconsistentRecord",
+      "detail": "No state matches the declared budget"
+    },
+    {
+      "case": "integer subclass raises in bound check",
+      "outcome": "RuntimeError",
+      "detail": "comparison intercepted"
+    },
+    {
+      "case": "integer subclass collapses distinct times",
+      "outcome": "ValueError",
+      "detail": "Acquisition times must be distinct"
+    },
+    {
+      "case": "integer subclass changes work product",
+      "outcome": "WorkLimit",
+      "detail": "999 states exceed limit 4"
+    },
+    {
+      "case": "reported length one but two valid readings",
+      "outcome": "AmbiguousRecord",
+      "detail": "At least two states match the declared budget"
+    },
+    {
+      "case": "reported length one but extra invalid reading",
+      "outcome": "ValueError",
+      "detail": "A reading or state coordinate must be an integer"
+    }
+  ],
+  "success": true,
+  "scope": "Ten deterministic calls to the unchanged decode function. The first three are ordinary/iterator controls; the others exhibit Python object behavior outside the tagged finite-list Lean model.",
+  "limitation": "Finite source-bound observations, not a general theorem about CPython, arbitrary Sequence implementations or interpreter exceptions."
+}

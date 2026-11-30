@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB03 - Equal shapes and tidal focusing proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB03 — equal shapes and distinct tidal focusing</h1>
+<p><strong>Result:</strong> Proposition 6.1.
+<strong>Formal status:</strong> Lean checked for the explicit three-dimensional family on the region where $s(t)&gt;0$.</p>
+<h2>Exact family</h2>
+<p>For real constants $\alpha$ and $\omega$, put</p>
+<p>$$s(t)=1+\alpha t&gt;0,\qquad
+\theta(t)=\frac{\omega t}{s(t)},\qquad
+X(t)=s(t)R_z(\theta(t)),$$</p>
+<p>where $R_z$ is the ordinary $3\times3$ rotation about the third axis. Let</p>
+<p>$$J=\begin{pmatrix}0&amp;-1&amp;0\\1&amp;0&amp;0\\0&amp;0&amp;0\end{pmatrix},\qquad
+P=\operatorname{diag}(1,1,0).$$</p>
+<p>The proposition states that the actual velocity $V=X&#x27;$ and acceleration satisfy $V&#x27;=-TX$, with a <strong>constant</strong> skew record $W=X^TV-V^TX=2\omega J$ and a symmetric tide</p>
+<p>$$T(t)=\frac{\omega^2}{s(t)^4}P.$$</p>
+<h2>Checked proof</h2>
+<h3>1. Differentiate the exact rotation</h3>
+<p>Lean expands the nine entries of $R_z$ and checks $R_z^TR_z=I$, $J^T=-J$, $J^2=-P$, $JR_z=R_zJ$, and $R_z^TJR_z=J$. Entrywise trigonometric differentiation gives $dR_z(\phi)/d\phi=JR_z(\phi)$.</p>
+<p>The source angle has derivative $\theta&#x27;=\omega/s^2$. The product and chain rules therefore give the actual velocity</p>
+<p>$$V(t)=\alpha R_z(\theta(t))+\frac{\omega}{s(t)}JR_z(\theta(t)).$$</p>
+<p>These are Lean <code>HasDerivAt</code> statements at every time where $s\ne0$, and hence at every admitted time with $s&gt;0$.</p>
+<h3>2. Derive the common distance history and conserved record</h3>
+<p>Orthogonality gives $G=X^TX=s^2I_3$ for <strong>every</strong> $\omega$. The proved velocity and $R_z^TJR_z=J$ give</p>
+<p>$$X^TV=\alpha s I_3+\omega J,\qquad
+V^TX=\alpha s I_3-\omega J,$$</p>
+<p>so $W=2\omega J$ at every admitted time. The record is therefore constant; it was not assigned separately from the motion.</p>
+<p>Lean also differentiates the common Gram history entrywise and obtains the paper's displayed values</p>
+<p>$$H=G&#x27;=2\alpha s I_3,\qquad K=H&#x27;=2\alpha^2 I_3.$$</p>
+<p>For $s&gt;0$, $G$ is positive definite.</p>
+<h3>3. Check the Jacobi acceleration</h3>
+<p>The coefficient $\omega/s$ differentiates to $-\alpha\omega/s^2$. Differentiating $V$ makes the two terms proportional to $JR_z$ cancel exactly. The remaining term is</p>
+<p>$$V&#x27;=-\frac{\omega^2}{s^3}PR_z
+   =-\left(\frac{\omega^2}{s^4}P\right)(sR_z)=-TX.$$</p>
+<p>Lean checks this from the actual time-dependent $X,V$ by entrywise differentiation. It also checks $T^T=T$ and continuity of $T$ wherever $s&gt;0$.</p>
+<h3>4. Separate shape from focusing</h3>
+<p>For $\omega=0$, the tide has zero trace. For any nonzero $\omega$ and $s&gt;0$,</p>
+<p>$$\operatorname{tr}T=\frac{2\omega^2}{s^4}&gt;0,$$</p>
+<p>while $G=s^2I_3$ is unchanged. Thus the same exact distance history admits different tidal focusing. This is an analytic model example, not a physical measurement.</p>
+<h2>Lean correspondence and scope</h2>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Checked declarations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Explicit $R_z$, orthogonality and generator</td>
+<td><code>zRotation</code>, <code>z_rotation_orthogonal</code>, <code>z_generator_square</code>, <code>z_rotation_preserves_generator</code></td>
+</tr>
+<tr>
+<td>Actual $X&#x27;$, $V&#x27;$ and Jacobi equation</td>
+<td><code>spherical_position_hasDerivAt</code>, <code>spherical_velocity_hasDerivAt</code>, <code>spherical_acceleration_algebra</code>, <code>spherical_family_jacobi</code></td>
+</tr>
+<tr>
+<td>$G,H,K$ independent of $\omega$</td>
+<td><code>spherical_gram_identity</code>, <code>spherical_gram_entry_deriv</code>, <code>spherical_gram_entry_second_deriv</code>, <code>spherical_gram_positive</code></td>
+</tr>
+<tr>
+<td>Constant $W$ and symmetric continuous $T$</td>
+<td><code>spherical_skew_record</code>, <code>spherical_tide_symmetric</code>, <code>spherical_tide_continuousAt</code></td>
+</tr>
+<tr>
+<td>Same shape, unequal focusing</td>
+<td><code>spherical_tide_trace</code>, <code>spherical_equal_shape_distinct_trace</code></td>
+</tr>
+</tbody>
+</table>
+<p>The proof uses the source condition $s(t)&gt;0$. It establishes the Jacobi identities pointwise throughout that region, rather than asserting a global solution beyond the singular value $s=0$. All declarations are in <code>Continuance/TidalReconstruction/SphericalFamily.lean</code>; <code>verification/current-proof-receipt.json</code> records the full build, source binding and transitive axiom audit. Independent mathematical review, physical measurement validation and actual full-page Obsidian viewing remain open.</p>
+<p>PUB03 package · Working PDFs · Evidence labels</p></body></html>

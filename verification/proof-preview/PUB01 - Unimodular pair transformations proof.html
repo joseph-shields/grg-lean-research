@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Unimodular pair transformations proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — unimodular pair transformations</h1>
+<p><strong>Source:</strong> frozen <code>paper.tex</code>, lines 254–259. <strong>Status:</strong> the integer-pair gcd, oriented determinant, primitive and adjacency consequences, continued-fraction matrix product sign, and transformed-denominator restriction are Lean checked.</p>
+<h2>Integer pairs and matrix action</h2>
+<p>Represent a fraction by an integer pair $v=(p,q)$, keeping numerator and denominator as separate coordinates. For</p>
+<p>$$A=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix},\qquad
+Av=(ap+bq,cp+dq),\qquad \det A=ad-bc,$$</p>
+<p><code>pair_matrix_apply</code> identifies the explicit pair formula with Mathlib's actual <code>Matrix.mulVec</code>; <code>pair_matrix_det</code> identifies $ad-bc$ with its determinant. The central results take an arbitrary integer $2\times2$ matrix, with $\det A=1$ or $-1$.</p>
+<h2>Gcd and orientation</h2>
+<p>The gcd of $p,q$ divides both coordinates of $Av$. Conversely, if a number divides both coordinates of $Av$, it divides the adjugate combinations</p>
+<p>$$d(ap+bq)-b(cp+dq)=(ad-bc)p,\qquad
+ a(cp+dq)-c(ap+bq)=(ad-bc)q.$$</p>
+<p>When $ad-bc=\pm1$, it divides $p$ and $q$. <code>pair_gcd_transform</code> proves the two divisibilities; <code>integer_matrix_pair_gcd</code> binds them to the actual matrix. In particular a primitive pair, whose gcd is one, remains primitive (<code>integer_matrix_preserves_primitive</code>). No positivity assumption on either coordinate is needed for this integer identity.</p>
+<p>For two pairs $u,v$, let $\det(u,v)=u_1v_2-u_2v_1$. Exact expansion gives</p>
+<p>$$\det(Au,Av)=\det(A)\det(u,v).$$</p>
+<p>This is <code>integer_matrix_pair_determinant</code>. If $|\det(u,v)|=1$, the absolute determinant remains one when $\det A=\pm1$ (<code>integer_matrix_preserves_adjacent</code>). Thus the source's adjacent-fraction condition survives, while its orientation sign may flip.</p>
+<h2>Continued-fraction matrices and denominator domain</h2>
+<p>The printed matrix is represented exactly as</p>
+<p>$$M(a)=\begin{pmatrix}a&amp;1\\1&amp;0\end{pmatrix},\qquad \det M(a)=-1.$$</p>
+<p><code>continuedFractionProduct</code> multiplies the actual matrices in list order. Its determinant is $(-1)^k$ for any $k$ coefficients (<code>continued_fraction_product_det</code>). The indexed version with $n+1$ coefficients yields the source's $(-1)^{n+1}$ (<code>continued_fraction_n_plus_one_det</code>). The result concerns matrix action on a pair; it does not identify that action with multiplication on one fixed residue space.</p>
+<p>A rational fraction from a transformed pair is typed with a proof that its <strong>new</strong> denominator is nonzero (<code>pairFraction</code>, <code>transformedPairFraction</code>). This restriction matters: $M(1)$ sends the valid pair $(0,1)$ to $(1,0)$, for which a rational quotient has no nonzero denominator (<code>pair_swap_changes_denominator</code>).</p>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Checked Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Integer matrix action and determinant</td>
+<td><code>pair_matrix_apply</code>; <code>pair_matrix_det</code></td>
+</tr>
+<tr>
+<td>Gcd and primitive preservation for determinant ±1</td>
+<td><code>integer_matrix_pair_gcd</code>; <code>integer_matrix_preserves_primitive</code></td>
+</tr>
+<tr>
+<td>Oriented determinant and adjacent-pair preservation</td>
+<td><code>integer_matrix_pair_determinant</code>; <code>integer_matrix_preserves_adjacent</code></td>
+</tr>
+<tr>
+<td>Continued-fraction matrix and alternating product sign</td>
+<td><code>continued_fraction_matrix_det</code>; <code>continued_fraction_n_plus_one_det</code></td>
+</tr>
+<tr>
+<td>Nonzero transformed-denominator scope</td>
+<td><code>transformedPairFraction</code>; <code>pair_swap_changes_denominator</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/PairTransform.lean</code>. All calculations are exact integer identities; simulation is unnecessary. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Supporting inventory · PUB01 result map</p></body></html>

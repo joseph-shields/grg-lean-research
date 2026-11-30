@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-10-14T16:32:01+11:00",
+  "scope": "PUB06 partial Kepler/potential/force checkpoint. Other imported dependencies are hash-bound in proof receipt, not copied into this small checkpoint.",
+  "files_sha256": {
+    "verification/current-proof-receipt.json": "8341bce98f5761f65c71da2b55404042ba5dca2a1e825191d9c78493fb421483",
+    "verification/current-build.log": "ad40c943490863b3f1eefd7019972e7b0ea8b73e29ebddb95bb57e735dd4627b",
+    "verification/current-axioms.log": "73319f157ce94b2ac0e82b18d767975034fae76957b668bb1ea8e2749b730628",
+    "verification/proof-preview/render-receipt.json": "4a5aa9989d2aea6f6e9d1e5123b28b760f8f750c21be976d196a0e58bbf61c90",
+    "claim-registry.json": "11e7a1767cd6dd52b38f150373174a9ddcde5beab364fbe3d26b8b0c499660e2",
+    "Continuance.lean": "d7502c6cff43dcb26b3857f765b4f96bc423043b23430a56e9aac942a2f06bc1",
+    "AxiomAudit.lean": "eb8d1cff8947787dc09b56d4533a8ff05117f2046c34408a49dbf31a0a12f67d",
+    "docs/PUB06 - Normalized secular channels proof.md": "3cda5ca4fe86066ce24ecb3584e8119bf917aac3a5d61c5708b8f43699fed14f",
+    "docs/PUB06 - Proof Package.md": "eae8d0b065d960d9c36c7857005d98c075bb0e16b8256d541e2ee90fce87f05e",
+    "Continuance/OrbitalQuadrupole/AveragedHamiltonian.lean": "68909354677069b5cb6c0d2430635faeb606b89ce4d5efd280dd39d6fd54f994",
+    "Continuance/OrbitalQuadrupole/KeplerAverage.lean": "027491759bcea8d6ec5f208830239ddc491a9bf6e300718c94a5654633ba692a",
+    "Continuance/OrbitalQuadrupole/OrbitAverage.lean": "871259fd71b5bd16c167cf101c6d49875f660ddfcfbb0a73839f86f198860832",
+    "Continuance/OrbitalQuadrupole/QuadrupoleForce.lean": "2be67224d18163a1c4fa6e32d5e02369231a5a2845d317c98ef1526ead6bdf4e",
+    "Continuance/OrbitalQuadrupole/Readout.lean": "1c164141b031153f32864ee09cee1595f0fc54c41c8fdfe62347169848edda58"
+  }
+}

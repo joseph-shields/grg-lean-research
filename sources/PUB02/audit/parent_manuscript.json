@@ -1,0 +1,13 @@
+{
+  "manuscript_id": "PUB02",
+  "version": "0.1",
+  "manuscript_date": "2026-10-11",
+  "title": "Scheduled Scalar Recovery and Error Correction for Modular Recurrences",
+  "pdf_sha256": "42f69e36c5121074e945323e74aabbc86a4314264c8801afcf4b4d62bba8f69e",
+  "source_sha256": "16fe42670752b586d2d4d8261babad71f44ac5343b8bbf13e15ac9ccac6b41ff",
+  "bib_sha256": "e85ed93e595c650758b571eb044ecf6fe7ca9a5760a4f27e0e9e11456653da7b",
+  "status": "author_review_draft",
+  "published": false,
+  "submitted": false,
+  "doi": null
+}

@@ -1,0 +1,25 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1278:4: error: Function expected at
+  MapsTo
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  (planeTensorEuclideanAction Q.val.val)
+
+Hint: The identifier `MapsTo` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1280:8: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+x✝ : Sort u_2
+MapsTo : x✝
+ι : Type u_1
+ell : ι → Vector3
+Q : ↥(planeObservation ell).ker
+b : Quotient (planeComponentSetoid ell) ⊕ Unit
+⊢ sorry
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1292:8: warning: declaration uses `sorry`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1307:4: error: typeclass instance problem is stuck
+  Module ℝ ↥?m.31
+
+Note: Lean will not try to resolve this typeclass instance problem because the second and fourth type arguments to `Module` contain metavariables. These arguments must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.

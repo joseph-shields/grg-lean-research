@@ -1,0 +1,17 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:92:32: warning: This simp argument is unused:
+  Matrix.mulVecLin_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.mem_ker, L, heig]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:112:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:129:26: warning: This simp argument is unused:
+  Fin.sum_univ_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.trace, hdiag]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

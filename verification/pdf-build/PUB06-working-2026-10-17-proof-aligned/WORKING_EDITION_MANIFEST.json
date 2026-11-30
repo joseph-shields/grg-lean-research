@@ -1,0 +1,46 @@
+{
+  "edition": "PUB06 matched working 0.1a / 17 October 2026",
+  "inputs_sha256": {
+    "sources/PUB06/source/paper.tex": "55678314f67570fe4292aaec03c7d9e032c43cf389fa4b4675fe4641c5217cc2",
+    "sources/PUB06/source/supplement.tex": "e0062fac4d53decf4bc1b634efc14c8b12da3afb80b4e7a72ad9cf02713dd814",
+    "sources/PUB06/source/parent_identity.tex": "21d1f5f40d46e836241261f2c8c12491f5c7629101723bc2eff9ef650814c902",
+    "sources/PUB06/source/references.bib": "24e91e023d0b1e61c2f9b589f10951f9af9bcdef3a7cd81c1a5729148177e1ee",
+    "sources/PUB06/tex/continuancepaper.sty": "983a926dbe2a74cfa0fdd84409a3d6d36c47547576906c491f4f40b8312c3de5",
+    "sources/PUB06/tex/continuance-evidence.sty": "1b69b520c7b8c60bc629ab7030988dd1f2b6969d2fd557fded8ec7597961e694",
+    "sources/PUB06/figures/two_plane_conditioning.pdf": "d3301462b819c014a5ec390326a18f2043ce14969d2c8887a815d8353651ed7d",
+    "sources/PUB06/figures/plane_information.pdf": "c817207ad021e4acf787270dfe8c88244f00eb1d648791ff2e387fc062b35d74",
+    "sources/PUB06/figures/lost_orbits.pdf": "5c3ecdb414b828f290b2b322dfa22b23abc3ced2ea040e5a265bf4c71acbea55",
+    "sources/PUB06/figures/reversed_pairs.pdf": "2ab51cf1c278820fb954450c2285d319531b4e3d18e00d58a3626418ac75a072",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/manuscript/workspace/paper.tex": "55678314f67570fe4292aaec03c7d9e032c43cf389fa4b4675fe4641c5217cc2",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/supplement/workspace/supplement.tex": "e0062fac4d53decf4bc1b634efc14c8b12da3afb80b4e7a72ad9cf02713dd814"
+  },
+  "outputs_sha256": {
+    "docs/PUB06 - Working manuscript 2026-10-17.pdf": "c6eba505a1f34712cc52b6b0330e6445a3d43b810229527c4c3330d38c0b9b91",
+    "docs/PUB06 - Working supplement 2026-10-17.pdf": "3d0e73504c582b46958f642f8656299d4a45a5db52558cfa813b0953dc63d960",
+    "docs/PUB06 - Working PDF and build evidence.md": "e4a35ace67d391fd657830f2de3ffbdb8bd5f85d2a65130b2edb6d27e228dc81",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/manuscript/paper.pdf": "c6eba505a1f34712cc52b6b0330e6445a3d43b810229527c4c3330d38c0b9b91",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/supplement/supplement.pdf": "3d0e73504c582b46958f642f8656299d4a45a5db52558cfa813b0953dc63d960"
+  },
+  "receipts_and_patches_sha256": {
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/RECEIPT.json": "502e678e50d94a392c2d8be62b85b8e7d9e7461cbd4292fd3b19732a16ea8d62",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/manuscript/paper.log": "7415968d3ba23004edc84dc5edebc6e1bd05170f8d8a71f0dd3c34eb0ae7241e",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/manuscript/paper.blg": "3aad8ca78ff671669a0fb06fd89181f49e637cf2041d11e16587115602bdde1d",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/manuscript/paper.bbl": "e0813e11089fa71b06ce857f7c050cc175231109a9eb595b412bda7bc0ddae60",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/manuscript/qa-contact-sheet.png": "7b64c2aab915645aa29d4a23b2f4704da4947387c0855942c1c5efffbab630e7",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/supplement/supplement.log": "fd388ddcf37422809f75a04e5dac0032d642b883d45f99fdea68912c0c52363c",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/supplement/supplement.blg": "70a1bc088df4876e223d8f3cbe1cf0719fa091a1506d4ea9c4ea3020f0fe6def",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/supplement/supplement.bbl": "40f9a248a593674150a4b8e2b1ec2a5cfb634b1d518edbf52bf7d40a2e3be840",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/supplement/qa-contact-sheet.png": "15729cbaf35a184028fedd82fe0ced9d1c65a9a9021055508a9811c69ea3d943",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/manuscript/qa-status-page.png": "0e15ffbf7e26d04201a299547c3856baa5b2d79adf193c1459d52774d9e0bf09",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/supplement/qa-parent-page.png": "a9ca788201e1ef7c4ae93febe67f1619f948b91432218430faf3a23f5eff5b1b",
+    "verification/pdf-build/PUB06-working-2026-10-17-proof-aligned/supplement/qa-references-page.png": "7cf140dd5efa783cc427ad1024c6959c1fc954b383afda7b195657d7039ae3d8"
+  },
+  "preserved_originals_sha256": {
+    "sources/PUB06/Orbital_Quadrupole_Recovery_v0.1.pdf": "9dfef8f06cad966b22818f2861265671e8b466b527efa45fa1daf9289a7b034b",
+    "sources/PUB06/Verification_Supplement_v0.1.pdf": "b7a3c0da1232eeb0e59884413851eefc5c62d7c23fa670c9c21fcaf7b0dc5244"
+  },
+  "parent_pdf": "docs/PUB06 - Working manuscript 2026-10-17.pdf",
+  "parent_pdf_sha256": "c6eba505a1f34712cc52b6b0330e6445a3d43b810229527c4c3330d38c0b9b91",
+  "supplement_pdf": "docs/PUB06 - Working supplement 2026-10-17.pdf",
+  "supplement_pdf_sha256": "3d0e73504c582b46958f642f8656299d4a45a5db52558cfa813b0953dc63d960"
+}

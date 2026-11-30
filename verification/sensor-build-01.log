@@ -1,0 +1,31 @@
+✖ [1902/1904] Building Continuance.ScheduledRecovery.Sensors (1.4s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Sensors.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Sensors.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Sensors.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Sensors.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Sensors.setup.json --json
+warning: Continuance/ScheduledRecovery/Sensors.lean:55:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+error: Continuance/ScheduledRecovery/Sensors.lean:179:24: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `inverseMatrix ?a✝
+  ?a✝¹` is a value of type
+  ZMod modulus
+error: Continuance/ScheduledRecovery/Sensors.lean:256:4: Tactic `assumption` failed
+
+modulus : ℕ
+inst✝ : NeZero modulus
+coefficient : ℕ
+first second : ZMod modulus
+nonunit : ¬IsUnit (orientedArea ↑coefficient (first, second))
+firstTime : ℕ
+lags : List ℕ
+difference : ZMod modulus × ZMod modulus
+nonzero : difference ≠ 0
+invisible :
+  ∀ (state : ZMod modulus × ZMod modulus),
+    sensorHistory (↑coefficient) first second (state + difference) = sensorHistory (↑coefficient) first second state
+injective : Function.Injective (sensorSchedule coefficient first second firstTime lags)
+all_times : sensorHistory (↑coefficient) first second (0 + difference) = sensorHistory (↑coefficient) first second 0
+⊢ (Fin.cons (sensorHistory (↑coefficient) first second difference firstTime) fun index =>
+      sensorHistory (↑coefficient) first second difference (lags.get index + firstTime)) =
+    Fin.cons (sensorHistory (↑coefficient) first second 0 firstTime) fun index =>
+      sensorHistory (↑coefficient) first second 0 (lags.get index + firstTime)
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Sensors
+error: build failed

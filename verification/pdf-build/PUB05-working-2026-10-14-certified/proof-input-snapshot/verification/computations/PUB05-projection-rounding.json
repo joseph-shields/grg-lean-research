@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "source_sha256": "9d7884826de27b65ff600556a77018ccd49e2961cd817683481d192229478619",
+  "lean_sha256": "9090316e167f7e34acbbb3c5548685538b0d2cdabb5946318b6d56e322287ef5",
+  "checker_sha256": "ced01001ddeb4ca7c6d2fb9d101255177efdd648c8c82d610b5af83ef4a8cd8b",
+  "numpy_version": "2.5.3",
+  "input_diagonal_binary_rationals": [
+    "3602879701896397/36028797018963968",
+    "3602879701896397/18014398509481984",
+    "5404319552844595/18014398509481984",
+    "3602879701896397/9007199254740992"
+  ],
+  "output_diagonal_binary_rationals": [
+    "1801439850948199/18014398509481984",
+    "7205759403792795/36028797018963968",
+    "1351079888211149/4503599627370496",
+    "3602879701896397/9007199254740992"
+  ],
+  "exact_output_trace": "36028797018963973/36028797018963968",
+  "exact_trace_defect": "5/36028797018963968",
+  "exact_ideal_threshold": "1/144115188075855872",
+  "exact_squared_frobenius_error": "33/5192296858534827628530496329220096",
+  "scope": "One observed diagonal input/output, interpreted as exact binary rationals. Lean proves its trace defect and distance bound. No unrestricted NumPy theorem."
+}

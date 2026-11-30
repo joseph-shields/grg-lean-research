@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB03 - Material tide and spectrum proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB03 — material tide and spectrum</h1>
+<p><strong>Result:</strong> Proposition 4.1.
+<strong>Formal status:</strong> Lean checked under the stated mathematical model.</p>
+<h2>Statement and data</h2>
+<p>Fix the admitted real interval and an entrywise $C^2$ positive-definite Gram history $G$. Write $H=G&#x27;$ and $K=G&#x27;&#x27;$, using within-interval derivatives at included endpoints. A compatible motion has position $X$, actual velocity $V=X&#x27;$, and continuous symmetric tide $T$ with $V&#x27;=-TX$. Its constant skew record is $W=X^TV-V^TX$.</p>
+<p>Define the material tidal matrix</p>
+<p>$$B_W=\frac14(H-W)G^{-1}(H+W)-\frac12K.$$</p>
+<p>The proposition states that $B_W=X^TTX$. The generalized eigenvalues of $(B_W,G)$ are exactly the eigenvalues of $T$, including repeated eigenvalues with their algebraic multiplicities.</p>
+<h2>Checked proof</h2>
+<h3>1. Recover the velocity quadratic.</h3>
+<p>Differentiating the exact Gram identity gives $H=X^TV+V^TX$. Adding the skew identity gives $X^TV=(H+W)/2$. Positive definiteness makes $X$ invertible, and the checked inverse algebra forces $V=\tfrac12XG^{-1}(H+W)$. Consequently,</p>
+<p>$$V^TV=\frac14(H-W)G^{-1}(H+W).$$</p>
+<p>This is derived from the actual motion and data; it is not an extra input identity.</p>
+<h3>2. Differentiate the Gram identity twice.</h3>
+<p>The entrywise product and sum rules give</p>
+<p>$$K=X&#x27;&#x27;^TX+2V^TV+X^TX&#x27;&#x27;.$$</p>
+<p>Substitute $X&#x27;&#x27;=-TX$ and $T^T=T$:</p>
+<p>$$K=2V^TV-2X^TTX.$$</p>
+<p>Rearrangement and Step 1 give $B_W=X^TTX$. Transposition of that identity proves $B_W$ is symmetric. These derivative identities hold throughout the interval, including its admitted endpoints.</p>
+<h3>3. Prove the characteristic-polynomial identity.</h3>
+<p>For a scalar parameter $\lambda$,</p>
+<p>$$\lambda G-B_W=X^T(\lambda I-T)X.$$</p>
+<p>Lean proves the same matrix identity over the entire polynomial ring $\mathbb R[\lambda]$. Taking determinants gives</p>
+<p>$$p_{B_W,G}(\lambda):=\det(\lambda G-B_W)=\det(G)\,\chi_T(\lambda).$$</p>
+<p>Here $\chi_T$ is the ordinary characteristic polynomial of $T$. The factor $\det(G)$ is strictly positive. The manuscript writes $B_W-\lambda G$; its determinant differs by the nonzero constant $(-1)^d$, which is also checked.</p>
+<h3>4. Retain every eigenvalue and its multiplicity.</h3>
+<p>Multiplication by a nonzero constant leaves a polynomial's full root multiset unchanged. Thus $p_{B_W,G}$ and $\chi_T$ have the same roots with the same algebraic multiplicities. The real symmetric spectral theorem checks that $\chi_T$ has all $d$ eigenvalues as real roots, counted with multiplicity. This completes the generalized-spectrum claim.</p>
+<h2>Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Manuscript clause</th>
+<th>Checked declarations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Material formula</td>
+<td><code>materialTidalForm</code></td>
+</tr>
+<tr>
+<td>Forced velocity quadratic</td>
+<td><code>forced_velocity_gram_material_term</code></td>
+</tr>
+<tr>
+<td>Actual second Gram derivative and Jacobi substitution</td>
+<td><code>second_gram_derivative_of_motion</code>, <code>jacobi_second_gram_algebra</code></td>
+</tr>
+<tr>
+<td>Source-level material identity and symmetry</td>
+<td><code>material_tidal_form_of_compatible_motion</code>, <code>material_tide_congruence_symmetric</code></td>
+</tr>
+<tr>
+<td>Matrix and polynomial congruence</td>
+<td><code>material_pencil_congruence</code>, <code>material_pencil_polynomial_matrix</code>, <code>material_pencil_polynomial_eq</code></td>
+</tr>
+<tr>
+<td>Multiplicities and all real symmetric eigenvalues</td>
+<td><code>material_pencil_roots_with_multiplicity</code>, <code>symmetric_tide_characteristic_roots_card</code></td>
+</tr>
+<tr>
+<td>Manuscript sign convention</td>
+<td><code>source_material_pencil_sign</code>, <code>source_material_pencil_roots</code></td>
+</tr>
+<tr>
+<td>Complete source-level proposition</td>
+<td><code>compatible_motion_material_pencil</code></td>
+</tr>
+</tbody>
+</table>
+<p>The source is <code>Continuance/TidalReconstruction/MaterialPencil.lean</code>. The registry binds the numbered statement and subclaims; <code>verification/current-proof-receipt.json</code> records the build and transitive axiom audit. The unnumbered inverse-square-root representation following the manuscript proof has a separate Lean checked source binding. Independent specialist review and physical measurement validation remain open.</p>
+<p>PUB03 package · Complete inverse · Motion classes · Evidence labels</p></body></html>

@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-10-16T12:10:20.653607+11:00",
+  "scope": "PUB01 Theorem 9 actual periodic-cycle Fourier formula, spectral zero iff, all complete-signal singular-value bounds and Euclidean condition number. Plain non-Git proof tree.",
+  "files_sha256": {
+    "Continuance.lean": "c57b267baaea73e717d251752df61f341fee9c8a1fa31c1fdf3212b115aac6f1",
+    "AxiomAudit.lean": "abe9f9080ab4efba0cac5fdc09696dba938a5ee57b405bff1ed7d25c457d597e",
+    "claim-registry.json": "3070ab5c88f3e8a3fc492e2d404cf3b0cdd4c07fc54066569cb1165f061aa643",
+    "Continuance/NumberOcean/SpectralTransfer.lean": "0246925a31015cda15c6ed157cd194ec28aab293314ad31dc9c531ed0d0be6eb",
+    "Continuance/NumberOcean/SpectralOperator.lean": "3092fdaf6df46745beeb6d3944231d65928a344ec400292138dcca5fb7f201ec",
+    "docs/PUB01 - Invertible sliding-word transfer proof.md": "ec441fcbd2a0ae65700ef3955edfadacd59704b734b154fdf3f1ba2144a5d767",
+    "docs/PUB01 - Proof Package.md": "7712e22b0e444fd7a9ae25fc7f22ddd7b4b3d1de96b1d98534e91b98cfb2353b",
+    "docs/00 - Proof Packages.md": "8187bf68645f2947a04d9cdbc1b9fb090b82c0abc7b44556f7633ff6fe17c86c",
+    "tools/render_indexes.py": "d4e75c8c5e54ec9aba8cad52d21fcace870f95969973d28ecb00197a9a532f5d",
+    "verification/current-proof-receipt.json": "e182e4e2b9c92f4029760dd6c3a9ad190beec4897098a702a84f12ec76058354",
+    "verification/current-build.log": "cd269d3115a3305e7eba6eb47e973f31f104cd9ecc01e85c86b0ad970dbe1855",
+    "verification/current-axioms.log": "8398e437ea54a3005eee20884db0b72dd7fd0a3cac27270686475b56ae3eb682",
+    "verification/proof-preview/render-receipt.json": "c1fbb92c32bb251f8d79f28ebdac2e5c971480f7ddf003b76ce225c2a8446cdb"
+  },
+  "source_snapshot_sha256": "a9f94b2ef87921a2f029306d8a3cbc8b9bcbfdca1689df8f1b9eec145de634d1"
+}

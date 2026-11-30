@@ -1,0 +1,88 @@
+{
+  "manuscript_id": "PUB03",
+  "manuscript_date": "2026-10-11",
+  "inspection_scope": "Bounded primary-source comparison in this manuscript drafting session; no exhaustive novelty certification",
+  "sources": [
+    {
+      "id": "P1",
+      "bibkey": "eschenburg1980",
+      "title": "Jacobi Tensors and Ricci Curvature",
+      "authors": [
+        "Jost-Hinrich Eschenburg",
+        "John J. O’Sullivan"
+      ],
+      "year": 1980,
+      "doi": "10.1007/BF01420210",
+      "url": "https://opus.bibliothek.uni-augsburg.de/opus4/files/57844/57844.pdf",
+      "inspected": "Full repository PDF; Section 2, equations (2.1)–(2.6) for technical use",
+      "role": "Classical Jacobi/Wronskian/Riccati antecedent; sign convention mapped",
+      "access_notes": "Web page screenshots failed during an earlier attempt; parsed technical equations were readable. No figures/tables used.",
+      "redistributed": false
+    },
+    {
+      "id": "P2",
+      "bibkey": "cariglia2018",
+      "title": "On integrability of the geodesic deviation equation",
+      "authors": [
+        "Marco Cariglia",
+        "Tsuyoshi Houri",
+        "Pavel Krtouš",
+        "David Kubizňák"
+      ],
+      "year": 2018,
+      "doi": "10.1140/epjc/s10052-018-6133-1",
+      "url": "https://arxiv.org/abs/1805.07677",
+      "version": "arXiv v2",
+      "inspected": "Primary paper PDF and publisher text; Sections III–IV, invariant Wronskians and first-order integration",
+      "role": "Closest conserved-quantity first-order construction; data direction compared",
+      "access_notes": "arXiv HTML request failed, but PDF and primary publisher text were inspected.",
+      "redistributed": false
+    },
+    {
+      "id": "P3",
+      "bibkey": "puetzfeld2016",
+      "title": "Generalized deviation equation and determination of the curvature in General Relativity",
+      "authors": [
+        "Dirk Puetzfeld",
+        "Yuri N. Obukhov"
+      ],
+      "year": 2016,
+      "doi": "10.1103/PhysRevD.93.044073",
+      "url": "https://arxiv.org/abs/1511.08465",
+      "version": "arXiv v2",
+      "inspected": "Primary PDF, Sections II–IV; bibliographic metadata",
+      "role": "Operational curvature reconstruction and finite-separation distinctions; not a universal instrument minimum for this paper",
+      "redistributed": false
+    },
+    {
+      "id": "P4",
+      "bibkey": "raychaudhuri1955",
+      "title": "Relativistic Cosmology. I",
+      "authors": [
+        "Amal Kumar Raychaudhuri"
+      ],
+      "year": 1955,
+      "doi": "10.1103/PhysRev.98.1123",
+      "url": "https://doi.org/10.1103/PhysRev.98.1123",
+      "inspected": "Publisher metadata and abstract only",
+      "role": "Historical congruence context; no uninspected original formula is a premise",
+      "access_notes": "Full publisher fetch failed; technical trace antecedent checked through P1 and proof supplied here.",
+      "redistributed": false
+    },
+    {
+      "id": "S1",
+      "bibkey": "shields2026",
+      "title": "The shape, the carried turn, the clock and the complete history",
+      "authors": [
+        "Joseph Shields"
+      ],
+      "year": 2026,
+      "version": "Continuance Geometry Pass05 v0.1",
+      "library_file_id": "file_00000000e9dc820ba05b02bfea0fc87f",
+      "inspected": "Complete research note; Sections 2–7 used for this manuscript",
+      "role": "Unpublished project source, not independent confirmation",
+      "snapshot": "provenance/PASS05_GEOMETRY_RESULTS.md",
+      "redistributed": "User project source retained in private working package"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "edition": "PUB01 matched working paper and supplement 1.0b, 19 October 2026",
+  "status": "rendered_with_resolved_references_and_visually_checked; source-era execution label corrected",
+  "working_sources": {
+    "sources/PUB01/source/paper.tex": "802406f3abb38baea5bb5ec790768782f00fa48cfe0a8b1c9333554f7838e24b",
+    "sources/PUB01/source/supplement.tex": "86b7558cecd5d38efc3fa9916aa28247d8760f61cab71cf56a709a8d355c31fc",
+    "sources/PUB01/source/preamble.tex": "b04e60bb19bc15bd14813e12acf67442003a0d648edac5c2e67eeb4c8125e8eb",
+    "sources/PUB01/source/references.tex": "5447680cdb4e22b81719d460235fc9989df778fc16d536f8fe189d9f23c9ef3d"
+  },
+  "working_pdfs": {
+    "parent": {
+      "path": "docs/PUB01 - Working manuscript 2026-10-19.pdf",
+      "sha256": "314a7a6b398e8184515e98f1bedefad7985cbb78c5f5720e19f45840583c666e",
+      "pages": 19
+    },
+    "supplement": {
+      "path": "docs/PUB01 - Working supplement 2026-10-19.pdf",
+      "sha256": "1178a758755a3e6f2227eac56d7dc24fb337747cc8b577c84906949ef6dddaa8",
+      "pages": 7,
+      "printed_parent_sha256": "314a7a6b398e8184515e98f1bedefad7985cbb78c5f5720e19f45840583c666e"
+    }
+  },
+  "preserved_pdfs": {
+    "docs/PUB01 - Working manuscript 2026-10-17.pdf": "45e7f3c40533127ce9703101442f35384a3dc56a57bc3581df203cb706e246a8",
+    "docs/PUB01 - Working supplement 2026-10-17.pdf": "cf8b33956b88e9e729c2dbee2985906a6b8d67a401fdd9a6cc7060b6a1c51bfb",
+    "sources/PUB01/Number_Ocean_Independent_Paper_v1_0.pdf": "19a2366c6a98f22a0df69f3e7414fc295cc8bbbc380f0d07ba5344267a86f8b0",
+    "sources/PUB01/Number_Ocean_Verification_Supplement_v1_0.pdf": "8b3591456713cd64f1f83be20e675adb070092e255f7dd781eac1f3b60e37cd2"
+  },
+  "build_command": "tectonic -C --keep-logs --keep-intermediates -o .. paper.tex; tectonic -C --keep-logs --keep-intermediates -o .. supplement.tex",
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "bibliography": "inline TeX references; no Biber used"
+  },
+  "checks": {
+    "tracked_source_staging_exact": true,
+    "parent_pdf_hash_printed": true,
+    "paper_pages": 19,
+    "supplement_pages": 7,
+    "paper_page_17_and_supplement_page_1_rendered_and_inspected": true,
+    "undefined_citations": false,
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "missing_characters": false
+  },
+  "execution_scope": "The 64 methods and Fourier residual are archived delivered-source execution; none was rerun to produce this working PDF.",
+  "historical_deviation": {
+    "event": "A command accidentally ran in the 17 October paper workspace on 19 October and overwrote paper-build-output.log. The 17 October paper PDF was restored byte-for-byte from its unchanged docs copy. The historical manifest original log hash is preserved; it no longer matches the present log.",
+    "path": "verification/pdf-build/PUB01-working-2026-10-17/paper-build-output.log",
+    "original_manifest_sha256": "78a680d266a95c25da91eb8f58f006d5debf560dd1238fd08f6fd86cab9934fc",
+    "current_sha256": "8dcdd8a61bb52ce14cfe0cd78332a47771703b16a3fa511b00fb26e5af27a725",
+    "prior_paper_pdf_preserved_sha256": "45e7f3c40533127ce9703101442f35384a3dc56a57bc3581df203cb706e246a8"
+  },
+  "limitations": [
+    "Archived computation was not rerun for the PDF revision.",
+    "Independent mathematical review and native Obsidian viewing remain open."
+  ]
+}

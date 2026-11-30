@@ -1,0 +1,153 @@
+{
+  "selected_methods": 14,
+  "passed": true,
+  "records": [
+    {
+      "method": "exact_gram",
+      "passed": true,
+      "seconds": 0.18155552799998986,
+      "result": {
+        "exact_states": 108,
+        "dimensions": [
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "method": "spectrum_basis",
+      "passed": true,
+      "seconds": 0.04611161999991964,
+      "result": {
+        "states": 120,
+        "maximum_absolute_eigenvalue_error": 4.440892098500626e-16
+      }
+    },
+    {
+      "method": "right_evolution",
+      "passed": true,
+      "seconds": 0.04426535699985834,
+      "result": {
+        "exact_states": 48,
+        "identity": "A^T G + G A = Gdot; G A-A^T G=W"
+      }
+    },
+    {
+      "method": "numerical_reconstruction",
+      "passed": true,
+      "seconds": 0.24553806799985978,
+      "result": {
+        "sample_times": 513,
+        "max_X_error": 6.661338147750939e-16,
+        "max_tidal_error": 1.3877787807814457e-16,
+        "max_W_drift": 5.551115123125783e-17,
+        "min_G_eigenvalue": 0.7813242348400803
+      }
+    },
+    {
+      "method": "identical_shapes",
+      "passed": true,
+      "seconds": 0.5038046229999509,
+      "result": {
+        "exact_family": "X=(1+alpha*t) R[omega*t/(1+alpha*t)]",
+        "shape": "G=(1+alpha*t)^2 I",
+        "curvature": "diag(omega^2,omega^2,0)/(1+alpha*t)^4"
+      }
+    },
+    {
+      "method": "metric_realization",
+      "passed": true,
+      "seconds": 0.010229007999896567,
+      "result": {
+        "metric": "ds^2=-(1+x^T K(t)x)dt^2+dx^T dx, c=1",
+        "scope": "central geodesic and infinitesimal deviation; no prescribed Einstein matter sector"
+      }
+    },
+    {
+      "method": "ruler_invariance",
+      "passed": true,
+      "seconds": 0.0017466540000441455,
+      "result": {
+        "scales": 7,
+        "max_eigenvalue_error": 8.326672684688674e-17
+      }
+    },
+    {
+      "method": "time_units",
+      "passed": true,
+      "seconds": 0.0008448090000001685,
+      "result": {
+        "clock_scalings": 4,
+        "tidal_power": -2,
+        "radiation_discriminant_power": -4
+      }
+    },
+    {
+      "method": "W_noise",
+      "passed": true,
+      "seconds": 0.047196020000001226,
+      "result": {
+        "cases": 100,
+        "largest_error_to_bound_ratio": 0.5637045183189153
+      }
+    },
+    {
+      "method": "Gdd_noise",
+      "passed": true,
+      "seconds": 0.03698377699993216,
+      "result": {
+        "cases": 100,
+        "largest_error_to_bound_ratio": 0.9139354608918132
+      }
+    },
+    {
+      "method": "caustic",
+      "passed": true,
+      "seconds": 0.0825402530001611,
+      "result": {
+        "tidal": "zero away from t=1",
+        "rank_at_caustic": 2,
+        "ambient_dimension": 3
+      }
+    },
+    {
+      "method": "camera",
+      "passed": true,
+      "seconds": 0.03817391399979897,
+      "result": {
+        "covariant_acceleration": "zero",
+        "naive_tidal": "diag(1,1,0)"
+      }
+    },
+    {
+      "method": "drifting_ruler",
+      "passed": true,
+      "seconds": 0.004389323999930639,
+      "result": {
+        "true_expansion": "3h",
+        "separately_normalized_record": "I at every time"
+      }
+    },
+    {
+      "method": "trace_lower_bound",
+      "passed": true,
+      "seconds": 0.03639600400015297,
+      "result": {
+        "states": 120,
+        "max_identity_error": 1.4432899320127035e-15,
+        "trace_difference": "one quarter squared Frobenius norm of G^-1/2 W G^-1/2"
+      }
+    }
+  ],
+  "source_hashes_before": {
+    "geometry_recovery.py": "1f415bf80cbeb5bc2bc90b786c1ae36ef44a4517c32508461d6e96536a5c28f5",
+    "verify_pass05.py": "ca4d2544293ad3b77e1e8a83a12b0307b61df3b1bfc4b03fec56ad4ab361af33"
+  },
+  "source_hashes_after": {
+    "geometry_recovery.py": "1f415bf80cbeb5bc2bc90b786c1ae36ef44a4517c32508461d6e96536a5c28f5",
+    "verify_pass05.py": "ca4d2544293ad3b77e1e8a83a12b0307b61df3b1bfc4b03fec56ad4ab361af33"
+  },
+  "scope": "selected methods; not the whole 32-method Pass05 or any ancestral package",
+  "external_replication": false
+}

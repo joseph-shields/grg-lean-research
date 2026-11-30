@@ -1,0 +1,162 @@
+{
+  "renderer": "PDFium via pypdfium2",
+  "scale": 2.0,
+  "text_geometry_tool": "PyMuPDF",
+  "documents": [
+    {
+      "file": "Tidal_Reconstruction_v0.1.pdf",
+      "sha256": "c8e2f799d9a15bc9a3be4c3d67ddf1488c8a297aa826f5312902dae0dce75fbb",
+      "pages": [
+        {
+          "page": 1,
+          "word_count": 345,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 2,
+          "word_count": 378,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 3,
+          "word_count": 300,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 4,
+          "word_count": 329,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 5,
+          "word_count": 315,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 6,
+          "word_count": 378,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 7,
+          "word_count": 326,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 8,
+          "word_count": 270,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 9,
+          "word_count": 360,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 10,
+          "word_count": 293,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 11,
+          "word_count": 389,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 12,
+          "word_count": 212,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 13,
+          "word_count": 344,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 14,
+          "word_count": 241,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        }
+      ],
+      "page_count": 14
+    },
+    {
+      "file": "Verification_Supplement_v0.1.pdf",
+      "sha256": "f688ec2a345fe240191dfed76ae3c05b6f4be51be0b4b989fe4c416736bf86e7",
+      "pages": [
+        {
+          "page": 1,
+          "word_count": 319,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 2,
+          "word_count": 374,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 3,
+          "word_count": 408,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 4,
+          "word_count": 558,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 5,
+          "word_count": 465,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        },
+        {
+          "page": 6,
+          "word_count": 160,
+          "text_outside_page": [],
+          "replacement_or_null_glyphs": 0,
+          "rendered": true
+        }
+      ],
+      "page_count": 6
+    }
+  ],
+  "visual_inspection": "All 14 manuscript and 6 supplement final pages inspected; equations, proof tables, figures, legends, captions, conclusion and reference breaks checked."
+}

@@ -1,0 +1,45 @@
+{
+  "edition": "PUB07 matched paper 1.4.3 / supplement 0.1b, 20 October 2026",
+  "status": "readable_abstract_and_obsidian_alignment_checked; numbered_statements_unchanged",
+  "working_sources": {
+    "sources/PUB07/Reciprocal_Radiation_Consistency_v1_4_1.tex": "1d01445da4654b5e94f8214abee39dc723c965c3c754fc6d2405023f47b0ad3a",
+    "sources/PUB07/verification_supplement_working_2026_10_17.tex": "4db6ffe431b5970a258a2456e42d6d5e00365027439e37069c24dfbb202c9738",
+    "sources/PUB07/scientificpaper.sty": "4aa450d04367cca2e9219b5490d440af38c43f8f82ff514b150028d497b94346",
+    "sources/PUB07/relationalpaper.sty": "77d805724f17b00881ef44cb7ea6ecf01ff2d93b32e71b27cf33cbae480721b6"
+  },
+  "reading_files": {
+    "/home/joe/Work/Continuance_Papers_Obsidian/Papers/PUB07 - A Global Consistency Test for Reciprocal Radiation Cosmologies.md": "6791b3095a7717f151bcfa0c56e243634a39c31cec037cd9094985e38cbdbe3e",
+    "/home/joe/Work/Continuance_Papers_Obsidian/Supplements/PUB07 - Verification Supplement.md": "62d8ca09d96739c90a9599d96d2e5f8b42dd4a44bd7b58c8d04a6918b8fa3f5d",
+    "/home/joe/Work/Continuance_Papers_Obsidian/00 - Papers Index.md": "5d9c3bd008ab9037bd668f04d448a504c8a9cb5e5295ea4a533d4275c21ecb7d"
+  },
+  "working_pdfs": {
+    "parent": {
+      "path": "docs/PUB07 - Working manuscript 2026-10-20-1.4.3.pdf",
+      "sha256": "cd5a7930fe2c5ab29ba5f360b7739c491bc4e14a0f5c4c53e718164986c5d903",
+      "pages": 11
+    },
+    "supplement": {
+      "path": "docs/PUB07 - Working supplement 2026-10-20-0.1b.pdf",
+      "sha256": "dea578d47b6108ec587074cde2e12895d13ae6fd214e8702095b67d2b31780f8",
+      "pages": 2,
+      "printed_parent_sha256": "cd5a7930fe2c5ab29ba5f360b7739c491bc4e14a0f5c4c53e718164986c5d903"
+    }
+  },
+  "toolchain": {
+    "tectonic": "0.17.0"
+  },
+  "checks": {
+    "tex_markdown_abstract_alignment": true,
+    "source_reading_edition_alignment": true,
+    "parent_pdf_hash_printed": true,
+    "paper_title_and_abstract_and_supplement_first_pages_rendered_and_inspected": true,
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "impersonal_language_audit": true
+  },
+  "execution_scope": "Editorial PDF rebuild only; preserved symbolic 34-group run was not repeated.",
+  "limitations": [
+    "Native Obsidian current edition visual QA, independent specialist review and physical validation remain open."
+  ]
+}

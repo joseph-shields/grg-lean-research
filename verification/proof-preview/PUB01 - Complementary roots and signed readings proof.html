@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Complementary roots and signed readings proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — complementary roots and signed readings</h1>
+<p><strong>Source:</strong> frozen <code>paper.tex</code>, lines 515–516 and 537. <strong>Status:</strong> the complementary-root and signed-product/discriminant sentences are Lean checked under the printed root-existence assumption.</p>
+<h2>The second root</h2>
+<p>Work in $\mathbb Z/q\mathbb Z$, with $q&gt;0$, and assume $\beta^2=\kappa\beta+1$. Define $\gamma=\kappa-\beta$. Substitution gives</p>
+<p>$$\gamma^2=\kappa\gamma+1,\qquad \beta\gamma=-1.$$</p>
+<p><code>complementary_root</code> and <code>complementary_roots_product</code> prove these equations over any commutative ring. Since $\beta(-\gamma)=1$, <code>scalar_root_is_unit</code> proves $\beta$ is a unit; the same argument proves <code>complementary_root_is_unit</code> for $\gamma$. No primality assumption is used, so this covers composite moduli. The root equation is assumed; none of these implications asserts that a root always exists.</p>
+<h2>Product and its sign after one update</h2>
+<p>For a pair $(a,f)$ define $r=a+\beta f$ and $s=a+\gamma f$. The earlier <code>dual_reading_product</code> checks the exact identity</p>
+<p>$$rs=a^2+\kappa af-f^2=Q_\kappa(a,f).$$</p>
+<p><code>joint_reading_diagonal_update</code> proves that the actual updated pair of readings is $(\beta r,\gamma s)$. The new <code>joint_reading_product_changes_sign</code> combines this with $\beta\gamma=-1$ and proves <strong>on those actual readings</strong> that $r&#x27;s&#x27;=-rs$. This agrees with the independently checked oriented-area sign reversal.</p>
+<h2>Discriminant and recovery</h2>
+<p>Write $\Delta=\gamma-\beta$. <code>root_gap_discriminant</code> proves</p>
+<p>$$\Delta^2=\kappa^2+4\pmod q.$$</p>
+<p>The two-reading map is injective exactly when $\Delta$ is a unit; a residue is a unit exactly when its gcd with $q$ is 1. Because a residue is a unit exactly when its square is a unit, <code>joint_recovery_iff_discriminant_gcd</code> proves, <strong>assuming the displayed root exists</strong>, that the two readings recover the state exactly when</p>
+<p>$$\gcd(q,(\kappa^2+4)\bmod q)=1.$$</p>
+<p>This is the manuscript's $\gcd(q,\kappa^2+4)=1$ criterion, since reducing the second argument modulo $q$ does not change the gcd. It is a recovery criterion under the root assumption, not a root-existence test.</p>
+<table>
+<thead>
+<tr>
+<th>Printed clause</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\gamma$ is a second root and $\beta\gamma=-1$</td>
+<td><code>complementary_root</code>, <code>complementary_roots_product</code></td>
+</tr>
+<tr>
+<td>Both roots are units, including composite moduli</td>
+<td><code>scalar_root_is_unit</code>, <code>complementary_root_is_unit</code></td>
+</tr>
+<tr>
+<td>$rs=Q_\kappa(a,f)$ and $r&#x27;s&#x27;=-rs$</td>
+<td><code>dual_reading_product</code>, <code>joint_reading_diagonal_update</code>, <code>joint_reading_product_changes_sign</code></td>
+</tr>
+<tr>
+<td>$\Delta^2=\kappa^2+4$ and injectivity iff the discriminant gcd is 1</td>
+<td><code>root_gap_discriminant</code>, <code>joint_recovery_iff_discriminant_gcd</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/QuadraticCarrier.lean</code> and <code>DualModular.lean</code>. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Supporting inventory · Full recovery theorem · PUB01 result map</p></body></html>

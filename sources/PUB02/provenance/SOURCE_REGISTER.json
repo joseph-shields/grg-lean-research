@@ -1,0 +1,65 @@
+[
+  {
+    "key": "koroglu2017",
+    "type": "primary published research",
+    "doi": "10.1007/s40065-017-0171-7",
+    "location": "Section 2; Theorems 2.2/2.6 and Examples 2.13–2.15",
+    "inspection": "Publisher metadata and relevant full PDF text inspected; comparison examples recomputed independently.",
+    "role": "Direct predecessor: prime-field complete-period Fibonacci codes.",
+    "boundary": "No first-Fibonacci-code claim; arbitrary schedules/composite moduli compared explicitly.",
+    "url": "https://link.springer.com/article/10.1007/s40065-017-0171-7"
+  },
+  {
+    "key": "hermida2021",
+    "type": "primary published research",
+    "doi": "10.1515/math-2021-0002",
+    "location": "Definition 3.1",
+    "inspection": "Primary-publisher indexed text of the observability-map definition inspected; direct full-page opening unavailable.",
+    "role": "Observability over rings as injectivity; not a premise for a missing proof.",
+    "url": "https://doi.org/10.1515/math-2021-0002"
+  },
+  {
+    "key": "jungers2016",
+    "type": "primary author preprint",
+    "arxiv": "1609.05840v1",
+    "location": "Sections II–III",
+    "inspection": "ArXiv metadata and relevant full PDF text inspected.",
+    "role": "Sampled observability under data losses; different state/domain and problem.",
+    "url": "https://arxiv.org/abs/1609.05840v1"
+  },
+  {
+    "key": "vinson1963",
+    "type": "primary published research",
+    "doi": "10.1080/00150517.1963.12431578",
+    "location": "Page 37 terminology and zero-index definition",
+    "inspection": "Primary archive first-page indexed text and publisher metadata inspected; full scanned PDF fetch failed. Issue correction links located, later formulas not imported.",
+    "role": "Historical terminology only; all required divisibility statements proved in manuscript.",
+    "url": "https://doi.org/10.1080/00150517.1963.12431578"
+  },
+  {
+    "key": "grs2014",
+    "type": "primary author teaching text",
+    "version_date": "2014-07-16",
+    "location": "Chapter 1, Proposition 1.4.1 and Exercise 1.8",
+    "inspection": "Full author-hosted chapter text and cited locations inspected.",
+    "role": "Standard error/erasure distance argument; not origin of present schedule formula.",
+    "url": "https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/chapters/chap1.pdf"
+  },
+  {
+    "key": "shields2026ocean",
+    "type": "unpublished project input",
+    "version": "1.0",
+    "date": "2026-10-10",
+    "inspection": "Previously supplied manuscript text and source lineage; not rerun as a 64-method suite in this drafting cycle.",
+    "role": "Provenance of quadratic carrier and scalar-versus-full-state distinction; manuscript self-contained."
+  },
+  {
+    "key": "shields2026pass",
+    "type": "unpublished project input",
+    "version": "Pass08 v0.1",
+    "date": "2026-10-10",
+    "location": "ARITHMETIC_RESULTS.md Sections 2–4",
+    "inspection": "Complete source text inspected, selected exact-code methods replayed.",
+    "role": "Source of present theorem chain; manuscript reorganizes and expands the exposition."
+  }
+]

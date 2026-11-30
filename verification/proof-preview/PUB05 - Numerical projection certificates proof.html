@@ -1,0 +1,93 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Numerical projection certificates proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 — numerical projection certificates</h1>
+<p><strong>Status: certificate mathematics and source numerical witnesses Lean checked.</strong> The exact projection algorithm is proved in the spectral proof. This page gives the posterior error theorem and a specific rounding case. The runtime checker now has a universal soundness proof and nine kernel-checked source certificates.</p>
+<p>Paper index · Supporting evidence map.</p>
+<h2>A checkable error certificate</h2>
+<p>Let $A$ be the exact Hermitian input and $P$ a positive trace-one candidate. Choose a real scalar $t$ and verify the dual slack is positive:</p>
+<p>$$
+Z=tI-(A-P)\succeq0.
+$$</p>
+<p>The certificate gap is</p>
+<p>$$
+g=t-\operatorname{Re}\operatorname{Tr}((A-P)P).
+$$</p>
+<p>Lean proves $g\geq0$. For every physical competitor $\rho$,</p>
+<p>$$
+\|P-A\|_F^2+\|\rho-P\|_F^2\leq\|\rho-A\|_F^2+2g.
+$$</p>
+<p>The certificate therefore controls both excess loss and distance to the exact optimum $P_*$:</p>
+<p>$$
+0\leq\|P-A\|_F^2-\|P_*-A\|_F^2\leq2g,
+\qquad
+\|P-P_*\|_F\leq\sqrt{2g}.
+$$</p>
+<p>These statements are independent of how the candidate was produced. They require verified positivity, trace one and slack positivity. An approximate eigendecomposition alone does not discharge those premises.</p>
+<h2>Why the certificate works</h2>
+<p>The trace of a product of two positive matrices is nonnegative. Applied to $Z\rho$, this gives</p>
+<p>$$
+\operatorname{Re}\operatorname{Tr}((A-P)\rho)\leq t.
+$$</p>
+<p>Subtracting the corresponding term for $P$ bounds the variational expression by $g$. Expanding the squared Frobenius loss gives the displayed inequality. Applying it to the checked exact minimizer gives the excess-loss and distance bounds. Lean proves the positive-product trace fact from the actual Hermitian spectral decomposition.</p>
+<h2>Physical normalization with numerical columns</h2>
+<p>An approximate eigensolver's columns need not be assumed exactly unitary. For any complex column matrix $V$ and nonnegative real weights $p_i$, the exact reconstruction</p>
+<p>$$
+W=V\operatorname{diag}(p)V^*
+$$</p>
+<p>is positive. If its real trace $T$ is positive, then</p>
+<p>$$
+P=W/T
+$$</p>
+<p>is positive and has trace exactly one. Lean proves this without a unitary premise on $V$. If the resulting slack is also verified positive, the general posterior certificate applies.</p>
+<p>This operation uses the exact values represented by the supplied columns and weights. Floating-point matrix multiplication used to store a final matrix has its own rounding error; that error must be checked or the exact reconstruction retained.</p>
+<h2>An observed source rounding case</h2>
+<p>The frozen <code>two_spin.py</code> routine is run on the diagonal binary floating-point input written as <code>[0.1, 0.2, 0.3, 0.4]</code>. Each input and returned value is then interpreted as its exact binary rational. The current source-bound observation uses NumPy 2.5.3.</p>
+<table>
+<thead>
+<tr>
+<th>Diagonal position</th>
+<th>Observed returned real value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><code>0.10000000000000003</code></td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>0.20000000000000004</code></td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>0.30000000000000004</code></td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>0.4</code></td>
+</tr>
+</tbody>
+</table>
+<p>Lean proves the exact returned trace is</p>
+<p>$$
+\operatorname{Tr}R=1+\frac{5}{2^{55}}.
+$$</p>
+<p>Thus the observed returned matrix is not exactly trace one. The certificate preserves this failed exact-physicality check as evidence; successful approximate numerical checks do not erase it.</p>
+<p>The input's exact trace is $1+2^{-55}$. Its exact nearest physical matrix is</p>
+<p>$$
+P_*=A-2^{-57}I.
+$$</p>
+<p>Lean proves that this candidate is positive, trace one and has zero dual gap. Hence it equals the exact spectral projection. It also proves the observed return's exact squared Frobenius error is</p>
+<p>$$
+\|R-P_*\|_F^2=\frac{33}{2^{112}},
+\qquad\|R-P_*\|_F&lt;10^{-15}.
+$$</p>
+<p>This is one checked numerical observation with a rigorous error bound. It does not prove a bound for other inputs or every numerical backend.</p>
+<h2>Source binding and remaining work</h2>
+<p><code>tools/check_pub05_projection_rounding.py</code> freshly runs the frozen source, checks its diagonal structure, interprets every input/output entry with exact binary rational arithmetic and compares both vectors with the Lean witness. It records source/proof/checker hashes and the NumPy version in <code>verification/computations/PUB05-projection-rounding.json</code>. The full verifier runs this check and records its receipt.</p>
+<p>The runtime checker verifies rational positive-factor identities for candidate and slack positivity, and includes stored-output rounding in a proved distance bound. Its nine earlier records are exactly Hermitian. The tolerance contract adds three deliberately non-Hermitian source inputs with exact target binding and an explicit admission/rejection policy. The 0.1c working edition now matches this checked admission contract; unrestricted backend success is not claimed. The sharper witness above remains a complete pointwise example.</p>
+<h2>Formal evidence</h2>
+<ul>
+<li><code>ProjectionCertificate.lean</code>: <code>source_projection_posterior_certificate</code> gives the general error contract.</li>
+<li><code>ProjectionNormalization.lean</code>: <code>source_normalized_weighted_projection_physical</code> proves physical normalization without exact unitarity.</li>
+<li><code>ProjectionRoundingWitness.lean</code>: the observed trace defect, exact physical optimum and certified numerical error.</li>
+</ul>
+<p>These modules live under <code>Continuance/SpinReadout/</code>. All public declarations are covered by the transitive axiom audit. The parent registered claim is Lean checked within the working edition's exact/quantitative scope in <code>claim-registry.json</code>.</p></body></html>

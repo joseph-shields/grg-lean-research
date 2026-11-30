@@ -1,0 +1,151 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB02 - Damage correction proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB02 — substitution and erasure correction proof</h1>
+<p><strong>Result:</strong> Theorem 5.3, “Sharp substitution-and-erasure guarantee”.</p>
+<h2>Claim in plain language</h2>
+<p>A known schedule records one residue at each labelled acquisition time.
+Some labels may be erased, and up to $e$ of the remaining values may be
+replaced by arbitrary residues. Every original state can be uniquely
+identified from every allowed damaged record exactly when the damage
+budget is smaller than the minimum separation between records:</p>
+<p>$$2e+s&lt;d_{\mathcal T}.$$</p>
+<p>The factor two is necessary because one received word may spend up to
+$e$ substitutions relative to <strong>each</strong> of two candidate states.</p>
+<h2>Exact model and assumptions</h2>
+<table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$q$</td>
+<td>Modulus with $q\ge2$</td>
+</tr>
+<tr>
+<td>$\kappa$</td>
+<td>Fixed recurrence coefficient, positive in the manuscript</td>
+</tr>
+<tr>
+<td>$\mathcal T$</td>
+<td>Nonempty schedule with $m$ labelled acquisition positions</td>
+</tr>
+<tr>
+<td>$C_{\mathcal T}(x)$</td>
+<td>Complete first-coordinate record from initial state $x\in R_q^2$</td>
+</tr>
+<tr>
+<td>$E$</td>
+<td>Explicit set of erased acquisition <strong>labels</strong>, with $\lvert E\rvert=s$</td>
+</tr>
+<tr>
+<td>$s$</td>
+<td>Erasure count, $0\le s\le m$</td>
+</tr>
+<tr>
+<td>$r$</td>
+<td>A received residue word; values at erased labels are ignored</td>
+</tr>
+<tr>
+<td>$e$</td>
+<td>Maximum number of disagreements between $r$ and the candidate record outside $E$</td>
+</tr>
+<tr>
+<td>$d_{\mathcal T}$</td>
+<td>Minimum complete-record distance between distinct initial states</td>
+</tr>
+</tbody>
+</table>
+<p>The word may contain any residue at an unerased position, so substitution
+values are unrestricted. An erased position retains its label, allowing
+the surviving schedule to be identified. Lean's theorem works for any
+finite nonempty labelled acquisition type and any natural $\kappa$; the
+paper's increasing distinct times and positive coefficient are included.
+There is no injectivity assumption on the original record map.</p>
+<p>“Uniform recovery” is formalized as <strong>at most one</strong> state fitting every
+allowed damaged word. For a word produced from an actual state within
+the budgets, that state fits by assumption. Lean separately proves there
+is then <strong>exactly one</strong> fitting state. This is the precise mathematical
+meaning of identifying the sent state; no algorithmic runtime claim is
+made by the existence proof.</p>
+<h2>Step 1 — prove the sufficient bound</h2>
+<p>Suppose distinct states $x,y$ both fit the same received word. Every
+position where their complete records differ lies either in the erased
+set, among the received word's disagreements with $x$, or among its
+disagreements with $y$. The three sets have sizes at most $s,e,e$.
+Lean proves the actual finite-set inclusion and cardinality inequality</p>
+<p>$$\operatorname{dist}(C_{\mathcal T}(x),C_{\mathcal T}(y))\le s+2e.$$</p>
+<p>Theorem 4.3's distance is a lower bound for every distinct state pair.
+If $s+2e&lt;d_{\mathcal T}$, the two inequalities contradict each other.
+Thus at most one original state can fit an allowed damaged word.</p>
+<h2>Step 2 — construct ambiguity when the bound fails</h2>
+<p>The minimum distance is attained by some <strong>distinct</strong> states because
+the state space is finite and $q\ge2$. Choose such a pair and let $D$
+be the set of positions where their records differ, so $|D|=d_{\mathcal T}$.
+Assume $d_{\mathcal T}\le2e+s$.</p>
+<p>Choose exactly $s$ erased labels. If $|D|\le s$, make the erased set
+contain every difference and fill any remaining erasures with agreeing
+positions. If $s&lt;|D|$, erase $s$ differing positions. In either case,
+at most $2e$ differing positions remain visible.</p>
+<p>Split those remaining differences into two parts, taking at most $e$
+positions in the first part and at most $e$ in the second. Form the
+received word from the first candidate's values on the first part and
+the second candidate's values elsewhere. Outside erasures, it differs
+from each candidate at no more than $e$ positions. Lean constructs
+the erasure set, split and received word, then proves both candidates
+fit. This is the sharp <strong>converse</strong> for every admitted $e$ and $s$.</p>
+<p>When $d_{\mathcal T}=0$, two distinct states already have identical
+complete records. Lean proves uniform recovery fails even at $e=s=0$.</p>
+<h2>Small exact example</h2>
+<p>For $q=6$, $\kappa=1$ and times $(0,1,3)$, the earlier exact schedule
+certificate gives $d_{\mathcal T}=1$. The nonzero difference $(0,3)$
+produces $(0,3,0)$. With no damage, the inequality $0&lt;1$ holds.
+Erasing the middle label makes that difference invisible, so uniform
+recovery fails at $s=1$. This illustrates the labelled-erasure model;
+the general Lean proof covers all moduli and schedules in the theorem.</p>
+<h2>Exact Lean correspondence</h2>
+<p>All declarations below are in <code>Continuance.ScheduledRecovery</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Complete-word differing positions and nonerased substitutions</td>
+<td><code>differingPositions</code>, <code>substitutionPositions</code>, <code>fitsDamagedRecord</code></td>
+</tr>
+<tr>
+<td>Pairwise damage upper bound</td>
+<td><code>differing_positions_le_damage</code></td>
+</tr>
+<tr>
+<td>Explicit erasure and received-word ambiguity construction</td>
+<td><code>exists_ambiguous_damaged_record</code></td>
+</tr>
+<tr>
+<td>Actual scheduled record and distance bridge</td>
+<td><code>sampledRecord</code>, <code>differing_positions_eq_support_weight</code>, <code>state_distance_le_pair</code>, <code>exists_states_attaining_distance</code></td>
+</tr>
+<tr>
+<td>Uniform unique-state condition and actual-word existence/uniqueness</td>
+<td><code>uniformStateRecovery</code>, <code>unique_state_from_allowed_record</code></td>
+</tr>
+<tr>
+<td>Both directions of the sharp threshold</td>
+<td><code>uniform_state_recovery_iff_distance</code></td>
+</tr>
+<tr>
+<td>Zero-distance failure without damage</td>
+<td><code>zero_distance_no_uniform_recovery</code></td>
+</tr>
+</tbody>
+</table>
+<p>Formal file: <code>Continuance/ScheduledRecovery/Damage.lean</code>.
+The distance minimum, including duplicate-codeword ambiguity, is proved
+in <code>Separation.lean</code>. A current build, full transitive axiom audit and
+source correspondence review are recorded in the verification receipt.
+Independent mathematical review remains open.</p>
+<p>Separation theorem · Prime powers · PUB02 index</p></body></html>

@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "source_tex_sha256": "5004e5a83733125c378fdf1fd71ea3fe881033f90c2874b69b28015ee77e11cf",
+  "source_line": 553,
+  "method": "Python standard-library exact enumeration of all 7921 + 25 pairs",
+  "cases": [
+    {
+      "modulus": 89,
+      "root": 10,
+      "complement": 80,
+      "gap_inverse": 14,
+      "pair_count": 7921,
+      "distinct_joint_outputs": 7921,
+      "inverse_checks": 7921
+    },
+    {
+      "modulus": 5,
+      "root": 3,
+      "complement": 3,
+      "pair_count": 25,
+      "distinct_joint_outputs": 5,
+      "preimages_per_output": 5,
+      "distinct_retained_pairs": 25,
+      "triangular_rule_checks": 25
+    }
+  ],
+  "scope": "Both printed finite examples; general recovery theorems are proved separately in Lean."
+}

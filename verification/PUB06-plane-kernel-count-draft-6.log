@@ -1,0 +1,18 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:660:52: error: Type mismatch: After simplification, term
+  hli
+ has type
+  @LinearIndependent (Quotient (planeComponentSetoid ell)) ℝ (EuclideanSpace ℝ (Fin 3)) (fun q => e (ell q.out))
+    Real.semiring (WithLp.instAddCommGroup 2 ((i : Fin 3) → (fun x => ℝ) i)).toAddCommMonoid
+    (WithLp.instModule 2 ℝ ((i : Fin 3) → (fun x => ℝ) i))
+but is expected to have type
+  @LinearIndependent (Quotient (planeComponentSetoid ell)) ℝ (EuclideanSpace ℝ (Fin 3)) (⇑e ∘ fun q => ell q.out)
+    Real.semiring (WithLp.instAddCommGroup 2 ((i : Fin 3) → (fun x => ℝ) i)).toAddCommMonoid
+    (WithLp.instModule 2 ℝ ((i : Fin 3) → (fun x => ℝ) i))
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:674:6: error: Type mismatch: After simplification, term
+  plane_component_representatives_linearIndependent ell hunit
+ has type
+  @LinearIndependent (Quotient (planeComponentSetoid ell)) ℝ Vector3 (fun q => ell q.out) Real.semiring Pi.addCommMonoid
+    (Pi.Function.module (Fin 3) ℝ ℝ)
+but is expected to have type
+  @LinearIndependent (Quotient (planeComponentSetoid ell)) ℝ Vector3 (Subtype.val ∘ fun q => ⟨ell q.out, ⋯⟩)
+    Real.semiring Pi.addCommMonoid (Pi.Function.module (Fin 3) ℝ ℝ)

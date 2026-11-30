@@ -1,0 +1,26 @@
+test_01_graph_from_integer_roots (verify_pass04.Pass04Tests.test_01_graph_from_integer_roots) ... ok
+test_02_exact_projector_algebra (verify_pass04.Pass04Tests.test_02_exact_projector_algebra) ... ok
+test_03_positive_pair_preparations (verify_pass04.Pass04Tests.test_03_positive_pair_preparations) ... ok
+test_04_exact_single_mode_isolation (verify_pass04.Pass04Tests.test_04_exact_single_mode_isolation) ... ok
+test_05_maximum_symmetric_contrast (verify_pass04.Pass04Tests.test_05_maximum_symmetric_contrast) ... ok
+test_06_exact_finite_pinning (verify_pass04.Pass04Tests.test_06_exact_finite_pinning) ... ok
+test_07_pinning_map_direct_matrix (verify_pass04.Pass04Tests.test_07_pinning_map_direct_matrix) ... ok
+test_08_pinning_eigenvector (verify_pass04.Pass04Tests.test_08_pinning_eigenvector) ... ok
+test_09_hidden_modes_remain_under_finite_pinning (verify_pass04.Pass04Tests.test_09_hidden_modes_remain_under_finite_pinning) ... ok
+test_10_exterior_spherical_convolution (verify_pass04.Pass04Tests.test_10_exterior_spherical_convolution) ... ok
+test_11_two_distance_recovery (verify_pass04.Pass04Tests.test_11_two_distance_recovery) ... ok
+test_12_exact_range_constraints (verify_pass04.Pass04Tests.test_12_exact_range_constraints) ... ok
+test_13_broader_kinetic_countermodel (verify_pass04.Pass04Tests.test_13_broader_kinetic_countermodel) ... ok
+test_14_frozen_source_and_marginal_controls (verify_pass04.Pass04Tests.test_14_frozen_source_and_marginal_controls) ... ok
+test_15_preparation_leakage_is_detectable (verify_pass04.Pass04Tests.test_15_preparation_leakage_is_detectable) ... ok
+test_16_sampling_variance (verify_pass04.Pass04Tests.test_16_sampling_variance) ... ok
+test_20_input_validation (verify_pass04.Pass04Tests.test_20_input_validation) ... ok
+test_21_relation_ensembles_preserve_marginals (verify_pass04.Pass04Tests.test_21_relation_ensembles_preserve_marginals) ... ok
+test_22_exact_class_transform_and_covariance (verify_pass04.Pass04Tests.test_22_exact_class_transform_and_covariance) ... ok
+test_23_direct_five_class_recovery (verify_pass04.Pass04Tests.test_23_direct_five_class_recovery) ... ok
+test_24_force_and_phase_use_same_filter (verify_pass04.Pass04Tests.test_24_force_and_phase_use_same_filter) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.627s
+
+OK

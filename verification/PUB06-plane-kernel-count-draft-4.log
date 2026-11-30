@@ -1,0 +1,6 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:655:4: error: Type mismatch: After simplification, term
+  hdot
+ has type
+  ell p.out ⬝ᵥ ell q.out = 0
+but is expected to have type
+  ell q.out ⬝ᵥ ell p.out = 0

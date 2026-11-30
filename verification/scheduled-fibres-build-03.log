@@ -1,0 +1,138 @@
+✖ [1900/1902] Building Continuance.ScheduledRecovery.Fibres (1.3s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Fibres.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Fibres.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Fibres.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Fibres.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Fibres.setup.json --json
+error: Continuance/ScheduledRecovery/Fibres.lean:248:16: don't know how to synthesize implicit argument `β`
+  @Nat.card_congr ((ZMod ?m.48 × ZMod ?m.48) ⧸ (scheduleRecord coefficient firstTime lags).ker)
+    (↥(scheduleRecord coefficient firstTime lags).range)
+    (QuotientAddGroup.quotientKerEquivRange (scheduleRecord coefficient firstTime lags)).toEquiv
+context:
+modulus : ℕ
+inst✝ : NeZero modulus
+coefficient firstTime : ℕ
+lags : List ℕ
+balance :
+  Nat.card (ZMod modulus × ZMod modulus) =
+    Nat.card ((ZMod modulus × ZMod modulus) ⧸ (scheduleRecord coefficient firstTime lags).ker) *
+      Nat.card ↥(scheduleRecord coefficient firstTime lags).ker
+⊢ Type
+error: Continuance/ScheduledRecovery/Fibres.lean:248:16: don't know how to synthesize implicit argument `α`
+  @Nat.card_congr ((ZMod ?m.48 × ZMod ?m.48) ⧸ (scheduleRecord coefficient firstTime lags).ker)
+    (↥(scheduleRecord coefficient firstTime lags).range)
+    (QuotientAddGroup.quotientKerEquivRange (scheduleRecord coefficient firstTime lags)).toEquiv
+context:
+modulus : ℕ
+inst✝ : NeZero modulus
+coefficient firstTime : ℕ
+lags : List ℕ
+balance :
+  Nat.card (ZMod modulus × ZMod modulus) =
+    Nat.card ((ZMod modulus × ZMod modulus) ⧸ (scheduleRecord coefficient firstTime lags).ker) *
+      Nat.card ↥(scheduleRecord coefficient firstTime lags).ker
+⊢ Type
+error: Continuance/ScheduledRecovery/Fibres.lean:249:4: don't know how to synthesize implicit argument `B`
+  @AddEquiv.toEquiv ((ZMod ?m.48 × ZMod ?m.48) ⧸ (scheduleRecord coefficient firstTime lags).ker)
+    (↥(scheduleRecord coefficient firstTime lags).range)
+    (QuotientAddGroup.Quotient.addGroup (scheduleRecord coefficient firstTime lags).ker).toAddZeroClass.toAddZero.toAdd
+    (scheduleRecord coefficient firstTime lags).range.add
+    (QuotientAddGroup.quotientKerEquivRange (scheduleRecord coefficient firstTime lags))
+context:
+modulus : ℕ
+inst✝ : NeZero modulus
+coefficient firstTime : ℕ
+lags : List ℕ
+balance :
+  Nat.card (ZMod modulus × ZMod modulus) =
+    Nat.card ((ZMod modulus × ZMod modulus) ⧸ (scheduleRecord coefficient firstTime lags).ker) *
+      Nat.card ↥(scheduleRecord coefficient firstTime lags).ker
+⊢ Type
+error: Continuance/ScheduledRecovery/Fibres.lean:249:4: don't know how to synthesize implicit argument `A`
+  @AddEquiv.toEquiv ((ZMod ?m.48 × ZMod ?m.48) ⧸ (scheduleRecord coefficient firstTime lags).ker)
+    (↥(scheduleRecord coefficient firstTime lags).range)
+    (QuotientAddGroup.Quotient.addGroup (scheduleRecord coefficient firstTime lags).ker).toAddZeroClass.toAddZero.toAdd
+    (scheduleRecord coefficient firstTime lags).range.add
+    (QuotientAddGroup.quotientKerEquivRange (scheduleRecord coefficient firstTime lags))
+context:
+modulus : ℕ
+inst✝ : NeZero modulus
+coefficient firstTime : ℕ
+lags : List ℕ
+balance :
+  Nat.card (ZMod modulus × ZMod modulus) =
+    Nat.card ((ZMod modulus × ZMod modulus) ⧸ (scheduleRecord coefficient firstTime lags).ker) *
+      Nat.card ↥(scheduleRecord coefficient firstTime lags).ker
+⊢ Type
+error: Continuance/ScheduledRecovery/Fibres.lean:249:5: don't know how to synthesize implicit argument `H`
+  @QuotientAddGroup.quotientKerEquivRange (ZMod ?m.48 × ZMod ?m.48) Prod.instAddGroup
+    (ZMod ?m.48 × (Fin lags.length → ZMod ?m.48)) Prod.instAddGroup (scheduleRecord coefficient firstTime lags)
+context:
+modulus : ℕ
+inst✝ : NeZero modulus
+coefficient firstTime : ℕ
+lags : List ℕ
+balance :
+  Nat.card (ZMod modulus × ZMod modulus) =
+    Nat.card ((ZMod modulus × ZMod modulus) ⧸ (scheduleRecord coefficient firstTime lags).ker) *
+      Nat.card ↥(scheduleRecord coefficient firstTime lags).ker
+⊢ Type
+error: Continuance/ScheduledRecovery/Fibres.lean:249:5: don't know how to synthesize implicit argument `G`
+  @QuotientAddGroup.quotientKerEquivRange (ZMod ?m.48 × ZMod ?m.48) Prod.instAddGroup
+    (ZMod ?m.48 × (Fin lags.length → ZMod ?m.48)) Prod.instAddGroup (scheduleRecord coefficient firstTime lags)
+context:
+modulus : ℕ
+inst✝ : NeZero modulus
+coefficient firstTime : ℕ
+lags : List ℕ
+balance :
+  Nat.card (ZMod modulus × ZMod modulus) =
+    Nat.card ((ZMod modulus × ZMod modulus) ⧸ (scheduleRecord coefficient firstTime lags).ker) *
+      Nat.card ↥(scheduleRecord coefficient firstTime lags).ker
+⊢ Type
+error: Continuance/ScheduledRecovery/Fibres.lean:249:45: don't know how to synthesize implicit argument `modulus`
+  @scheduleRecord ?m.48 coefficient firstTime lags
+context:
+modulus : ℕ
+inst✝ : NeZero modulus
+coefficient firstTime : ℕ
+lags : List ℕ
+balance :
+  Nat.card (ZMod modulus × ZMod modulus) =
+    Nat.card ((ZMod modulus × ZMod modulus) ⧸ (scheduleRecord coefficient firstTime lags).ker) *
+      Nat.card ↥(scheduleRecord coefficient firstTime lags).ker
+⊢ ℕ
+error: Continuance/ScheduledRecovery/Fibres.lean:248:7: failed to infer `have` declaration type
+error: Continuance/ScheduledRecovery/Fibres.lean:245:75: unsolved goals
+modulus : ℕ
+inst✝ : NeZero modulus
+coefficient firstTime : ℕ
+lags : List ℕ
+balance :
+  Nat.card (ZMod modulus × ZMod modulus) =
+    Nat.card ((ZMod modulus × ZMod modulus) ⧸ (scheduleRecord coefficient firstTime lags).ker) *
+      Nat.card ↥(scheduleRecord coefficient firstTime lags).ker
+⊢ Nat.card ↥(scheduleRecord coefficient firstTime lags).range =
+    modulus ^ 2 / commonDivisor modulus (lagWeights coefficient lags)
+error: Continuance/ScheduledRecovery/Fibres.lean:311:39: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ∑ i, ?f i
+in the target expression
+  ↑weight * weight.gcdA (commonDivisor modulus rest) +
+      (modulusCoefficient * ↑modulus + ∑ index, coefficients index * ↑(rest.get index)) *
+        weight.gcdB (commonDivisor modulus rest) =
+    second * modulusCoefficient * ↑modulus +
+      ∑ index, Fin.cons first (fun index => second * coefficients index) index * ↑((weight :: rest).get index)
+
+case cons
+modulus weight : ℕ
+rest : List ℕ
+modulusCoefficient : ℤ
+coefficients : Fin rest.length → ℤ
+relation :
+  ↑(commonDivisor modulus rest) = modulusCoefficient * ↑modulus + ∑ index, coefficients index * ↑(rest.get index)
+first : ℤ := weight.gcdA (commonDivisor modulus rest)
+second : ℤ := weight.gcdB (commonDivisor modulus rest)
+⊢ ↑weight * weight.gcdA (commonDivisor modulus rest) +
+      (modulusCoefficient * ↑modulus + ∑ index, coefficients index * ↑(rest.get index)) *
+        weight.gcdB (commonDivisor modulus rest) =
+    second * modulusCoefficient * ↑modulus +
+      ∑ index, Fin.cons first (fun index => second * coefficients index) index * ↑((weight :: rest).get index)
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Fibres
+error: build failed

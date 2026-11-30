@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-11-30T01:57:07.294420+00:00",
+  "source": "sources/PUB02/code/recovery.py",
+  "source_sha256": "7b5cfc60ab08fd3501055bdde02421dbb115adf9fc84cf8497b63d16f7b0fb7b",
+  "checker_sha256": "72e9fdbac9b2f8826706824f4af16c5409c0555e1c55f660badb09ddab05a60c",
+  "lean_source_sha256": "268774ec0999ab5dbdba2caeb1a8f0d910acc8893bbfb316a47f305946466565",
+  "lean_bridge_source_sha256": "9bb7809e5c7426dee30ec15008d579b1ce3aa6fa146dff0ad67b94dee618d750",
+  "lean_validation_source_sha256": "57e1db70f554c8c2a789bee9a969c44c0f0f4f0b590d93f239dc3e52577a035f",
+  "oracle": "Direct pair recurrence to each labelled time; enumerate all q\u00b2 canonical states and count visible disagreements. Does not call source encode/row/sequence_pair.",
+  "domain": "q=2..5; kappa=1,2; all combinations of 1..3 times from 0..4 plus (4,1,0); all canonical observed residue/None words; errors=0..3; extra noncanonical residues; cap q\u00b2-1,q\u00b2,q\u00b2+1; 13 invalid-input precedence controls.",
+  "counts": {
+    "all_cases": 45680,
+    "unique": 5564,
+    "inconsistent": 4288,
+    "ambiguous": 35828,
+    "erasure_cases": 21056,
+    "positive_error_cases": 34260,
+    "unsorted_schedule_cases": 3520,
+    "cap_boundary_cases": 24,
+    "noncanonical_residue_cases": 64,
+    "validation_controls": 13
+  },
+  "success": true,
+  "limitation": "Finite source-bound differential audit, not a formal proof of Python semantics or correctness on arbitrary unbounded inputs."
+}

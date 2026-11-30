@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB06 - Calibration and reconstruction error proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB06 — calibration and reconstruction error</h1>
+<p><strong>Result:</strong> Theorem 7.2.</p>
+<p><strong>Status:</strong> Lean checked for the printed direction-and-gain design bound, the nominal inverse error, and the calibrated rank and noise-only error clauses. The norm statement uses the manuscript's stacked Cartesian plane readings and Frobenius-orthonormal five tensor coordinates. All normal directions are unit length, as stated in the paper.</p>
+<h2>What the design measures</h2>
+<p>For a symmetric trace-free tensor $Q$ and unit direction $n$, one plane returns $D_nQ=P_nQn$, where $P_n=I-nn^T$. <code>planeReadout</code> is this actual Cartesian vector. <code>calibrationCoordinateTensor</code> uses the paper's five Frobenius-orthonormal coordinates; Lean proves its squared Euclidean coordinate norm equals $\operatorname{tr}(Q^2)=\|Q\|_F^2$. <code>stackedCartesianPlaneDesign</code> collects the actual readings, and <code>calibrationCartesianDesign</code> is the resulting linear operator from those five coordinates to the stacked Cartesian data.</p>
+<h2>Direction and gain error</h2>
+<p>Lean checks the exact identity</p>
+<p>$$
+D_mQ-D_nQ=P_mQ(m-n)+(P_m-P_n)Qn.
+$$</p>
+<p>It proves $\|Qv\|\le\|Q\|_F\|v\|$ by Cartesian Cauchy–Schwarz. An exact three-vector Gram identity gives the sharp $\|(P_m-P_n)v\|\le\|m-n\|\|v\|$ for every pair of unit $m,n$. Plane projection itself cannot increase Euclidean norm. Together these give $\|D_mQ-D_nQ\|\le2\|m-n\|\|Q\|_F$.</p>
+<p>For <strong>every</strong> unit normal, not just the six printed balanced axes, Lean proves $\|D_nQ\|\le\|Q\|_F/\sqrt2$. The proof uses the source's symmetric outer-product adjoint and a finite Frobenius Cauchy–Schwarz certificate. Splitting $(1+\gamma)D_m-D_n$ into a direction term and a gain term therefore gives</p>
+<p>$$
+\|(1+\gamma)D_mQ-D_nQ\|
+\le\left(2\|m-n\|+\frac{|\gamma|}{\sqrt2}\right)\|Q\|_F.
+$$</p>
+<p><code>stacked_cartesian_plane_error_norm_sq</code> shows that the squared norm of the actual stacked error is exactly the sum of its block energies. <code>calibration_cartesian_design_operator_bound</code> turns this pointwise inequality into the printed operator bound</p>
+<p>$$
+\|\widetilde D-D\|_2\le
+\left[\sum_i\left(2\delta_i+\frac{|\gamma_i|}{\sqrt2}\right)^2\right]^{1/2}=\varepsilon_D.
+$$</p>
+<p>Here $\delta_i=\|\widetilde\ell_i-\ell_i\|$ uses consistent orientation. <code>fixed_orthogonal_projection_operator_norm_le</code> proves that any fixed orthogonal data projection cannot enlarge the operator bound, covering the nominal tangent-coordinate step after an orthonormal frame is chosen. No direction or gain is assumed known from the observations.</p>
+<h2>Inverse and rank bounds</h2>
+<p>For a full-column-rank design $D$, <code>profilePseudoInverse</code> is the actual $(D^TD)^{-1}D^T$ least-squares inverse. <code>profileSmallestGain</code> is defined as $1/\|D^+\|_2$. Lean proves it is positive, satisfies $s\|x\|\le\|Dx\|$ for every $x$, and is the <strong>largest</strong> constant with that property. This is the variational characterization of the smallest singular gain $s_{\min}(D)$.</p>
+<p>With actual data $(D+E)q+e$, the nominal estimate obeys</p>
+<p>$$
+\|D^+((D+E)q+e)-q\|
+\le\frac{\|e\|+\|E\|_2\|q\|}{s_{\min}(D)}.
+$$</p>
+<p>If $\|E\|_2&lt;s_{\min}(D)$, Lean proves $D+E$ remains injective and its <strong>actual</strong> pseudoinverse has noise-only error at most $\|e\|/[s_{\min}(D)-\|E\|_2]$. These are deterministic claims; no noise distribution is used. An independent bound on $\|q\|$ or a justified enclosure is still needed to turn the nominal bound into an absolute observed-data certificate.</p>
+<p>The manuscript and supplement were not edited. Physical calibration, observation likelihoods and independent specialist review remain separate from this exact measurement-design theorem.</p></body></html>

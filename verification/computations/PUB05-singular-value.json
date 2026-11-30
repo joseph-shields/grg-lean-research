@@ -1,0 +1,13 @@
+{
+  "measurement_csv": "/home/joe/Work/continuance-proof-packages/sources/PUB05/data/measurement_matrix_exact.csv",
+  "measurement_sha256": "0f591d78fe35dcdd11baeb120d5056ea0054ecf3279648086cef57fdfeec2afb",
+  "inverse_csv": "/home/joe/Work/continuance-proof-packages/sources/PUB05/data/inverse_matrix_exact.csv",
+  "inverse_sha256": "97cb6b413455b1d0881810c452c3cd6f27e1d5d7b5d4ae261e8b1893785986d2",
+  "exact_left_and_right_inverse": true,
+  "numpy_version": "2.5.3",
+  "least_singular_svd": 0.19138983439796745,
+  "reciprocal_inverse_norm": 0.19138983439796736,
+  "printed_decimal": 0.1913898344,
+  "success": true,
+  "limitation": "Floating-point decimal check, not the Lean proof of the singular-value identity."
+}

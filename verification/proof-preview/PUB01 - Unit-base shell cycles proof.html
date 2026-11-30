@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Unit-base shell cycles proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — unit-base shells and exact cycle counts</h1>
+<p><strong>Source:</strong> frozen <code>PUB01/paper.tex</code>, line 212. <strong>Status:</strong> the shell cardinality, concrete state representation, return criterion, common least period and number of cycles are Lean checked.</p>
+<h2>Which states belong to a shell</h2>
+<p>Assume $q&gt;0$, $\beta&gt;0$, $\gcd(\beta,q)=1$, and $m\mid q$. The manuscript's shell consists of states with</p>
+<p>$$\frac{q}{\gcd(r,q)}=m.$$</p>
+<p>Lean identifies this number with the <strong>additive order</strong> of the residue $r$ in $\mathbb Z/q\mathbb Z$. Mathlib's cyclic-group count then gives exactly $\varphi(m)$ states of that order. This includes $m=1$, whose only state is zero.</p>
+<p>The concrete manuscript expression is also checked: each shell state can be written</p>
+<p>$$r=\frac qm u\pmod q,\qquad \gcd(u,m)=1.$$</p>
+<p>The proof takes $u=r/\gcd(r,q)$ using the canonical representative. The standard coprime quotient lemma proves the gcd claim.</p>
+<h2>Return time and least period</h2>
+<p>After $n$ updates, $T^n(r)=\beta^n r\pmod q$. Lean proves for every state in the shell that</p>
+<p>$$T^n(r)=r\quad\Longleftrightarrow\quad \beta^n\equiv1\pmod m.$$</p>
+<p>Because $\beta$ is coprime to $q$, it is a unit modulo every divisor $m$. Let $L=\operatorname{ord}_m(\beta)$, defined in Lean as the order of that unit. The return test holds exactly when $L\mid n$, so <strong>every state in this shell has least positive period $L$</strong>. Lean also checks $L\mid\varphi(m)$.</p>
+<h2>Counting actual cycles</h2>
+<p>Multiplication by the unit base preserves the shell. Lean restricts the actual update to its shell states and defines two states to be on the same cycle exactly when one is some forward iterate of the other. A general finite-cycle proof shows that if all points have the same positive least period $L$, each quotient class has exactly $L$ points. The quotient therefore has</p>
+<p>$$\frac{\varphi(m)}{\operatorname{ord}_m(\beta)}$$</p>
+<p>cycles, each of length $L$. For $m=1$, Lean separately checks period one and exactly one cycle.</p>
+<h2>Exact Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Source clause</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shell index equals additive order; cardinality $\varphi(m)$</td>
+<td><code>stateShell</code>; <code>state_shell_eq_add_order_filter</code>; <code>state_shell_card</code></td>
+</tr>
+<tr>
+<td>Representation $r=(q/m)u$ with $\gcd(u,m)=1$</td>
+<td><code>shell_state_representation</code></td>
+</tr>
+<tr>
+<td>Return iff $\beta^n\equiv1\pmod m$</td>
+<td><code>state_return_iff_order_dvd</code>; <code>shell_return_iff_pow_one</code></td>
+</tr>
+<tr>
+<td>Every state has least period $\operatorname{ord}_m(\beta)$</td>
+<td><code>shell_return_iff_order_dvd</code>; <code>shell_minimal_period</code>; <code>shell_update_minimal_period</code></td>
+</tr>
+<tr>
+<td>Exactly $\varphi(m)/\operatorname{ord}_m(\beta)$ actual cycles</td>
+<td><code>shellCycleRel</code>; <code>shell_cycle_rel_iff</code>; <code>shell_cycle_count</code></td>
+</tr>
+<tr>
+<td>Index-one period and cycle</td>
+<td><code>shell_one_minimal_period</code>; <code>shell_one_cycle_count</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/ShellCycles.lean</code>. The count concerns the canonical residue shell and the actual modular update. The general finite-cycle lemma counts quotient classes of forward-orbit equivalence, including fixed points. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Transient and eventual image · Supporting inventory · PUB01 result map</p></body></html>

@@ -1,0 +1,58 @@
+{
+  "edition": "PUB03 private working supplement 0.1l matched to unchanged 2026-10-12 paper",
+  "created_utc": "2026-10-13T02:23:43.534024+00:00",
+  "parent_pdf": "docs/PUB03 - Working manuscript 2026-10-12.pdf",
+  "parent_pdf_sha256": "ec8cec6aac57a1a765da7b96e422f91e4fbaf43a60cbc6985b641457e8d006d2",
+  "supplement_pdf": "docs/PUB03 - Working supplement 2026-10-13-lean82material.pdf",
+  "supplement_pdf_sha256": "fb40029f0a67f3a8fe1bc9da16a1da594d72a728b3c90931651c7cfb64105f5b",
+  "inputs_sha256": {
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/figures/caustic_sensitivity.pdf": "3fcd6426dc96000408bc21d5da786f5585bb3f207492fc279b29bbae0cd514ef",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/figures/caustic_sensitivity.png": "1e0bcad1783417f4129612e05f0c3d9fc2b3d1f34046580930a24e34eb83715c",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/figures/caustic_sensitivity.svg": "104d43533919383e323aae109868cc1a89bc309876dc3d147749112f2d9badfc",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/figures/finite_samples.pdf": "64634dc04232bde79eda082da3e2ce6a65000538279ed4653934c22835c4038b",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/figures/finite_samples.png": "b71f39adaa4ea6c5a60a8f6ebff3941992a1726eacc76f253c92a12fd9ecbd45",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/figures/finite_samples.svg": "2d1a44fece55a8be684fb96ccf6d28b50a7f7ea62cc9eb8008b723c3ecc82081",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/figures/same_shape_tides.pdf": "8ff0b297545f0efd34f59052b18ac4f50c73e95a9c309b6061d9a8d6dea63c88",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/figures/same_shape_tides.png": "6beaddd568a0d8639ad6881e4d959bbba9989e993ef1abebc04435bf90e3738b",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/figures/same_shape_tides.svg": "ad648571bb2110daded6b040d188b737edf3f3a22c6729e762317dc62c98a2de",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/paper.pre-biber.bbl": "287be09c7d2464c84fb34b027b55a5c5db37682a25f3f0e359de4af57c045f1a",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/paper.tex": "a9156f9bc4a48105bf7168dd8d39addc9fab61f056388c2c7e5ac30ab94f1623",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/source/paper.bbl": "287be09c7d2464c84fb34b027b55a5c5db37682a25f3f0e359de4af57c045f1a",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/source/paper.tex": "a9156f9bc4a48105bf7168dd8d39addc9fab61f056388c2c7e5ac30ab94f1623",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/source/parent_identity.tex": "54b71a65bc421dd3d50054c9d090ce8244ebd3c884b7818d74605064e26ee1ce",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/source/references.bib": "09e4afea70d07fe720d215be039ad2eccfe833ec4754f12e9b7aac862701ac75",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/source/supplement.bbl": "0352d189edc91da226f4fe2472dcefa814f429b1be491b9281255cdc78450c16",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/source/supplement.tex": "d80d1994c8ccaf9df2936c77c3abf032cce677cfe769d5e58afe22efe505ffd6",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/supplement.tex": "af3b708fa8c0f9e61d5bc292eb4422277b786aee442c92c9ac07453524d2c956",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/tex/continuance-evidence.sty": "1b69b520c7b8c60bc629ab7030988dd1f2b6969d2fd557fded8ec7597961e694",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/tex/continuancepaper.sty": "983a926dbe2a74cfa0fdd84409a3d6d36c47547576906c491f4f40b8312c3de5"
+  },
+  "outputs_sha256": {
+    "docs/PUB03 - Working manuscript 2026-10-12.pdf": "ec8cec6aac57a1a765da7b96e422f91e4fbaf43a60cbc6985b641457e8d006d2",
+    "docs/PUB03 - Working supplement 2026-10-13-lean82material.pdf": "fb40029f0a67f3a8fe1bc9da16a1da594d72a728b3c90931651c7cfb64105f5b"
+  },
+  "receipts_and_patches_sha256": {
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/SUPPLEMENT_RECEIPT.json": "e671d121a42fdf987b4738872ef2922cb03edc77a1bfb7821b85338331a57502",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/PROOF_RECEIPT_AT_BUILD.json": "b609ebb40214f441112ef22b90ed6a6cc788b0719aa74066ee66cf10fc6df561",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/working-supplement.patch": "5f884c94462a5ea88abc8cd36c809f7e628fe25b0cc6abecfd53efa940c22d4d",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/tectonic-build-output.log": "7c75a9ff7e37d9308e4acefeab730b2cd5746d96b95016856f1cfd94b7e60740",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/supplement.log": "b6f33e3324b0b4e612f3fb0cf3e92abb7d09d6e4bcbd6ff0c7269c7e658f28c7",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/supplement.bbl": "bda4c01e695774f017d3744bfe40be7450055366d4d7e490cba8f7c0bb827cd5",
+    "verification/pdf-build/PUB03-working-2026-10-13-lean82material/contact-sheet.png": "f46734334787b14caab6f50402ebb6919712ac86a85d178db5fbf4f91eab841a"
+  },
+  "preserved_originals_sha256": {
+    "sources/PUB03/Tidal_Reconstruction_v0.1.pdf": "c8e2f799d9a15bc9a3be4c3d67ddf1488c8a297aa826f5312902dae0dce75fbb",
+    "sources/PUB03/Verification_Supplement_v0.1.pdf": "f688ec2a345fe240191dfed76ae3c05b6f4be51be0b4b989fe4c416736bf86e7",
+    "docs/PUB03 - Working supplement 2026-10-13-lean82partial.pdf": "4c5c18a4ee0564c7ef90050f5afb5dd5c7c5f201e3b27644084dbac1991f1e10"
+  },
+  "formal_coverage_at_build": {
+    "PUB03_checked": 9,
+    "PUB03_partial": 1,
+    "PUB03_pending": 1,
+    "seven_paper_checked": 25,
+    "seven_paper_partial": 1,
+    "seven_paper_pending": 40,
+    "PUB03_supporting_checked": 1
+  },
+  "claim": "content identity and PDF rendering; partial formal status bound by proof receipt; Sylvester norm estimate and independent review remain open"
+}

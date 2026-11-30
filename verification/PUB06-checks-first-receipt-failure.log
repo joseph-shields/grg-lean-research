@@ -1,0 +1,63 @@
+test_01_basis_and_coordinates (supplied_checks.Checks.test_01_basis_and_coordinates) ... ok
+test_02_quadrupole_force_gradient (supplied_checks.Checks.test_02_quadrupole_force_gradient) ... ok
+test_03_kepler_average (supplied_checks.Checks.test_03_kepler_average) ... ok
+test_04_force_to_secular_readout (supplied_checks.Checks.test_04_force_to_secular_readout) ... ok
+test_05_positive_sources (supplied_checks.Checks.test_05_positive_sources) ... ok
+test_06_complete_exact_kernel_inventory (supplied_checks.Checks.test_06_complete_exact_kernel_inventory) ... ok
+test_07_perpendicular_blind_witness (supplied_checks.Checks.test_07_perpendicular_blind_witness) ... ok
+test_08_two_full_inverse (supplied_checks.Checks.test_08_two_full_inverse) ... ok
+test_09_two_full_invalid_and_consistency (supplied_checks.Checks.test_09_two_full_invalid_and_consistency) ... ok
+test_10_two_full_spectrum (supplied_checks.Checks.test_10_two_full_spectrum) ... ok
+test_11_two_full_exact_spectrum_block (supplied_checks.Checks.test_11_two_full_exact_spectrum_block) ... ok
+test_12_balanced_moments (supplied_checks.Checks.test_12_balanced_moments) ... ok
+test_13_balanced_symbolic_information (supplied_checks.Checks.test_13_balanced_symbolic_information) ... ok
+test_14_balanced_inverse (supplied_checks.Checks.test_14_balanced_inverse) ... ok
+test_15_trace_bound (supplied_checks.Checks.test_15_trace_bound) ... ok
+test_16_single_orbit_singular_values (supplied_checks.Checks.test_16_single_orbit_singular_values) ... ok
+test_17_all_erasure_ranks_and_bounds (supplied_checks.Checks.test_17_all_erasure_ranks_and_bounds) ... ok
+test_18_three_orbit_exact_characteristics (supplied_checks.Checks.test_18_three_orbit_exact_characteristics) ... ok
+test_19_two_erasure_eigenvalues (supplied_checks.Checks.test_19_two_erasure_eigenvalues) ... ok
+test_20_subspace_overlap (supplied_checks.Checks.test_20_subspace_overlap) ... ok
+test_21_reconstruction_after_erasure (supplied_checks.Checks.test_21_reconstruction_after_erasure) ... ok
+test_22_normal_and_gain_error_bound (supplied_checks.Checks.test_22_normal_and_gain_error_bound) ... ok
+test_23_pseudoinverse_error_bound (supplied_checks.Checks.test_23_pseudoinverse_error_bound) ... ok
+test_24_weighted_noise (supplied_checks.Checks.test_24_weighted_noise) ... ok
+test_25_nuisance_profile (supplied_checks.Checks.test_25_nuisance_profile) ... ok
+test_26_nuisance_degeneracy_rejected (supplied_checks.Checks.test_26_nuisance_degeneracy_rejected) ... ok
+test_27_residual_blind_and_visible_errors (supplied_checks.Checks.test_27_residual_blind_and_visible_errors) ... ok
+test_28_gaussian_covariance_and_residual (supplied_checks.Checks.test_28_gaussian_covariance_and_residual) ... ok
+test_29_reversal_separation (supplied_checks.Checks.test_29_reversal_separation) ... ok
+test_30_reversal_raw_rate_signs (supplied_checks.Checks.test_30_reversal_raw_rate_signs) ... ok
+test_31_pair_covariance (supplied_checks.Checks.test_31_pair_covariance) ... ok
+test_32_mismatched_reversal_is_not_cancelled (supplied_checks.Checks.test_32_mismatched_reversal_is_not_cancelled) ... ok
+test_33_rotation_covariance (supplied_checks.Checks.test_33_rotation_covariance) ... ok
+test_34_input_guards_and_circular_limit (supplied_checks.Checks.test_34_input_guards_and_circular_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 8.249s
+
+OK
+Traceback (most recent call last):
+  File "/home/joe/Work/continuance-proof-packages/tools/run_scientific_checks.py", line 89, in <module>
+    main()
+    ~~~~^^
+  File "/home/joe/Work/continuance-proof-packages/tools/run_scientific_checks.py", line 84, in main
+    (output / f"{paper}-opt{sys.flags.optimize}.json").write_text(json.dumps(report, indent=2) + "\n")
+                                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "/usr/lib/python3.14/json/encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/usr/lib/python3.14/json/encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "/usr/lib/python3.14/json/encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type int64 is not JSON serializable
+when serializing list item 0
+when serializing dict item 1
+when serializing dict item 'ranks'
+when serializing dict item 'orbit_erasure_subsets'
+when serializing dict item 'SCOPES'
+when serializing dict item 'scopes'

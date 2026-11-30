@@ -1,0 +1,40 @@
+{
+  "edition": "PUB05 working supplement 0.1d matched to unchanged parent 0.1c / 17 October 2026",
+  "inputs_sha256": {
+    "sources/PUB05/source/paper.tex": "27052c1d1d5bdf0cbd61f8ce1df201f1ec7e7036d1070b46e18de8ab17927b24",
+    "sources/PUB05/source/supplement.tex": "e8aeacce83bab4beb74c17fe3251a7df6a62d94c44be4d45b20655f188932317",
+    "sources/PUB05/source/parent_identity.tex": "85ac6143a513c10b8a77a1edb26b20f69403fe82777fd559e4979296f6e3974a",
+    "sources/PUB05/source/references.bib": "c71f1859db3d1070619ff5fd8236e4327357ce9603522ccb724ea7de3f0d144b",
+    "sources/PUB05/tex/continuancepaper.sty": "983a926dbe2a74cfa0fdd84409a3d6d36c47547576906c491f4f40b8312c3de5",
+    "sources/PUB05/tex/continuance-evidence.sty": "1b69b520c7b8c60bc629ab7030988dd1f2b6969d2fd557fded8ec7597961e694",
+    "sources/PUB05/figures/shot_allocation.pdf": "2fa8a1749f446a5faedd161a7ba7b4c88fd3b276d953bb985f21343a6884c8f8",
+    "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/workspace/supplement.tex": "e8aeacce83bab4beb74c17fe3251a7df6a62d94c44be4d45b20655f188932317"
+  },
+  "outputs_sha256": {
+    "docs/PUB05 - Working manuscript 2026-10-14-certified.pdf": "b30fe0d03c0b6f2efc1ce3ebd83585a05a27453bcb98c8140ef91846a2384df8",
+    "docs/PUB05 - Working supplement 2026-10-17-lean-status.pdf": "2d01ef4923062d877185ca13c00f62c9b5bc099d800385da3d5f1102caa3bd92",
+    "docs/PUB05 - Working PDF and build evidence.md": "75894646e041fc52b7bbacd6e3afbfb5c8b6fb9230b536b2a50f66d4ebabc378",
+    "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/supplement.pdf": "2d01ef4923062d877185ca13c00f62c9b5bc099d800385da3d5f1102caa3bd92"
+  },
+  "receipts_and_patches_sha256": {
+    "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/RECEIPT.json": "972125164ff3cb1f266ab3250f4f57a16dc522fb92ad358e6f71e1f96c3218a2",
+    "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/supplement.log": "e7263de8e1b392e89f5b76aafa981244dba142eb2b1d726ef161ecb7eaadb92f",
+    "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/supplement.blg": "6c4367bd14fd1972b04f31080c1fee3884bae8e90ec7309348b7f909e0fddea9",
+    "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/supplement.bbl": "270545a0fda4be0ad1ca04e0ca66c0fdf4df9020fb6c62743141471ebc7f9e96",
+    "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/qa-contact-sheet.png": "d0c362b3e48ff0dce973d8d60b0774db6ccc148912ef716e43d4310c405cfbcc",
+    "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/qa-parent-page.png": "0fd63292eabceebcd2daf5fe04fd9e31a2ada758c75b0707413427d39afedb64",
+    "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/qa-status-page.png": "f89e2ee01db1bb48213a36c869808e9a4c0ac508d53d414b9f51f01142392c92",
+    "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/qa-references-page.png": "27432ffd6ad0613d186a8faf8d42b332ac92ce8554456b69e9e2e47a438ac276",
+    "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/tectonic-biber217.stdout": "21983447d097c244437fd5da708399c06fe96b64fc066d0b56b43aca1b3547fd",
+    "verification/pdf-build/PUB05-working-supplement-2026-10-17-formal-status/tectonic-biber217.stderr": "57de11535ed6f9d3f2f6a857c35c738689cb6052ed710cf422db21c11c0f33ad"
+  },
+  "preserved_originals_sha256": {
+    "sources/PUB05/Controlled_Two_Spin_Reconstruction_v0.1.pdf": "3004365269b72dfd504c98626acba19a11daa62e8e814519786ea9bd746d1c35",
+    "sources/PUB05/Verification_Supplement_v0.1.pdf": "d711b8b08164a632d91883c2485257357b1bb7f0461cabb0b33b880b3c8d4d2f",
+    "docs/PUB05 - Working supplement 2026-10-14-certified.pdf": "7364e384b26d914203852cd486310584840402cb444016d1bb770237d3585247"
+  },
+  "parent_pdf": "docs/PUB05 - Working manuscript 2026-10-14-certified.pdf",
+  "parent_pdf_sha256": "b30fe0d03c0b6f2efc1ce3ebd83585a05a27453bcb98c8140ef91846a2384df8",
+  "supplement_pdf": "docs/PUB05 - Working supplement 2026-10-17-lean-status.pdf",
+  "supplement_pdf_sha256": "2d01ef4923062d877185ca13c00f62c9b5bc099d800385da3d5f1102caa3bd92"
+}

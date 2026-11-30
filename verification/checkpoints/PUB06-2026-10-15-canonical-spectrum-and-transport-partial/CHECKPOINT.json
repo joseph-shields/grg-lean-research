@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-10-15T12:58:48.388725+11:00",
+  "scope": "PUB06 Proposition 4.2 partial: actual two-vector readout equals canonical five-dimensional information quadratic form for diagonal normal Gram; all five canonical eigenvectors form an explicit basis and lower root is least candidate; orthogonal rotations preserve actual readout and Frobenius norms and conjugate normal Gram. Diagonalizing frame for arbitrary unit normals and actual least eigenvalue remain open. Plain non-Git tree; verifier receipt has dependencies.",
+  "files_sha256": {
+    "claim-registry.json": "7347d0b6ebf49220284a83395fb28c9cd64ccf01450df462cb5c5bc6136663e3",
+    "Continuance.lean": "68eb8114ef534906a7d783028a937fbd24fa2fbf3680c4444e09d4796b6d56cd",
+    "AxiomAudit.lean": "ea5e49a0e1caaea8a46463d63799dd4b630e6c91e1d719dbd439d88204cccdeb",
+    "Continuance/OrbitalQuadrupole/TwoFullSensitivity.lean": "885c912101aad4ebede8a63f81e2d50948649350d5a83c401eb1cd0141e21950",
+    "Continuance/OrbitalQuadrupole/TwoFullSensitivityBounds.lean": "30a7f3c9c223a4ccf9ca499a006e30cc416fdfeea3ff45ec9e2c8d95ba3244ab",
+    "Continuance/OrbitalQuadrupole/TwoFullReadings.lean": "e788eb0e845c6371141ca0d50f508f70b4be87f46566c06ab133cff42b60a9a6",
+    "Continuance/OrbitalQuadrupole/TwoFullFrame.lean": "97e8a041e61da26d47cae65754d2ac8ba836435c28765b5628a564a3e3b263c5",
+    "docs/PUB06 - Two-orbit sensitivity proof.md": "a5395c89ca307df32d06cd8f54c57c92626da6c994fedaff6ee389af59207ca3",
+    "docs/PUB06 - Proof Package.md": "33cbc853a1797307294978ba2f2de61cecccaf9b6cd6c1ccdf7fe82f03b2084c",
+    "docs/00 - Proof Packages.md": "78a03136860af7c55172e2c5cd95e96c923810f2d125b9372a90aec8cc8c6999",
+    "tools/render_indexes.py": "d58dc11602f4769ba03e27de7f3d30ac73b641ce24ec8fdd6bf0fc6af20d9166",
+    "verification/current-proof-receipt.json": "15201e9d25d3cf2657e80b56aa8f1ca5c5a09641a7933d0ca0e2622e24c9a1db",
+    "verification/current-build.log": "7c1387d4233d8b6bc8d8cc893100a9c380ec995070475c2a4234418e1147beec",
+    "verification/current-axioms.log": "ebcf559363df5a3dbba2f296a0e0b6547be1ff8652b592b1066124d184896c39",
+    "verification/proof-preview/render-receipt.json": "b47c8e3a3f3896ac1701b654e721e7e973ae7c7ec0a51fe41beeb2949662f385",
+    "Continuance/OrbitalQuadrupole/TwoFullInformationCoordinates.lean": "051cbc5a5abbcd05d56dbfc0510937668d2961ed800a73a00da94347dca704c8",
+    "Continuance/OrbitalQuadrupole/TwoFullInformationEigenbasis.lean": "77d78d525bb863c578e46dc47bf365f748bcfa0b1abd12b2b30477c723184e83",
+    "Continuance/OrbitalQuadrupole/TwoFullInformationFrame.lean": "dcf1cf4f2594e37d7607efa93108586473b3a14c68b747846cc91a97a9e1aadf"
+  }
+}

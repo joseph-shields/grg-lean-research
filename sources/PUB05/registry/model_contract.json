@@ -1,0 +1,23 @@
+{
+  "state": "arbitrary positive unit-trace two-qubit density matrix",
+  "dynamics": "H=A/4 sum_i sigma_i tensor sigma_i, A>0 known",
+  "control": "one fixed first-spin unitary before free interval; no in-interval pulses",
+  "readout": "one-spin binary means on fresh identically prepared copies; axes and durations known",
+  "excluded_resources": [
+    "joint readout",
+    "ancillas",
+    "arbitrary control trains",
+    "unknown Hamiltonian",
+    "unmodelled dissipation"
+  ],
+  "parameter_origin": {
+    "A": "externally supplied effective coupling",
+    "phase": "A*t/hbar with calibrated timing",
+    "golden_share": "chosen example input only"
+  },
+  "versions": {
+    "paper": "0.1",
+    "source_note": "Pass06 v0.1",
+    "design": "0.1"
+  }
+}

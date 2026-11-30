@@ -1,0 +1,55 @@
+{
+  "edition": "PUB02 proof-aligned working supplement 0.1a, 17 October 2026, matched to unchanged 12 October working manuscript",
+  "status": "rendered_with_resolved_bibliography_and_visually_checked; tracked_source_and_reading_aligned",
+  "working_sources": {
+    "sources/PUB02/source/paper.tex": "57671c97be4761220bb30d70df86806a7e7677e51bf1ca0f72240b4ed788fbff",
+    "sources/PUB02/source/supplement.tex": "0efddc9a5a529469ee89a55eeb57bc1bc0642fb0303d507a8baa192472551579",
+    "sources/PUB02/source/parent_identity.tex": "59d535e4532a4cfbf796a487dad28cc2a3f3c7518d5eb82ae55bdc3c79617717",
+    "sources/PUB02/source/references.bib": "e85ed93e595c650758b571eb044ecf6fe7ca9a5760a4f27e0e9e11456653da7b"
+  },
+  "working_pdfs": {
+    "parent": {
+      "path": "docs/PUB02 - Working manuscript 2026-10-12.pdf",
+      "sha256": "077df29fc6c2f0653d19a268700669f2ded7bbacb6cd4a7e079a6e058545af88",
+      "pages": 14
+    },
+    "supplement": {
+      "path": "docs/PUB02 - Working supplement 2026-10-17-source-aligned.pdf",
+      "sha256": "7d0cc3e93b5dd2d9bd79d0d8f183439e952f04cac1295f952517fdd0ce24eec3",
+      "pages": 6,
+      "printed_parent_sha256": "077df29fc6c2f0653d19a268700669f2ded7bbacb6cd4a7e079a6e058545af88"
+    }
+  },
+  "preserved_pdfs": {
+    "docs/PUB02 - Working supplement 2026-10-16.pdf": "669ade9c7b2c03fe2c43bb8685bde74f92fed70692c5959154a9d7a8c54c08ce",
+    "docs/PUB02 - Working supplement 2026-10-12.pdf": "b92e634b99254d890153d2e0b3764baddaebe8184c178af2810312508d0986ab",
+    "sources/PUB02/Verification_Supplement_v0.1.pdf": "6bf0fcf0180efd3be5dc96f531e488a0a378d36d38285813cc003b663bd41640"
+  },
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17"
+  },
+  "build_workspace": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB02-working-supplement-2026-10-17-source-aligned/workspace",
+  "build_command": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH tectonic -C --keep-logs --keep-intermediates -o .. supplement.tex",
+  "checks": {
+    "tracked_source_staging_exact": true,
+    "parent_pdf_hash_printed": true,
+    "bibliography_citekeys": 5,
+    "undefined_citations": false,
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "all_6_pages_contact_sheet_reviewed": true,
+    "detail_pages_reviewed": [
+      1,
+      5,
+      6
+    ]
+  },
+  "formal_scope": "Eleven numbered results and finite Table 2 Lean checked within declared mathematical model. Source Python decoder equivalence and independent review remain open.",
+  "limitations": [
+    "This PDF build did not rerun scientific computations.",
+    "Prior working and supplied PDFs remain preserved.",
+    "Native full-page Obsidian viewing and independent review remain open."
+  ]
+}

@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB04 - Root intersection symmetry proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB04 — root intersection and projector bridge</h1>
+<p><strong>Status:</strong> Lean-checked finite graph bridge for Proposition 4.1 and Proposition 6.1.</p>
+<h2>The finite table</h2>
+<p>For roots $i,j$, let $s=s(i,j)$ be their relation class. Among the 56 graph neighbours $k$ of $i$, count how many have relation class $t$ to $j$. The proposed count depends only on $s$:</p>
+<table>
+<thead>
+<tr>
+<th>$s\backslash t$</th>
+<th style="text-align: right;">2</th>
+<th style="text-align: right;">1</th>
+<th style="text-align: right;">0</th>
+<th style="text-align: right;">−1</th>
+<th style="text-align: right;">−2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>−1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>−2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p><code>tools/pub04_intersection_exact.py</code> recomputes this with exact integers from the supplied doubled-coordinate CSV. It checks all 57,600 ordered pairs and 3,225,600 neighbour memberships, without a floating-point eigensolver. This is an independent computational cross-check. The same full-pair uniformity is now a Lean theorem, proved by symmetry transport from a bounded root-zero certificate.</p>
+<h2>What Lean checks</h2>
+<p><code>RootIntersectionAlgebra.lean</code> checks all 25 numeric table/eigenvalue equations. <code>RootIntersectionZeroRow.lean</code> assembles fifteen bounded kernel certificates for every neighbour count with first root zero and all 240 second roots. Each certificate is regenerated from the supplied doubled-coordinate CSV and checked by Lean's kernel.</p>
+<p><code>RootReflectionGeneric.lean</code> proves that an involutive coordinate reflection preserves inner products, relation classes and neighbour-intersection counts. <code>RootReflectionOne.lean</code> checks the first reflection; seven generated <code>RootReflectionGenerator</code> modules check the remaining coordinate formulas and involutions against the source roots. <code>RootReflectionOrbit.lean</code> checks all 239 parent steps of an eight-generator orbit reaching every root from zero. Strong induction on the checked distance transports the root-zero table to <strong>every</strong> ordered root pair. The resulting <code>root_intersection_regular</code> has no geometric premise.</p>
+<p><code>RootProjectorActual.lean</code> applies the table algebra to the actual root graph. The five printed table matrices are complete, symmetric, pairwise orthogonal and idempotent; the graph Laplacian acts on them at levels $0,28,48,58,60$ and equals their weighted sum. Their checked diagonal traces give multiplicities $1,8,35,112,84$ by the standard finite-dimensional trace–rank identity for idempotents; explicit <code>Matrix.rank</code> equalities have not been formalized. This is an exact finite-graph statement. It does not alone establish the positive shifted-resolvent profile required by Proposition 6.1.</p>
+<h2>Independent check</h2>
+<p><code>tools/pub04_reflection_exact.py</code> recomputes all eight reflections, verifies their dot products over all root pairs and checks the orbit in exact Python arithmetic. The Lean modules use source-bound proof-search arrays, but Lean checks their coordinate formulas and every orbit step before using them. The Python receipt is a separate cross-check rather than the proof of the theorem.</p>
+<p>PUB04 package · Evidence labels</p></body></html>

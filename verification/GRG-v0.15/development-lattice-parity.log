@@ -1,0 +1,64 @@
+Continuance/GRG/RootCarrier.lean:112:6: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Continuance/GRG/RootCarrier.lean:114:6: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Continuance/GRG/RootCarrier.lean:115:20: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Continuance/GRG/RootCarrier.lean:115:20: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Continuance/GRG/RootCarrier.lean:112:6: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Continuance/GRG/RootCarrier.lean:114:6: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Continuance/GRG/RootCarrier.lean:115:20: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Continuance/GRG/RootCarrier.lean:115:20: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+case inl.left
+y : Fin 8 → ℤ
+hsum :
+  (y 0 +
+        (y (Fin.succ 0) +
+          (y (Fin.succ 0).succ +
+            (y (Fin.succ 0).succ.succ +
+              (y (Fin.succ 0).succ.succ.succ +
+                (y (Fin.succ 0).succ.succ.succ.succ +
+                  (y (Fin.succ 0).succ.succ.succ.succ.succ +
+                    (y (Fin.succ 0).succ.succ.succ.succ.succ.succ +
+                      ∑ i, y i.succ.succ.succ.succ.succ.succ.succ.succ)))))))) %
+      4 =
+    0
+heven : ∀ (k : Fin 8), y k % 2 = 0
+h0 : y 0 % 2 = 0
+h1 : y 1 % 2 = 0
+h2 : y 2 % 2 = 0
+h3 : y 3 % 2 = 0
+h4 : y 4 % 2 = 0
+h5 : y 5 % 2 = 0
+h6 : y 6 % 2 = 0
+h7 : y 7 % 2 = 0
+⊢ ((y 0 - y 1) / 2 - (y 2 + y 3) / 2 - (y 4 + y 5) / 2 - (y 6 - y 7) / 2) % 2 = 0
+case inr.left
+y : Fin 8 → ℤ
+hsum :
+  (y 0 +
+        (y (Fin.succ 0) +
+          (y (Fin.succ 0).succ +
+            (y (Fin.succ 0).succ.succ +
+              (y (Fin.succ 0).succ.succ.succ +
+                (y (Fin.succ 0).succ.succ.succ.succ +
+                  (y (Fin.succ 0).succ.succ.succ.succ.succ +
+                    (y (Fin.succ 0).succ.succ.succ.succ.succ.succ +
+                      ∑ i, y i.succ.succ.succ.succ.succ.succ.succ.succ)))))))) %
+      4 =
+    0
+hodd : ∀ (k : Fin 8), y k % 2 = 1
+h0 : y 0 % 2 = 1
+h1 : y 1 % 2 = 1
+h2 : y 2 % 2 = 1
+h3 : y 3 % 2 = 1
+h4 : y 4 % 2 = 1
+h5 : y 5 % 2 = 1
+h6 : y 6 % 2 = 1
+h7 : y 7 % 2 = 1
+⊢ ((y 0 - y 1) / 2 - (y 2 + y 3) / 2 - (y 4 + y 5) / 2 - (y 6 - y 7) / 2) % 2 = 0

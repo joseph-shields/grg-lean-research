@@ -1,0 +1,51 @@
+{
+  "document": "PUB03 working verification supplement 0.1e",
+  "status": "rendered_and_structurally_checked; Lemma 3.1, Theorem 3.2, Corollary 3.3, Proposition 4.1 and Proposition 4.2 Lean checked by the bound proof receipt",
+  "created_utc": "2026-10-12T09:30:39.077126+00:00",
+  "preserved_source": "/home/joe/Work/continuance-proof-packages/sources/PUB03/source/supplement.tex",
+  "preserved_source_sha256": "d80d1994c8ccaf9df2936c77c3abf032cce677cfe769d5e58afe22efe505ffd6",
+  "derived_source": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-12-lean42/workspace/supplement.tex",
+  "derived_source_sha256": "3467574bc059a98b2e95858825b399ee0c909b39ece606db2d02a8f569acbc2e",
+  "derived_source_patch": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-12-lean42/working-supplement.patch",
+  "derived_source_patch_sha256": "69819da10f73c2633475bfc1fe2257396bf789ecba10dd00987e65b11a658cde",
+  "parent_pdf": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working manuscript 2026-10-12.pdf",
+  "parent_pdf_sha256": "ec8cec6aac57a1a765da7b96e422f91e4fbaf43a60cbc6985b641457e8d006d2",
+  "supplement_pdf": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working supplement 2026-10-12-lean42.pdf",
+  "supplement_pdf_sha256": "66a84ff56e69176b3bf813da2cf42cccbb360bf54432287292cdaf15c9e78076",
+  "preserved_prior_working_supplement": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working supplement 2026-10-12-lean41.pdf",
+  "preserved_prior_working_supplement_sha256": "467e778a4b95b69af7743ba54cc6e4b43cf9519f42619d7b3ce40a5e99296ce1",
+  "preserved_delivered_supplement": "/home/joe/Work/continuance-proof-packages/sources/PUB03/Verification_Supplement_v0.1.pdf",
+  "preserved_delivered_supplement_sha256": "f688ec2a345fe240191dfed76ae3c05b6f4be51be0b4b989fe4c416736bf86e7",
+  "parent_identity_tex_sha256": "54b71a65bc421dd3d50054c9d090ce8244ebd3c884b7818d74605064e26ee1ce",
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17"
+  },
+  "build_command": "PATH=<isolated Biber 2.17 bin>:$PATH tectonic -C --keep-logs --keep-intermediates -o .. supplement.tex",
+  "checks": {
+    "six_pages": true,
+    "lean_checked_status_notice": true,
+    "parent_hash_in_pdf": true,
+    "bibliography_present": true,
+    "undefined_references": false,
+    "undefined_citations": false,
+    "empty_bibliography": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "all_six_pages_contact_sheet_reviewed": true
+  },
+  "limitations": [
+    "PDF rendering and status notice do not prove mathematical correctness.",
+    "Independent mathematical review and physical measurement validation remain open.",
+    "Actual full-page Obsidian visual QA remains open."
+  ],
+  "proof_receipt_at_build": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-12-lean42/PROOF_RECEIPT_AT_BUILD.json",
+  "proof_receipt_at_build_sha256": "438369e24f7e899210af01a95986c2d2d4b5aaddc580d30fb32c1929069de559",
+  "formal_coverage_at_build": {
+    "PUB03_checked": 5,
+    "PUB03_pending": 6,
+    "seven_paper_checked": 21,
+    "seven_paper_pending": 45,
+    "PUB03_supporting_checked": 1
+  }
+}

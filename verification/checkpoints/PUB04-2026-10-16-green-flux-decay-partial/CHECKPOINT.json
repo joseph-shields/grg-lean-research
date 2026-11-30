@@ -1,0 +1,15 @@
+{
+  "created_at": "2026-10-16T12:14:58.485840+11:00",
+  "scope": "PUB04 Proposition 2.1 partial: exact 4pi shrinking-sphere Yukawa flux and nonnegative-kappa radial decay; distributional point-source identity, uniqueness and graph-projector assembly remain open. Plain non-Git tree.",
+  "files_sha256": {
+    "Continuance/SourcePairFiltering/GreenFunction.lean": "23e6a073c78464e87491bc8d6ad24dc6a42058181db7249848c77c8de6649772",
+    "docs/PUB04 - Spectral Green function proof.md": "272a2faf8d077b20c3e3e82d50fa8c46df19c9988e401b8f061b0de76a9f85de",
+    "claim-registry.json": "053ebd03170fff869301540de857ea8fdaddb66d2f70959e8e8e9a79d1409766",
+    "AxiomAudit.lean": "46c00fc862433f5d3af35b85b180d8a8f0785d42434be020d91142a87c4c0ed4",
+    "verification/current-proof-receipt.json": "f7a8bb5506968bdb358bc29b3560dfd6c850c5d02fc06ba82e41346b22e92df3",
+    "verification/current-build.log": "723fcded4df57d96fd93d839cf58617767b416c53e988aeae62a697fd6fd29da",
+    "verification/current-axioms.log": "0ad344c54e703c10694af8c6ee7de2d18cdd7a075be9b74dd0032a2f9d6d2407",
+    "verification/proof-preview/render-receipt.json": "b586d2189b0068941577ae5ed0bb08eb08d70e549f83f9a1463020d99d1e7862"
+  },
+  "source_snapshot_sha256": "043299530531dc912957b3788390484330d307867b8e1c40bd7c494c3a7e1081"
+}

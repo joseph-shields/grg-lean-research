@@ -1,0 +1,321 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Verification Supplement</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:1040px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="file:///home/joe/Work/continuance-proof-packages/verification/mathjax-3.2.2-tex-svg.js"></script><base href="file:///home/joe/Work/Continuance_Papers_Obsidian/Supplements/"><body><h1>Two-Spin State Reconstruction from One-Spin Readout — Verification Supplement</h1>
+<p>This companion records the proof-to-source map, exact acquisition convention, statistical assumptions and executed checks for the parent paper. Numbered mathematical results and registered supporting statements are linked to Lean declarations and verification receipts. Numerical certificate admission, physical validation and external review have distinct scopes. The parent contains the essential hypotheses and physical limitations. This supplement has separate section numbering.</p>
+<p><strong>Parent PDF SHA-256</strong></p>
+<p><code>b30fe0d03c0b6f2efc1ce3ebd83585a05a27453bcb98c8140ef91846a2384df8</code></p>
+<p>The matched working parent, source and bibliography hashes, build commands and timestamps are recorded in the working-edition manifest. Original <code>audit/</code> records remain evidence of the archived edition. PDF metadata can change on rebuild; this companion is bound to the actual rebuilt parent.</p>
+<h2>What the paper contributes and what it inherits</h2>
+<p>The input is a two-qubit density matrix and a specified isotropic exchange Hamiltonian. The resources are fixed rotations on the first spin before each free interval and first-spin binary readouts on repeated copies. A preparation count is not a count of shots, final detector axes or arbitrary control waveforms.</p>
+<p>The predecessor Pass06 note already contains the free-readout classification, four-setting obstruction, finite inverse and the product-state preparation identity Shields (2026), Sections 2--6. This paper develops those results into one self-contained protocol and adds an angle-resolved identity, a restricted sensitivity optimum, a combined calibration bound, and explicit redundant-readout consistency checks. The allocation formula is a fixed-inverse specialization of classical variance-optimal allocation, not a new general theory of quantum design.</p>
+<table>
+<thead>
+<tr>
+<th>Parent result</th>
+<th>Exact support</th>
+<th>Dedicated check methods</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3.1: free readout</td>
+<td>Partial-swap expansion; observable-span converse; inherited project result</td>
+<td>01--06, 30--31; direct $4\times4$ evolution independently compared</td>
+</tr>
+<tr>
+<td>4.1: angle identity</td>
+<td>Direct Rodrigues expansion and rotational covariance; manuscript-level extension</td>
+<td>14--18; symbolic trigonometric reduction and numerical controls</td>
+</tr>
+<tr>
+<td>4.2: four-setting minimum</td>
+<td>A common reflection null direction for any three preparations; three independent nondegenerate axes remove it</td>
+<td>07--09; physical positive-state witnesses retained</td>
+</tr>
+<tr>
+<td>5.1: fifteen-mean inverse</td>
+<td>Explicit diagonal, skew and symmetric reconstruction; exact rational matrix</td>
+<td>10--13; every scalar deletion leaves rank fourteen</td>
+</tr>
+<tr>
+<td>6.1--6.2: angle spectrum and optimum</td>
+<td>Orthogonal decomposition of symmetric matrices; diagonal trace-free Rayleigh bound</td>
+<td>15--18; the unweighted contrast norm is part of the task</td>
+</tr>
+<tr>
+<td>7.1--7.2: error and projection</td>
+<td>Pauli orthogonality, singular-value bound and convex metric projection</td>
+<td>21--24; no binomial maximum-likelihood claim</td>
+</tr>
+<tr>
+<td>7.3: fixed-inverse allocation</td>
+<td>Exact binary-shot covariance; worst case attained at $I_4/4$; Cauchy--Schwarz</td>
+<td>19--20; continuous allocation, not exact integer optimization</td>
+</tr>
+<tr>
+<td>8.1: redundant consistency</td>
+<td>Rank and kernel of $(-E\mathcal{M}^{-1}\ I_3)$</td>
+<td>25--27,32; state-like errors remain undetectable</td>
+</tr>
+<tr>
+<td>Preparation example (Section 9)</td>
+<td>Antisymmetric projector gives $2ur\sin^2(\vartheta/2)$</td>
+<td>28; inherited identity, no special input required for tomography</td>
+</tr>
+</tbody>
+</table>
+<h2>Exact conventions and independently executable matrices</h2>
+<p>The coefficient order is the one in the parent equation defining $v$: first $a_x,a_y,a_z$, then $b_x,b_y,b_z$, then $T$ in row-major order. Positive quarter-turns are </p>
+<p>$$
+R_x=\begin{pmatrix}1&amp;0&amp;0\\0&amp;0&amp;-1\\0&amp;1&amp;0\end{pmatrix},\quad
+R_y=\begin{pmatrix}0&amp;0&amp;1\\0&amp;1&amp;0\\-1&amp;0&amp;0\end{pmatrix},\quad
+R_z=\begin{pmatrix}0&amp;-1&amp;0\\1&amp;0&amp;0\\0&amp;0&amp;1\end{pmatrix}.
+$$</p>
+<p>The correlation convention is $\mathfrak c(T)=(T_{zy}-T_{yz},T_{xz}-T_{zx},T_{yx}-T_{xy})/2$. For example $2\mathfrak c(R_yT)_x=-T_{xy}-T_{yz}$. This fixes the sign in the explicit inverse and avoids conflating active spin rotation with passive coordinate relabeling.</p>
+<p>The exact matrix generator constructs the three phase cases algebraically: $(A_\tau,B_\tau,C_\tau)=(1,0,0)$, $(0,1,0)$ and $(1/2,1/2,1)$ for phases $0,\pi,\pi/2$, respectively. It does not infer rational entries by rounding floating-point trigonometric values. The resulting matrices are supplied as rational CSV entries in <code>data/measurement_matrix_exact.csv</code> and <code>data/inverse_matrix_exact.csv</code>. A separate implementation evolves the actual density matrix with the Hamiltonian exponential and extracts Pauli means.</p>
+<p>The determinant $-1/128$ depends on the stated row and coefficient order. The full rank, physical reconstruction and singular values do not depend on simply permuting that order consistently. A sign or ordering change must be applied to both the equations and the corresponding matrix.</p>
+<h3>Three redundant relations in scalar form</h3>
+<p>Let $y_1,\ldots,y_{15}$ be the parent schedule, and append $y_{16}$ from $R_y,z$, followed by $y_{17},y_{18}$ from $R_z,x,y$, all at exchange phase $\pi/2$. The three residuals are </p>
+<p>$$
+\begin{aligned}
+r_1={}&amp;y_{16}+y_3-y_6+y_7-y_8+y_{11}+y_{12}-y_{13},\\
+r_2={}&amp;y_{17}+\tfrac12(y_1+y_2-y_3-y_4-y_5+y_6)
+             -y_7+y_8-y_{12}+y_{13},\\
+r_3={}&amp;y_{18}+\tfrac12(-y_1+y_2+y_3+y_4-y_5-y_6)
+             -y_8+y_9+y_{11}-y_{13}.
+\end{aligned}
+$$</p>
+<p>The exact matrix is in <code>data/consistency_matrix_exact.csv</code>. These relations vanish on every model state; a null residual does not by itself prove positivity or identify a particular error cause. A shift by the extended model matrix times an arbitrary small coefficient vector remains invisible, even when both the old and shifted states are physical.</p>
+<h3>The norm used for the angular optimum</h3>
+<p>The six input directions are orthonormal symmetric matrices in the Frobenius inner product. An off-diagonal basis matrix therefore has entries $1/\sqrt2$ in both of its symmetric positions. Omitting this normalization would change the displayed spectrum. The output comprises nine unweighted correlation contrasts after the marginal and known skew terms have been removed. Actual shared calibration errors can correlate those contrasts. The quarter-turn bound is proved for this declared norm and three fixed orthogonal axes, not for every physical shot budget or arbitrary-axis design.</p>
+<h2>Shot noise, projection and explicit confidence bounds</h2>
+<p>Each scalar configuration estimates the mean $y_i$ of a binary observable with outcomes $\pm1$. The assumptions for the covariance calculation are independent trials within a configuration, independent batches across configurations, and identical initial density matrices. Correlations between experimental shots, drift, detector inefficiency or uncertain effective operators require a different covariance or likelihood.</p>
+<p>For the raw inverse $\widehat v=K\widehat y$, $K=\mathcal{M}^{-1}$, the covariance is exactly </p>
+<p>$$
+\operatorname{Cov}(\widehat v)=K\operatorname{diag}((1-y_i^2)/N_i)K^T.
+$$</p>
+<p>It is not the covariance of the positivity-projected estimator, whose projection introduces nonlinear bias. A Gaussian likelihood has not been substituted for binary data in order to claim exact finite-sample confidence.</p>
+<h3>Exact projection and numerical admission</h3>
+<p>The mathematical eigenvalue/simplex algorithm and its finite sorting, active-prefix and reconstruction steps are Lean checked. Numerical proposals are admitted through an exact rational certificate. The certificate contains the original input $M$, its exact Hermitian part $H=(M+M^*)/2$, the stored return $R$, an exactly physical candidate $P$, and positive-factor witnesses for $P$ and $Z=tI-(H-P)$. Nonnegative factor weights and exact matrix identities prove positivity; trace one is checked separately.</p>
+<p>Let $P_*$ denote the exact nearest physical matrix to $M$, equivalently to $H$, and set</p>
+<p>$$
+ g=t-\operatorname{Re}\operatorname{tr}((H-P)P),\qquad e^2=\lVert R-P\rVert_F^2.
+$$</p>
+<p>The posterior certificate proves $g\geq0$, excess squared Frobenius loss at most $2g$, and $\lVert P-P_*\rVert_F\leq\sqrt{2g}$. For a positive requested radius $\epsilon$, checks of $g\leq\epsilon^2/8$ and $e^2\leq\epsilon^2/4$ imply $\lVert R-P_*\rVert_F\leq\epsilon$. These are universal certificate-soundness theorems; numerical eigensolver correctness is not a premise. A weighted reconstruction $V\operatorname{diag}(p)V^*$ with nonnegative $p$ is positive even if $V$ is not exactly unitary, and positive-trace normalization yields the physical candidate.</p>
+<p>Twelve recorded source-runtime cases have Lean kernel certificates with $\epsilon=10^{-6}$: nine exact-Hermitian inputs, including dense real/complex and one-, two- and three-active-eigenvalue outputs, and three deliberately non-Hermitian inputs accepted by the source tolerance. Exact input binding verifies $\lVert M-M^*\rVert_F\leq10^{-9}$ for the tolerance path. Fresh source recomputation must match the checked witnesses. These finite records do not assert that certificate production succeeds on every possible input or numerical backend.</p>
+<p>The diagonal floating-point input written as $(0.1,0.2,0.3,0.4)$ has exact binary-rational trace $1+2^{-55}$. Its recorded numerical return has trace $1+5\,2^{-55}$, so exact trace one fails. A separate kernel witness proves its exact nearest physical matrix is $A-2^{-57}I$ and its returned squared Frobenius error is $33\,2^{-112}$, giving error below $10^{-15}$. An original-factor proposal for a slightly non-Hermitian input failed the certificate budget; a proposal from its Hermitian target passed the same budget while retaining the original return in the distance check. An outside-tolerance input was rejected by the source, and its certificate impossibility is kernel proved. These failures remain in the evidence.</p>
+<p>A result is certified only after finite-input/source acceptance, exact domain and factor/trace/budget checks, Lean kernel verification and axiom audit, and fresh source-to-witness matching. Failure at any stage yields no certified result. The actual candidate, stored return, bound and backend identity are retained. The ideal confidence event below is not replaced by conditional coverage among admitted records.</p>
+<p>Posterior proof and trace defect · Runtime records · Tolerance and rejection policy.</p>
+<h3>A direct bounded-outcome proof</h3>
+<p>For a binary random variable $X$ with mean $\mu$, put $\psi(t)=\log\mathbb{E} e^{t(X-\mu)}$. Then $\psi(0)=\psi&#x27;(0)=0$, and its second derivative is the variance of $X$ under exponential tilting. That variance is at most one because $X\in\{-1,1\}$. Integrating twice gives $\psi(t)\leq t^2/2$ for every real $t$. For $N$ independent copies, Markov's inequality gives </p>
+<p>$$
+\Pr(\widehat y-y\geq\epsilon)
+ \leq\inf_{t&gt;0}\exp(-Nt\epsilon+Nt^2/2)
+ =e^{-N\epsilon^2/2}.
+$$</p>
+<p>Applying the same argument to $-X$ gives a factor two for both tails. A union bound over fifteen means gives failure probability at most $30e^{-N\epsilon^2/2}$, so </p>
+<p>$$
+\epsilon=\sqrt{2\log(30/\delta)/N}
+$$</p>
+<p>is a simultaneous bound with failure probability at most $\delta$. This is a direct specialization of the bounded-sum concentration framework Hoeffding (1963). Combining it with the parent deterministic inverse and projection inequalities gives its stated trace-distance radius. The proof is analytic; the verification suite checks its algebraic implementation, not an assertion that a finite Monte Carlo run proves coverage for every state.</p>
+<h3>The fixed-inverse allocation is deliberately modest</h3>
+<p>The allocation weights and a concrete rounding for $B=30{,}000$ are</p>
+<table>
+<thead>
+<tr>
+<th>Row</th>
+<th>$w_i$</th>
+<th>Shots</th>
+<th>Row</th>
+<th>$w_i$</th>
+<th>Shots</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>$11/4$</td>
+<td>1615</td>
+<td>9</td>
+<td>$6$</td>
+<td>2385</td>
+</tr>
+<tr>
+<td>2</td>
+<td>$11/4$</td>
+<td>1615</td>
+<td>10</td>
+<td>$3$</td>
+<td>1686</td>
+</tr>
+<tr>
+<td>3</td>
+<td>$19/4$</td>
+<td>2122</td>
+<td>11</td>
+<td>$6$</td>
+<td>2384</td>
+</tr>
+<tr>
+<td>4</td>
+<td>$11/4$</td>
+<td>1615</td>
+<td>12</td>
+<td>$6$</td>
+<td>2384</td>
+</tr>
+<tr>
+<td>5</td>
+<td>$11/4$</td>
+<td>1615</td>
+<td>13</td>
+<td>$8$</td>
+<td>2753</td>
+</tr>
+<tr>
+<td>6</td>
+<td>$19/4$</td>
+<td>2122</td>
+<td>14</td>
+<td>$3$</td>
+<td>1686</td>
+</tr>
+<tr>
+<td>7</td>
+<td>$4$</td>
+<td>1947</td>
+<td>15</td>
+<td>$3$</td>
+<td>1686</td>
+</tr>
+<tr>
+<td>8</td>
+<td>$6$</td>
+<td>2385</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>The continuous worst-case squared Frobenius error is $0.00791287448$, versus $0.0081875$ at equal allocation. The displayed rounded design gives $0.00791287488$. Its total is exactly 30,000. No exact integer optimality is claimed; the minimum theorem permits positive real allocations. This is a specific worst-state quadratic-loss comparison for the fixed raw inverse, not a claim about optimal fidelity risk or the projected estimator. The classical tomography allocation literature already treats measurement-resource optimization Nunn et al. (2010).</p>
+<p>!Figures/PUB05-shot_allocation.png</p>
+<p><em>Figure caption:</em> Continuous allocation fractions proportional to $\sqrt{w_i}$ for the fixed inverse, with equal allocation shown for comparison. The worst-case quadratic risk is about $3.35\%$ smaller in this model. The source table gives a separate integer rounding. This is a calculated design, not a measured performance improvement.</p>
+<h2>Closest-prior-work comparison and access boundaries</h2>
+<p>The comparison is bounded to the stated operations and measurement task. It does not establish that no mathematically equivalent construction exists elsewhere.</p>
+<p><strong>Exchange-based tomography.</strong> Liu, Wei and Nori use local operations and Heisenberg-related interactions to reconstruct multiqubit states Liu et al. (2004). Their paper is the closest inspected exchange-method predecessor, not evidence for a new invention of spin tomography. Its flexibility of operations must not be identified with the fixed one-pre-rotation resource class used here. The original PDF text and equations were inspected; a screenshot request for its operation table failed, so no visual transcription of that table is asserted or reproduced.</p>
+<p><strong>Observable spans.</strong> D'Alessandro and D'Alessandro--Romano give the general observable-space setting D’Alessandro (2003); D’Alessandro (2006). The present nine-dimensional local state and the preparation-null geometry are concrete calculations within that setting. Their underlying literature is not being renamed as a new universal principle.</p>
+<p><strong>Local-control experimental reconstruction.</strong> Yang and collaborators reconstruct a joint state through a time-dependent random field on one subsystem and local readout Yang et al. (2020). Their experimental controls and available time evolution differ from one pre-rotation followed by isotropic exchange. Their demonstration is precedent for local access, not a performed experiment for this paper.</p>
+<p><strong>Operation-count minima.</strong> Li and collaborators formulate specified quantum-tomography readout selection as a set-cover problem and discuss a four-operation two-spin example Li et al. (2017). Equal numerical counts do not make two resource problems identical. The inspected PDF text supplies this comparison; its requested figure screenshot was unavailable. Unseen figure details have not been reconstructed or used.</p>
+<p><strong>Statistics and physicality.</strong> Nunn and collaborators study analytic experimental allocation for tomography Nunn et al. (2010). Smolin, Gambetta and Smith treat eigenvalue-based nearest physical-state estimation Smolin et al. (2012). The parent supplies the particular fixed-inverse Cauchy--Schwarz allocation and convex-projection bound it uses, without claiming their general ideas as novel or calling the latter binomial maximum likelihood.</p>
+<p><strong>Physical antecedents.</strong> Partial-swap information transfer Ziman et al. (2001) and the magnetic origin of hydrogen hyperfine structure National Institute of Standards and Technology supply context. The atomic effective coupling is an input. Neither a root count, a golden population nor the number of controls determines its dimensional value.</p>
+<p>The bibliography was checked against primary author/publisher records during this drafting session. The full Hoeffding theorem text was not fetched; the required binary-variable bound is proved above. The source register keeps this access distinction. External articles are cited but not redistributed in the package. A specialist comparison remains appropriate before an original-contribution or submission claim.</p>
+<h2>Archived source-edition execution record</h2>
+<p>The source-edition suite has 32 named methods, run in normal and optimized Python. Both archived runs passed without errors or failures. Explicit <code>unittest</code> checks and exceptions remain active under optimization. Repeating a run does not double the count of scientific methods.</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Executed scope or largest residual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Independent density-matrix evolution</td>
+<td>400 state/time/control cases; readout residual $5.69\times10^{-16}$</td>
+</tr>
+<tr>
+<td>Full two-spin inverse</td>
+<td>240 states of several ranks; entry residual $1.31\times10^{-16}$</td>
+</tr>
+<tr>
+<td>Arbitrary three-setting ambiguity</td>
+<td>100 explicit positive-state witnesses</td>
+</tr>
+<tr>
+<td>Exact minimal matrix</td>
+<td>Rational determinant $-1/128$; all 15 scalar deletions checked</td>
+</tr>
+<tr>
+<td>Angle identity</td>
+<td>500 numerical cases; symbolic reduction also exact</td>
+</tr>
+<tr>
+<td>Common-angle spectrum</td>
+<td>241 sampled angles, with endpoints retained</td>
+</tr>
+<tr>
+<td>Independent-angle optimum controls</td>
+<td>600 triples; the general proof is in the parent</td>
+</tr>
+<tr>
+<td>Shot covariance</td>
+<td>20,000 independent simulated batches; relative covariance difference $0.0142017$</td>
+</tr>
+<tr>
+<td>Allocation bound</td>
+<td>1,000 alternative allocations; exact Cauchy--Schwarz proof supplied</td>
+</tr>
+<tr>
+<td>Calibrated inverse</td>
+<td>80 perturbed-control cases; recovered-state entry residual $3.33\times10^{-16}$</td>
+</tr>
+<tr>
+<td>Physicality projection</td>
+<td>200 cases; Frobenius bound and valid state checks</td>
+</tr>
+<tr>
+<td>Redundant consistency</td>
+<td>Exact $3\times18$ matrix, 120 state cases and state-like error control</td>
+</tr>
+<tr>
+<td>Product-state preparation</td>
+<td>120 share/phase/rotation cases</td>
+</tr>
+</tbody>
+</table>
+<p>All numerical residuals concern finite, noiseless or simulated model calculations. They are not uncertainties for hydrogen measurements. Exact identities have analytic proofs and, where stated, rational symbolic checks; they are not inferred solely from small floating-point errors. Seeds, numerical settings and all acceptance tolerances are in the test source.</p>
+<p>The recorded environment is Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0 and SymPy 1.14.0 on Linux x86_64. Complete environment strings and actual UTC timestamps are stored in <code>audit/checks_normal.json</code> and <code>audit/checks_optimized.json</code>. A separate function constructs the direct $4\times4$ measurement operators, while the inverse uses the analytic Bloch/correlation expressions.</p>
+<h3>Selected inherited replay</h3>
+<p>Eighteen methods from the unchanged Pass06 implementation were run in a disposable copy. They cover the exchange, reconstruction, finite measurement and related preparation checks. Their source hashes match the preserved originals. This is not a rerun of the 216-check atomic source, the retained-environment process, the detuned sector, or the orbital-sampling archive. Overlap with the new suite is deliberate regression checking, not independent experimental evidence.</p>
+<p>The first replay attempt lacked the ancestor's expected local <code>data/</code> directory and two methods raised file-writing errors. The final adapter creates the required disposable layout and preserves outputs separately. The initial failing record remains in the package. A plot-rendering attempt also failed on output permissions before the same generator was rerun successfully. Neither event changed a scientific formula. Draft implementation syntax and JSON scalar-serialization errors were fixed before the successful recorded runs. A draft inverse-proof entry was corrected against the positive $y$-quarter-turn matrix; the exact implemented inverse already used the correct signs. These are development events, not silently deleted scientific counterexamples.</p>
+<h2>Reproduction, evidence identity and publication boundary</h2>
+<p>From the package root, the main commands are</p>
+<pre><code>python code/run_checks.py
+python -O code/run_checks.py --out audit/checks_optimized.json
+python code/replay_inherited.py
+python code/generate_data.py
+python code/make_figures.py
+python code/build_papers.py
+</code></pre>
+<p>The mathematical tests need the pinned numerical libraries. Figure generation additionally uses Matplotlib. PDF building requires XeLaTeX, Biber and the installed Libertinus family; no font files are packaged. The builder uses a temporary typesetting workspace and copies final PDFs and actual build logs into this package. It does not run tests, publish or change predecessor files. Rebuilding changes local generated artifacts; use a working copy to preserve the received snapshot.</p>
+<p>The figure generator reads saved CSVs rather than inventing new curves at render time. The first three figures belong to the parent; the allocation figure belongs to this companion. Every figure has a claim, data, generator and caption record. The final visual-inspection record is separate from mathematical execution.</p>
+<p>Canonical manuscript identifiers are source-qualified. In particular, the old Pass06 label <code>Q06-3</code> denotes the inverse in its ledger but the singlet example in its report. The audit's <code>P06/STATE-INVERSE</code> and <code>P06/GOLDEN-PREPARATION</code> therefore remain distinct. The new registry connects each paper result to its precise source location rather than accepting an ambiguous old label. Environmental reset, detuned-sector and orbital records are not imported as claims of this paper.</p>
+<p>The paper is an author-review draft. Its physical hypotheses, calibration requirements, independent-copy assumption and control limitations are essential. No apparatus, empirical effect, external peer review, proof-assistant certificate, GitHub push, Zenodo record or journal submission is claimed. Human content approval, declarations and public rights decisions remain pending. The original textbook, preceding manuscripts and pass archives remain unchanged.</p>
+<h2>References</h2>
+<ul>
+<li><strong>liu2004</strong> — Yu-xi Liu, L. F. Wei, Franco Nori. <strong>Quantum tomography for solid-state qubits</strong>. <em>Europhysics Letters</em>. 67, 874-880. 2004. <a href="https://doi.org/10.1209/epl/i2004-10154-1">DOI</a>.
+^ref-liu2004</li>
+<li><strong>dalessandro2003</strong> — Domenico D’Alessandro. <strong>On quantum state observability and measurement</strong>. <em>Journal of Physics A: Mathematical and General</em>. 36, 9721-9735. 2003. <a href="https://doi.org/10.1088/0305-4470/36/37/310">DOI</a>.
+^ref-dalessandro2003</li>
+<li><strong>dalessandro2006</strong> — Domenico D’Alessandro, Raffaele Romano. <strong>Further results on the observability of quantum systems under general measurement</strong>. <em>Quantum Information Processing</em>. 5, 139-160. 2006. <a href="https://doi.org/10.1007/s11128-006-0022-5">DOI</a>.
+^ref-dalessandro2006</li>
+<li><strong>yang2020</strong> — Pengcheng Yang, Min Yu, Ralf Betzholz, Christian Arenz, Jianming Cai. <strong>Complete quantum-state tomography with a local random field</strong>. <em>Physical Review Letters</em>. 124. 2020. <a href="https://doi.org/10.1103/PhysRevLett.124.010405">DOI</a>.
+^ref-yang2020</li>
+<li><strong>li2017</strong> — Jun Li, Shilin Huang, Zhihuang Luo, Keren Li, Dawei Lu, Bei Zeng. <strong>Optimal experiment design for quantum state tomography</strong>. <em>Physical Review A</em>. 96. 2017. <a href="https://doi.org/10.1103/PhysRevA.96.032307">DOI</a>.
+^ref-li2017</li>
+<li><strong>nunn2010</strong> — J. Nunn, B. J. Smith, G. Puentes, I. A. Walmsley, J. S. Lundeen. <strong>Optimal experiment design for quantum state tomography: Fair, precise, and minimal tomography</strong>. <em>Physical Review A</em>. 81. 2010. <a href="https://doi.org/10.1103/PhysRevA.81.042109">DOI</a>.
+^ref-nunn2010</li>
+<li><strong>smolin2012</strong> — John A. Smolin, Jay M. Gambetta, Graeme Smith. <strong>Efficient method for computing the maximum-likelihood quantum state from measurements with additive gaussian noise</strong>. <em>Physical Review Letters</em>. 108. 2012. <a href="https://doi.org/10.1103/PhysRevLett.108.070502">DOI</a>.
+^ref-smolin2012</li>
+<li><strong>hoeffding1963</strong> — Wassily Hoeffding. <strong>Probability inequalities for sums of bounded random variables</strong>. <em>Journal of the American Statistical Association</em>. 58, (301), 13-30. 1963. <a href="https://doi.org/10.1080/01621459.1963.10500830">DOI</a>.
+^ref-hoeffding1963</li>
+<li><strong>ziman2001</strong> — M. Ziman, P. Stelmachovic, V. Buzek, M. Hillery, V. Scarani, N. Gisin. <strong>Quantum homogenization</strong>. 2001. <a href="https://arxiv.org/abs/quant-ph/0110164">Source</a>.
+^ref-ziman2001</li>
+<li><strong>nistHyperfine</strong> — National Institute of Standards and Technology. <strong>Atomic spectroscopy: Atomic states, shells, and configurations</strong>. <a href="https://www.nist.gov/pml/atomic-spectroscopy-compendium-basic-ideas-notation-data-and-formulas/atomic-spectroscopy-10">Source</a>.
+^ref-nistHyperfine</li>
+<li><strong>shieldsPass06</strong> — Joseph Shields. <strong>The atomic relation, its readable state, and the environment that remains</strong>. 2026.
+^ref-shieldsPass06</li>
+<li><strong>shieldsAtomic</strong> — Joseph Shields. <strong>Relational information time: Exact copy dynamics, spinorial completion, and atomic frequency ratios</strong>. 2026.
+^ref-shieldsAtomic</li>
+</ul>
+<hr />
+<p><strong>Parent:</strong> PUB05 - Two-Spin State Reconstruction from One-Spin Readout</p></body></html>

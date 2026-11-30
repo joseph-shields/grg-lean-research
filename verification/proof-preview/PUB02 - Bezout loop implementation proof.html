@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB02 - Bezout loop implementation proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB02 — Bézout coefficient loop</h1>
+<p><strong>Frozen claim:</strong> <code>sources/PUB02/source/paper.tex</code> line 396 says the undamaged inverse combines sampling lags with extended Euclidean arithmetic. <strong>Supplied code:</strong> <code>sources/PUB02/code/recovery.py</code>, <code>bezout</code>, lines 85–98. The source files remain frozen.</p>
+<h2>Domain checked here</h2>
+<p><code>recover_exact</code> calls <code>bezout([q] + multipliers)</code> after validating $q\ge2$. Every multiplier is a residue in $\{0,\ldots,q-1\}$. Thus this call always supplies a nonempty list of <strong>nonnegative integers</strong>. The standalone Python function also accepts negative inputs; that broader behavior is outside this proof.</p>
+<h2>Inner Euclidean loop</h2>
+<p>For current inputs $a,b$, the source keeps remainders $r_0,r_1$ and signed coefficients $s_0,s_1,t_0,t_1$. Lean's <code>euclidInvariant</code> states both equations</p>
+<p>$$r_0=s_0a+t_0b,\qquad r_1=s_1a+t_1b.$$</p>
+<p>The source assignment replaces $(r_0,r_1)$ with $(r_1,r_0\bmod r_1)$ and updates each coefficient row by subtracting the quotient times the second row. Lean proves the invariant and gcd survive every iteration. While $r_1&gt;0$, the new remainder is strictly smaller, so the loop terminates. At exit, $r_1=0$ and $r_0=\gcd(a,b)$, with $r_0=s_0a+t_0b$. The source's negative-result correction is unreachable on the nonnegative domain above.</p>
+<h2>Outer coefficient list</h2>
+<p>When a new value is appended, the Python code multiplies all existing coefficients by $s_0$ and appends $t_0$. <code>weightedSum</code> expresses their integer dot product with the values processed so far. Lean proves this update preserves one coefficient per value and makes that dot product equal the new gcd. Induction over the entire nonempty list proves <code>source_bezout_nonempty_correct</code>: the returned coefficient list has the input length, its weighted sum is the returned number, and that number is the left-to-right gcd. <code>source_bezout_gcd_eq_common_divisor</code> identifies it with the existing schedule-fibre gcd used in Theorem 2.2.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Source initialization and two row equations</td>
+<td><code>euclidInitial</code>, <code>euclid_initial_invariant</code>, <code>euclidInvariant</code></td>
+</tr>
+<tr>
+<td>One Euclidean iteration</td>
+<td><code>euclidStep</code>, <code>euclid_step_preserves_invariant</code>, <code>euclid_step_preserves_gcd</code>, <code>euclid_step_decreases</code></td>
+</tr>
+<tr>
+<td>Termination and pair result</td>
+<td><code>euclidRun</code>, <code>euclid_run_spec</code>, <code>euclid_initial_result</code></td>
+</tr>
+<tr>
+<td>Coefficient list update</td>
+<td><code>weightedSum</code>, <code>weighted_sum_scale</code>, <code>weighted_sum_append_one</code>, <code>bezoutExtend</code>, <code>bezout_extend_correct</code></td>
+</tr>
+<tr>
+<td>Arbitrary nonempty nonnegative list</td>
+<td><code>source_bezout_nonempty_correct</code>, <code>source_bezout_gcd_eq_common_divisor</code></td>
+</tr>
+</tbody>
+</table>
+<p>The formal file is <code>Continuance/ScheduledRecovery/BezoutLoop.lean</code>, imported by <code>Continuance.lean</code>. <code>python3 tools/check_pub02_bezout.py</code> independently checks the supplied Python function on <strong>7,380</strong> exhaustive small lists and four large exact lists. It compares the returned gcd with <code>math.gcd</code>, the coefficient count with the input length, and the exact dot product with the gcd. The source-hashed receipt is <code>verification/computations/PUB02-bezout-exact.json</code>.</p>
+<p>The Lean model proves the arithmetic loop under nonnegative inputs and explains why its Python sign-correction branch is dormant in <code>recover_exact</code>. It does not formalize Python runtime semantics, the standalone negative-input cases, input validation, or the whole <code>recover_exact</code> return/exception path. Those remain separate software-review gates.</p>
+<p>Scheduled inverse · Sorting and replay · Paper-level evidence</p></body></html>

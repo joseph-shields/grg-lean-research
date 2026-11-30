@@ -1,0 +1,51 @@
+{
+  "document": "PUB03 working verification supplement 0.1l",
+  "status": "rendered_and_structurally_checked; PUB03 Theorem 8.2 partial with full d_B and conditional final spectrum Lean checked; Sylvester square-root norm estimate open",
+  "created_utc": "2026-10-13T02:23:43.534024+00:00",
+  "preserved_source": "/home/joe/Work/continuance-proof-packages/sources/PUB03/source/supplement.tex",
+  "preserved_source_sha256": "d80d1994c8ccaf9df2936c77c3abf032cce677cfe769d5e58afe22efe505ffd6",
+  "derived_source": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-13-lean82material/workspace/supplement.tex",
+  "derived_source_sha256": "af3b708fa8c0f9e61d5bc292eb4422277b786aee442c92c9ac07453524d2c956",
+  "derived_source_patch": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-13-lean82material/working-supplement.patch",
+  "derived_source_patch_sha256": "5f884c94462a5ea88abc8cd36c809f7e628fe25b0cc6abecfd53efa940c22d4d",
+  "parent_pdf": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working manuscript 2026-10-12.pdf",
+  "parent_pdf_sha256": "ec8cec6aac57a1a765da7b96e422f91e4fbaf43a60cbc6985b641457e8d006d2",
+  "supplement_pdf": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working supplement 2026-10-13-lean82material.pdf",
+  "supplement_pdf_sha256": "fb40029f0a67f3a8fe1bc9da16a1da594d72a728b3c90931651c7cfb64105f5b",
+  "preserved_prior_working_supplement": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Working supplement 2026-10-13-lean82partial.pdf",
+  "preserved_prior_working_supplement_sha256": "4c5c18a4ee0564c7ef90050f5afb5dd5c7c5f201e3b27644084dbac1991f1e10",
+  "toolchain": {
+    "tectonic": "0.17.0",
+    "biber": "2.17"
+  },
+  "build_command": "PATH=/home/joe/.cache/continuance-pdf-tools/biber-2.17:$PATH /home/joe/.local/bin/tectonic -C --keep-logs --keep-intermediates -o .. supplement.tex > ../tectonic-build-output.log 2>&1",
+  "checks": {
+    "six_pages": true,
+    "partial_status_notice": true,
+    "open_Sylvester_norm_clause_explicit": true,
+    "parent_hash_in_pdf": true,
+    "bibliography_present": true,
+    "undefined_references": false,
+    "undefined_citations": false,
+    "empty_bibliography": false,
+    "overfull_boxes": false,
+    "missing_characters": false,
+    "all_six_pages_contact_sheet_reviewed": true
+  },
+  "limitations": [
+    "PDF rendering and status notice do not prove mathematical correctness.",
+    "Independent mathematical review and physical measurement validation remain open.",
+    "Actual full-page Obsidian visual QA remains open."
+  ],
+  "proof_receipt_at_build": "/home/joe/Work/continuance-proof-packages/verification/pdf-build/PUB03-working-2026-10-13-lean82material/PROOF_RECEIPT_AT_BUILD.json",
+  "proof_receipt_at_build_sha256": "b609ebb40214f441112ef22b90ed6a6cc788b0719aa74066ee66cf10fc6df561",
+  "formal_coverage_at_build": {
+    "PUB03_checked": 9,
+    "PUB03_partial": 1,
+    "PUB03_pending": 1,
+    "seven_paper_checked": 25,
+    "seven_paper_partial": 1,
+    "seven_paper_pending": 40,
+    "PUB03_supporting_checked": 1
+  }
+}

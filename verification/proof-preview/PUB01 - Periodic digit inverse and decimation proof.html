@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Periodic digit inverse and decimation proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — periodic digit inverse and decimation</h1>
+<p><strong>Source:</strong> frozen <code>paper.tex</code>, lines 437–441. <strong>Status:</strong> the displayed complete-cycle inverse and a concrete frequency-aliasing example are Lean checked.</p>
+<h2>Recovering a remainder from a whole digit cycle</h2>
+<p>Let a positive-length periodic cycle of canonical remainders satisfy the actual one-digit update, with base $\beta&gt;1$, modulus $q&gt;0$ and period $L$. The emitted digit at index $n$ is the quotient in</p>
+<p>$$\beta r_n=q d_n+r_{n+1}.$$</p>
+<p>Read all $L$ digits beginning at index $n$. Their ordinary positional word is</p>
+<p>$$W_L(n)=\sum_{j=0}^{L-1}\beta^{L-1-j}d_{n+j}.$$</p>
+<p><code>digit_window_is_word</code> proves this equality from the actual one-digit cycle and the checked word-concatenation law. The quotient/remainder balance after $L$ digits is $qW_L(n)+r_{n+L}=\beta^Lr_n$. Periodicity gives $r_{n+L}=r_n$. Since $\beta^L-1&gt;0$, Lean solves this exact rational equation as</p>
+<p>$$r_n=\frac{q}{\beta^L-1}\sum_{j=0}^{L-1}\beta^{L-1-j}d_{n+j}.$$</p>
+<p>This is <code>periodic_digit_inverse</code>. It holds at <strong>every circular starting index</strong> and for any genuine period, even if that period is not minimal. The equality uses the complete set of digits in that period; it does not claim that one digit determines the remainder.</p>
+<h2>What every-second sampling changes</h2>
+<p>For the paper's binary $1/65$ example, the complete cycle has twelve distinct states. Reading only every second original state gives the six distinct states</p>
+<p>$$1,4,16,64,61,49,$$</p>
+<p>then repeats. <code>binary65_even_sample_period_six</code>, <code>binary65_even_sample_states</code> and <code>binary65_even_sample_states_nodup</code> check this actual sampled cycle. At those even positions, complex Fourier phases for harmonics $j$ and $j+6$ agree at <strong>every</strong> sample: $e^{-2\pi i(2n)(j+6)/12}=e^{-2\pi i(2n)j/12}$. <code>binary65_even_sample_alias</code> checks this equality using the same negative-exponent character as the DFT proof. Thus the sampled positions cannot distinguish those two harmonics. This is a concrete aliasing witness for the source's “may alias” warning, not a claim that every decimation aliases every pair.</p>
+<table>
+<thead>
+<tr>
+<th>Printed clause</th>
+<th>Checked evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Positional weighted digit sum is the actual whole-cycle word</td>
+<td><code>digit_window_succ</code>, <code>digit_window_is_word</code></td>
+</tr>
+<tr>
+<td>Displayed rational inverse at every starting index</td>
+<td><code>periodic_digit_inverse</code></td>
+</tr>
+<tr>
+<td>Decimation changes the sample cycle</td>
+<td><code>binary65_even_sample_period_six</code>, <code>binary65_even_sample_states_nodup</code></td>
+</tr>
+<tr>
+<td>Frequencies can alias after decimation</td>
+<td><code>binary65_even_sample_alias</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/PeriodicDigitInverse.lean</code>. Independent mathematical review and native Obsidian visual inspection remain open.</p>
+<p>Supporting inventory · Theorem 9 · PUB01 result map</p></body></html>

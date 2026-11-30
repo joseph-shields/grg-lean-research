@@ -1,0 +1,12 @@
+✖ [935/938] Running Mathlib.Tactic.Omega
+error: no such file or directory (error code: 2)
+  file: /home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/Mathlib/Tactic/Omega.lean
+✖ [936/938] Running Continuance.NumberOcean.Carry
+error: Continuance/NumberOcean/Carry.lean: bad import 'Mathlib.Tactic.Omega'
+✖ [937/938] Running Continuance
+error: Continuance.lean: bad import 'Continuance.NumberOcean.Carry'
+Some required targets logged failures:
+- Mathlib.Tactic.Omega
+- Continuance.NumberOcean.Carry
+- Continuance
+error: build failed

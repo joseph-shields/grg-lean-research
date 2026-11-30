@@ -1,0 +1,113 @@
+{
+  "success": true,
+  "scope": "T5 signed-turn endpoint/parity and optimal encoding only. Module target built; 19 new public declarations audited. No full framework or numerical verifier rerun.",
+  "finished_utc": "2026-11-30T02:18:19.074973+00:00",
+  "module_target": "Continuance.GRG.RetainedOccurrence",
+  "new_axiom_audits": {
+    "Continuance.GRG.turnSign": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.turn_bit_cases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.turn_sign_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.signedQuarterTurn": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.inverse_quarter_turn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.quarter_turn_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.signed_quarter_turn_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.quarter_turn_iterate_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.signed_turn_list_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.signed_turn_word_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.quarter_turn_iterate_nonzero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.turn_sign_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.signed_turn_endpoint_iff_parity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.signedTurnFibreEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.signed_turn_endpoint_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.signed_turn_vector_endpoint_iff_parity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.signedTurnVectorFibreEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.signed_turn_vector_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Continuance.GRG.signed_turn_vector_encoding_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "previous_module_content_preserved": true,
+  "zero_vector_excluded": true,
+  "original_migration_receipt_status": "Historical checkpoint; changed module and source map now supersede its input hashes.",
+  "input_sha256": {
+    "Continuance/GRG/RetainedOccurrence.lean": "170dbb11a7fcbd7ace9789dc0921ac5b27638812d4457ec8511296cd501ed94d",
+    "AxiomAudit.lean": "ae7c313c802b1679ba8d87cb9515c12c706c1f765bca03f7817545cf239c9475",
+    "project-records/grg-v015-migration.json": "06914e5c8c139b98d26679f2bfeda5a871118034de5e632388cd39879a3f8b9f",
+    "docs/GRG v0.15 - Definition migration.md": "40e82cdd0e6dd430773bde31738b17448eac35baaaab146d650feade90133811",
+    "verification/GRG-v0.15/T5-signed-turns/NewAxioms.lean": "fea3cd7d3b10b815b23da8e1354ed53d1f28870d744264e3326699aa4e72fa2a",
+    "verification/GRG-v0.15/T5-signed-turns/module-build.log": "eacd2d530c42f12eaca43a06a9ae910219b62b191406bb48759aa94d769c435c",
+    "verification/GRG-v0.15/T5-signed-turns/axioms.log": "f13b4e0e4e66cb8085496b6bea31e14dcd5b838a0071d2e8416b954f5305d8ce",
+    "verification/GRG-v0.15/T5-signed-turns/baseline.json": "3155677a86b3c8bad88df31c6e459535ab2b19435529147ba0c94dc82c7ffdae"
+  }
+}

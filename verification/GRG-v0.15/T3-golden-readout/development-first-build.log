@@ -1,0 +1,53 @@
+✖ [2118/2118] Building Continuance.GRG.GoldenContinuation (1.6s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/GRG/GoldenContinuation.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/GRG/GoldenContinuation.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/GRG/GoldenContinuation.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/GRG/GoldenContinuation.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/GRG/GoldenContinuation.setup.json --json
+error: Continuance/GRG/GoldenContinuation.lean:139:48: linarith failed to find a contradiction
+case fst.h1
+state : ℝ × ℝ
+hs : √5 ≠ 0
+hs2 : √5 ^ 2 = 5
+a✝ : -(-state.1 + 2 * state.2) + 2 * (state.1 * 2 + state.2) < state.1 * √5 ^ 2
+⊢ False
+failed
+error: Continuance/GRG/GoldenContinuation.lean:139:48: linarith failed to find a contradiction
+case snd.h1
+state : ℝ × ℝ
+hs : √5 ≠ 0
+hs2 : √5 ^ 2 = 5
+a✝ : 2 * (-state.1 + 2 * state.2) + (2 * state.1 + state.2) < state.2 * √5 ^ 2
+⊢ False
+failed
+error: Continuance/GRG/GoldenContinuation.lean:146:63: linarith failed to find a contradiction
+case fst.h1
+state : ℝ × ℝ
+hs : √5 ≠ 0
+hs2 : √5 ^ 2 = 5
+a✝ : -(2 * state.1 + state.2) + 2 * (state.1 + state.2 * 3) < state.2 * √5 ^ 2
+⊢ False
+failed
+error: Continuance/GRG/GoldenContinuation.lean:146:63: linarith failed to find a contradiction
+case snd.h1
+state : ℝ × ℝ
+hs : √5 ≠ 0
+hs2 : √5 ^ 2 = 5
+a✝ : 2 * (2 * state.1 + state.2) + (state.1 + state.2 * 3) < √5 ^ 2 * (state.1 + state.2)
+⊢ False
+failed
+error: Continuance/GRG/GoldenContinuation.lean:153:63: linarith failed to find a contradiction
+case fst.h1
+state : ℝ × ℝ
+hs : √5 ≠ 0
+hs2 : √5 ^ 2 = 5
+a✝ : 2 * (-state.1 + 2 * state.2) + (2 * state.1 + state.2) < state.2 * √5 ^ 2
+⊢ False
+failed
+error: Continuance/GRG/GoldenContinuation.lean:153:63: linarith failed to find a contradiction
+case snd.h1
+state : ℝ × ℝ
+hs : √5 ≠ 0
+hs2 : √5 ^ 2 = 5
+a✝ : -state.1 + 2 * state.2 + 3 * (state.1 * 2 + state.2) < √5 ^ 2 * (state.1 + state.2)
+⊢ False
+failed
+Some required targets logged failures:
+- Continuance.GRG.GoldenContinuation
+error: build failed

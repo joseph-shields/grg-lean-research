@@ -1,0 +1,58 @@
+[
+  {
+    "label": "fig:strobe",
+    "category": "exact mathematical construction",
+    "input": "data/sampling_ambiguity.csv",
+    "input_sha256": "c80cf8e1c055fdf7d7e9002e46a3dfcddf0a4326e0cdcde0a7784551617c7463",
+    "generator": "code/make_figures.py",
+    "generator_sha256": "56216c9f8643dde020500da91c6204956e444280ed0063aa25a6af4618d2289b",
+    "formats": {
+      "pdf": {
+        "path": "figures/sampling_ambiguity.pdf",
+        "sha256": "4dd4bfcec3eb8e2194fe1f3acb223e230f0c2cfec9b3ee9379f7c3c3f28dc222"
+      },
+      "svg": {
+        "path": "figures/sampling_ambiguity.svg",
+        "sha256": "56293f44eefbb9896817e196045c08c991d876ab9d7c0f5c3b8c4f7b696dac66"
+      },
+      "png": {
+        "path": "figures/sampling_ambiguity.png",
+        "sha256": "0815d068fa497b0dabd18f46b734af2413192ca4f6bffeeb22f80d2679dec5e3"
+      }
+    },
+    "caption_location": "source/paper.tex, fig:strobe",
+    "alt_text": "Both schedules start with 30 candidates then five. Every-fifth sampling remains at five; moving the third sample to update six reduces the candidate count to one.",
+    "display_width_inches": 5.36,
+    "original_width_inches": 6.5,
+    "label_font_points_at_original_size": 11,
+    "minimum_final_label_size_points": 9.070769230769232
+  },
+  {
+    "label": "fig:damaged",
+    "category": "exact mathematical construction",
+    "input": "data/corrupted_record.csv",
+    "input_sha256": "206bcf1a20d89221b72d89ac931626ce1a196cbf8cb234ab145f3517c661eaa8",
+    "generator": "code/make_figures.py",
+    "generator_sha256": "56216c9f8643dde020500da91c6204956e444280ed0063aa25a6af4618d2289b",
+    "formats": {
+      "pdf": {
+        "path": "figures/corrupted_record.pdf",
+        "sha256": "19fd4745847915ae725f0b7d1919e915a0bef4aaba5c6aa361f49d2aa42bcf8c"
+      },
+      "svg": {
+        "path": "figures/corrupted_record.svg",
+        "sha256": "7489ad7ec229c0c66cab9eb2ba0a27ec5ccf0827861b4791ddedad1355da57c1"
+      },
+      "png": {
+        "path": "figures/corrupted_record.png",
+        "sha256": "f3b8b82847a2fe579a52a3704f2392dca4f299bc7c8177990c90d82f349c5983"
+      }
+    },
+    "caption_location": "source/paper.tex, fig:damaged",
+    "alt_text": "Nine original modular readings are recovered from a received word with substitutions at indices two and six. Reconstructed open-circle values coincide exactly with the original record.",
+    "display_width_inches": 5.36,
+    "original_width_inches": 6.5,
+    "label_font_points_at_original_size": 11,
+    "minimum_final_label_size_points": 9.070769230769232
+  }
+]

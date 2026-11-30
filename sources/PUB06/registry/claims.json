@@ -1,0 +1,243 @@
+[
+  {
+    "id": "PUB06/RATES",
+    "tex_label": "prop:rates",
+    "statement": "Native averaged source-to-readout channels",
+    "kind": "inherited_project_derivation",
+    "endpoint": "exact_under_stated_model_and_task",
+    "proof_file": "source/paper.tex",
+    "supplement_file": "source/supplement.tex",
+    "test_methods": [
+      2,
+      3,
+      4
+    ],
+    "depends_on": [],
+    "source": "provenance/pass07/GRAVITY_RESULTS.md",
+    "formal_status": "not_formalized",
+    "empirical_status": "no_measurements",
+    "contribution_review": "bounded_predecessor_comparison; specialist_review_pending",
+    "printed_result_number": "2.1",
+    "start_pdf_page": 3,
+    "source_label_line": 60
+  },
+  {
+    "id": "PUB06/POSITIVE-SOURCE",
+    "tex_label": "lem:positive",
+    "statement": "Small arbitrary quadrupoles have positive source shells",
+    "kind": "classical_moment_construction",
+    "endpoint": "exact_under_stated_model_and_task",
+    "proof_file": "source/paper.tex",
+    "supplement_file": "source/supplement.tex",
+    "test_methods": [
+      5
+    ],
+    "depends_on": [],
+    "source": "source/paper.tex",
+    "formal_status": "not_formalized",
+    "empirical_status": "no_measurements",
+    "contribution_review": "bounded_predecessor_comparison; specialist_review_pending",
+    "printed_result_number": "2.2",
+    "start_pdf_page": 3,
+    "source_label_line": 89
+  },
+  {
+    "id": "PUB06/PLANE-KERNEL",
+    "tex_label": "thm:kernel",
+    "statement": "Plane-turn null space and completeness",
+    "kind": "inherited_project_theorem",
+    "endpoint": "exact_under_stated_model_and_task",
+    "proof_file": "source/paper.tex",
+    "supplement_file": "source/supplement.tex",
+    "test_methods": [
+      6,
+      7
+    ],
+    "depends_on": [
+      "PUB06/RATES"
+    ],
+    "source": "provenance/pass07/GRAVITY_RESULTS.md",
+    "formal_status": "not_formalized",
+    "empirical_status": "no_measurements",
+    "contribution_review": "bounded_predecessor_comparison; specialist_review_pending",
+    "printed_result_number": "3.1",
+    "start_pdf_page": 4,
+    "source_label_line": 109
+  },
+  {
+    "id": "PUB06/TWO-FULL-INVERSE",
+    "tex_label": "thm:two",
+    "statement": "Two nonparallel full readings recover the tensor",
+    "kind": "inherited_project_inverse",
+    "endpoint": "exact_under_stated_model_and_task",
+    "proof_file": "source/paper.tex",
+    "supplement_file": "source/supplement.tex",
+    "test_methods": [
+      8,
+      9
+    ],
+    "depends_on": [
+      "PUB06/RATES"
+    ],
+    "source": "provenance/pass07/GRAVITY_RESULTS.md",
+    "formal_status": "not_formalized",
+    "empirical_status": "no_measurements",
+    "contribution_review": "bounded_predecessor_comparison; specialist_review_pending",
+    "printed_result_number": "4.1",
+    "start_pdf_page": 4,
+    "source_label_line": 137
+  },
+  {
+    "id": "PUB06/TWO-FULL-SENSITIVITY",
+    "tex_label": "prop:twospectrum",
+    "statement": "Exact full-readout spectrum and perpendicular optimum",
+    "kind": "manuscript_derivation",
+    "endpoint": "exact_under_stated_model_and_task",
+    "proof_file": "source/paper.tex",
+    "supplement_file": "source/supplement.tex",
+    "test_methods": [
+      10,
+      11
+    ],
+    "depends_on": [
+      "PUB06/TWO-FULL-INVERSE"
+    ],
+    "source": "source/paper.tex",
+    "formal_status": "not_formalized",
+    "empirical_status": "no_measurements",
+    "contribution_review": "bounded_predecessor_comparison; specialist_review_pending",
+    "printed_result_number": "4.2",
+    "start_pdf_page": 5,
+    "source_label_line": 156
+  },
+  {
+    "id": "PUB06/BALANCED-INVERSE",
+    "tex_label": "thm:balanced",
+    "statement": "Icosahedral inverse and scoped E-optimality",
+    "kind": "inherited_project_design_with_classical_antecedents",
+    "endpoint": "exact_under_stated_model_and_task",
+    "proof_file": "source/paper.tex",
+    "supplement_file": "source/supplement.tex",
+    "test_methods": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "depends_on": [
+      "PUB06/RATES"
+    ],
+    "source": "provenance/pass07/GRAVITY_RESULTS.md",
+    "formal_status": "not_formalized",
+    "empirical_status": "no_measurements",
+    "contribution_review": "bounded_predecessor_comparison; specialist_review_pending",
+    "printed_result_number": "5.1",
+    "start_pdf_page": 6,
+    "source_label_line": 190
+  },
+  {
+    "id": "PUB06/WHOLE-ORBIT-ERASURE",
+    "tex_label": "cor:erasures",
+    "statement": "Exact retained spectra and sharp three-plane bound",
+    "kind": "manuscript_derivation",
+    "endpoint": "exact_under_stated_model_and_task",
+    "proof_file": "source/paper.tex",
+    "supplement_file": "source/supplement.tex",
+    "test_methods": [
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "depends_on": [
+      "PUB06/PLANE-KERNEL",
+      "PUB06/BALANCED-INVERSE"
+    ],
+    "source": "source/paper.tex",
+    "formal_status": "not_formalized",
+    "empirical_status": "no_measurements",
+    "contribution_review": "bounded_predecessor_comparison; specialist_review_pending",
+    "printed_result_number": "5.2",
+    "start_pdf_page": 7,
+    "source_label_line": 220
+  },
+  {
+    "id": "PUB06/MATCHED-REVERSAL",
+    "tex_label": "prop:reversal",
+    "statement": "Parity separation of common rotation nuisance",
+    "kind": "manuscript_specialization_of_classical_cancellation",
+    "endpoint": "exact_under_stated_model_and_task",
+    "proof_file": "source/paper.tex",
+    "supplement_file": "source/supplement.tex",
+    "test_methods": [
+      29,
+      30,
+      31,
+      32
+    ],
+    "depends_on": [
+      "PUB06/RATES",
+      "PUB06/BALANCED-INVERSE"
+    ],
+    "source": "source/paper.tex",
+    "formal_status": "not_formalized",
+    "empirical_status": "no_measurements",
+    "contribution_review": "bounded_predecessor_comparison; specialist_review_pending",
+    "printed_result_number": "6.1",
+    "start_pdf_page": 8,
+    "source_label_line": 256
+  },
+  {
+    "id": "PUB06/NUISANCE-INVERSE",
+    "tex_label": "prop:nuisance",
+    "statement": "Profiled weighted estimator and explicit rank/residual test",
+    "kind": "classical_linear_estimation_specialization",
+    "endpoint": "exact_under_stated_model_and_task",
+    "proof_file": "source/paper.tex",
+    "supplement_file": "source/supplement.tex",
+    "test_methods": [
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "depends_on": [
+      "PUB06/RATES"
+    ],
+    "source": "source/paper.tex",
+    "formal_status": "not_formalized",
+    "empirical_status": "no_measurements",
+    "contribution_review": "bounded_predecessor_comparison; specialist_review_pending",
+    "printed_result_number": "7.1",
+    "start_pdf_page": 9,
+    "source_label_line": 282
+  },
+  {
+    "id": "PUB06/CALIBRATION-BOUND",
+    "tex_label": "thm:calibration",
+    "statement": "Joint direction/gain and inverse error bounds",
+    "kind": "manuscript_bound",
+    "endpoint": "exact_under_stated_model_and_task",
+    "proof_file": "source/paper.tex",
+    "supplement_file": "source/supplement.tex",
+    "test_methods": [
+      22,
+      23,
+      33,
+      34
+    ],
+    "depends_on": [
+      "PUB06/RATES"
+    ],
+    "source": "source/paper.tex",
+    "formal_status": "not_formalized",
+    "empirical_status": "no_measurements",
+    "contribution_review": "bounded_predecessor_comparison; specialist_review_pending",
+    "printed_result_number": "7.2",
+    "start_pdf_page": 9,
+    "source_label_line": 299
+  }
+]

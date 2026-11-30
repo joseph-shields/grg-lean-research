@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB07 - Local signed continuation proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB07 — local signed inverse-scale continuation</h1>
+<p><strong>Source:</strong> Section 5, the displayed inverse-scale ODE and its next-side interpretation. The exact Lean statements are in <code>Continuance/ReciprocalRadiation/SignedLocalContinuation.lean</code>.</p>
+<p><strong>Status:</strong> Lean checks existence and local uniqueness for the homogeneous signed scalar ODE through the crossover, the signs and equations of the local physical scale factors, and the next-side proper-time differential. The later correspondence proof identifies this local branch with the specified explicit supercritical old history.</p>
+<p>Define</p>
+<p>$$
+P(s)=\frac\Lambda3-ks^2+\frac m3s^4,
+\qquad s&#x27;=-\sqrt{P(s)}.
+$$</p>
+<p>For $\Lambda&gt;0$, $P(0)=\Lambda/3&gt;0$. Lean proves the vector field $-\sqrt{P(s)}$ is smooth at zero. The Picard–Lindelöf theorem in Mathlib supplies a solution $s(\eta)$ on some open interval $(-\varepsilon,\varepsilon)$ with $s(0)=0$. Lean proves $s&#x27;(0)=-\sqrt{\Lambda/3}&lt;0$, and, after shrinking the interval, $P(s(\eta))&gt;0$ throughout it. Thus $s(\eta)&gt;0$ for $\eta&lt;0$ and $s(\eta)&lt;0$ for $\eta&gt;0$. A separate Lean theorem proves that any two local solutions of this same scalar ODE with $s(0)=0$ agree on a neighborhood of zero.</p>
+<p>On the old side $\eta&lt;0$, set $a_-=1/s&gt;0$. Lean differentiates this actual radius and checks</p>
+<p>$$
+a_-&#x27;=\frac{\sqrt{P(s)}}{s^2}&gt;0,
+\qquad (a_-&#x27;)^2=\frac m3-ka_-^2+\frac\Lambda3a_-^4.
+$$</p>
+<p>For $m,\Lambda&gt;0$, take the positive alternative bridge scale $b=\sqrt{m/\Lambda}$. On $\eta&gt;0$, set $a_+=-bs&gt;0$. Lean proves</p>
+<p>$$
+a_+&#x27;=b\sqrt{P(s)}&gt;0,
+\qquad (a_+&#x27;)^2=\frac m3-ka_+^2+\frac\Lambda3a_+^4.
+$$</p>
+<p>The second equation uses the exact reciprocal coefficient map and $b^2=m/\Lambda$. Define the next proper time by $t_+(\eta)-t_+(0)=\int_0^\eta a_+(\xi)\,d\xi$. Lean proves $t_+(0)=0$ and $dt_+/d\eta=a_+&gt;0$ for $0&lt;\eta&lt;\varepsilon$. This fixes the physical time orientation on the next side.</p>
+<p>These are <strong>local homogeneous</strong> statements. This module alone does not identify the solution with a specified global old expanding history; the later backward uniqueness proof does. No metric-level crossover or quantum-state inference follows. The separate endpoint theorem establishes the full radiation history above threshold.</p>
+<p>PUB07 package · Working paper.</p></body></html>

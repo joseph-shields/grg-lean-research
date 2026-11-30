@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Common-angle sensitivity spectrum proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 — common-angle sensitivity spectrum</h1>
+<p><strong>Result:</strong> Proposition 6.1.
+<strong>Formal status:</strong> Lean checked for the source's three orthogonal equal-angle rotations, Frobenius input norm and unweighted Euclidean norm of nine contrast components.</p>
+<h2>The map and its geometry</h2>
+<p>The input is a symmetric correlation remainder</p>
+<p>$$S=\begin{pmatrix}x&amp;y&amp;u\\y&amp;z&amp;v\\u&amp;v&amp;w\end{pmatrix}.$$</p>
+<p>The source map is $L(S)=(\operatorname{cvec}(R_xS),\operatorname{cvec}(R_yS),\operatorname{cvec}(R_zS))$, where each rotation has the same angle $\theta$. <code>commonAngleContrasts</code> uses the actual Rodrigues matrices and oriented-correlation operation already established for PUB05. <code>common_angle_norm_formula</code> proves directly from those rotations that</p>
+<p>$$\|L(S)\|_2^2=(1-\cos\theta)(y^2+u^2+v^2)+\frac{\sin^2\theta}{4}\bigl((x+z+w)^2+x^2+z^2+w^2\bigr).$$</p>
+<p><code>symmetric_frobenius_inner_eq_matrix_sum</code> proves that the coordinate pairing used below is the actual matrix Frobenius pairing. Its off-diagonal terms have weight two because each appears in two matrix positions. <code>common_angle_gram_is_contrast_gram</code> proves the full bilinear identity $\langle p,Gq\rangle_F=\langle Lp,Lq\rangle_2$ by polarization. Thus the six-by-six matrix <code>commonAngleGram</code> is exactly $L^*L$ in the source's stated geometry, not merely a matrix with the same diagonal quadratic values.</p>
+<h2>Three invariant subspaces and multiplicities</h2>
+<p>Write $d=\sin^2\theta/4$ and $h=(1-\cos\theta)/2$. In coordinate order $(x,y,z,u,v,w)$, Lean checks</p>
+<p>$$G=\begin{pmatrix}
+2d&amp;0&amp;d&amp;0&amp;0&amp;d\\
+0&amp;h&amp;0&amp;0&amp;0&amp;0\\
+d&amp;0&amp;2d&amp;0&amp;0&amp;d\\
+0&amp;0&amp;0&amp;h&amp;0&amp;0\\
+0&amp;0&amp;0&amp;0&amp;h&amp;0\\
+d&amp;0&amp;d&amp;0&amp;0&amp;2d
+\end{pmatrix}.$$</p>
+<p>The fixed eigenframe has columns $(1,0,-1,0,0,0)$ and $(1,0,1,0,0,-2)$ for the diagonal trace-free subspace; the three coordinate vectors for $y,u,v$ for the symmetric off-diagonal subspace; and $(1,0,1,0,0,1)$ for scalar matrices. Lean verifies the listed columns, their pairwise Frobenius orthogonality, an exact rational inverse for the frame, and $GQ=Q\operatorname{diag}(d,d,h,h,h,4d)$. The inverse proves that these six directions span the entire symmetric sector.</p>
+<p><code>common_angle_gram_charpoly</code> therefore proves the characteristic polynomial</p>
+<p>$$\bigl(t-\tfrac{\sin^2\theta}{4}\bigr)^2
+  \bigl(t-\tfrac{1-\cos\theta}{2}\bigr)^3
+  \bigl(t-\sin^2\theta\bigr),$$</p>
+<p>including the stated multiplicities even at angles where values coincide. The three named subspaces remain invariant at those endpoints because the same fixed eigenframe diagonalizes $G$ for every real $\theta$.</p>
+<h2>Evidence and scope</h2>
+<p>The trusted proof is <code>Continuance/SpinReadout/AngleSpectrum.lean</code>, bound to frozen PUB05 Proposition 6.1 in <code>claim-registry.json</code> and the current verification receipt. The spectrum concerns unweighted contrast noise after the free components have been removed. It does not claim a complete covariance spectrum for raw fifteen means or optimality across unequal shot allocations. Independent specialist review and full-page Obsidian visual QA remain open.</p>
+<p>PUB05 package · Evidence labels</p></body></html>

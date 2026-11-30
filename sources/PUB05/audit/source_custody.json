@@ -1,0 +1,37 @@
+[
+  {
+    "archive": "Continuance_Quantum_Pass06_v0.1.zip",
+    "member": "Continuance_Quantum_Pass06_v0.1/QUANTUM_RESULTS.md",
+    "local_path": "provenance/pass06/QUANTUM_RESULTS.md",
+    "unchanged": true,
+    "sha256": "02951f09da951d5b7deb252ed4b3360a693098da4cb795a49b2747d371169f5e"
+  },
+  {
+    "archive": "Continuance_Quantum_Pass06_v0.1.zip",
+    "member": "Continuance_Quantum_Pass06_v0.1/src/quantum_model.py",
+    "local_path": "provenance/pass06/src/quantum_model.py",
+    "unchanged": true,
+    "sha256": "ca2ca4f43674196eb09e2c47de7378ccf9a77e431078382603c237390253a57a"
+  },
+  {
+    "archive": "Continuance_Quantum_Pass06_v0.1.zip",
+    "member": "Continuance_Quantum_Pass06_v0.1/src/verify_quantum.py",
+    "local_path": "provenance/pass06/src/verify_quantum.py",
+    "unchanged": true,
+    "sha256": "bbb14a738882d68584264571815195530c8ed50e778e105e59a23acffabbee44"
+  },
+  {
+    "archive": "Source_Pair_Filtering_Paper_v0.1.zip",
+    "member": "Source_Pair_Filtering_Paper_v0.1/tex/continuancepaper.sty",
+    "local_path": "tex/continuancepaper.sty",
+    "unchanged": true,
+    "sha256": "983a926dbe2a74cfa0fdd84409a3d6d36c47547576906c491f4f40b8312c3de5"
+  },
+  {
+    "archive": "Source_Pair_Filtering_Paper_v0.1.zip",
+    "member": "Source_Pair_Filtering_Paper_v0.1/tex/continuance-evidence.sty",
+    "local_path": "tex/continuance-evidence.sty",
+    "unchanged": true,
+    "sha256": "1b69b520c7b8c60bc629ab7030988dd1f2b6969d2fd557fded8ec7597961e694"
+  }
+]

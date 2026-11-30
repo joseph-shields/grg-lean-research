@@ -1,0 +1,56 @@
+[
+  {
+    "key": "will2008",
+    "url": "https://arxiv.org/abs/0711.1677",
+    "accessed_date": "2026-10-11",
+    "source_type": "primary",
+    "inspected_scope": "author abstract and journal metadata",
+    "role_and_limit": "Two orbits, spin vector and axis-related quadrupole as a pre-existing programme. Full PDF routes failed; no unseen equation used.",
+    "redistributed": false
+  },
+  {
+    "key": "delsarte1977",
+    "url": "https://research.tue.nl/en/publications/spherical-codes-and-designs/",
+    "accessed_date": "2026-10-11",
+    "source_type": "primary",
+    "inspected_scope": "institutional/journal metadata only",
+    "role_and_limit": "Historical spherical-design attribution. Required moment identities proved directly.",
+    "redistributed": false
+  },
+  {
+    "key": "haines2025",
+    "url": "https://link.springer.com/article/10.1007/s00362-024-01630-5",
+    "accessed_date": "2026-10-11",
+    "source_type": "primary",
+    "inspected_scope": "full article, sections 2-4",
+    "role_and_limit": "Exact design principle; scalar harmonic regression distinguished from tangent derivative readout.",
+    "redistributed": false
+  },
+  {
+    "key": "kutyniok2009",
+    "url": "https://arxiv.org/pdf/0709.2340",
+    "accessed_date": "2026-10-11",
+    "source_type": "primary",
+    "inspected_scope": "author preprint, sections 2-3",
+    "role_and_limit": "Fusion-frame noise and erasures; their prior/estimator conditions not imported as blanket optimality.",
+    "redistributed": false
+  },
+  {
+    "key": "iorio2024",
+    "url": "https://www.mdpi.com/2218-1997/10/12/447",
+    "accessed_date": "2026-10-11",
+    "source_type": "primary",
+    "inspected_scope": "full article, sections 2-3",
+    "role_and_limit": "Counter-orbit cancellation and matching limitations; no transfer of astronomical precision.",
+    "redistributed": false
+  },
+  {
+    "key": "boyd2004",
+    "url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+    "accessed_date": "2026-10-11",
+    "source_type": "primary",
+    "inspected_scope": "least-squares and section 7.5",
+    "role_and_limit": "Linear estimation and E-optimal design; all applied finite formulas derived in manuscript.",
+    "redistributed": false
+  }
+]

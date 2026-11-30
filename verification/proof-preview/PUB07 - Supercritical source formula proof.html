@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB07 - Supercritical source formula proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB07 — supercritical source formula</h1>
+<p><strong>Source:</strong> Section 4.1, “An explicit check away from the threshold,” Eq. (20). The exact Lean file is <code>Continuance/ReciprocalRadiation/SupercriticalHyperbolicBinding.lean</code>.</p>
+<p><strong>Status:</strong> Lean checks that the paper's hyperbolic squared-radius formula is exactly the exponential branch already used to prove Proposition 4.1, with the bang time made explicit. The equality holds for positive $m,k,\Lambda$; the expanding full-history interpretation uses the strict threshold $m\Lambda&gt;9k^2/4$.</p>
+<p>The paper sets $E=3k/(2\Lambda)$, $H=\sqrt{\Lambda/3}$, $r=4m\Lambda/(9k^2)$, $q=\sqrt r$ and $u=2H(t-t_B)$, then writes</p>
+<p>$$
+x(t)=a^2(t)=E(1-\cosh u+q\sinh u).
+$$</p>
+<p>For positive parameters, Lean proves the exact positive-root identity</p>
+<p>$$
+q=\frac{2\sqrt{m\Lambda}}{3k}.
+$$</p>
+<p>It also proves $r&gt;1$ under the strict threshold. Expanding the hyperbolic functions gives</p>
+<p>$$
+x(t)=E+\frac{E(q-1)}2e^u-\frac{E(q+1)}2e^{-u}.
+$$</p>
+<p>The growing and decaying coefficients are proved equal to the checked branch's</p>
+<p>$$
+A=\frac{\sqrt{m\Lambda}-3k/2}{2\Lambda},\qquad
+B=\frac{\sqrt{m\Lambda}+3k/2}{2\Lambda}.
+$$</p>
+<p>Thus the Lean theorem <code>supercritical_source_hyperbolic_eq_exponential</code> states, for every real $t_B,t$,</p>
+<p>$$
+x_{\rm source}(t;t_B)=E+A e^{2H(t-t_B)}-B e^{-2H(t-t_B)}.
+$$</p>
+<p>The separate endpoint proof checks the positive expanding branch and both physical Friedmann equations after the bang under the strict threshold. This formula equality binds the paper's notation to that proof; it does not add an assumption about other cosmological metrics or about uniqueness of arbitrary solutions.</p>
+<p>PUB07 package · Working paper.</p></body></html>

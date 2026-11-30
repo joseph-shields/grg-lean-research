@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-10-15T11:25:06.094332+11:00",
+  "scope": "PUB06 Theorem 3.1 partial: finite component quotient, orthogonal component spaces, linearly independent representatives, direct sum with sampled complement, component-width finrank sum and r+s=3. Exact symmetric operator kernel dimension remains pending. Plain non-Git tree; full dependency identities in verifier receipt.",
+  "files_sha256": {
+    "claim-registry.json": "6ffaca16e56af67c2a6c23a35b7a50fcd75427e7bbb445f969541926487fb7bf",
+    "Continuance.lean": "3d835932067cff370daf5e28ea8ea0501f76328f44cbe48e65ba64dcde9a3e15",
+    "AxiomAudit.lean": "2c969f080020222103620188eac45bfc4f3d489eb5758c6026e13e2ea47019ce",
+    "Continuance/OrbitalQuadrupole/PlaneKernel.lean": "d57518db134cf53831ddcda7493115c324088f4a576f0748b248b4fc944e6fe9",
+    "Continuance/OrbitalQuadrupole/Readout.lean": "1c164141b031153f32864ee09cee1595f0fc54c41c8fdfe62347169848edda58",
+    "docs/PUB06 - Plane-turn null space proof.md": "109c93c446cdb9b6201de12e209d9b0c7be1f4e15c6a3c45a2701c00ce1f2638",
+    "docs/PUB06 - Proof Package.md": "d04f2447c749be8d6fc1d5e084a3b4d446f8aadcfcc64ab118b99fa613810b86",
+    "docs/00 - Proof Packages.md": "60b832f0f8a3d123627cfc4c1e8cdf7c5afeec6532f5470b3b3c607b157979cb",
+    "tools/render_indexes.py": "b0f45484e96bd49c5d3aec32e10a3cb44255a8f138d0fa402fdc80c3f3c238cc",
+    "verification/current-proof-receipt.json": "f38ded93388cbfcc2a4893fa0b29df361971bd9fed46142a72d2634769ef44a9",
+    "verification/current-build.log": "ce21da2ab1c1687eea3a4925fc347762e0c4f12291315d223970cbb09c37ac26",
+    "verification/current-axioms.log": "bcd8b099691865f95ad362256b2f9bebc482a9a3fc4a39f34c158470656cbe3b",
+    "verification/proof-preview/render-receipt.json": "b457bc69796496310ad742ef2d911f2f59271539d889ea12e25223480c5974ef",
+    "verification/PUB06-plane-kernel-count-direct-final.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verification/PUB06-plane-kernel-component-blocks-verify.log": "1dcafd2b29d5e1d7a1b269a924b898248f47fe2305aac71a2042aef673f4021a"
+  }
+}

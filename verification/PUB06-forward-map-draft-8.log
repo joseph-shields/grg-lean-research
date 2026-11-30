@@ -1,0 +1,8 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:918:2: error: Type mismatch: After simplification, term
+  LinearMap.trace_conj' (toLin' Q) planeVectorEuclideanEquiv
+ has type
+  True
+but is expected to have type
+  (LinearMap.trace ℝ (EuclideanSpace ℝ (Fin 3)))
+      (↑planeVectorEuclideanEquiv ∘ₗ toLin' Q ∘ₗ ↑planeVectorEuclideanEquiv.symm) =
+    trace Q

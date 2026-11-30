@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-10-15T11:39:56.682156+11:00",
+  "scope": "PUB06 Theorem 3.1 partial: Euclidean tensor action, symmetric endomorphism/matrix equivalence, invariant unused directions and self-adjoint complement restriction checked. Actual plane-readout kernel equivalence and printed dimension remain pending. Plain non-Git tree; full dependency identities in verifier receipt.",
+  "files_sha256": {
+    "claim-registry.json": "1d28c80809733fb7c260e7c0fada0f12cdfd3be8fa6a749b29137745b039d8dc",
+    "Continuance.lean": "3d835932067cff370daf5e28ea8ea0501f76328f44cbe48e65ba64dcde9a3e15",
+    "AxiomAudit.lean": "7e2aac95cbfd16ded2df5b306ea4fc862a35a7f244dbea5eaca6c3ebdef1ac7b",
+    "Continuance/OrbitalQuadrupole/PlaneKernel.lean": "b68112fb18be7ba70ed3809deaf2b7225a7769f1af0399bc1a91a64c9306e701",
+    "Continuance/OrbitalQuadrupole/Readout.lean": "1c164141b031153f32864ee09cee1595f0fc54c41c8fdfe62347169848edda58",
+    "docs/PUB06 - Plane-turn null space proof.md": "9310702801496a75421455c7e80c53bbae676f1643ba778b5c66a47bbd2e9eec",
+    "docs/PUB06 - Proof Package.md": "d04f2447c749be8d6fc1d5e084a3b4d446f8aadcfcc64ab118b99fa613810b86",
+    "docs/00 - Proof Packages.md": "60b832f0f8a3d123627cfc4c1e8cdf7c5afeec6532f5470b3b3c607b157979cb",
+    "tools/render_indexes.py": "b0f45484e96bd49c5d3aec32e10a3cb44255a8f138d0fa402fdc80c3f3c238cc",
+    "verification/current-proof-receipt.json": "40cb2d59b7c2a7288f3c9085de93c5feab58adec2b0e091b247a1031644c1420",
+    "verification/current-build.log": "818d6c87df985ae6816350ca476357cae5b8c66df178426d2999bbb2c17d489e",
+    "verification/current-axioms.log": "d0afb9a711a5bf337d6719201234361390290045795d298f3d5ceecee2a5a146",
+    "verification/proof-preview/render-receipt.json": "eaa2d2c151cfc24cdfe5b523c06e8991de85110be706c82468f00b7fd901dff6",
+    "verification/PUB06-kernel-equiv-direct-final.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verification/PUB06-kernel-equiv-verify.log": "dffb55d66258db2fe5349564de50923de847ee7c9f6bc394cc1a316656484d8a"
+  }
+}

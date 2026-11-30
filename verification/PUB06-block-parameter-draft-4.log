@@ -1,0 +1,21 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:1073:2: error: Type mismatch: After simplification, term
+  plane_block_parameter_trace_kernel_finrank (fun p => ↑(Module.finrank ℝ ↥(planeComponentEuclideanSpace ell p)))
+    (Module.finrank ℝ ↥(planeSampledEuclideanSpan ell)ᗮ) q hwidth
+ has type
+  @Eq ℕ
+    (Module.finrank ℝ
+      ↥(planeBlockParameterTrace (fun p => ↑(Module.finrank ℝ ↥(planeComponentEuclideanSpace ell p)))
+            (Module.finrank ℝ ↥(planeSampledEuclideanSpan ell)ᗮ)).ker)
+    (Fintype.card (Quotient (planeComponentSetoid ell)) +
+        Module.finrank ℝ ↥(planeSampledEuclideanSpan ell)ᗮ * (Module.finrank ℝ ↥(planeSampledEuclideanSpan ell)ᗮ + 1) /
+          2 -
+      1)
+but is expected to have type
+  @Eq ℕ
+    (Module.finrank ℝ
+      ↥(planeBlockParameterTrace (fun q => ↑(Module.finrank ℝ ↥(planeComponentEuclideanSpace ell q)))
+            (Module.finrank ℝ ↥(planeSampledEuclideanSpan ell)ᗮ)).ker)
+    (Fintype.card (Quotient (planeComponentSetoid ell)) +
+        Module.finrank ℝ ↥(planeSampledEuclideanSpan ell)ᗮ * (Module.finrank ℝ ↥(planeSampledEuclideanSpan ell)ᗮ + 1) /
+          2 -
+      1)

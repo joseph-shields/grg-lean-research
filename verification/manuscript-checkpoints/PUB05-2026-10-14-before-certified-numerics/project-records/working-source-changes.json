@@ -1,0 +1,47 @@
+{
+  "changes": [
+    {
+      "path": "sources/PUB01/source/paper.tex",
+      "before_sha256": "a9f94b2ef87921a2f029306d8a3cbc8b9bcbfdca1689df8f1b9eec145de634d1",
+      "after_sha256": "c197cab5af204dda8888a766316e056555a1b7c3c7306e004475d24b7f0dfae1",
+      "reason": "Impersonal prose, neutral headings and relocated declarations; PUB02 integer-count clarification and PUB04 label-kind repairs also retained."
+    },
+    {
+      "path": "sources/PUB02/source/paper.tex",
+      "before_sha256": "16fe42670752b586d2d4d8261babad71f44ac5343b8bbf13e15ac9ccac6b41ff",
+      "after_sha256": "57671c97be4761220bb30d70df86806a7e7677e51bf1ca0f72240b4ed788fbff",
+      "reason": "Impersonal prose, neutral headings and relocated declarations; PUB02 integer-count clarification and PUB04 label-kind repairs also retained."
+    },
+    {
+      "path": "sources/PUB03/source/paper.tex",
+      "before_sha256": "7009dd0f424bc2a0fc8f0b78f2d9fa90e4236a1289ed1984660ef1b185b82b11",
+      "after_sha256": "a9156f9bc4a48105bf7168dd8d39addc9fab61f056388c2c7e5ac30ab94f1623",
+      "reason": "Impersonal prose, neutral headings and relocated declarations; PUB03 admitted interval now requires at least two points and fixes endpoint derivatives as continuous one-sided limits."
+    },
+    {
+      "path": "sources/PUB04/source/paper.tex",
+      "before_sha256": "043299530531dc912957b3788390484330d307867b8e1c40bd7c494c3a7e1081",
+      "after_sha256": "4a953b394512fea0ff451fbf58abd5997faed035112c0222a3dc1222ef756251",
+      "reason": "Impersonal prose, neutral headings and relocated declarations; PUB02 integer-count clarification and PUB04 label-kind repairs also retained."
+    },
+    {
+      "path": "sources/PUB05/source/paper.tex",
+      "before_sha256": "ecca640dba5efb1221d9da8ba3065462121074b3f9b83647809c740f87d52004",
+      "after_sha256": "f54b9033d214a3bc590007b2ab78d11a1c0ea31330063eb265ece45d3b323390",
+      "reason": "Impersonal prose, neutral headings and relocated declarations; PUB02 integer-count clarification and PUB04 label-kind repairs also retained."
+    },
+    {
+      "path": "sources/PUB06/source/paper.tex",
+      "before_sha256": "7ad30050dafa3b1ab672cb2970e3691dee5075dfecdaec26fae334a4e1a1027c",
+      "after_sha256": "c351d93a6c3a1db1aef506b4ca9dc64b6666cd8e73f419a58e319592f8443ecd",
+      "reason": "Impersonal prose, neutral headings and relocated declarations; PUB02 integer-count clarification and PUB04 label-kind repairs also retained."
+    },
+    {
+      "path": "sources/PUB07/Reciprocal_Radiation_Consistency_v1_4_1.tex",
+      "before_sha256": "2710ad9b68070470d29ee615a537e4d8cba23d82eb4e9c6230326b1177f30d97",
+      "after_sha256": "ba1533e569cd8b55012946e030d5d6783d5ae46819812b3f8b8d2ac8121df9e7",
+      "reason": "Impersonal prose, neutral headings and relocated declarations; PUB02 integer-count clarification and PUB04 label-kind repairs also retained."
+    }
+  ],
+  "archived_manifests": "Historical records of the unmodified supplied source editions."
+}

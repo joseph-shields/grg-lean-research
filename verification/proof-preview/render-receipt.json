@@ -1,0 +1,1476 @@
+{
+  "renderer": "Python Markdown 3.11",
+  "mathjax_version": "3.2.2",
+  "mathjax_sha256": "d4295dc33744836935c1399feece5159577b34c5c8ffb9f1c6324cd82e03a882",
+  "files": [
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Affine and graph centralizers proof.md",
+      "source_sha256": "a322c6d3e00175967a054a237920df8c375e04b6d1629885ae1c4b8a4a633dd5",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Affine and graph centralizers proof.html",
+      "math_expressions": 32,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Binary 65 spectral mirror proof.md",
+      "source_sha256": "2f68f36d26f407ccd7083366ddff16c821f68a9298e4ec5e7a699ce1de14be2f",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Binary 65 spectral mirror proof.html",
+      "math_expressions": 17,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Canonical division and state distinction proof.md",
+      "source_sha256": "85b5d5665052bf1fbc84d1642f5852b50bb8e0fe0355759c0367f5d097d1702d",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Canonical division and state distinction proof.html",
+      "math_expressions": 26,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Carry transfer proof.md",
+      "source_sha256": "116baa06438d3362fe7171b76e0b68ee06cd65c63a43468de131dd6e13fc58ed",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Carry transfer proof.html",
+      "math_expressions": 26,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Complementary roots and signed readings proof.md",
+      "source_sha256": "6cfbc80e30ca91f93e4ea93ccee614bd2899538628c3c8f9a910c490edf178b9",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Complementary roots and signed readings proof.html",
+      "math_expressions": 27,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Component mirror synchronization proof.md",
+      "source_sha256": "fcf0bc4413c56f78beabb6724cb49451d68b7d05c934e33c5fadbda0252c04da",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Component mirror synchronization proof.html",
+      "math_expressions": 51,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Continuing prefixes and real values proof.md",
+      "source_sha256": "38ba2db046ba8f6cbfa035c2a0bb9d8ebd17d785ec48e2b261c0659a798cc3b4",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Continuing prefixes and real values proof.html",
+      "math_expressions": 36,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - De Bruijn graph and binary examples proof.md",
+      "source_sha256": "2423771bf8dc4607c82f43738f7e4a00683e5c13020b49c070575aa0ffb1ac14",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - De Bruijn graph and binary examples proof.html",
+      "math_expressions": 40,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Dual recovery proof.md",
+      "source_sha256": "0985dce9ab7cf96ecf6a1e2dae6c65948871e61f0be2e05d0d4b5042d4dc7c32",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Dual recovery proof.html",
+      "math_expressions": 71,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Encoding descent proof.md",
+      "source_sha256": "745b969774b5e4981c1df18a35730cee46527d718821109719fec7f7b428a604",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Encoding descent proof.html",
+      "math_expressions": 14,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Eventually periodic series and endpoint proof.md",
+      "source_sha256": "9845e1046b99a9d951c74273acff9d84571a32a1edbae6564e98251b92893cc3",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Eventually periodic series and endpoint proof.html",
+      "math_expressions": 26,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Finite carrier word growth proof.md",
+      "source_sha256": "564a2394374f4f22e0e574fd666d67bd9781d994a84f3608657c02bee9bef53e",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Finite carrier word growth proof.html",
+      "math_expressions": 18,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Finite partition-refinement proof.md",
+      "source_sha256": "b1673d274a16158206d4b136bdb43e8deac30c52bdadc2223444227c755d7f6b",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Finite partition-refinement proof.html",
+      "math_expressions": 16,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Finite word-history lift proof.md",
+      "source_sha256": "22433590d675250e486f92e7cd7c163283b4d5359385d23b1316546aa65f83f5",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Finite word-history lift proof.html",
+      "math_expressions": 20,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - First-valid-step proof.md",
+      "source_sha256": "616371622864157ec0bb4d7fbd91b736b2b5a4a8e62a733481f057ebc51ca65f",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - First-valid-step proof.html",
+      "math_expressions": 46,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Future equivalence proof.md",
+      "source_sha256": "4ab9c001c4a75e4665579f1a4f269afc3ce00a057b93d01aeb9ca260e7e0cd99",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Future equivalence proof.html",
+      "math_expressions": 18,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Invertible sliding-word transfer proof.md",
+      "source_sha256": "ec441fcbd2a0ae65700ef3955edfadacd59704b734b154fdf3f1ba2144a5d767",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Invertible sliding-word transfer proof.html",
+      "math_expressions": 20,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Local mirror conditions and examples proof.md",
+      "source_sha256": "09e636f112fef809c77dba39fd7db45b55e1dda7e3ce463ac4699988eeb10b19",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Local mirror conditions and examples proof.html",
+      "math_expressions": 34,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Modulo 1553 orbit and language proof.md",
+      "source_sha256": "68ea9f4e64479678dbf7253147689c8c9d70d9bf94231f5dd5581c0b05b4df8c",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Modulo 1553 orbit and language proof.html",
+      "math_expressions": 16,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Modulo 89 carry example proof.md",
+      "source_sha256": "23bc51d97e97b304a668c4e82dea5416ab4034e55e2cd1652dd99316b5836525",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Modulo 89 carry example proof.html",
+      "math_expressions": 17,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Normalized fraction and additive maps proof.md",
+      "source_sha256": "48eef74857fb4fe26ab104903c37f9f85f4af21e677545645a208535fcb6ff25",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Normalized fraction and additive maps proof.html",
+      "math_expressions": 34,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Periodic digit inverse and decimation proof.md",
+      "source_sha256": "94fe241c5c6a1bb4a13d4eacdd5026111f553ef2546f1d85dd4d0c056a1022b2",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Periodic digit inverse and decimation proof.html",
+      "math_expressions": 18,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Polynomial quotient proof.md",
+      "source_sha256": "323987894cd8618f1dea66b4970a839fcfbc7561b983d97e5b48367e74846a36",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Polynomial quotient proof.html",
+      "math_expressions": 53,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Polynomial state-law proof.md",
+      "source_sha256": "84b4ed7ff44778368f995f05f20ab2685939f5713e0748aedd1de2c587e0f8e7",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Polynomial state-law proof.html",
+      "math_expressions": 48,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Prime-power transient proof.md",
+      "source_sha256": "1d3332c31ed77ef96d26e316ff0cd92a2df42baf3bec84621f8b8ba9bc38a5ae",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Prime-power transient proof.html",
+      "math_expressions": 22,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Projected block graph proof.md",
+      "source_sha256": "a505884b72aff92c392739180c1efaa07eab7e95aa7f9c65c18a138e626cac84",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Projected block graph proof.html",
+      "math_expressions": 20,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Quadratic carrier proofs.md",
+      "source_sha256": "8052adc618b78349166a99740ca985fa520ed3ec3e8f8f8faa799331e91a824c",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Quadratic carrier proofs.html",
+      "math_expressions": 21,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Quadratic evaluation and scalar fibres proof.md",
+      "source_sha256": "af4fc4bf67311261b54d1e8ca65d032a72ae1c6cad6f82fb35707fc93bde12c0",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Quadratic evaluation and scalar fibres proof.html",
+      "math_expressions": 33,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Quotient and remainder proofs.md",
+      "source_sha256": "4a6a0214bde9b30a0da02fa518cf45a519e886166bb25e9fcba6b6844bd8ee63",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Quotient and remainder proofs.html",
+      "math_expressions": 28,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Signed carry and shift operator proof.md",
+      "source_sha256": "ab26e1b8b812e2caf331b51fa1cc5bf5547de03277e2decc953e5d042278a9d1",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Signed carry and shift operator proof.html",
+      "math_expressions": 26,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - State-law table and onset examples proof.md",
+      "source_sha256": "86e655df9955ac562e805589cbb0ccb3078d8ac8a75733e4a4f834a837e68cef",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - State-law table and onset examples proof.html",
+      "math_expressions": 36,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Trajectory merging and image proof.md",
+      "source_sha256": "2b4db2f2197e276fea7bafc795d669030a98f1f5ef88a0f7fb563cd417fad224",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Trajectory merging and image proof.html",
+      "math_expressions": 29,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Unimodular pair transformations proof.md",
+      "source_sha256": "635070d57db97d5148f23c6129274004313f119f3d270dbb54e1171fe7018d25",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Unimodular pair transformations proof.html",
+      "math_expressions": 26,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Unit-base shell cycles proof.md",
+      "source_sha256": "65b3d7b774d65c95669525c39ef12e3a1cca5551a562e6a6cf11cadd35d4f979",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Unit-base shell cycles proof.html",
+      "math_expressions": 32,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Word and joint reading examples proof.md",
+      "source_sha256": "08556be80684a4fcc6db4dbc31dc9f22a87f6d002a86c2567178f59b6b3cebff",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Word and joint reading examples proof.html",
+      "math_expressions": 8,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Word arithmetic and reflection proof.md",
+      "source_sha256": "880aebc239b0431b0e23ceec8cdb41c745424cf2a22c0845062f61e2a32c32d2",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Word arithmetic and reflection proof.html",
+      "math_expressions": 28,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Word bins and balance proof.md",
+      "source_sha256": "7fad32304a3e8b941c51a13dae437eb41feae2b93274e973868364c123d449d0",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Word bins and balance proof.html",
+      "math_expressions": 25,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB01 - Word resolution and joint recovery proof.md",
+      "source_sha256": "e7acfc9270461ca93647579b3f6a007298546f16abb77ff8cd712247db97560e",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB01 - Word resolution and joint recovery proof.html",
+      "math_expressions": 33,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Bezout loop implementation proof.md",
+      "source_sha256": "7e69f2e05f83f098a784c369932b9cb5eae4bf4a9c6c1d62d7560dd4a9dfa38d",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Bezout loop implementation proof.html",
+      "math_expressions": 14,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Complete period table proof.md",
+      "source_sha256": "afab9c5c72b3603c146443b7b3f20d788938aba064179f7d56eff5a9bb680525",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Complete period table proof.html",
+      "math_expressions": 18,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Damage correction proof.md",
+      "source_sha256": "39e9bbe10f1b72dac357f23461ce78eb90c418189ddec56306079262abd2a9fb",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Damage correction proof.html",
+      "math_expressions": 50,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Decoder contract proof.md",
+      "source_sha256": "776c1a2ae1646b51584928182b01b5dd4ade9ea725c45d99a8d88b061556634c",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Decoder contract proof.html",
+      "math_expressions": 23,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Distance bucket and witness proof.md",
+      "source_sha256": "7b3570e7f95a53d76934983893eb7fac50b0446bded8fe719125ee18cf93d171",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Distance bucket and witness proof.html",
+      "math_expressions": 15,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Distance helper rank search proof.md",
+      "source_sha256": "63e1e649705d6eef8707b75c9fe17029747a9b6f9a0fbd3d39e16247fb39ebfa",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Distance helper rank search proof.html",
+      "math_expressions": 22,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Exact recovery control-flow audit.md",
+      "source_sha256": "ed000134dc31f917f927306983f0b860d962bab2a09f11eb606382baa0aa2539",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Exact recovery control-flow audit.html",
+      "math_expressions": 10,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Exact recovery outcome proof.md",
+      "source_sha256": "66a2ef7fde1db2983050399aa8decaf59630f38aeed422ea5ba7752ec0bef9bd",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Exact recovery outcome proof.html",
+      "math_expressions": 10,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Fast doubling implementation proof.md",
+      "source_sha256": "9e616c4f1b69f624be94164ad8ae1591c1c8b11df1f5329ccf7905097e1188f7",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Fast doubling implementation proof.html",
+      "math_expressions": 18,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Labelled schedule and replay proof.md",
+      "source_sha256": "a68e58ec7b99a4ee6820b6082cfc9a73abf9f36192b3f59dead0058d9428a7f6",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Labelled schedule and replay proof.html",
+      "math_expressions": 5,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Lag reduction proof.md",
+      "source_sha256": "43e777cf7d6ed7b56c5b82f9904c2bd23fe99bcedfa41ab466b0fd3ef59f6634",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Lag reduction proof.html",
+      "math_expressions": 41,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Optimal distance runner proof.md",
+      "source_sha256": "7ce751b26e451d4e61f33ff5b35a4ae6380a0b31556b8e3f66d8e61f453b1884",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Optimal distance runner proof.html",
+      "math_expressions": 18,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Optimal schedule characterization proof.md",
+      "source_sha256": "67d9063e1fc0f2d359587b9e4189724df4e7e5dbab7d989c1aa3260a57bd0020",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Optimal schedule characterization proof.html",
+      "math_expressions": 27,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Optimal schedule proof.md",
+      "source_sha256": "2ec41b80839c3acad63af55ae774bfc3f1cdaabd95938d6ecf2ca9e9c21efc10",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Optimal schedule proof.html",
+      "math_expressions": 53,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Prime powers and separation proof.md",
+      "source_sha256": "e7a3161da44d77de1fc5c4b5f9b3f356e97c11ae21c965ae12cdb0422c8f927c",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Prime powers and separation proof.html",
+      "math_expressions": 25,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Prime support reduction proof.md",
+      "source_sha256": "7b3d1bb2e90d50e2f451af60584433a9599ac46863285735b7a96977f67c284a",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Prime support reduction proof.html",
+      "math_expressions": 84,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Recurrence and sampling proof.md",
+      "source_sha256": "f5679b6e9f54b9021de43e17ff8f6a25f1a2a6d39befb2adb17faf6d6e81f687",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Recurrence and sampling proof.html",
+      "math_expressions": 47,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Sampling directions proof.md",
+      "source_sha256": "7b8f28470d0c2e667748dd3418cde71eca21b7560fc9ff39b7b4414fdf8f2dea",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Sampling directions proof.html",
+      "math_expressions": 69,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Scheduled recovery proof.md",
+      "source_sha256": "8107fa8ee0e0b2bd0e18c3a75c4e17f89258b4fddfa0d48237c2241f2e6fa855",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Scheduled recovery proof.html",
+      "math_expressions": 58,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Sensor recovery proof.md",
+      "source_sha256": "b2138bd91fe0fa7e6f9ecb8b078dbd6f767bf78b66aa8382933af12bb855c0d9",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Sensor recovery proof.html",
+      "math_expressions": 69,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Sorted labelled recovery bridge proof.md",
+      "source_sha256": "3ec54f95f592b1e1385b44e38da5980847af03d1edcf48616fbac9f51dab5c5d",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Sorted labelled recovery bridge proof.html",
+      "math_expressions": 8,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - State separation proof.md",
+      "source_sha256": "50edf28083881ae19c8d5ea8112493bf2a19bc56a0f34adcfc79ad19f953e082",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - State separation proof.html",
+      "math_expressions": 85,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Supporting claims and evidence.md",
+      "source_sha256": "2bcd08ed164c234bad4d2f9aa3eb4a1746f9584b66326dac0dd02bd05535d7a8",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Supporting claims and evidence.html",
+      "math_expressions": 28,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Symbol rate proof.md",
+      "source_sha256": "24d69326214c26bf2941a169263d84858ac1cd6df6a07e9763ff592b85e5a6b2",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Symbol rate proof.html",
+      "math_expressions": 21,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Trial division implementation proof.md",
+      "source_sha256": "d49f4f9833042221a5e30bc2993d15509dde93f4e4453f2114d87cd417a243ba",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Trial division implementation proof.html",
+      "math_expressions": 6,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Typed input validation proof.md",
+      "source_sha256": "a408653c544281de8f5b6f8720cb61e0830694648a172ba54dc5ac5f510565dc",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Typed input validation proof.html",
+      "math_expressions": 12,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB02 - Validated exact recovery wrapper proof.md",
+      "source_sha256": "c1e17bf0958bb86df8a3680950f6c23d55237185bc81e818a056120eecbe3660",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB02 - Validated exact recovery wrapper proof.html",
+      "math_expressions": 14,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Complete inverse proof.md",
+      "source_sha256": "8e5fde7499501348ebc70d6968a9b7b65f827aea5f242c7364bbe140374e124e",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB03 - Complete inverse proof.html",
+      "math_expressions": 56,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Conserved motion pairing proof.md",
+      "source_sha256": "ff055c279842d2bd2614e941ef3b1bebfd338431e9d63c8c53caa29fa227d1b2",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB03 - Conserved motion pairing proof.html",
+      "math_expressions": 31,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Covariance proof progress.md",
+      "source_sha256": "7c1a67bd020899f58bf58788b2e08c03ef096f1f78b1a04a6d2bae9ddadb95fb",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB03 - Covariance proof progress.html",
+      "math_expressions": 28,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Covariance proof.md",
+      "source_sha256": "5d120f07ec1c64cff696e6b9bce612ea6ba854c90b3d92c7466faf234b344696",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB03 - Covariance proof.html",
+      "math_expressions": 59,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Equal shapes and tidal focusing proof.md",
+      "source_sha256": "d5e4b18b4430d4fbd2f909d98403c6fac114de189631394dd59f8ad5517f167f",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB03 - Equal shapes and tidal focusing proof.html",
+      "math_expressions": 53,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Finite sampling and stability proof.md",
+      "source_sha256": "8ffe03b3cb00a1d3afbd2bfcd39acec37196be11676797dfad8700d00f79f5fc",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB03 - Finite sampling and stability proof.html",
+      "math_expressions": 25,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Local Lorentzian realization proof.md",
+      "source_sha256": "75b5d3fd6a44156ed26025f514ffa0627438f14ce18d13b8147d5e30577d9993",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB03 - Local Lorentzian realization proof.html",
+      "math_expressions": 31,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Material tide and spectrum proof.md",
+      "source_sha256": "0d950be24e90c61e7455b5e63581906506a9d703b7c3325af5d66d367f692cd3",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB03 - Material tide and spectrum proof.html",
+      "math_expressions": 37,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Motion ambiguity proof.md",
+      "source_sha256": "d51cf80135f1854a41985d960807439d01dfeb14391e12340e604a3da58a0e88",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB03 - Motion ambiguity proof.html",
+      "math_expressions": 30,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - One-channel perturbation bounds proof.md",
+      "source_sha256": "254d5072ec3ac015daa7753b10ed062a0bf6d3ab98f0240aebbfa286711ae339",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB03 - One-channel perturbation bounds proof.html",
+      "math_expressions": 46,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Reversed rotation proof.md",
+      "source_sha256": "7e944fa71e17e1d0fdcf099a50158d5e815006cd85916ca40c3517d809d3ec7b",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB03 - Reversed rotation proof.html",
+      "math_expressions": 18,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Sharp trace minimum proof.md",
+      "source_sha256": "5b93522a68a4d7ca52cf704a509f11df5c24fc2ec7abb4d30a643a28ab0d318f",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB03 - Sharp trace minimum proof.html",
+      "math_expressions": 42,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Simultaneous-data spectral bound proof.md",
+      "source_sha256": "b5d5e620f54eb921894a772767d02c5d72a93cbce0da618a3cd647017585e5a4",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB03 - Simultaneous-data spectral bound proof.html",
+      "math_expressions": 51,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Supporting claims and evidence.md",
+      "source_sha256": "80abd1b58d24181d4073e53f19a924c3549ed853b258c7a77196ec04ab0d799d",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB03 - Supporting claims and evidence.html",
+      "math_expressions": 167,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB03 - Unnumbered assertions inventory.md",
+      "source_sha256": "7266e44ad3f9bf1146acdecf98fb13cb70a1fc69ec96bca123e92ff0d430ea61",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB03 - Unnumbered assertions inventory.html",
+      "math_expressions": 5,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Amplitude drift rate proof.md",
+      "source_sha256": "4891f56f07842f4d546c437fbe0a26891093bafc90c151b9fa47d8fcf4cb57ba",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Amplitude drift rate proof.html",
+      "math_expressions": 8,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Balanced fixed-marginal sector filter proof.md",
+      "source_sha256": "91205005c31cf118b4a305013f2d768c4fff23440f2dc2e210da9dee3c035777",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Balanced fixed-marginal sector filter proof.html",
+      "math_expressions": 34,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Calibrated phase readout algebra.md",
+      "source_sha256": "8855e737630183370ffc58c2b91979c86b6cc4bc436f3488d7dccca238e83059",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Calibrated phase readout algebra.html",
+      "math_expressions": 8,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Class allocation and covariance proof.md",
+      "source_sha256": "ce8c4bd876d2c2c3b6d19c476fba29fac976201b0ad87c92b07af197524c9538",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Class allocation and covariance proof.html",
+      "math_expressions": 24,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Class preparation and exact inverse proof.md",
+      "source_sha256": "1be24e66196ffac79d0eddd45a458fd9d8f3fd42ec7891a1feeebd25f9f7182f",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Class preparation and exact inverse proof.html",
+      "math_expressions": 40,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Compact-test density bridge proof.md",
+      "source_sha256": "95daba49507af4eb0a63281cc819c46bebfa2a00882140f8d7a9c04d9d542de8",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Compact-test density bridge proof.html",
+      "math_expressions": 65,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Deterministic two-distance error bound proof.md",
+      "source_sha256": "89a24ec658bafcd58c72ef0ab9c22ac7a34080853f31291579f3d7a52da44805",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Deterministic two-distance error bound proof.html",
+      "math_expressions": 15,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Finite variance example audit.md",
+      "source_sha256": "e3badc3cdc3ae3cd6cf7be56311cd428b81a2e635a7ef3aec0aff0c86557132f",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Finite variance example audit.html",
+      "math_expressions": 4,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Fixed finite-source range preservation proof.md",
+      "source_sha256": "1d5ea1c5cfe3245aed25d2407bab183abfe93c7ff8d9db845beacf0230f4c964",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Fixed finite-source range preservation proof.html",
+      "math_expressions": 79,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Fixed-sector force proof.md",
+      "source_sha256": "ff2dbe32f007fa5fc0373faa293afd60c7c7a87e4b29273a6a6850cc1e3d3e47",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Fixed-sector force proof.html",
+      "math_expressions": 10,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - General projector filter proof.md",
+      "source_sha256": "cc6618560f488c0c7cb336d5702284f666af5a6ddcf8599320000415e2b670f0",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - General projector filter proof.html",
+      "math_expressions": 23,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Green admissibility and equality contracts.md",
+      "source_sha256": "c5f799b25e08425da9df01573513f99cd2f650529a5ac8ff344cb416235185cc",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Green admissibility and equality contracts.html",
+      "math_expressions": 61,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Individually pure preparations proof.md",
+      "source_sha256": "d90ab8222d2c125b4a36292a985a870712e17b288d498c6abde4539ffc845e03",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Individually pure preparations proof.html",
+      "math_expressions": 23,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Largest cancelling contrast proof.md",
+      "source_sha256": "e24615df3c8a50ae02b339eac23ba30a4de7d8ab56f2624df368495432fcc163",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Largest cancelling contrast proof.html",
+      "math_expressions": 19,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Pinning endpoint profiles proof.md",
+      "source_sha256": "5f08e8aff41ecfce3d350283bfb57e4d111080ce06d6e5942b1ba4ed7f419d8f",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Pinning endpoint profiles proof.html",
+      "math_expressions": 13,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Preparation leakage bound proof.md",
+      "source_sha256": "cf5b423d5fc1f1d28242ac68ac73035c351e7da1d3ae49a07df6556114469f57",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Preparation leakage bound proof.html",
+      "math_expressions": 10,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Range residuals and kinetic extension proof.md",
+      "source_sha256": "d04add02daf9b11641b4f3aa00009da5a4bb18c03d293f0d89224dd3112c0bf9",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Range residuals and kinetic extension proof.html",
+      "math_expressions": 13,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Root intersection symmetry proof.md",
+      "source_sha256": "d7bc6007684ab4a619f1c4fa6040b201c227125bbc52ba388eebfefe27fbcc8b",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Root intersection symmetry proof.html",
+      "math_expressions": 10,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Single-defect eigenstate proof.md",
+      "source_sha256": "ab8ac8a947630bc7b0d5ed8739daa3bcf42be127ab517134063af5638f8ca4e1",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Single-defect eigenstate proof.html",
+      "math_expressions": 19,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Spectral Green function proof.md",
+      "source_sha256": "d82a63dbcb90f414e1f9f76743167bd0eefaa428128cbe21a497680bb01e1df0",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Spectral Green function proof.html",
+      "math_expressions": 162,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Spectral preservation under finite pinning proof.md",
+      "source_sha256": "6bb79f79cfe47cc94d0fc3084b4f90c861abe09955c70ebb65fcc828b63913f5",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Spectral preservation under finite pinning proof.html",
+      "math_expressions": 54,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Static action variation proof.md",
+      "source_sha256": "6876f3c60989a28d8375075e8765da7766f057e4200a52cb8821c100a5d1636b",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Static action variation proof.html",
+      "math_expressions": 12,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Tempered matrix-sector projection proof.md",
+      "source_sha256": "a5c8d7eef0116db16113c9809df9853a2a0df14f93992c106a6aa77dab7e239a",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Tempered matrix-sector projection proof.html",
+      "math_expressions": 52,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Unnumbered assertions inventory.md",
+      "source_sha256": "b3a1cbf58f8857975c8e553e68fafe0b39f8461f9616f74cb0db055bded1c8aa",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Unnumbered assertions inventory.html",
+      "math_expressions": 12,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB04 - Weak harmonic decay proof map.md",
+      "source_sha256": "bf0075ba624ca5958f9e863e5611a13b0584cfa0c93730a0c2d29b881327d9bf",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB04 - Weak harmonic decay proof map.html",
+      "math_expressions": 22,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Allocation numerical certificates proof.md",
+      "source_sha256": "d88f7ea0368d4bf30723b853975c5c352ffee554cc26396c9488949fee083ad7",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Allocation numerical certificates proof.html",
+      "math_expressions": 38,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Angle-resolved hidden direction proof.md",
+      "source_sha256": "119e1a1a9d5950c0d6659388f7d0fed3a807d023d60bf986d63e3b534d39ba95",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Angle-resolved hidden direction proof.html",
+      "math_expressions": 42,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Calibration error bound proof.md",
+      "source_sha256": "fccbf266238d9d734b81c1a31a42340efc344e75b456bec5cfdcd7881ceaae7a",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Calibration error bound proof.html",
+      "math_expressions": 29,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Common-angle sensitivity spectrum proof.md",
+      "source_sha256": "2681219b932347048c6f298629e34206f6b5f792a6097d12a6732661ea207841",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Common-angle sensitivity spectrum proof.html",
+      "math_expressions": 18,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Coordinate half-turn rank proof.md",
+      "source_sha256": "0fbec7c382aa28caee430b46d1bf98525a79be3e76ffe1322c48b17bab79454e",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Coordinate half-turn rank proof.html",
+      "math_expressions": 10,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Explicit fifteen-mean inverse proof.md",
+      "source_sha256": "ba2f14e80cdede0355df72a2d3c62997899bac3eafb01319d9d1818ab114a561",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Explicit fifteen-mean inverse proof.html",
+      "math_expressions": 36,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Finite-shot confidence proof.md",
+      "source_sha256": "0a228d69cbbe579dd8d5801000534c5a1c2bd5660ac4c5206f562cf7b0b73153",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Finite-shot confidence proof.html",
+      "math_expressions": 28,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Four pre-rotations proof.md",
+      "source_sha256": "87673fd26e6ce776d92042c0e8fd035e44407f402b122fb34847d4805b4328b3",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Four pre-rotations proof.html",
+      "math_expressions": 68,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Free first-spin readout class proof.md",
+      "source_sha256": "9a2b182100d9d3ee367296f25c6889e9a5054fda626defdc1dda1385fe030c15",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Free first-spin readout class proof.html",
+      "math_expressions": 63,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Hermitian input tolerance proof.md",
+      "source_sha256": "a4aa1c9688ae6f5497ee4d85fbc209123b915e0385ed6b836823cadaa927060d",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Hermitian input tolerance proof.html",
+      "math_expressions": 26,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Hermitian positivity radius proof.md",
+      "source_sha256": "86e021a905726bd6c0e1fe74accb052dda71ed099b6535e5e0449a2356517433",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Hermitian positivity radius proof.html",
+      "math_expressions": 12,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Linear consistency and residual covariance proof.md",
+      "source_sha256": "3bc795444de088399d1ad8c6f287954e70b6b56e190088b72b30311da896b4c1",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Linear consistency and residual covariance proof.html",
+      "math_expressions": 39,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Minimax allocation proof.md",
+      "source_sha256": "2c72aca3e832c5d9da36abd28d12be05556107d35a28a98df9030b17de782ad3",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Minimax allocation proof.html",
+      "math_expressions": 31,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Numerical projection certificates proof.md",
+      "source_sha256": "8d0c252f9214bc54273db9d99f7559a2cd4d092c0af8951c69cb1b31d7a657e1",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Numerical projection certificates proof.html",
+      "math_expressions": 24,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Opening mixed-state pair proof.md",
+      "source_sha256": "f1b6ba3eaf27d0497463e47e0ee202d126f34140df78b49f252fc5e4a42faed3",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Opening mixed-state pair proof.html",
+      "math_expressions": 15,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Opposite-phase contrast proof.md",
+      "source_sha256": "a01bf96a142000d7b667a07b344f2b8b83c1b7d717c03d25e01248b08c10b8af",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Opposite-phase contrast proof.html",
+      "math_expressions": 8,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Orthogonal-axis sensitivity optimum proof.md",
+      "source_sha256": "12874742ff1a2b4d9d3ab779091740ed0815da36ea3e8b95c45988cecc7d335a",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Orthogonal-axis sensitivity optimum proof.html",
+      "math_expressions": 14,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Physical projection proof.md",
+      "source_sha256": "61ca484393f278d4c2ee4e31693c95497044baa797d0de3804df53946cb72f25",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Physical projection proof.html",
+      "math_expressions": 13,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Physical residual blind spot proof.md",
+      "source_sha256": "806bfc7bfc0bd841c5e57da379f15855adc409442cc6eaa061e26d7b991e47de",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Physical residual blind spot proof.html",
+      "math_expressions": 25,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Product stationarity and singlet preparation proof.md",
+      "source_sha256": "a7d3634a502db34ec122d7815da6452ae6513d21f4c79857031cef33d64c00e9",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Product stationarity and singlet preparation proof.html",
+      "math_expressions": 37,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Pure complex-phase pair proof.md",
+      "source_sha256": "9c2c7cb903f0d80cc3de935949a63ba95c0c7472e3f15670754993b230ed633b",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Pure complex-phase pair proof.html",
+      "math_expressions": 22,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Runtime projection certificate proof.md",
+      "source_sha256": "96c48dde86847d63de1f483ab72b1c96306277f263c56788ac53bece7edb0ac9",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Runtime projection certificate proof.html",
+      "math_expressions": 21,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Single-row deletion rank proof.md",
+      "source_sha256": "14dbdca31db1a47467a74418f44aa4f8129b3b1932513b1e1a6a6684cc57b9f9",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Single-row deletion rank proof.html",
+      "math_expressions": 16,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Spectral simplex projection proof.md",
+      "source_sha256": "7017406079300c8d69ca95b6135557dffb0c216dea971ca8f7b51fc101a26b7c",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Spectral simplex projection proof.html",
+      "math_expressions": 37,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Supporting claims and evidence.md",
+      "source_sha256": "cc5b3ab70dd191ca6f3620b89087e716a190bbab32007fd3724ca0dd5994b8a9",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Supporting claims and evidence.html",
+      "math_expressions": 15,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Swap-sector energies proof.md",
+      "source_sha256": "f201dc0e3b244e2841c4ba434989bd0bd5972e17441f0ebe322e3c1b2cf5cbea",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Swap-sector energies proof.html",
+      "math_expressions": 9,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB05 - Unnumbered assertions inventory.md",
+      "source_sha256": "9fcd99e8985cfab3023dc869f8bd2453cbfb016f4d55df4538b3e46229493eaf",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB05 - Unnumbered assertions inventory.html",
+      "math_expressions": 22,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Calibration and reconstruction error proof.md",
+      "source_sha256": "2ccbcad539a6dc9003d3de8235aa64a9c10f72352aaf79d0bf29a7e205a6e5eb",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Calibration and reconstruction error proof.html",
+      "math_expressions": 27,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Isotropic plane-turn reconstruction proof.md",
+      "source_sha256": "b8c2f6dff50fcec23d213cb7f6632bfb875b276dd0a45bdf91561943254d7797",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Isotropic plane-turn reconstruction proof.html",
+      "math_expressions": 28,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Matched orientation separation proof.md",
+      "source_sha256": "c0e100583d4838c5abf94cb0f0a32fb41f3e5b9e75d49df0d3d8c15782bf86aa",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Matched orientation separation proof.html",
+      "math_expressions": 24,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Mixed plane and apsidal ranks proof.md",
+      "source_sha256": "2da9325413c84883d1daecaa28a1689505f603c69463f25d3d7e587823ac273a",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Mixed plane and apsidal ranks proof.html",
+      "math_expressions": 8,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Normalized secular channels proof.md",
+      "source_sha256": "203790c93e19975a00a6ca1a4a0c6c07bf8c7f4de21e374f40242fc0cfa26c57",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Normalized secular channels proof.html",
+      "math_expressions": 114,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Nuisance removal and rank proof.md",
+      "source_sha256": "20f63d606293210f359ff22ad7d3bcaf41a653f26db9c5d577e209c99bd7ee34",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Nuisance removal and rank proof.html",
+      "math_expressions": 44,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Opening diagonal example proof.md",
+      "source_sha256": "e32063c5e89141e2468c87641e0c2eefd25f7172a073c90c38ef08ad262bc77d",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Opening diagonal example proof.html",
+      "math_expressions": 7,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Orbit-record erasure proof.md",
+      "source_sha256": "fd2b6b7b9a4225e825bce489b0cebed790f3fb6871ae399eeddf942f14182012",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Orbit-record erasure proof.html",
+      "math_expressions": 41,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Plane-turn null space proof.md",
+      "source_sha256": "3a3f43187c8fc92ded614ff71042795a4688f9915b977c916db27195c8be4f32",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Plane-turn null space proof.html",
+      "math_expressions": 35,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Positive-source realization proof.md",
+      "source_sha256": "4f7b69e45731d4c66afeaf29a1845123da65c45f099d31f9f4578fb02f189712",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Positive-source realization proof.html",
+      "math_expressions": 42,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Rank table and figure data audit.md",
+      "source_sha256": "4efed5a668e8587f180b876bcaf685e80d8319dcb1dc963ec7034b036c3d1759",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Rank table and figure data audit.html",
+      "math_expressions": 13,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Tangential gradient proof.md",
+      "source_sha256": "690652b65bd9b8e550c5676e9a5a25b2285ace8cbfa9c667f9602d8357971a89",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Tangential gradient proof.html",
+      "math_expressions": 20,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Triple orientation classes proof.md",
+      "source_sha256": "5cda3ccc2c2f5e2122df81c07dd310ceb45f43a6ad2116c7a7180787a11652fa",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Triple orientation classes proof.html",
+      "math_expressions": 32,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Two full orbital readings proof.md",
+      "source_sha256": "f009a1945abe997db32cf4d4c34cce8c567b90543f9c917123ac86a9a6b1cc61",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Two full orbital readings proof.html",
+      "math_expressions": 47,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Two-orbit sensitivity proof.md",
+      "source_sha256": "d052f0f0152d75aaad09a0818adf344ec518e6430c457dcbe5b803c0738f6789",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Two-orbit sensitivity proof.html",
+      "math_expressions": 56,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB06 - Unnumbered assertions inventory.md",
+      "source_sha256": "f1651109f9bc5ee0b7aa99eaa004649f36bbb36411dc6815c5551ab41d9c1836",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB06 - Unnumbered assertions inventory.html",
+      "math_expressions": 1,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Alternative normalization proof.md",
+      "source_sha256": "6456b654cba6f5ca7cc55b30d7c9663b833ff36d93005768e82b7dbc338ddb22",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB07 - Alternative normalization proof.html",
+      "math_expressions": 21,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Conditional incompatibility proof.md",
+      "source_sha256": "ddb475edb427fa53055dab5854fb729839182f0e19f3bdadd8ab163d0e838161",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB07 - Conditional incompatibility proof.html",
+      "math_expressions": 21,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Endpoint criterion proof.md",
+      "source_sha256": "a191a53b3bf2e8292c7e2e145a3b012b6515f72519a38d79fee348dff3ca3f26",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB07 - Endpoint criterion proof.html",
+      "math_expressions": 38,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Global branch conformal pullback proof.md",
+      "source_sha256": "dee13efe3df142a4541fff3f03c9e4dc15b444e4b491b0f551195d04af73a27c",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB07 - Global branch conformal pullback proof.html",
+      "math_expressions": 18,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Global old and local signed correspondence proof.md",
+      "source_sha256": "a3932ffc9aa1af5b4a36fb0380e401a8c471dc652fbd389f44f3bc051eaa46de",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB07 - Global old and local signed correspondence proof.html",
+      "math_expressions": 22,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Local signed continuation proof.md",
+      "source_sha256": "d4d009eb1732373ebc0d6efcca2c4202e4e30567f70df804178ac832cff6f80a",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB07 - Local signed continuation proof.html",
+      "math_expressions": 27,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Old conformal coordinate proof.md",
+      "source_sha256": "49282519f51b37bf8784736c57d6f1c638728fbe35025a1e6232e8d8710b1d6f",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB07 - Old conformal coordinate proof.html",
+      "math_expressions": 17,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Old conformal endpoint derivative proof.md",
+      "source_sha256": "82bfe4e42d8749f10b8d3f7111e05dc4b6615116fec69ad8aea2826fd3d6ab9c",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB07 - Old conformal endpoint derivative proof.html",
+      "math_expressions": 13,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Old conformal image inverse proof.md",
+      "source_sha256": "b3260e7beca362171e15fa482fc272898a059af5044f283f9f32cca82ca81b4a",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB07 - Old conformal image inverse proof.html",
+      "math_expressions": 14,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Reciprocal dust and fluid powers proof.md",
+      "source_sha256": "05c5821ae6a7f4d521148d13a6a60a68f3213e1e245e4cc542f84a3918f08562",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB07 - Reciprocal dust and fluid powers proof.html",
+      "math_expressions": 22,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Signed critical bridge proof.md",
+      "source_sha256": "83e7f3cd7871e9ec9b4f2cc3db5bb18f1db10cef2ca9a08167584b677780812d",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB07 - Signed critical bridge proof.html",
+      "math_expressions": 35,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Subcritical turning proof.md",
+      "source_sha256": "bb51b17bb3f6de6b34e6f35cfc718372217419ea25aabd5a4954e4b36f253cd2",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB07 - Subcritical turning proof.html",
+      "math_expressions": 27,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Supercritical source formula proof.md",
+      "source_sha256": "3662133b67dc1d331475eef78105f3a719b19e4f856557c0b4e6702d5aed64d5",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB07 - Supercritical source formula proof.html",
+      "math_expressions": 14,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/PUB07 - Supporting claims and evidence.md",
+      "source_sha256": "58d429143157fe6747c03bb24a91a4a6a6072f29977130e51445f2ec2896bcdd",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/PUB07 - Supporting claims and evidence.html",
+      "math_expressions": 0,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    },
+    {
+      "source": "/home/joe/Work/continuance-proof-packages/docs/Seven-paper Reader's Guide.md",
+      "source_sha256": "c1400fe6ae0a03bf51f4b2e7e27f3d892adee4014c8ac76cbdcb1025abfd92b8",
+      "preview": "/home/joe/Work/continuance-proof-packages/verification/proof-preview/Seven-paper Reader's Guide.html",
+      "math_expressions": 0,
+      "chromium_exit": 0,
+      "math_ready": true,
+      "math_error_count": 0
+    }
+  ],
+  "success": true,
+  "limitation": "Standalone rendering; actual Obsidian visual QA remains separate."
+}

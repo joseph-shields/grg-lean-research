@@ -1,0 +1,45 @@
+✖ [1900/1902] Building Continuance.ScheduledRecovery.Fibres (1.3s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/ScheduledRecovery/Fibres.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Fibres.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/ScheduledRecovery/Fibres.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Fibres.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/ScheduledRecovery/Fibres.setup.json --json
+warning: Continuance/ScheduledRecovery/Fibres.lean:41:0: automatically included section variable(s) unused in theorem `Continuance.ScheduledRecovery.annihilator_of_dvd`:
+  [NeZero modulus]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero modulus] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Continuance/ScheduledRecovery/Fibres.lean:79:0: automatically included section variable(s) unused in theorem `Continuance.ScheduledRecovery.sampling_weight`:
+  [NeZero modulus]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero modulus] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Continuance/ScheduledRecovery/Fibres.lean:82:18: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: Continuance/ScheduledRecovery/Fibres.lean:114:4: Type mismatch: After simplification, term
+  reading
+ has type
+  ↑(recurrenceCoefficient coefficient lags[↑index]) * state.2 = 0
+but is expected to have type
+  ↑(recurrenceCoefficient coefficient lag) * state.2 = 0
+warning: Continuance/ScheduledRecovery/Fibres.lean:172:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/ScheduledRecovery/Fibres.lean:181:0: automatically included section variable(s) unused in theorem `Continuance.ScheduledRecovery.shift_equiv_iterate`:
+  [NeZero modulus]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero modulus] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+error: Continuance/ScheduledRecovery/Fibres.lean:204:4: Type mismatch: After simplification, term
+  state.property
+ has type
+  True
+but is expected to have type
+  (lagRecord coefficient lags) ↑state = 0
+Some required targets logged failures:
+- Continuance.ScheduledRecovery.Fibres
+error: build failed

@@ -1,0 +1,10 @@
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:919:31: error(lean.invalidField): Invalid field notation: Field projection operates on types of the form `C ...` where C is a constant. The expression
+  hf
+has type `E` which does not have the necessary form.
+Continuance/OrbitalQuadrupole/PlaneKernel.lean:932:2: error: Type mismatch
+  (e.submoduleMap (planeSymmetricEndomorphisms E)) ?m.76
+has type
+  ↥(Submodule.map (↑e) (planeSymmetricEndomorphisms E))
+of sort `Type` but is expected to have type
+  ↥(planeSymmetricEndomorphisms E) ≃ₗ[ℝ] ↥(symmetricMatrixSubspace (Fin (Module.finrank ℝ E)))
+of sort `Type u_1`

@@ -1,0 +1,65 @@
+⚠ [3635/3940] Replayed Continuance.TidalReconstruction.Covariance
+warning: Continuance/TidalReconstruction/Covariance.lean:317:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3638/3940] Replayed Continuance.TidalReconstruction.LocalMetric
+warning: Continuance/TidalReconstruction/LocalMetric.lean:301:76: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/TidalReconstruction/LocalMetric.lean:468:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+ℹ [3640/3940] Replayed Continuance.TidalReconstruction.OneChannelBounds
+info: Continuance/TidalReconstruction/OneChannelBounds.lean:35:2: Try this:
+  [apply] abel_nf
+⚠ [3713/3940] Replayed Continuance.TidalReconstruction.JointBounds
+info: Continuance/TidalReconstruction/JointBounds.lean:117:4: Try this:
+  [apply] abel_nf
+warning: Continuance/TidalReconstruction/JointBounds.lean:637:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Continuance/TidalReconstruction/JointBounds.lean:643:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3786/3940] Replayed Continuance.SpinReadout.QuarterUnitary
+warning: Continuance/SpinReadout/QuarterUnitary.lean:112:19: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/SpinReadout/QuarterUnitary.lean:112:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/SpinReadout/QuarterUnitary.lean:144:19: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Continuance/SpinReadout/QuarterUnitary.lean:144:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3790/3940] Replayed Continuance.SpinReadout.AngleOptimum
+warning: Continuance/SpinReadout/AngleOptimum.lean:565:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3791/3940] Replayed Continuance.SpinReadout.CalibrationBound
+warning: Continuance/SpinReadout/CalibrationBound.lean:44:13: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: Continuance/SpinReadout/CalibrationBound.lean:47:42: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+warning: Continuance/SpinReadout/CalibrationBound.lean:95:13: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: Continuance/SpinReadout/CalibrationBound.lean:98:15: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+✔ [3939/3940] Built Continuance (1.6s)
+Build completed successfully (3940 jobs).

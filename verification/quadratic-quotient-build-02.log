@@ -1,0 +1,91 @@
+✖ [1896/1898] Building Continuance.NumberOcean.QuadraticQuotient (1.4s)
+trace: .> LEAN_PATH=/home/joe/Work/continuance-proof-packages/.lake/packages/Cli/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/batteries/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/Qq/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/aesop/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/importGraph/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/plausible/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/packages/mathlib/.lake/build/lib/lean:/home/joe/Work/continuance-proof-packages/.lake/build/lib/lean /home/joe/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/joe/Work/continuance-proof-packages/Continuance/NumberOcean/QuadraticQuotient.lean -o /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/NumberOcean/QuadraticQuotient.olean -i /home/joe/Work/continuance-proof-packages/.lake/build/lib/lean/Continuance/NumberOcean/QuadraticQuotient.ilean -c /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/NumberOcean/QuadraticQuotient.c --setup /home/joe/Work/continuance-proof-packages/.lake/build/ir/Continuance/NumberOcean/QuadraticQuotient.setup.json --json
+error: Continuance/NumberOcean/QuadraticQuotient.lean:44:2: ring failed, ring expressions not equal
+R : Type u_1
+inst✝ : CommRing R
+coefficient : R
+relation :
+  eval₂ (AdjoinRoot.of (X ^ 2 - C coefficient * X - 1)) (AdjoinRoot.root (X ^ 2 - C coefficient * X - 1))
+      (X ^ 2 - C coefficient * X - 1) =
+    0
+⊢ AdjoinRoot.root (quadraticPolynomial coefficient) * AdjoinRoot.root (quadraticPolynomial coefficient) + 0 -
+      (1 +
+          (AdjoinRoot.of (quadraticPolynomial coefficient)) coefficient *
+            AdjoinRoot.root (quadraticPolynomial coefficient) +
+        eval₂ (AdjoinRoot.of (X ^ 2 - C coefficient * X - 1)) (AdjoinRoot.root (X ^ 2 - C coefficient * X - 1))
+          (X ^ 2 - C coefficient * X - 1)) =
+    0
+warning: Continuance/NumberOcean/QuadraticQuotient.lean:40:34: This simp argument is unused:
+  eval₂_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [quadraticPolynomial, eval₂_pow, eval₂_X, eval₂_mul, eval₂_C, eval₂_one] at relation
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/NumberOcean/QuadraticQuotient.lean:40:45: This simp argument is unused:
+  eval₂_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [quadraticPolynomial, eval₂_sub, eval₂_X, eval₂_mul, eval₂_C, eval₂_one] at relation
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/NumberOcean/QuadraticQuotient.lean:40:56: This simp argument is unused:
+  eval₂_X
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [quadraticPolynomial, eval₂_sub, eval₂_pow, eval₂_mul, eval₂_C, eval₂_one] at relation
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/NumberOcean/QuadraticQuotient.lean:40:65: This simp argument is unused:
+  eval₂_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [quadraticPolynomial, eval₂_sub, eval₂_pow, eval₂_X, eval₂_C, eval₂_one] at relation
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/NumberOcean/QuadraticQuotient.lean:41:4: This simp argument is unused:
+  eval₂_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [quadraticPolynomial, eval₂_sub, eval₂_pow, eval₂_X, eval₂_mul, eval₂_one] at relation
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Continuance/NumberOcean/QuadraticQuotient.lean:41:13: This simp argument is unused:
+  eval₂_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [quadraticPolynomial, eval₂_sub, eval₂_pow, eval₂_X, eval₂_mul, eval₂_C] at relation
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Continuance/NumberOcean/QuadraticQuotient.lean:52:48: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: Continuance/NumberOcean/QuadraticQuotient.lean:52:48: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+error: Continuance/NumberOcean/QuadraticQuotient.lean:50:80: unsolved goals
+case re
+R : Type u_1
+inst✝ : CommRing R
+coefficient : R
+⊢ 1 - QuadraticAlgebra.re 1 = 0
+
+case im
+R : Type u_1
+inst✝ : CommRing R
+coefficient : R
+⊢ QuadraticAlgebra.im 1 = 0
+warning: Continuance/NumberOcean/QuadraticQuotient.lean:60:16: declaration uses `sorry`
+error: Continuance/NumberOcean/QuadraticQuotient.lean:142:0: Unexpected name `Continuance.NumberOcean` after `end`: The current section is unnamed
+
+Hint: Delete the name `Continuance.NumberOcean` to end the current unnamed scope; outer named scopes can then be closed using additional `end` command(s):
+  end ̵C̵o̵n̵t̵i̵n̵u̵a̵n̵c̵e̵.̵N̵u̵m̵b̵e̵r̵O̵c̵e̵a̵n̵
+Some required targets logged failures:
+- Continuance.NumberOcean.QuadraticQuotient
+error: build failed

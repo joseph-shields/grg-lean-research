@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB05 - Unnumbered assertions inventory</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB05 — unnumbered assertions inventory</h1>
+<p><strong>Scope:</strong> source-line review of the current working paper 0.1c and companion 0.1d. The paper source SHA-256 is <code>27052c1d1d5bdf0cbd61f8ce1df201f1ec7e7036d1070b46e18de8ab17927b24</code>; the companion source SHA-256 is <code>e8aeacce83bab4beb74c17fe3251a7df6a62d94c44be4d45b20655f188932317</code>. Line numbers refer to <code>sources/PUB05/source/paper.tex</code> and <code>source/supplement.tex</code>. The ten numbered results have their own registry. This page tracks mathematical statements and evidence-bearing examples outside those result headings.</p>
+<p><strong>Labels:</strong> <strong>Checked</strong> means the stated claim is bound to a named Lean proof under its assumptions. <strong>Partly checked</strong> means a general theorem covers the mechanism but the printed instance or literal bound has not been formally identified. <strong>Open Lean</strong> is a new exact proof obligation. <strong>Computed</strong> means only a finite computation or certificate supports the stated numerical value. <strong>External</strong> requires physical input, historical provenance or specialist review rather than a Lean theorem.</p>
+<h2>Exact printed examples</h2>
+<p>The previously open positivity radius (paper line 72) and coordinate half-turn rank endpoint (line 148) are now Lean checked. Finite calculations and external premises keep separate evidence labels below.</p>
+<p>The source map below keeps the claims already checked, finite calculations and external premises distinct.</p>
+<h2>Paper source map</h2>
+<h3>Paper 24–38; opening figure</h3>
+<p><strong>Assertion.</strong> The specific $\epsilon=1/5$ mixed-state pair is positive, has identical identity/$x$/$y$ histories, and gives opposite $z$ signals $\pm\epsilon\sin\tau$.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> as <code>PUB05/OPENING-MIXED-PAIR</code>. The exact Lean proof identifies both printed Pauli states, positivity, trace, marginals and all eight actual unitary-prepared histories. A separate 241-row check binds the saved figure CSV to the analytic $\pm\sin\tau/5$ formula within its declared floating tolerance. The figure is a calculated illustration, not measurement evidence.</p>
+<h3>Paper 49–61</h3>
+<p><strong>Assertion.</strong> Pauli-pair sum, swap Hamiltonian, singlet/triplet energies, partial-swap evolution and hydrogen interpretation.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> for the Pauli/swap and evolution identities in the free-readout proof and for both printed eigenvalues in the swap-sector proof. A realized hydrogen effective coupling, selective controls and negligible fields/dissipation are <strong>external</strong> premises.</p>
+<h3>Paper 63–74</h3>
+<p><strong>Assertion.</strong> Every positive trace-one $4\times4$ input has unique real Bloch coordinates; positive states surround the maximally mixed state; the printed $\|D\|_2^{-1}$ perturbation radius.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked.</strong> Bloch completeness establishes the full-coordinate model. <code>PUB05/HERMITIAN-POSITIVITY-RADIUS</code> proves the literal strict inverse operator-norm bound for every nonzero traceless Hermitian matrix, including positivity, trace one and distinctness of both printed states. Read the exact proof and assumptions.</p>
+<h3>Paper 76–101</h3>
+<p><strong>Assertion.</strong> The free-history equation, its three-phase inverse and six-dimensional symmetric kernel.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> within Proposition 3.1, including the actual Hamiltonian-to-history bridge and physical-state equivalence.</p>
+<h3>Paper 104</h3>
+<p><strong>Assertion.</strong> The pure pair $(\lvert01\rangle\pm i\lvert10\rangle)/\sqrt2$ has equal marginals, energy and singlet/triplet populations but opposite $\sin\tau$ readouts.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> as <code>PUB05/PURE-COMPLEX-PHASE-PAIR</code>. The exact Lean proof binds the normalized kets and pure densities, equal maximally mixed marginals, mean energy $-A/4$, half singlet/triplet populations, opposite actual first-spin histories, and conserved zero total $z$ polarization with opposite second-spin signals.</p>
+<h3>Paper 106–148</h3>
+<p><strong>Assertion.</strong> Prepared-history formula, universal three-setting obstruction, four-setting sufficiency and rank ladder $9,12,14,15$. The coordinate half-turn illustration has rank twelve.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> for the general theorem, physical witnesses and quarter-turn rank ladder in the preparation proof. The separate <code>PUB05/COORDINATE-HALF-TURN-RANK</code> exact endpoint proof identifies all three coordinate $\pi$ rotations, the three-dimensional diagonal kernel, rank twelve and full-history equivalence.</p>
+<h3>Paper 150–207; schedule table</h3>
+<p><strong>Assertion.</strong> Fifteen ordered means, contrast subtractions, component inverse, determinant and inverse Frobenius norm.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> in the finite-schedule proof, including the source matrix and exact rational inverse. The table is part of the source binding; changing row order changes the formulas.</p>
+<h3>Paper 209</h3>
+<p><strong>Assertion.</strong> Fewer than fifteen scalar linear means cannot distinguish all physical states; condition number is approximately $9.3191$.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> for the universal linear lower bound as <code>PUB05/SCALAR-LOWER-BOUND</code>. The printed decimal is now <strong>Lean checked</strong> as <code>PUB05/CONDITION-NUMBER</code>: the source-bound proof establishes $(9.31905,9.31915)$ using exact rational Gram certificates, Rayleigh witnesses, real positive-semidefinite bounds and the actual operator norm. An independent exact rational computation checks the 225 source-matrix entries and the endpoint arithmetic. Four-decimal rounding gives $9.3191$.</p>
+<h3>Paper 211–252</h3>
+<p><strong>Assertion.</strong> Angle identity, common-angle spectrum and restricted orthogonal-axis optimum.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> by Lemma 4.1, Proposition 6.1 and Corollary 6.2. The optimum uses Frobenius input and unweighted nine-contrast output, not total shot risk. Figure samples are finite calculations.</p>
+<h3>Paper 254–258</h3>
+<p><strong>Assertion.</strong> Two opposite exchange phases cancel the marginal contribution and isolate $\mathfrak c(RT)$.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> as <code>PUB05/OPPOSITE-PHASE-CONTRAST</code> in the exact Lean proof. Additional copies, longer evolution and different noise/coherence costs remain explicit assumptions, not consequences of the identity.</p>
+<h3>Paper 261–301</h3>
+<p><strong>Assertion.</strong> Least singular value, deterministic calibration inequality, physical projection and quantitative numerical certificate.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> for the mathematical inequalities and universal certificate-soundness theorems in the calibration proof, projection proof and certificate proof. The singular-value decimal is a separate numerical cross-check. Runtime successes are finite admitted cases, not universal backend correctness.</p>
+<h3>Paper 303–315</h3>
+<p><strong>Assertion.</strong> Independent binary-shot covariance, simultaneous confidence event and exact projected radius.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> for the ideal finite product experiment in covariance and confidence. Detector drift, correlated shots and conditional coverage after numerical admission are outside those proofs.</p>
+<h3>Paper 317–340</h3>
+<p><strong>Assertion.</strong> Continuous fixed-inverse minimax allocation, exact weights, $30{,}000$-shot rounded example and $3.35\%$ comparison.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> for the universal continuous theorem and source-bound rational example in allocation and numerical certificates. Exact integer optimality is not claimed.</p>
+<h3>Paper 342–364</h3>
+<p><strong>Assertion.</strong> Three scalar consistency relations; a physical model-column shift can evade their residual; plotted calibration perturbation.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> for linear rank/kernel/covariance and the physical interior blind spot in consistency and blind spot. The plotted calibration curve is a <strong>computed</strong> model case, with actual pulse operators an <strong>external</strong> input.</p>
+<h3>Paper 366–377</h3>
+<p><strong>Assertion.</strong> Identical products are stationary in the triplet, and one local $z$ rotation gives the singlet weight and project decimal.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> in the physical preparation proof. This is a separate example, not a premise for tomography or an atomic-frequency prediction.</p>
+<h3>Paper 379–387</h3>
+<p><strong>Assertion.</strong> Python method counts and largest finite residuals; no laboratory or universal-control claim.</p>
+<p><strong>Evidence and next action.</strong> <strong>Provenance</strong>, not Lean proof of an unrestricted statement. The dated computational receipts and source hashes carry these finite counts. Independent experimental validation remains <strong>external</strong>.</p>
+<h2>Companion source map</h2>
+<h3>Companion 41–55</h3>
+<p><strong>Assertion.</strong> Positive $x,y,z$ quarter-turn matrices, signs, rational measurement matrix, inverse and determinant order.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> for the spin unitaries, Bloch rotations and exact schedule in preparation and inverse. The separate CSV generator is computational provenance.</p>
+<h3>Companion 56–68</h3>
+<p><strong>Assertion.</strong> Printed three scalar residual equations and the Frobenius normalization behind the sensitivity spectrum.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> for the exact consistency matrix and orthonormal basis in residual proof and spectrum proof. Null residual alone does not prove physicality.</p>
+<h3>Companion 70–106</h3>
+<p><strong>Assertion.</strong> Binary covariance, exact projection algorithm, twelve admitted runtime cases and the direct bounded-outcome derivation.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> for the mathematical probability, projection and certificate-soundness contracts in confidence, spectral algorithm and runtime certificates. Twelve successes and retained failures are finite observations; no universal numerical-producer guarantee.</p>
+<h3>Companion 108–129</h3>
+<p><strong>Assertion.</strong> Allocation table, exact shot total, three risk values and allocation plot.</p>
+<p><strong>Evidence and next action.</strong> <strong>Checked</strong> for exact table transcription, total and certified risk comparison in allocation certificates. The plot remains a calculated design illustration.</p>
+<h3>Companion 131–194</h3>
+<p><strong>Assertion.</strong> Prior-work comparison, archived 32-method runs, eighteen inherited replays, build/figure provenance and publication boundary.</p>
+<p><strong>Evidence and next action.</strong> <strong>External/provenance.</strong> This review does not turn literature priority, laboratory performance or a dated run into a Lean theorem. The archived receipts retain their own dates; independent specialist comparison and physical validation are open.</p>
+<h2>Remaining review gates</h2>
+<p>The previously listed exact instances and the line-209 condition-number interval are checked in the live registry. Finite figure calculations retain source-hashed computational receipts; the condition-number receipt is an independent check of its Lean theorem. Independent literature comparison, physical calibration/validation and full native Obsidian visual QA remain open. The dated 0.1d companion's eight-supporting count records its issue state; the current PUB05 registry has fifteen checked supporting entries.</p></body></html>

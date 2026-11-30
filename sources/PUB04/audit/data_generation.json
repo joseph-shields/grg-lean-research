@@ -1,0 +1,23 @@
+{
+  "generated_utc": "2026-10-10T23:11:04.644081+00:00",
+  "source": "calculated model; no measurements",
+  "parameters": {
+    "mu": 1.0,
+    "eta": 0.05,
+    "a": 10,
+    "b": 10,
+    "radius_a": 0.05,
+    "radius_b": 0.05
+  },
+  "geometry": "240 exact doubled E8 root coordinates; adjacency dot(root_i,root_j)=1",
+  "files": {
+    "contrast_comparison.csv": "a471a596acb736f2747cb686886fe52e761144cfd216cbae5a6db220a8ac4219",
+    "kinetic_residual.csv": "7ef4fdb005662f7e33e943ef56864d9fe417ede5790edecbe4f2e4733105b495",
+    "projector_class_table.csv": "db63dd73f215f4260cb2391f4b80616344fd0377eaa54a22b3f7dd92fe06c5aa",
+    "roots_doubled.csv": "fec9758f0acabc2bf822ebb253af71fbc4dad944890ef233ece63de905a4ecf6",
+    "pinning_drift.csv": "07dcff6576a99321f65717c906a507dc07508eb6a975b6611e976323101f8e3a",
+    "isolated_modes.csv": "3fb097b5e969b2d16840902563cbf3e42d923be95af3d21ec8d3274ebaae941b",
+    "preparations_exact.json": "94023d08dabf96a6f329385e0dd2e2cdce7a963eb444140670f5635361ee0efb",
+    "endpoint_recovery.json": "aa8751700f1c2f4ea30434d82ac520136f173487e09e536d2cb02e808df07c8d"
+  }
+}

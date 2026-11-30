@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB01 - Projected block graph proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB01 — projected block graph proof</h1>
+<p><strong>Result:</strong> Corollary 7, “Determinism of the projected block graph”. <strong>Status:</strong> Lean checked.</p>
+<h2>Claim in plain language</h2>
+<p>Take a collection $S$ of canonical remainders that stays inside itself after every $k$-digit update. Draw an edge from each state's current word $W_k(r)$ to the word printed after its update, $W_k(T^k r)$. The word graph is deterministic exactly when different states in $S$ always print different current words.</p>
+<p>Here <strong>deterministic</strong> means that two states in $S$ with the same current word must have the same next word. It does not mean that every path through the graph comes from one state orbit. That separate history-lifting issue is discussed in the manuscript.</p>
+<h2>Proof</h2>
+<p>If $W_k$ is injective on $S$, a current word fixes its state and therefore its successor word.</p>
+<p>For the converse, start with two states in $S$ sharing a word. Graph determinism makes their next words equal. Invariance keeps both successors in $S$, so the same argument applies again. Lean proves equality of their words at every whole-block step.</p>
+<p>The checked quotient-composition law combines those equal blocks into equal longer words. Because $\beta&gt;1$ and $k&gt;0$, some finite number of blocks has multiplier $(\beta^k)^m\ge q$; Lean chooses the exact natural ceiling logarithm $m=\operatorname{clog}_{\beta^k}q$. Theorem 5 proves that a word at this length identifies the initial state. The two original states are therefore equal.</p>
+<h2>Exact Lean correspondence</h2>
+<table>
+<thead>
+<tr>
+<th>Source ingredient</th>
+<th>Checked declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S$ is invariant under the whole-block successor</td>
+<td><code>BlockInvariant</code></td>
+</tr>
+<tr>
+<td>Every current word fixes one successor word</td>
+<td><code>BlockGraphDeterministic</code></td>
+</tr>
+<tr>
+<td>Equal words continue along both actual orbits</td>
+<td><code>block_graph_future_words_equal</code></td>
+</tr>
+<tr>
+<td>Equal successive blocks give equal longer quotient words</td>
+<td><code>higher_word_of_equal_future_blocks</code></td>
+</tr>
+<tr>
+<td>Determinism iff $W_k$ is injective on $S$</td>
+<td><code>block_graph_deterministic_iff_injective</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Scope:</strong> The source's $X_q=\{0,\ldots,q-1\}$ is represented by <code>Fin q</code>, so every state set is finite. The theorem assumes $\beta&gt;1$, a positive block width and forward invariance under <code>wordSuccessor</code>, which <code>word_successor_is_iterate</code> identifies with $T^k$. These are the intended source conditions. The theorem uses the exact arithmetic word map and Theorem 5's proved injectivity threshold, not a simulation or an assumed future-separation axiom.</p>
+<p><strong>Code:</strong> <code>Continuance/NumberOcean/BlockGraph.lean</code>.<br />
+<strong>Source:</strong> preserved original review snapshot <code>PUB01/paper.tex</code>, Corollary 7 and proof, lines 350–355. Independent review and the source's separate language-count example remain open.</p>
+<p>PUB01 result map · All proof packages</p></body></html>

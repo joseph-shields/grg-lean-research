@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PUB04 - Amplitude drift rate proof</title><style>body{font:18px/1.65 system-ui,sans-serif;color:#202124;background:#fff;margin:0 auto;padding:48px 28px;max-width:880px}h1{font-size:30px;line-height:1.3}h2{font-size:23px;margin-top:40px}h3,h4{font-size:20px;margin-top:32px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:16px;max-width:100%}td,th{padding:12px;border:1px solid #cbd0d5;text-align:left;vertical-align:top}th{background:#f3f4f6}code{font-size:15px}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:8px 0}</style><script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]]},startup:{ready(){MathJax.startup.defaultReady();MathJax.startup.promise.then(()=>document.body.dataset.mathReady="true")}}};</script><script src="../mathjax-3.2.2-tex-svg.js"></script><body><h1>PUB04 — amplitude drift in a logarithmic range estimate</h1>
+<p><strong>Source:</strong> current working PUB04 paper, line 433. <strong>Status:</strong> Lean checked as <code>PUB04/AMPLITUDE-DRIFT-RATE</code> for the stated positive differentiable amplitude.</p>
+<p>Numbered results · Fixed-profile response · Source-line map</p>
+<h2>Exact statement</h2>
+<p>If a single isolated sector has response $F(R)=\mathcal A(R)e^{-\kappa R}$, where $\mathcal A(R)&gt;0$ and is differentiable at the separation being examined, Lean proves</p>
+<p>$$
+-\frac{d}{dR}\log F(R)
+=\kappa-\frac{\mathcal A&#x27;(R)}{\mathcal A(R)}.
+$$</p>
+<p>A fixed amplitude has zero derivative and returns the inverse range $\kappa$. A changing amplitude contributes an extra term. This proves the paper's warning about reading a slope while source profiles drift; it does not identify which physical mechanism changed the amplitude.</p>
+<h2>Proof and boundary</h2>
+<p>Differentiate $F=\mathcal A e^{-\kappa R}$ using the product rule, then apply the logarithm derivative because $F(R)&gt;0$. Division by the positive factors cancels the exponential, leaving $\kappa-\mathcal A&#x27;/\mathcal A$. <code>Continuance/SourcePairFiltering/DriftReadout.lean</code> checks that calculation for every positive differentiable amplitude and real $\kappa$.</p>
+<p>The force factor and the conditional phase algebra are separate readout claims in the source-line inventory. Laboratory pinning stability and amplitude calibration need physical evidence.</p></body></html>

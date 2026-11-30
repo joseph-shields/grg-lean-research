@@ -1,0 +1,57 @@
+{
+  "format": "Obsidian Markdown and PNG",
+  "paper_count": 7,
+  "supplements_or_notes": 7,
+  "records": [
+    {
+      "id": "PUB01",
+      "chars": 39338,
+      "images": 6,
+      "numbered_display_eqs": 0,
+      "supp_chars": 15231
+    },
+    {
+      "id": "PUB02",
+      "chars": 33419,
+      "images": 2,
+      "numbered_display_eqs": 29,
+      "supp_chars": 18687
+    },
+    {
+      "id": "PUB03",
+      "chars": 33646,
+      "images": 3,
+      "numbered_display_eqs": 24,
+      "supp_chars": 17883
+    },
+    {
+      "id": "PUB04",
+      "chars": 37483,
+      "images": 3,
+      "numbered_display_eqs": 38,
+      "supp_chars": 20924
+    },
+    {
+      "id": "PUB05",
+      "chars": 35673,
+      "images": 3,
+      "numbered_display_eqs": 25,
+      "supp_chars": 23100
+    },
+    {
+      "id": "PUB06",
+      "chars": 36140,
+      "images": 2,
+      "numbered_display_eqs": 24,
+      "supp_chars": 22549
+    },
+    {
+      "id": "PUB07",
+      "chars": 25706,
+      "images": 1,
+      "numbered_display_eqs": 22,
+      "supp_chars": 11618
+    }
+  ],
+  "problems": []
+}
