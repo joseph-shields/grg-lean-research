@@ -1,26 +1,43 @@
-# Generative Relational Geometry — Lean research
+# Generative Relational Geometry
 
-Joseph Shields’ GRG v0.15 paper, its formal Lean framework, and the supporting
-Continuance research archive. This repository is a private research snapshot.
+**Manuscript, Lean 4 formalization, and supporting mathematical research.**
 
-**Start with the [paper-to-Lean core proof index](docs/GRG%20v0.15%20-%20Definition%20migration.md).**
-It links each core result T1–T8 to the exact Lean declaration and records its
-hypotheses. The agreed core scope is **8/8 checked**; the explanatory geometry
-and expanded atlas are separate.
+Generative Relational Geometry studies the relationships preserved by a
+transformation and the distinctions needed to reconstruct or continue a
+configuration. The construction develops whole-and-difference identities,
+sufficient descriptions, golden continuation, equivalent E₈ representations,
+retained histories, ordered transport, and arithmetic counting identities.
 
-- [Current GRG paper (PDF)](sources/GRG-v0.15/01_Current/GRG_Condensed_Construction_v0.15.pdf)
-- [Editable paper](sources/GRG-v0.15/01_Current/GRG_Condensed_Construction_2026-11-29_v0.15.md)
-- [Theorem/source atlas](sources/GRG-v0.15/01_Current/GRG_Theorem_and_Source_Atlas_2026-11-29_v0.15.md)
-- [Lean entry point](Continuance.lean) and [GRG modules](Continuance/GRG/)
-- [Seven-paper Continuance index](docs/00%20-%20Proof%20Packages.md)
-- [Original handover ZIP](archives/GRG_Complete_PC_Handover_v0.15.zip)
-- [Full handover sources and history](sources/GRG-v0.15/)
-- [Core verification receipt](verification/GRG-v0.15/core-closeout/receipt.json)
-- [Snapshot provenance](packaging/snapshot.json)
+Research by **Joseph Shields**. Full authorship and editorial credits appear in
+the individual manuscripts.
 
-## Build and check the core
+[Read the paper](sources/GRG-v0.15/01_Current/GRG_Condensed_Construction_v0.15.pdf)
+· [Core theorem index](docs/core-theorems.md)
+· [Verification](docs/verification.md)
+· [Supporting papers](docs/continuance-papers.md)
 
-Install Lean using elan, then from this repository:
+## Paper and formalization
+
+The v0.15 manuscript organizes the construction around eight results, T1–T8.
+Each has a corresponding checked Lean statement, with its hypotheses recorded
+in the [core theorem index](docs/core-theorems.md). The index links directly to
+the proof source.
+
+| Part of the construction | Core results |
+| --- | --- |
+| Whole, distinction, and sufficient description | T1–T2 |
+| Golden continuation and E₈ completion | T3–T4 |
+| Retained occurrence and ordered comparison | T5–T6 |
+| Prime-power counting and square-root balance | T7–T8 |
+
+The formalization establishes these mathematical results under their stated
+assumptions. The broader explanatory geometry, physical calibration, and external
+analytic estimates have separate status. The [verification guide](docs/verification.md)
+describes the exact coverage and remaining research boundaries.
+
+## Build
+
+With elan and Git installed, run from the repository root:
 
 ```sh
 lake exe cache get
@@ -28,31 +45,31 @@ lake build
 lake env lean verification/GRG-v0.15/core-closeout/CoreAxioms.lean
 ```
 
-`lean-toolchain`, `lakefile.toml` and `lake-manifest.json` pin the toolchain and
-dependencies. The last core milestone passed its integration build and 76
-selected transitive axiom checks, covering all 56 new closeout declarations and
-all eight core addresses. No new build was run merely to package these unchanged
-Lean sources for GitHub. The global audit catalog contains 5,283 declarations;
-its earlier full audit and later focused audits have distinct historical scopes.
+The repository pins **Lean 4.34.1** and an exact Mathlib revision. Lake uses
+[lean-toolchain](lean-toolchain), [lakefile.toml](lakefile.toml), and
+[lake-manifest.json](lake-manifest.json) to select the dependencies.
 
-## Scope and evidence
+The recorded core milestone passed the integration build and **76 selected
+transitive axiom checks**, covering all eight core results and all 56 declarations
+added in that milestone. Evidence and reproduction instructions are in the
+[verification guide](docs/verification.md).
 
-The core results retain their explicit mathematical hypotheses. Physical
-calibration, external analytic estimates and the broader geometry/atlas are
-separate; the elementary T8 optimization is not an unconditional RH proof.
+## Explore the repository
 
-The older PUB05 numerical proposal regeneration check remains unresolved.
-Its failed reproduction and historical certificates are preserved; a passing
-Lean build does not claim that this separate numerical gate passed.
+| Resource | Contents |
+| --- | --- |
+| [Research guide](docs/README.md) | Reading paths through the paper, proofs, and supporting work |
+| [GRG Lean modules](Continuance/GRG/README.md) | Definitions and theorem organization |
+| [Supporting papers](docs/continuance-papers.md) | Seven Continuance manuscripts, verification companions, and formal libraries |
+| [Source atlas](sources/GRG-v0.15/01_Current/GRG_Theorem_and_Source_Atlas_2026-11-29_v0.15.md) | Detailed source records and expansion routes |
+| [Research archive](docs/archive.md) | Earlier editions, original material, computations, and provenance |
 
-`verification/`, `experiments/` and `project-records/` retain historical and
-experimental evidence. Historical absolute paths describe the original machine.
-The optional older Python/PDF/Obsidian tools may require those paths to be adapted;
-`reading/` includes the related manuscript reading copies. Existing receipts
-identify their original workspace inputs. Packaging preserved those inputs,
-except for this navigation README (the exact original is preserved under
-`packaging/README.workspace-before-packaging.md`). Internal build-artifact
-symlinks were made relative. The external cached biber executable is not bundled.
+## Cite and contribute
 
-All project-owned Lean source, paper/source history and verification evidence
-are included. Reinstallable Lake/Python caches and credentials are excluded.
+For mathematical results, cite the relevant manuscript and edition. For the
+formalization, include the repository commit so the proof source is identifiable.
+Repository citation metadata is provided in [CITATION.cff](CITATION.cff).
+
+[CONTRIBUTING.md](CONTRIBUTING.md) describes how to propose corrections, check
+changed proofs, and preserve the distinction between formal, numerical, and
+empirical evidence.

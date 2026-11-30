@@ -1,0 +1,32 @@
+# Research guide
+
+[Overview](../README.md) · [Core theorems](core-theorems.md) ·
+[Verification](verification.md) · [Supporting papers](continuance-papers.md)
+
+## Read the construction
+
+Begin with the [GRG v0.15 paper](../sources/GRG-v0.15/01_Current/GRG_Condensed_Construction_v0.15.pdf).
+Its eight theorem addresses provide stable reference points between the
+mathematical exposition and the formalization. The
+[editable manuscript](../sources/GRG-v0.15/01_Current/GRG_Condensed_Construction_2026-11-29_v0.15.md)
+and [source atlas](../sources/GRG-v0.15/01_Current/GRG_Theorem_and_Source_Atlas_2026-11-29_v0.15.md)
+provide the derivations and their source records.
+
+## Inspect a proof
+
+Use the [core theorem index](core-theorems.md) to locate the corresponding Lean
+declaration. Read its definitions and hypotheses, then the proof. The
+[module guide](../Continuance/GRG/README.md) explains how the formalization is
+organized. [Verification](verification.md) describes the build, axiom checks,
+and the scope of the saved evidence.
+
+## Explore related work
+
+The [Continuance collection](continuance-papers.md) develops related questions
+in arithmetic reconstruction, retained observations, inverse problems, and
+specified physical models. Each entry links to a manuscript, a verification
+companion, and its formal library.
+
+The [archive guide](archive.md) distinguishes current entry points from original
+materials, earlier editions, and historical build records. Older reading copies
+retain their original Obsidian link syntax and chronology.

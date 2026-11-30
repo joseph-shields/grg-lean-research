@@ -1,0 +1,9 @@
+cff-version: "1.2.0"
+message: "Cite the relevant manuscript and edition for mathematical results; identify the repository commit when using the formalization."
+title: "Generative Relational Geometry: Papers and Lean Formalization"
+type: software
+authors:
+  - family-names: Shields
+    given-names: Joseph
+version: "0.15"
+repository-code: "https://github.com/joseph-shields/grg-lean-research"
