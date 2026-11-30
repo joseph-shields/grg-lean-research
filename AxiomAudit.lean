@@ -55,6 +55,8 @@ import Continuance
 #print axioms Continuance.GRG.golden_flip_preserves_squared_norm
 #print axioms Continuance.GRG.golden_stretch_symmetric
 #print axioms Continuance.GRG.golden_stretch_positive
+#print axioms Continuance.GRG.ratio_update_fixed_iff
+#print axioms Continuance.GRG.positive_ratio_fixed_iff
 #print axioms Continuance.GRG.observationProfile
 #print axioms Continuance.GRG.profile_eq_iff_future_equivalent
 #print axioms Continuance.GRG.profileUpdate

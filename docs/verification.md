@@ -9,7 +9,7 @@ declarations and principal hypotheses appear in the [core index](core-theorems.m
 The correspondence between manuscript wording and a formal statement is
 documented and reviewed; Lean checks the formal statement encoded in the source.
 
-The recorded core milestone contains:
+The historical v0.15 core milestone contains:
 
 | Check | Recorded result |
 | --- | --- |
@@ -23,8 +23,8 @@ The [receipt](../verification/GRG-v0.15/core-closeout/receipt.json),
 [axiom log](../verification/GRG-v0.15/core-closeout/axioms.log) record the scope
 and source identities. Earlier milestones have their own dated receipts.
 
-The complete declaration catalog contains 5,283 names. That catalog count does
-not represent a fresh full-catalog audit at the core milestone. The selected
+The complete declaration catalog contains 5,285 names, including the two v1.1
+T3 additions. That catalog count does not represent a fresh full-catalog audit at the core milestone. The selected
 audit checks transitive dependencies against the recorded foundational allowance:
 `propext`, `Classical.choice`, and `Quot.sound`.
 
@@ -36,6 +36,7 @@ From the repository root, with elan and Git installed:
 lake exe cache get
 lake build
 lake env lean verification/GRG-v0.15/core-closeout/CoreAxioms.lean
+lake env lean verification/GRG-v1.1/T3FixedPoints.lean
 ```
 
 The toolchain and dependency revisions are pinned in the Lake metadata.
@@ -45,6 +46,21 @@ the complete catalog for a separate full audit.
 
 For development, compile the affected module and check new declarations first;
 the [contribution guide](../CONTRIBUTING.md) describes that workflow.
+
+## v1.1 targeted checks
+
+The changed T3 module and root importer were compiled using the pinned toolchain
+and cached dependencies from a workspace whose other library sources and Lake
+metadata were byte-identical. The 76 historical selected declarations were
+rechecked, followed by the two new fixed-ratio declarations and a unique positive fixed-ratio
+example: **78 selected axiom checks passed**. All reported dependencies
+are within `propext`, `Classical.choice`, and `Quot.sound`.
+
+The [new receipt](../verification/GRG-v1.1/lean-receipt.json) records input hashes,
+commands, toolchain, cache paths and timings. This was targeted compilation and
+import checking with reused artifacts; it was not a fresh full Lake rebuild,
+full-catalog audit, or numerical-suite run. Historical receipts remain unchanged.
+The [update record](grg-v1.1.md) documents manuscript continuity and source bindings.
 
 ## Mathematical and physical boundaries
 

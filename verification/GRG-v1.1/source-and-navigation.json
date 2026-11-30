@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "archive_entries": 20,
+  "listed_archive_checksums": 18,
+  "tagged_displays": [
+    "S1",
+    "S2",
+    "S3",
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "T7",
+    "T8"
+  ],
+  "tagged_display_hashes": {
+    "T1": "ca0f4aaa79288f81e081890b6f3a1c284a3e37431be4a9b6f8291150a0d6b62c",
+    "S1": "3ad53cf4dacc0a7865520f1770e7f4635ba5b34a3295fbb364521a718e308cba",
+    "T2": "efbd9768e81acb67c448a0b2273c195ae357e94bd1faf1920d85177788bea42a",
+    "T3": "9d0fd904eecf329ae70786d95c85fd74b3dabc151fceeec8496dd6fd0a8a85f6",
+    "T4": "15e2dd3eb087be36b817d43c722fb93e6952cd339182bace49176fc6972b514d",
+    "T5": "3f4fdd0cdca22614fb6392875d06099d207d1f216e7e68848ebfea6f633ca3c6",
+    "T6": "ee01f41e7d7098c7c417b1981ccf35a15dcac8ee3e4f5c0bae2ef01cb77d8395",
+    "S2": "ca5e4b5a7f5fe050f7df52bd562eb77b4188163dc2b33a290f42236d0e26cad2",
+    "S3": "1d4ecc64326297c78ff950115c0449f35addb5246c83af3ddb411d16c5590c03",
+    "T7": "5d1de42ede98a928382a59d9d957bf8a05f7ca6674bb120987de20ff69d0b60b",
+    "T8": "d2df37f2dbfd842dad469169825ac7a72979abf3334ee614c34891ac3b8955b8"
+  },
+  "comparisons": "v1.1 Markdown = v1.1 LaTeX = v0.15 LaTeX for all tagged equations after whitespace normalization; atlas byte-identical; all extracted files byte-identical to supplied ZIP.",
+  "pdf": {
+    "edition": "1.1",
+    "pages": 11,
+    "page_size": "A4",
+    "text_contains": "Theorem T1 through Theorem T8",
+    "visual_scope": "First page rendered and inspected; remaining pages were not freshly visually reviewed."
+  },
+  "navigation": {
+    "documents": 9,
+    "relative_links": 155,
+    "lean_declaration_anchors": 21,
+    "rectangular_tables": 8
+  },
+  "catalog_names": 5285,
+  "historical_evidence": "Unchanged v0.15 sources, selected audit, receipts and old migration map.",
+  "checked_file_sha256": {
+    "README.md": "ce379f72e768f70dfe36e6d09e55c2ebf98c7a9dbfb494a3d58bf5aef93de178",
+    "CONTRIBUTING.md": "eeb8dc20a428d62cba0150ad497939e1b384c08b68899c74cc8fb73154e368a0",
+    "Continuance/GRG/README.md": "9707c9190ee31c045f1e13e052c6045aaeaf507d14c0bab49fecf4d32a343443",
+    "docs/README.md": "3c7ab4ad43fa842916b9b30372cf75ba36380189e68f92c73e3833df54a28dec",
+    "docs/archive.md": "ff59878390b68a4e67e5879672f59cf56169904f97d03354e93de688d6c124e4",
+    "docs/continuance-papers.md": "13064ff75d4c841dfdb353b371047ed42c80ba9ad615e146eb86e2f3aceca101",
+    "docs/core-theorems.md": "a9d90aa21aec48693a8f8f639cf3b057a58ab2436f4decbe6c18cadd1613ae66",
+    "docs/grg-v1.1.md": "f7cb8d863ed9ad7757ad59379b45a39c21acc5ddb542d4b8e9ed7a8dcad6b3f7",
+    "docs/verification.md": "8249d748e21880d2ac875935a13966dc1d5fd835cb1c6affa12faf6bd9b7178a",
+    "sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.tex": "e385a9ca096173496afa36e4549be7e0f1747c9565c625b94130a34c4ff3edda",
+    "sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.md": "6f2664b3b12742ea34529b31b85607768ccebdecd69ae7bafae2cab7658b32f4",
+    "sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.pdf": "221669ac47160238e27253d1554c73031f8720f4665a12dbc57c3f9b7384b7aa",
+    "sources/GRG-v1.1/01_Final_Manuscript/GRG_Theorem_and_Source_Atlas_2026-11-29_v0.15.md": "4ff96a9918f1e1fb682598d9202224b2caff2675d194e259d19f20457d993750",
+    "CITATION.cff": "3ac53ea057a0fef240a45d72eb192e7e9085fb53810433238c1591927cf40372",
+    "AxiomAudit.lean": "773c73d9a05f2e5366c20d7764812cb7a94f205597cbb3f4f5eedcc361b5e819",
+    "project-records/grg-v1.1.json": "cd6260dd6a8afd01f52df14e8085d0dcfbc2c53ca1c58f21be1d98a4e0290497",
+    "verification/GRG-v1.1/lean-receipt.json": "774ef3ff7ca138e1f09a5b7eeb034beec2f96ac9b59bf2cd1c3dcb4b270deee2"
+  },
+  "checked_at_utc": "2026-11-30T09:34:36+00:00",
+  "setup_retry": "Initial navigation pass found that its own output receipt had not yet been created; created a pending receipt and rechecked all links before writing PASS. The listed checksum count was corrected to the measured 18 before publication."
+}

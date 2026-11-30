@@ -5,12 +5,14 @@
 
 ## Read the construction
 
-Begin with the [GRG v0.15 paper](../sources/GRG-v0.15/01_Current/GRG_Condensed_Construction_v0.15.pdf).
+Begin with the [GRG v1.1 paper](../sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.pdf).
 Its eight theorem addresses provide stable reference points between the
 mathematical exposition and the formalization. The
-[editable manuscript](../sources/GRG-v0.15/01_Current/GRG_Condensed_Construction_2026-11-29_v0.15.md)
-and [source atlas](../sources/GRG-v0.15/01_Current/GRG_Theorem_and_Source_Atlas_2026-11-29_v0.15.md)
-provide the derivations and their source records.
+[editable manuscript](../sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.md)
+and [source atlas](../sources/GRG-v1.1/01_Final_Manuscript/GRG_Theorem_and_Source_Atlas_2026-11-29_v0.15.md)
+provide the derivations and their source records. The
+[authoritative LaTeX](../sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.tex)
+and [v1.1 update record](grg-v1.1.md) identify the current edition.
 
 ## Inspect a proof
 

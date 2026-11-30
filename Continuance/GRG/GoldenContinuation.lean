@@ -200,6 +200,45 @@ theorem golden_stretch_positive (state : ℝ × ℝ) (hstate : state ≠ (0, 0))
   rw [heq]
   exact div_pos hquad (by positivity)
 
+/-- Both algebraic fixed ratios of the unit-copy update (GRG v1.1, T3). -/
+theorem ratio_update_fixed_iff (x : ℝ) :
+    ratioUpdate x = x ↔ x = goldenShare ∨ x = -Real.goldenRatio := by
+  constructor
+  · intro h
+    change 1 / (1 + x) = x at h
+    have hd : 1 + x ≠ 0 := by
+      intro hz
+      have hzero : (0 : ℝ) = x := by simpa [hz] using h
+      linarith
+    have hmul : 1 = x * (1 + x) := (div_eq_iff hd).mp h
+    have hprod : (x - goldenShare) * (x + Real.goldenRatio) = 0 := by
+      rw [golden_ratio_eq_share_add_one]
+      calc
+        _ = x * (1 + x) - (goldenShare ^ 2 + goldenShare) := by ring
+        _ = 0 := by rw [← hmul, golden_share_equation]; ring
+    rcases mul_eq_zero.mp hprod with hpos | hneg
+    · exact Or.inl (sub_eq_zero.mp hpos)
+    · exact Or.inr (by linarith)
+  · rintro (rfl | rfl)
+    · exact golden_share_fixed
+    · unfold ratioUpdate
+      have hd : 1 + -Real.goldenRatio ≠ 0 :=
+        ne_of_lt (by linarith [Real.one_lt_goldenRatio])
+      apply (div_eq_iff hd).mpr
+      rw [golden_ratio_eq_share_add_one]
+      nlinarith [golden_share_equation]
+
+/-- The positive fixed ratio is unique. -/
+theorem positive_ratio_fixed_iff (x : ℝ) (hx : 0 < x) :
+    ratioUpdate x = x ↔ x = goldenShare := by
+  rw [ratio_update_fixed_iff]
+  constructor
+  · rintro (h | h)
+    · exact h
+    · rw [h] at hx
+      linarith [Real.goldenRatio_pos]
+  · exact Or.inl
+
 end
 
 end Continuance.GRG
