@@ -8,7 +8,8 @@ point; the directories below provide provenance and supporting material.
 
 | Directory | Purpose |
 | --- | --- |
-| [Current GRG v1.1 manuscript](../sources/GRG-v1.1/01_Final_Manuscript/) | PDF, authoritative LaTeX, Markdown, editorial verification and unchanged v0.15 atlas |
+| [Current GRG v1.1 editorial refinement](../sources/GRG-v1.1/05_Final_Editorial/) | Regenerated PDF, authoritative LaTeX, Markdown, vector diagrams and justified change log |
+| [Supplied v1.1 manuscript](../sources/GRG-v1.1/01_Final_Manuscript/) | Unchanged incoming PDF/source, original editorial verification and v0.15 atlas |
 | [Complete v1.1 handoff](../archives/GRG_Complete_Final_Handoff_v1.1.zip) | Original supplied archive, preserved unchanged |
 | [v1.1 source bundle](../sources/GRG-v1.1/) | All handoff material, previous update packages and continuation records |
 | [GRG v0.15 checkpoint](../sources/GRG-v0.15/01_Current/) | Preserved v0.15 manuscript, atlas, dependency maps, and source records |

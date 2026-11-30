@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [Verification](verification.md) · [Research guide](README.md)
 
-The [GRG v1.1 manuscript](../sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.pdf)
+The [GRG v1.1 manuscript](../sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.pdf)
 uses stable addresses T1–T8. The table links each named core result to its formal
 Lean entry points and principal assumptions. All eight core addresses have
 checked counterparts. Additional explanatory geometry and atlas expansions have

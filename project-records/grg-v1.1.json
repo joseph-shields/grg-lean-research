@@ -5,11 +5,14 @@
   "source_archive": "archives/GRG_Complete_Final_Handoff_v1.1.zip",
   "source_archive_sha256": "5bfd04a6356958d330b5f8a810e320d9074bd7b2f3838c6ae5564fdbafbf1eec",
   "source_sha256": {
-    "sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.md": "6f2664b3b12742ea34529b31b85607768ccebdecd69ae7bafae2cab7658b32f4",
-    "sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.pdf": "221669ac47160238e27253d1554c73031f8720f4665a12dbc57c3f9b7384b7aa",
-    "sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.tex": "e385a9ca096173496afa36e4549be7e0f1747c9565c625b94130a34c4ff3edda",
-    "sources/GRG-v1.1/01_Final_Manuscript/GRG_Theorem_and_Source_Atlas_2026-11-29_v0.15.md": "4ff96a9918f1e1fb682598d9202224b2caff2675d194e259d19f20457d993750",
-    "sources/GRG-v1.1/01_Final_Manuscript/GRG_v1.1_Editorial_Verification.md": "11f81201fdb5d8e8d1953ea13785a93a55b5003a6772e4a42d71f9cacaea7915"
+    "sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.md": "36517180519d47b1996693718b5a7543a92eb08a686a6e5c9bed8813634edd57",
+    "sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.pdf": "615c74bea4e0dd5da7468dbb08989edbd0dedde5fca62f8a122ed4a3098876e4",
+    "sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.tex": "fe4826991c92435f2dae9540aaa6448de021150f1a07f48eb5d000ed66b9b95c",
+    "sources/GRG-v1.1/05_Final_Editorial/GRG_v1.1_Final_Editorial_Changes.md": "6b09602fad061efe3b1d615552ae88ce1b568a095ce2210f97a9c8baa0db9422",
+    "sources/GRG-v1.1/05_Final_Editorial/SHA256SUMS.txt": "9644c4843af12388c4388f2c1e86f0592ab6943577387d7e12cf8f859c94a274",
+    "sources/GRG-v1.1/05_Final_Editorial/figures/constructive-illustrations.pdf": "22d28288783fb842f3a46b8b2afc77a16b3dd4fec3eeb35ef8945167fbade145",
+    "sources/GRG-v1.1/05_Final_Editorial/figures/constructive-illustrations.svg": "f31c3922327b7acb3ce74e108b268f108fc4ac6d67d36588d692cc27d89f9ac9",
+    "sources/GRG-v1.1/01_Final_Manuscript/GRG_Theorem_and_Source_Atlas_2026-11-29_v0.15.md": "4ff96a9918f1e1fb682598d9202224b2caff2675d194e259d19f20457d993750"
   },
   "tagged_displays_unchanged_from_v015": [
     "T1",
@@ -207,5 +210,22 @@
       "core_status": "checked"
     }
   ],
-  "archived_installers": "v11 installers in supplied nested ZIPs still pin v1.0; preserved unchanged and not executed. Current v1.1 binding is this record."
+  "archived_installers": "v11 installers in supplied nested ZIPs still pin v1.0; preserved unchanged and not executed. Current v1.1 binding is this record.",
+  "historical_source_sha256": {
+    "sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.md": "6f2664b3b12742ea34529b31b85607768ccebdecd69ae7bafae2cab7658b32f4",
+    "sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.pdf": "221669ac47160238e27253d1554c73031f8720f4665a12dbc57c3f9b7384b7aa",
+    "sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.tex": "e385a9ca096173496afa36e4549be7e0f1747c9565c625b94130a34c4ff3edda",
+    "sources/GRG-v1.1/01_Final_Manuscript/GRG_Theorem_and_Source_Atlas_2026-11-29_v0.15.md": "4ff96a9918f1e1fb682598d9202224b2caff2675d194e259d19f20457d993750",
+    "sources/GRG-v1.1/01_Final_Manuscript/GRG_v1.1_Editorial_Verification.md": "11f81201fdb5d8e8d1953ea13785a93a55b5003a6772e4a42d71f9cacaea7915"
+  },
+  "editorial_revision": "final-targeted-refinement",
+  "editorial_baseline_commit": "4298cb3d1f6cd6dfe935f3864feddd13a7bcf71b",
+  "current_manuscript": "sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.pdf",
+  "authoritative_latex": "sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.tex",
+  "markdown_manuscript": "sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.md",
+  "editorial_change_log": "sources/GRG-v1.1/05_Final_Editorial/GRG_v1.1_Final_Editorial_Changes.md",
+  "editorial_verification_receipt": "verification/GRG-v1.1/final-editorial/receipt.json",
+  "editorial_formal_status": "No formal declarations changed; existing v1.1 78-check receipt reused as historical proof evidence. No new Lean build or audit.",
+  "proof_source_commit": "5ad65efa66295013135b21df303c2c5f8b51fe3e",
+  "proof_receipt_sha256": "774ef3ff7ca138e1f09a5b7eeb034beec2f96ac9b59bf2cd1c3dcb4b270deee2"
 }

@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-30T10:11:54+00:00",
+  "scope": "Final editorial refinement only; no Lean source changes or Lean/numerical rerun.",
+  "baseline_commit": "4298cb3d1f6cd6dfe935f3864feddd13a7bcf71b",
+  "proof_evidence_commit": "5ad65efa66295013135b21df303c2c5f8b51fe3e",
+  "checks": {
+    "tagged_identities": "All 11 tagged display bodies byte-identical in each format to supplied v1.1; Markdown/TeX agree after whitespace normalization.",
+    "all_original_display_math": "Unchanged byte-for-byte in Markdown and LaTeX",
+    "paired_changed_prose": 8,
+    "conclusion": "Full paragraph with required sentence unchanged byte-for-byte in each source format",
+    "t2_t5_proofs": "Existing proof paragraphs unchanged byte-for-byte",
+    "sequence": "Original section order and all addresses preserved",
+    "current_checksums": 6,
+    "historical_sources_and_receipts": "Unchanged; old receipt inputs match current formal sources",
+    "navigation": {
+      "documents": 11,
+      "relative_links": 168,
+      "lean_anchors": 21,
+      "rectangular_tables": 9
+    },
+    "pdf": {
+      "pages": 12,
+      "supplied_pdf_pages": 11,
+      "same_engine_unmodified_source_pages": 12,
+      "format": "A4",
+      "engine": "Tectonic 0.17.0",
+      "tex_passes": 2,
+      "tex_layout_reference_warnings": 0,
+      "environment_diagnostics": "Tectonic emits warnings about this machine fontconfig configuration; recorded in build.stdout. Final TeX log has no overfull/underfull boxes, LaTeX warnings or unresolved references.",
+      "visual_review": "All 12 pages rendered and contact-sheet inspected; T5/illustration and closing verification/reference pages inspected separately at 1100px.",
+      "t5_principal_statement": "Return display and sharp n-1-bit statement occur together on page 7."
+    }
+  },
+  "build_commands": [
+    "rsvg-convert --format=pdf1.5 -o sources/GRG-v1.1/05_Final_Editorial/figures/constructive-illustrations.pdf sources/GRG-v1.1/05_Final_Editorial/figures/constructive-illustrations.svg",
+    "tectonic --only-cached --keep-logs --reruns 1 --outdir /tmp/grg-final-editorial-build sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.tex",
+    "pdftoppm -scale-to 1100 -png sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.pdf /tmp/grg-final-editorial-render/page",
+    "pdftotext -layout sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.pdf /tmp/grg-final-editorial-text.txt"
+  ],
+  "setup_history": [
+    "Baseline only-cached build initially lacked Latin Modern font metrics. Normal Tectonic resource fetch supplied missing standard fonts; unchanged baseline then built to 12 pages.",
+    "Initial figure PDF was 1.7, newer than Tectonic output setting; re-exported vector illustration as PDF 1.5 and rebuilt.",
+    "The preservation guard initially included the updated module-guide README in its Lean-directory scope; verified that only this navigation document changed, with every Lean source byte-identical.",
+    "First layout split the promoted T5 statement across pages; added Needspace using the existing package, rebuilt, and reviewed all final pages."
+  ],
+  "file_sha256": {
+    "README.md": "696e40dc79f539906393e25e14d663d4aeabc4ed13c93b155ee4f3eb9240eb12",
+    "CONTRIBUTING.md": "eeb8dc20a428d62cba0150ad497939e1b384c08b68899c74cc8fb73154e368a0",
+    "Continuance/GRG/README.md": "0ea271ebb72e9e1b8f1cdfc322a5d0340c935fce335d27ba1f21915f3535eefb",
+    "docs/README.md": "36fc81155fc3c51ddb4d866ed74cf47097b0963ae49268107207cfbb9bdabd35",
+    "docs/core-theorems.md": "171a5709a1d77b4aab719f6bed2693696ca28a27a47c2dd2108eac1a1760a578",
+    "docs/verification.md": "fd0f9f1162fefdac3c4d21b1dc59d7123efc56096dcf74ef2ca9144ee2a25466",
+    "docs/continuance-papers.md": "13064ff75d4c841dfdb353b371047ed42c80ba9ad615e146eb86e2f3aceca101",
+    "docs/archive.md": "97259287a6269727f5dbd33e4f47371ac409fc54dca238162d4e982e1232e9df",
+    "docs/grg-v1.1.md": "2643974fc0d643f2018c5dfc391cbb4c246b809b97daf1477d3515bfc27b51ee",
+    "sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.md": "36517180519d47b1996693718b5a7543a92eb08a686a6e5c9bed8813634edd57",
+    "sources/GRG-v1.1/05_Final_Editorial/GRG_v1.1_Final_Editorial_Changes.md": "6b09602fad061efe3b1d615552ae88ce1b568a095ce2210f97a9c8baa0db9422",
+    "sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.pdf": "615c74bea4e0dd5da7468dbb08989edbd0dedde5fca62f8a122ed4a3098876e4",
+    "sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.tex": "fe4826991c92435f2dae9540aaa6448de021150f1a07f48eb5d000ed66b9b95c",
+    "sources/GRG-v1.1/05_Final_Editorial/SHA256SUMS.txt": "9644c4843af12388c4388f2c1e86f0592ab6943577387d7e12cf8f859c94a274",
+    "sources/GRG-v1.1/05_Final_Editorial/figures/constructive-illustrations.pdf": "22d28288783fb842f3a46b8b2afc77a16b3dd4fec3eeb35ef8945167fbade145",
+    "sources/GRG-v1.1/05_Final_Editorial/figures/constructive-illustrations.svg": "f31c3922327b7acb3ce74e108b268f108fc4ac6d67d36588d692cc27d89f9ac9",
+    "project-records/grg-v1.1.json": "4030f94d118b117014722870d000fe244618d193a3ee0f461f030b963894a0ea",
+    "verification/GRG-v1.1/lean-receipt.json": "774ef3ff7ca138e1f09a5b7eeb034beec2f96ac9b59bf2cd1c3dcb4b270deee2"
+  },
+  "render_sha256": {
+    "page-01.png": "10f8bce7cd831d72b0ac508031008ef12b158c4e9302598e28492646ef38b7dd",
+    "page-02.png": "611df98188305c3ec627e5a561b28d93881a1e7b085d38e8eee8c0522089aa48",
+    "page-03.png": "39d7f340b1c7ef5e9aadcbf784172e4e3c0e5f1273e65bb967700f0c87a756aa",
+    "page-04.png": "dd730c3a28cb9b7629e08aafc056f7e9355ffa61cfc43313de9e8e865fea2e26",
+    "page-05.png": "3e2f3c8fb8c4e5aa6b0941b41ea089b18e021abf4018f57d80e5376db7882237",
+    "page-06.png": "d846fd3d55394f7cfee1f70c24c9e910d46f3dd04dda2aa8df08a710237b9dbc",
+    "page-07.png": "039759d146445c0a3da743423cb2723b4d2b177541d23e484a1d4ad8158e333d",
+    "page-08.png": "ccbbfd673f67e66223f19421baab4052e7cfd331cdb5ca45de0f486a5066416c",
+    "page-09.png": "8ccaba1c040e082bec0adcd524b76a0319502156e9008e7bcaeb5d9aa6aa4cc7",
+    "page-10.png": "67109d517a6251b2fbcce5e0c41bae35f2acd9faa63ee251ae036c32a3d0ca1b",
+    "page-11.png": "8233927f333fdff8b54654930102778d804645af32de35f31ac1abf6360c48bc",
+    "page-12.png": "10cdf94067870ef8fda58be896894e6ee0bee4164733bb1addf2eccf2ef4ad54"
+  },
+  "reference_decision": "Added only the existing verified v1.1 proof snapshot/receipt citation. Atlas contains internal sources, not suitable external bibliographic entries for the proposed topics; no unsupported external references added.",
+  "command_working_directory": "/home/joe/Work/grg-lean-research",
+  "build_evidence_sha256": {
+    "build.stdout": "30cbf9d94fb58bda38518f977232156a9ea1015003f620011ea099e92a56608c",
+    "GRG_Governing_Construction_v1.1.log": "bb806f486d8b54efe68587cd95b7d8c7266a1b94e67bcadd91663c437b10feae",
+    "pdfinfo.txt": "a7b1dccb898e87fe3d509ffd84e838de7b13fcecfa56d6c344ad9393f0013e90"
+  }
+}

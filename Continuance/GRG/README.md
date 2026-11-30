@@ -5,7 +5,7 @@ They reuse the existing Number Ocean, root-geometry, and tidal reconstruction
 libraries. [Continuance.lean](../../Continuance.lean) imports the formalization.
 
 [Core theorem index](../../docs/core-theorems.md) ·
-[Verification](../../docs/verification.md) · [Paper](../../sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.pdf)
+[Verification](../../docs/verification.md) · [Paper](../../sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.pdf)
 
 | Module | Mathematical role |
 | --- | --- |

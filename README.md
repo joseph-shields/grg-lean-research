@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.pdf"><strong>Read the paper</strong></a>
+  <a href="sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.pdf"><strong>Read the paper</strong></a>
   &nbsp; · &nbsp;
   <a href="docs/core-theorems.md"><strong>Explore the proofs</strong></a>
   &nbsp; · &nbsp;
@@ -44,9 +44,9 @@ and states the hypotheses.
 ## Read, inspect, reproduce
 
 **Read the manuscript.** Start with
-[The governing construction · v1.1](sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.pdf).
-The [Markdown edition](sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.md),
-[authoritative LaTeX](sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.tex),
+[The governing construction · v1.1](sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.pdf).
+The [Markdown edition](sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.md),
+[authoritative LaTeX](sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.tex),
 and [source atlas · v0.15](sources/GRG-v1.1/01_Final_Manuscript/GRG_Theorem_and_Source_Atlas_2026-11-29_v0.15.md)
 provide the exposition and source trail.
 

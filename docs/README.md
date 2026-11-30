@@ -5,13 +5,13 @@
 
 ## Read the construction
 
-Begin with the [GRG v1.1 paper](../sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.pdf).
+Begin with the [GRG v1.1 paper](../sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.pdf).
 Its eight theorem addresses provide stable reference points between the
 mathematical exposition and the formalization. The
-[editable manuscript](../sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.md)
+[editable manuscript](../sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.md)
 and [source atlas](../sources/GRG-v1.1/01_Final_Manuscript/GRG_Theorem_and_Source_Atlas_2026-11-29_v0.15.md)
 provide the derivations and their source records. The
-[authoritative LaTeX](../sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.tex)
+[authoritative LaTeX](../sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.tex)
 and [v1.1 update record](grg-v1.1.md) identify the current edition.
 
 ## Inspect a proof
@@ -32,3 +32,6 @@ companion, and its formal library.
 The [archive guide](archive.md) distinguishes current entry points from original
 materials, earlier editions, and historical build records. Older reading copies
 retain their original Obsidian link syntax and chronology.
+
+The [final editorial change log](../sources/GRG-v1.1/05_Final_Editorial/GRG_v1.1_Final_Editorial_Changes.md)
+explains the limited refinements made after the supplied v1.1 handoff.

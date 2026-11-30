@@ -3,11 +3,21 @@
 [Overview](../README.md) · [Core theorem index](core-theorems.md) · [Verification](verification.md)
 
 The current manuscript is **The governing construction, v1.1**, dated 30 November
-2026. Read the [PDF](../sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.pdf),
-[Markdown](../sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.md),
-or [authoritative LaTeX](../sources/GRG-v1.1/01_Final_Manuscript/GRG_Governing_Construction_v1.1.tex).
-The accompanying [editorial record](../sources/GRG-v1.1/01_Final_Manuscript/GRG_v1.1_Editorial_Verification.md)
+2026. Read the [PDF](../sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.pdf),
+[Markdown](../sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.md),
+or [authoritative LaTeX](../sources/GRG-v1.1/05_Final_Editorial/GRG_Governing_Construction_v1.1.tex).
+The supplied [editorial record](../sources/GRG-v1.1/01_Final_Manuscript/GRG_v1.1_Editorial_Verification.md)
 retains the checks and limitations reported by the manuscript's preparation environment.
+
+## Final editorial refinement
+
+The current paper includes the targeted final editorial refinement, with
+clearer contribution/T2/T4/T5 statements, a stronger T3–T4 transition, three
+compact vector diagrams, and a verification paragraph synchronized with the
+recorded 78-check result. The [justified change log](../sources/GRG-v1.1/05_Final_Editorial/GRG_v1.1_Final_Editorial_Changes.md)
+and [document-only receipt](../verification/GRG-v1.1/final-editorial/receipt.json)
+record this refinement. The regenerated PDF has 12 A4 pages; the original
+11-page PDF and source bundle remain unchanged. No Lean rerun was needed.
 
 ## Paper and proof correspondence
 
@@ -37,7 +47,10 @@ hashes and declaration correspondence. The [core index](core-theorems.md) record
 the hypotheses. The original paper cites its historical baseline commit and
 receipt; those references are preserved as provenance.
 
-## Checks for this update
+## Historical initial v1.1 integration checks
+
+These measurements describe the supplied manuscript and original v1.1
+integration; the later editorial refinement has its separate receipt above.
 
 | Check | Result |
 | --- | --- |

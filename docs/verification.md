@@ -62,6 +62,11 @@ import checking with reused artifacts; it was not a fresh full Lake rebuild,
 full-catalog audit, or numerical-suite run. Historical receipts remain unchanged.
 The [update record](grg-v1.1.md) documents manuscript continuity and source bindings.
 
+The final manuscript editorial refinement changes prose and illustrations only.
+Its [document receipt](../verification/GRG-v1.1/final-editorial/receipt.json) records
+unchanged tagged identities, paired sources and regenerated PDF checks; it
+reuses the existing proof evidence without claiming a new Lean run.
+
 ## Mathematical and physical boundaries
 
 The core proofs retain the manuscript's explicit domains and assumptions.
