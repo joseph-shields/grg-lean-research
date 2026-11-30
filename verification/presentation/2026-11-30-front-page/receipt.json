@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-11-30T09:54:47+00:00",
+  "baseline_commit": "5ad65efa66295013135b21df303c2c5f8b51fe3e",
+  "scope": "Repository front-page presentation only. README and local SVG masthead. Manuscripts, Lean source and previous evidence unchanged; no Lean or numerical tests rerun.",
+  "checks": {
+    "github_markdown_api": "Rendered actual README with mode=gfm, context=joseph-shields/grg-lean-research",
+    "rendered_tables": 2,
+    "rendered_details": 1,
+    "rendered_images": 1,
+    "readme_relative_links": 21,
+    "link_destinations": "all exist",
+    "svg": "XML valid; rendered with rsvg-convert and visually inspected at 1280x400; no script, external images or foreignObject",
+    "diagram": "Four 144x86 rectangles in a 230x230 square with a central 58x58 square; square identity exact",
+    "unchanged": "Paper/source-map/Lean sources and previous verification directories unchanged from baseline",
+    "working_diff": "git diff --check PASS"
+  },
+  "file_sha256": {
+    "README.md": "d728752211bc4a93a084ca1605ce34e1bcb8173f27f3692f0d6a433b9fb9e841",
+    "docs/assets/grg-banner.svg": "4757c007d1f44730af95173a951386197101138080314417023140422a2aec5e"
+  },
+  "rendered_html_sha256": "ecfbf8fed634ca944486ab8188f96c8aba26c2b34d605a1899f3ac2918fe6d93",
+  "status": "PASS"
+}
